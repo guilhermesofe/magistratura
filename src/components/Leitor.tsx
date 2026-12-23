@@ -1,3 +1,4 @@
+import { avisar, perguntar } from "../perguntar";
 import { BarraDeDividir, BotoesPaineis, Quadro, alternar, grade, lugar, type IdPainel } from "./TelaDividida";
 import { arrastarBarra, lerDivisoes, partesIguais, variaveis, type Barra, type Divisoes } from "../divisoes";
 import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
@@ -83,7 +84,7 @@ export default function Leitor({ arquivo, titulo, carregar, onAbrirFora, onFecha
     }
     if (arquivoId === arquivo.id) { setPilha([]); setPaginaBase(pagina); return; }
     const a = await pdfPorId(arquivoId);
-    if (!a) { window.alert("Essa apostila não está mais na biblioteca."); return; }
+    if (!a) { avisar("Essa apostila não está mais na biblioteca."); return; }
     setPilha((l) => [...l, { arquivo: a, titulo: tituloDoPdf(a), pagina }]);
   }
   /** Andou para a sala de outra aula na galeria: a apostila troca no lugar (sem empilhar; "Voltar" volta à primeira). */
@@ -215,7 +216,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
   const mudarTitulo = (chave: string, t: string) => { // relê antes de gravar: a tela pode já ter sido trocada
     setTitulos((m) => ({ ...m, [chave]: t }));
     lerPreferencia(CHAVE_TITULOS).then((v) => { const m = { ...(v ? JSON.parse(v) : {}), [chave]: t.trim() }; if (!t.trim()) delete m[chave]; return salvarPreferencia(CHAVE_TITULOS, JSON.stringify(m)); })
-      .catch((e) => window.alert(`O título não foi salvo: ${e}`));
+      .catch((e) => avisar(`O título não foi salvo: ${e}`));
   };
   // adesivos colados nas obras: grava um de cada vez, na ordem (cliques rápidos não se atropelam)
   const [adesivos, setAdesivos] = useState<AdesivosPorObra | null>(null);
@@ -223,7 +224,7 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
   const mudarAdesivos = (chave: string, l: Adesivo[]) => {
     setAdesivos((m) => ({ ...m, [chave]: l }));
     filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_ADESIVOS), m = { ...(v ? JSON.parse(v) : {}), [chave]: l }; if (!l.length) delete m[chave]; await salvarPreferencia(CHAVE_ADESIVOS, JSON.stringify(m)); })
-      .catch((e) => { window.alert(`O adesivo não foi salvo: ${e}`); });
+      .catch((e) => { avisar(`O adesivo não foi salvo: ${e}`); });
   };
   // mapas mentais nas paredes de cada sala (mesma fila: um de cada vez)
   const [mapas, setMapas] = useState<MapasPorSala | null>(null);
@@ -232,16 +233,15 @@ function LeitorPdf({ casa, vade, arquivo, titulo, carregar, paginaInicial, paine
     const troca = (m: MapasPorSala) => { const r = Object.fromEntries(Object.entries(m).map(([s, l]) => [s, s === sala && mapa ? l.map((q) => (q.id === id ? mapa : q)) : l.filter((q) => q.id !== id)])); // só existe num lugar
       if (mapa && !r[sala]?.some((q) => q.id === id)) r[sala] = [...(r[sala] ?? []), mapa]; for (const s of Object.keys(r)) if (!r[s].length) delete r[s]; return r; };
     setMapas((m) => troca(m ?? {}));
-    filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_MAPAS); await salvarPreferencia(CHAVE_MAPAS, JSON.stringify(troca(v ? JSON.parse(v) : {}))); }).catch((e) => { window.alert(`O mapa mental não foi salvo: ${e}`); });
+    filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_MAPAS); await salvarPreferencia(CHAVE_MAPAS, JSON.stringify(troca(v ? JSON.parse(v) : {}))); }).catch((e) => { avisar(`O mapa mental não foi salvo: ${e}`); });
   };
-  const guardarFios = (f: FiosPorObra) => { setFios(f); salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); };
   // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
   const noNumero = (chave: string, n: number, muda: (v: FioObra) => FioObra) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((v) => (v.n === n ? muda(v) : v)) }));
   const moverFio = (chave: string, n: number, i: number, x: number, y: number) => noNumero(chave, n, (v) => { const l = trechosDoNumero(v); return l[i] ? comTrechos(v, trocar(l, i, { ...l[i], x, y })) : v; });
   const moverNumero = (chave: string, n: number, p: [number, number, number], i: number) => noNumero(chave, n, (v) => comPontos(v, trocar(pontosDoNumero(v), i, p)));
   const tirarPonto = (chave: string, n: number, i: number) => noNumero(chave, n, (v) => comPontos(v, semItem(pontosDoNumero(v), i)));
   const tirarTrecho = (chave: string, n: number, i: number) => noNumero(chave, n, (v) => comTrechos(v, semItem(trechosDoNumero(v), i)));
-  const tirarFio = (chave: string, n: number) => guardarFios({ ...fios, [chave]: (fios[chave] ?? []).filter((f) => f.n !== n) });
+  const tirarFio = (chave: string, n: number) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).filter((x) => x.n !== n) }));
   // Número durante a leitura: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado (fica preso na hora)
   const [afixando, setAfixando] = useState<{ pagina: number; x: number; y: number; /** número já existente, escolhido na apostila: o clique na obra dá mais um ponto a ele */ de?: { chave: string; n: number }; aviso?: string } | null>(null);
   const [focarNumero, setFocarNumero] = useState<string | null>(null);
@@ -660,6 +660,7 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
   onCitar: (inserir: (t: string) => void) => void;
   onAbrirCitacao: (arquivoId: number, pagina: number) => void;
 }) {
+  const pedirParaTirar = async (ch: string, n: number, i: number | null) => { if (await perguntar(i === null ? `Tirar o número ${n} desta obra? O texto dele também sai.` : `Tirar só esta ligação do número ${n}? Os outros trechos ficam.`, "Tirar")) onTirarFio(ch, n, i); };
   const [rascunho, setRascunho] = useState<{ x: number; y: number } | null>(null);
   const [editandoNota, setEditandoNota] = useState<number | null>(null);
   const [arraste, setArraste] = useState<{ x0: number; y0: number; x1: number; y1: number } | null>(null);
@@ -758,14 +759,15 @@ function Pagina({ doc, numero, escala, raiz, onVisivel, marcas, ferramenta, onMa
         onSalvar={(texto) => onNota({ ...n, texto })} onApagar={() => onApagarNota(n.id)} />)}
       {/* comentários: só o ícone sobre o trecho; o texto abre no clique (a margem direita é da galeria) */}
 {Object.entries(fios).flatMap(([ch, l]) => l.flatMap((q) => { const ts = trechosDoNumero(q); return ts.map((t, i) => ({ ...t, n: q.n, i, varios: ts.length > 1 })); }).filter((f) => f.arquivo === arquivoNome && f.pagina === numero).map((f) => (
-        <button key={`${ch}|${f.n}|${f.i}`} data-fio-alvo={`${ch}|${f.n}|${f.i}`} title={ferramenta.tipo === "numero" ? `Dar mais um ponto da obra ao número ${f.n}` : "Número da obra: arraste para mudar de lugar · clique para tirar"}
-          // arrastar muda o número de lugar na página (salva sozinho ao soltar); clique sem arrastar: tirar o número
-          onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); const bt = e.currentTarget, pg = bt.offsetParent as HTMLElement | null; if (!pg) return;
+        <button key={`${ch}|${f.n}|${f.i}`} data-fio-alvo={`${ch}|${f.n}|${f.i}`} title={ferramenta.tipo === "numero" ? `Dar mais um ponto da obra ao número ${f.n}` : "Número da obra: arraste para mudar de lugar · botão direito para tirar"}
+          onContextMenu={(e) => { e.preventDefault(); e.stopPropagation(); void pedirParaTirar(ch, f.n, f.varios ? f.i : null); }}
+          // arrastar muda o número de lugar na página (salva sozinho ao soltar); clique simples NÃO tira (pedido do usuário): só o botão direito ou a borracha, e sempre com pergunta
+          onPointerDown={(e) => { e.stopPropagation(); if (e.button) return; e.preventDefault(); const bt = e.currentTarget, pg = bt.offsetParent as HTMLElement | null; if (!pg) return;
             bt.setPointerCapture(e.pointerId); const x0 = e.clientX, y0 = e.clientY; let andou = false;
             const pos = (ev: PointerEvent) => { const r = pg.getBoundingClientRect(); return { x: Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)), y: Math.min(1, Math.max(0, (ev.clientY - r.top) / r.height)) }; };
             const mexe = (ev: PointerEvent) => { if (!andou && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 4) return; andou = true; const p = pos(ev); bt.style.left = `${p.x * 100}%`; bt.style.top = `${p.y * 100}%`; };
             const solta = (ev: PointerEvent) => { bt.removeEventListener("pointermove", mexe); bt.removeEventListener("pointerup", solta);
-              if (andou) { const p = pos(ev); onMoverFio(ch, f.n, f.i, p.x, p.y); } else if (ferramenta.tipo === "numero") onEscolherNumero(ch, f.n, f.x, f.y); else if (f.varios ? confirm(`Tirar só esta ligação do número ${f.n}? Os outros trechos ficam.`) : confirm(`Tirar o número ${f.n} desta obra?`)) onTirarFio(ch, f.n, f.varios ? f.i : null); };
+              if (andou) { const p = pos(ev); onMoverFio(ch, f.n, f.i, p.x, p.y); } else if (ferramenta.tipo === "numero") onEscolherNumero(ch, f.n, f.x, f.y); else if (ferramenta.tipo === "apagar") void pedirParaTirar(ch, f.n, f.varios ? f.i : null); };
             bt.addEventListener("pointermove", mexe); bt.addEventListener("pointerup", solta); }}
           className={`absolute z-20 grid h-[16px] w-[16px] -translate-x-1/2 -translate-y-1/2 cursor-grab touch-none place-items-center rounded-full border border-white text-[9.5px] font-bold text-white shadow active:cursor-grabbing ${numeroEscolhido?.chave === ch && numeroEscolhido.n === f.n ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`}
           style={{ left: `${f.x * 100}%`, top: `${f.y * 100}%`, background: corDaObra(ch) }}>{f.n}</button>

@@ -1,3 +1,4 @@
+import { perguntar } from "../../perguntar";
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Pencil, Play, Plus, Trash2, X } from "lucide-react";
 
@@ -65,7 +66,7 @@ function Mostrar({ itens, sobre, pedido, onFoco, onFechar, pedirPonto, onSalvarU
         {!vazia && <span>{i + 1} de {itens.length}</span>}
         <span className="flex-1" />
         <button onClick={() => { setNovo(true); setRascunho({ id: `c${Date.now()}`, numero: c.numero + 1, titulo: "", nota: "", ligacao: "", ponto: c.ponto, superficie: c.superficie, dist: 1.8 }); }} title="Acrescentar um conceito depois deste" className="flex items-center gap-1 rounded px-1.5 py-1 hover:bg-white/10"><Plus size={13} /> Acrescentar</button>
-        {!vazia && <button onClick={async () => { if (!confirm(`Retirar o conceito ${c.numero}?`)) return; await onRetirar(c); setI((k) => Math.max(0, Math.min(k, itens.length - 2))); }} title="Retirar este conceito" className="rounded p-1 hover:bg-white/10 hover:text-red-300"><Trash2 size={13} /></button>}
+        {!vazia && <button onClick={async () => { if (!(await perguntar(`Retirar o conceito ${c.numero}?`, "Retirar"))) return; await onRetirar(c); setI((k) => Math.max(0, Math.min(k, itens.length - 2))); }} title="Retirar este conceito" className="rounded p-1 hover:bg-white/10 hover:text-red-300"><Trash2 size={13} /></button>}
         <button onClick={onFechar} title="Fechar (Esc)" className="rounded p-1 hover:bg-white/10"><X size={16} /></button>
       </div>
       {/* fora dos conceitos: a obra e o porquê de ela estar aqui (abre com um clique) */}

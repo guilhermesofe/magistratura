@@ -2,6 +2,7 @@
 // Visual da imagem de referência (sala cinza clara, spots no teto, piso claro com reflexo); anda-se nela em 1ª pessoa.
 // Regras (public/galerias/REGRAS.md): obras voltadas para a linha do meio; nas quinas, para o centro da sala;
 // peças planas rentes à parede; peças pequenas em vitrine; nada voando.
+import { perguntar } from "../perguntar";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { Reflector } from "three/examples/jsm/objects/Reflector.js";
@@ -1338,7 +1339,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const l = gi.grupo.worldToLocal(hit.point.clone()); solto = [l.x, l.y, l.z];
       const nn = nums.current.find((x) => x.id === a.id) as { p: [number, number, number] } | undefined; if (nn) nn.p = solto;
     };
-    const nsolta = () => { const a = arrasta.current; if (!a) return; arrasta.current = null; if (solto) moverCb.current?.(a.chave, a.n, solto, a.i); else if (!a.andou && a.muitos && confirm(`Tirar só este ponto do número ${a.n}?`)) tirarPontoCb.current?.(a.chave, a.n, a.i); solto = null; };
+    const nsolta = () => { const a = arrasta.current; if (!a) return; arrasta.current = null; if (solto) moverCb.current?.(a.chave, a.n, solto, a.i); solto = null; }; // clique sem arrastar não faz nada: tirar é só com o botão direito ou na lixeira (pedido do usuário)
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
 
     const ajustar = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h, false); cam.aspect = w / Math.max(1, h); cam.updateProjectionMatrix(); };
@@ -1453,11 +1454,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             <div key={nn.id} ref={(d) => { if (d) rotulos.current.set(nn.id, d); else rotulos.current.delete(nn.id); }} className="group absolute left-0 top-0 hover:z-30 focus-within:z-30" style={{ display: "none" }}
               onPointerEnter={() => { ativo.current = nn.dono; if (nn.i) rotulos.current.get(nn.dono)?.dispatchEvent(new PointerEvent("pointerenter")); }} onPointerLeave={(e) => { if (nn.i) rotulos.current.get(nn.dono)?.dispatchEvent(new PointerEvent("pointerleave")); if (ativo.current === nn.dono && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
               onFocus={() => { ativo.current = nn.id; }} onBlur={() => { if (ativo.current === nn.id) ativo.current = null; }}>
-              <div data-fio-num={`${nn.dono}|${nn.i}`} title={afixar ? `Ligar o trecho ao número ${nn.n}` : nn.muitos ? "Arraste para mudar de lugar · clique para tirar só este ponto" : "Arraste para mudar o número de lugar na obra"} onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); if (afixarRef.current) { noNumeroCb.current?.(nn.chave, nn.n); return; }
+              <div data-fio-num={`${nn.dono}|${nn.i}`} title={afixar ? `Ligar o trecho ao número ${nn.n}` : nn.muitos ? "Arraste para mudar de lugar · botão direito para tirar só este ponto" : "Arraste para mudar o número de lugar na obra"}
+                onContextMenu={async (e) => { e.preventDefault(); e.stopPropagation(); if (!nn.muitos) return; const i = nn.i || Number(rotulos.current.get(nn.id)?.dataset.em ?? 0); if (await perguntar(`Tirar só este ponto do número ${nn.n}? O número fica nos outros.`, "Tirar")) tirarPontoCb.current?.(nn.chave, nn.n, i); }}
+                onPointerDown={(e) => { e.stopPropagation(); if (e.button) return; e.preventDefault(); if (afixarRef.current) { noNumeroCb.current?.(nn.chave, nn.n); return; }
                   const i = nn.i || Number(rotulos.current.get(nn.id)?.dataset.em ?? 0); arrasta.current = { id: i ? `${nn.dono}|${i}` : nn.dono, chave: nn.chave, n: nn.n, i, muitos: nn.muitos, x: e.clientX, y: e.clientY, andou: false }; }}
                 className="pointer-events-auto absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] cursor-grab touch-none place-items-center rounded-full border border-white/90 text-[10.5px] font-bold text-white shadow active:cursor-grabbing" style={{ background: nn.cor }}>{nn.n}</div>
               {!nn.i && <QuadroDoNumero n={nn.n} cor={nn.cor} texto={nn.texto} tam={nn.tam}
-                onSalvar={(t) => onMudarNumero?.(nn.chave, nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.chave, nn.n, { tam: t })} onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.chave, nn.n); })} />}
+                onSalvar={(t) => onMudarNumero?.(nn.chave, nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.chave, nn.n, { tam: t })} onTirar={onTirarNumero && (async () => { if (await perguntar(`Tirar o número ${nn.n} desta obra? O texto dele também sai.`, "Tirar")) onTirarNumero(nn.chave, nn.n); })} />}
             </div>
           ))}
         </div>

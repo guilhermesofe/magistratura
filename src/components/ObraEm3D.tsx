@@ -1,6 +1,7 @@
 // Uma obra do palácio sozinha, em 3D, num cenário escuro com luz de holofote (o holofote não aparece).
 // O GLTFLoader tira os pontos dos nomes ("sculpture.100" vira "sculpture100").
 // Arrastar gira em volta da obra; a roda (ou pinça) dá zoom. A obra sai do próprio .glb da galeria (nós "sculpture.<obra>…").
+import { perguntar } from "../perguntar";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -137,7 +138,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
       const l = obraGrupo.worldToLocal(hit.point.clone()); solto = [l.x, l.y, l.z];
       const nn = nums.current[i]; if (nn) nn.p = solto;
     };
-    const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto, nn.i); else if (desde.current && nn?.muitos && confirm(`Tirar só este ponto do número ${nn.n}?`)) tirarPontoCb.current?.(nn.n, nn.i); solto = null; };
+    const nsolta = () => { const i = arrasta.current; if (i === null) return; arrasta.current = null; ctl.enabled = grande; const nn = nums.current[i]; if (solto && nn) moverCb.current?.(nn.n, solto, nn.i); solto = null; };
     window.addEventListener("pointermove", narrasta); window.addEventListener("pointerup", nsolta);
     const alturaPeca = () => new THREE.Box3().setFromObject(obraGrupo!).getSize(new THREE.Vector3());
     const naTela = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
@@ -190,14 +191,15 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
         <div key={`${nn.n}|${nn.i}`} ref={(d) => { rotulos.current[i] = d; }} className={`group absolute left-0 top-0 z-10 hover:z-20 focus-within:z-20 ${tracando !== null ? "invisible" : ""} ${colando ? "pointer-events-none opacity-40 [&_[data-quadro-numero]]:invisible" : ""}`} style={{ display: "none" }}
           onPointerEnter={() => { ativo.current = nn.n; }} onPointerLeave={(e) => { if (ativo.current === nn.n && !e.currentTarget.contains(document.activeElement)) ativo.current = null; }}
           onFocus={() => { ativo.current = nn.n; }} onBlur={() => { if (ativo.current === nn.n) ativo.current = null; }}>
-          <div data-fio-num={!grande && chave ? `${chave}|${nn.n}|${nn.i}` : undefined} title={grande ? (nn.muitos ? "Arraste para mudar de lugar · clique para tirar só este ponto" : "Arraste para mudar o número de lugar na obra") : undefined}
-            onPointerDown={grande ? (e) => { e.stopPropagation(); e.preventDefault(); arrasta.current = i; desde.current = [e.clientX, e.clientY]; } : undefined}
+          <div data-fio-num={!grande && chave ? `${chave}|${nn.n}|${nn.i}` : undefined} title={grande ? (nn.muitos ? "Arraste para mudar de lugar · botão direito para tirar só este ponto" : "Arraste para mudar o número de lugar na obra") : undefined}
+            onContextMenu={async (e) => { e.preventDefault(); if (grande && nn.muitos && await perguntar(`Tirar só este ponto do número ${nn.n}? O número fica nos outros.`, "Tirar")) tirarPontoCb.current?.(nn.n, nn.i); }}
+            onPointerDown={grande ? (e) => { e.stopPropagation(); if (e.button) return; e.preventDefault(); arrasta.current = i; desde.current = [e.clientX, e.clientY]; } : undefined}
             className={`absolute -left-[9px] -top-[9px] grid h-[18px] w-[18px] place-items-center rounded-full border border-white/80 text-[10.5px] font-bold text-white shadow ${grande ? "cursor-grab touch-none active:cursor-grabbing" : "pointer-events-none"}`}
             style={{ background: cor }}>{nn.n}</div>
           {grande && !nn.i && <QuadroDoNumero n={nn.n} cor={cor} texto={nn.texto ?? ""} tam={nn.tam ?? 14.5}
             onSalvar={(t) => onMudarNumero?.(nn.n, { texto: t })} onTam={(t) => onMudarNumero?.(nn.n, { tam: t })}
             onContornar={onMudarNumero && (() => { ativo.current = null; setTracando(nn.n); })} onTirarContorno={onMudarNumero && nn.contorno ? () => onMudarNumero(nn.n, { contorno: undefined }) : undefined}
-            onTirar={onTirarNumero && (() => { if (confirm(`Tirar o número ${nn.n} desta obra?`)) onTirarNumero(nn.n); })} />}
+            onTirar={onTirarNumero && (async () => { if (await perguntar(`Tirar o número ${nn.n} desta obra? O texto dele também sai.`, "Tirar")) onTirarNumero(nn.n); })} />}
         </div>
       ))}
       {tracando !== null && <Tracar n={tracando} cor={cor} onFim={(pts) => {

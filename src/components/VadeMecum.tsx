@@ -1,3 +1,4 @@
+import { avisar } from "../perguntar";
 import { Fragment, createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { lacunas } from "../lacunas";
 
@@ -248,7 +249,7 @@ function Leitura({ lei, decorar = false, onCorrigirUrl }: { lei: LeiCatalogo; de
       const id = await vmMarcar({ lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor });
       setMarcas((l) => [...l, { id, lei: lei.id, ancora: selecao.ancora, trecho: selecao.trecho, cor }]);
     } catch (e) {
-      window.alert(`Não foi possível salvar a marcação: ${e}`);
+      avisar(`Não foi possível salvar a marcação: ${e}`);
     }
     window.getSelection()?.removeAllRanges(); setSelecao(null);
   }

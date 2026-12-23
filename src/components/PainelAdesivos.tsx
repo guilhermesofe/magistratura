@@ -1,4 +1,5 @@
 // Painel com o banco de adesivos: busca em português, assuntos e figuras. Clicar (ou arrastar) pega o adesivo; soltar na obra cola.
+import { perguntar } from "../perguntar";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ImagePlus, X } from "lucide-react";
 import { bancoDeAdesivos, buscarAdesivos, figura, importarAdesivo, MINHAS, tirarMeu, type ItemAdesivo } from "../adesivos";
@@ -38,7 +39,7 @@ export function PainelAdesivos({ onPegar, onFechar, dica = "Clique num adesivo e
           <div key={x.i} className={`group relative ${(x.w ?? 32) / (x.h ?? 32) > 2.8 ? "col-span-2" : ""}`}><button data-adesivo={x.i} title={x.n} onPointerDown={(e) => { e.preventDefault(); onPegar(x, e); }}
             className="grid h-[52px] w-full cursor-grab touch-none select-none place-items-center rounded hover:bg-black/5">
             <img src={figura(x, 40)} alt={x.n} draggable={false} className="max-h-[38px] max-w-full" /></button>
-            {x.u && <button title="Tirar da coleção" aria-label={`Tirar ${x.n} da coleção`} onClick={() => { if (confirm(`Tirar "${x.n}" da sua coleção? Onde ela já está colada, continua.`)) tirarMeu(x).then(recarregar).catch(() => setAviso("Não consegui tirar. Tente de novo.")); }}
+            {x.u && <button title="Tirar da coleção" aria-label={`Tirar ${x.n} da coleção`} onClick={async () => { if (await perguntar(`Tirar "${x.n}" da sua coleção? Onde ela já está colada, continua.`, "Tirar")) tirarMeu(x).then(recarregar).catch(() => setAviso("Não consegui tirar. Tente de novo.")); }}
               className="absolute right-0 top-0 grid h-4 w-4 place-items-center rounded-full bg-[#2b2520] text-white opacity-0 focus:opacity-100 group-hover:opacity-100"><X size={10} /></button>}</div>))}
         {!itens && !erro && <p className="col-span-5 p-3 text-[13px]">Carregando…</p>}
         {erro && <p className="col-span-5 p-3 text-[13px]">Não consegui abrir os adesivos. Feche e abra este painel de novo.</p>}

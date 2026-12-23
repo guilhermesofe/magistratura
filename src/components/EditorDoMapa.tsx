@@ -1,4 +1,5 @@
 // Escrever o mapa mental NA PRÓPRIA PAREDE (a apostila continua ao lado). Aqui ficam o texto, o teclado e os botões; quem desenha é a galeria.
+import { perguntar } from "../perguntar";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Eraser, Highlighter, Network, Brackets, Spline, AArrowDown, AArrowUp, Check, MessageCircle, MoveUpRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
 import { chaveEsticada, ehPlaca, comAlvo, setasDe, type Alvo, type Abre, acharNo, adesivosDoMapa, arrumado, comFilho, arranjar, comSeta, comTamanho, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, CORES_GRIFO, grifar, comCores, comTexto, palavraEm, ladosCertos, podeSair, type Lado, letraEm, medirNaTela, mudarNo, novaIdeia, puxado, comLugar, semMexer, TAMANHOS, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
@@ -148,7 +149,7 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
           {!chave && <><span className="px-1 text-[12px] text-black/55">{placa ? "Balão:" : "Mapa todo:"}</span><button className={bot} onClick={() => tamanho(1 / 1.2)} title="Mapa menor"><Minus size={14} /></button><button className={bot} onClick={() => tamanho(1.2)} title="Mapa maior"><Plus size={14} /></button></>}
           {placa && <button className={bot} onClick={() => mudar({ ...m.raiz, u: 0, c: 1 })} title="Trocar a placa por um mapa mental, que pode ter ramos"><Network size={14} />virar mapa</button>}
           <button className={bot} onClick={() => { gravar(); onMover(m); }} title="Levar para outra parede"><Move size={14} />mudar de lugar</button>
-          {!chave && <button className={`${bot} hover:text-[#a33]`} onClick={() => { if (confirm(placa ? "Apagar este balão?" : "Apagar este mapa mental inteiro?")) { salvo.current = atual.current; onApagar(); } }} title={placa ? "Apagar o balão" : "Apagar o mapa inteiro"}><Trash2 size={14} />{placa ? "apagar balão" : "apagar mapa"}</button>}
+          {!chave && <button className={`${bot} hover:text-[#a33]`} onClick={async () => { if (await perguntar(placa ? "Apagar este balão?" : "Apagar este mapa mental inteiro?")) { salvo.current = atual.current; onApagar(); } }} title={placa ? "Apagar o balão" : "Apagar o mapa inteiro"}><Trash2 size={14} />{placa ? "apagar balão" : "apagar mapa"}</button>}
         </div>
       </div>
       {painel && <div className="pointer-events-auto"><PainelAdesivos dica="Clique num adesivo: ele entra na ideia escolhida." onFechar={() => setPainel(false)} onPegar={(x) => { mudar(mudarNo(m.raiz, no.id, (n) => ({ ...n, s: x.i }))); setPainel(false); campo.current?.focus({ preventScroll: true }); }} /></div>}

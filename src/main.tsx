@@ -1,3 +1,4 @@
+import "./perguntar"; // primeiro de todos: o teclado da pergunta vem antes dos outros
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "@fontsource-variable/instrument-sans";

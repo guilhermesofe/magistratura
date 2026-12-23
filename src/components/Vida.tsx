@@ -1,3 +1,4 @@
+import { perguntar } from "../perguntar";
 import { useEffect, useState } from "react";
 import { Pencil, RotateCcw, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
@@ -88,7 +89,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
                 <div className="min-w-0 flex-1">{c.nome} <span className="text-ink-3">· {reais(c.valor_centavos)} · {REPETE[c.repete]}</span></div>
                 <span className={`text-[12px] ${n < 0 ? "font-semibold text-red-600" : n <= 2 ? "font-semibold text-brass" : "text-ink-3"}`}>{n < 0 ? `venceu há ${-n}d` : dataBr(c.vencimento)}</span>
                 <button onClick={() => setEditConta(c)} title="Editar" className="text-ink-3 hover:text-ink"><Pencil size={13} /></button>
-                <button onClick={() => confirm(`Excluir a conta "${c.nome}"?`) && fazer(excluirConta(c.id), "Conta excluída.")} title="Excluir" className="text-ink-3 hover:text-ink"><Trash2 size={13} /></button>
+                <button onClick={async () => (await perguntar(`Excluir a conta "${c.nome}"?`, "Excluir")) && fazer(excluirConta(c.id), "Conta excluída.")} title="Excluir" className="text-ink-3 hover:text-ink"><Trash2 size={13} /></button>
                 <button className={botao} onClick={() => fazer(pagarConta(c).then((p) => p), proximoVencimento(c.vencimento, c.repete) ? `Paga. A próxima vence em ${dataBr(proximoVencimento(c.vencimento, c.repete)!)}.` : "Paga.")}>Paguei</button>
               </div>
             );
@@ -115,7 +116,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
               <span className="w-28 shrink-0 tabular-nums text-[12.5px] text-ink-3">{dataBr(c.data)}{c.hora ? ` ${c.hora}` : ""}</span>
               <div className="min-w-0 flex-1">{c.titulo}{c.local && <span className="text-ink-3"> · {c.local}</span>}</div>
               <button onClick={() => setEditComp(c)} title="Editar" className="text-ink-3 hover:text-ink"><Pencil size={13} /></button>
-              <button onClick={() => confirm(`Excluir "${c.titulo}"?`) && fazer(excluirCompromisso(c.id), "Compromisso excluído.")} title="Excluir" className="text-ink-3 hover:text-ink"><Trash2 size={13} /></button>
+              <button onClick={async () => (await perguntar(`Excluir "${c.titulo}"?`, "Excluir")) && fazer(excluirCompromisso(c.id), "Compromisso excluído.")} title="Excluir" className="text-ink-3 hover:text-ink"><Trash2 size={13} /></button>
             </div>
           ))}
           {editComp ? <FormComp c={editComp} onCancelar={() => setEditComp(null)} onSalvar={(c) => fazer(salvarCompromisso(c).then(() => setEditComp(null)), "Compromisso salvo.")} />

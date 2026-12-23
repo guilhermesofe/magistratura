@@ -1,4 +1,5 @@
 // Prumo — montar as obras: arraste os itens da apostila para as obras, descreva cada obra e use o preparador.
+import { perguntar } from "../perguntar";
 import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import { openUrl } from "@tauri-apps/plugin-opener";
@@ -113,7 +114,7 @@ export default function MontarObras({ materia: m0, curso: c0, aula: a0, onFechar
                     <input value={o.nome} onClick={(e) => e.stopPropagation()} onChange={(e) => mudar(editarObra(m, o.id, { nome: e.target.value }))}
                       className="min-w-0 flex-1 bg-transparent font-display text-[19px] outline-none" />
                     <button onClick={(e) => { e.stopPropagation(); setPreparando(o.id); }} className="flex items-center gap-1 rounded-md bg-brand px-2.5 py-1.5 text-[12.5px] font-semibold text-brand-ink"><Wand2 size={13} /> Preparador</button>
-                    <button onClick={(e) => { e.stopPropagation(); if (confirm(`Apagar a obra "${o.nome}"? Os itens voltam para a apostila.`)) mudar(apagarObra(m, o.id)); }} title="Apagar obra" className="text-ink-3 hover:text-ink"><Trash2 size={15} /></button>
+                    <button onClick={async (e) => { e.stopPropagation(); if (await perguntar(`Apagar a obra "${o.nome}"? Os itens voltam para a apostila.`)) mudar(apagarObra(m, o.id)); }} title="Apagar obra" className="text-ink-3 hover:text-ink"><Trash2 size={15} /></button>
                   </div>
                   <textarea value={o.descricao} onClick={(e) => e.stopPropagation()} onChange={(e) => mudar(editarObra(m, o.id, { descricao: e.target.value }))}
                     placeholder="Como vai ser esta obra? Escreva a cena do seu jeito…" rows={3}
