@@ -312,7 +312,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       try { const m = await moldeColuna; if (!vivo) return; leoesPostos.push(...porColunas(g, l, ALT, m, civ!.coluna)); acomodarMapas(); } catch { moldeColuna = null; } };
     const figuras = new Map<THREE.Object3D, { est: string; C: number }>();
     const montarFigura = async (g: THREE.Object3D) => { const l = figuras.get(g); if (!l) return;
-      try { const m = (await new GLTFLoader().loadAsync(`/galerias/salas/civica/figuras/${FIGURAS[l.est]}.glb`)).scene; if (!vivo) return; leoesPostos.push(porFigura(g, l.est, l.C, m, civ!)); acomodarMapas(); } catch (e) { console.error("figura", e); } };
+      try { const m = (await new GLTFLoader().loadAsync(`/galerias/salas/civica/figuras/${FIGURAS[l.est]}.glb`)).scene; if (!vivo) return; leoesPostos.push(porFigura(g, l.est, l.C, m)); acomodarMapas(); } catch (e) { console.error("figura", e); } };
     const fontes = new Map<THREE.Object3D, { x: number; z: number }[]>(); let moldeFonte: Promise<THREE.Object3D> | null = null;
     const montarFontes = async (g: THREE.Object3D) => { const l = fontes.get(g); if (!l) return; moldeFonte ??= new GLTFLoader().loadAsync("/galerias/salas/civica/fonte-tres-tacas.glb").then((x) => x.scene);
       try { const m = await moldeFonte; if (vivo) porFontes(g, l, m); } catch { moldeFonte = null; } };
@@ -338,7 +338,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         // 02: frisos pretos verticais nas paredes, alinhados com os trilhos do teto: painéis para as obras
         const friso = civ?.latao ?? new THREE.MeshStandardMaterial({ color: 0x111214, roughness: 0.6 });
         for (const lado of [-1, 1]) for (let z = -2; z > -C + 0.5; z -= VAO) if (!naPorta(lado, z)) bx(0.02, H, 0.03, lado * (L / 2 - 0.005), H / 2, z, friso);
-        for (const x of [-L / 4, 0, L / 4]) bx(0.03, H, 0.02, x, H / 2, -C + 0.005, friso);
+        for (const x of civ ? [-L / 4, L / 4] : [-L / 4, 0, L / 4]) bx(0.03, H, 0.02, x, H / 2, -C + 0.005, friso); // no Constitucional o meio é da figura
       } else if (est === "lisa") {
         // 03: cones de luz suaves nas paredes sob os spots + pontinhos de luz rentes ao piso
         const cone = luzPintada("cone"), ponto = new THREE.MeshBasicMaterial({ color: 0xffffff });
