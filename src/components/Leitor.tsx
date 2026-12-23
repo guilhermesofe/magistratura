@@ -922,6 +922,14 @@ const fiosNaTela = (fios: FiosPorObra, arquivo: string) => Object.entries(fios).
 /** Fios finos e curvos: de cada número na obra (margem) ao trecho da apostila. Redesenha a cada quadro (rolagem, giro da obra). */
 function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | null>; fios: FiosPorObra; arquivo: string }) {
   const svg = useRef<SVGSVGElement>(null);
+  // mouse num número (na obra ou na apostila): os fios DELE ficam cheios e mais grossos; os outros fios e números, bem transparentes
+  const [foco, setFoco] = useState<string | null>(null); // "obra|número|"
+  useEffect(() => {
+    const r = raiz.current; if (!r) return;
+    const ve = (e: PointerEvent) => { const d = (e.target as HTMLElement).closest?.<HTMLElement>("[data-fio-num],[data-fio-alvo]")?.dataset, k = d?.fioNum ?? d?.fioAlvo; setFoco(k ? k.slice(0, k.lastIndexOf("|") + 1) : null); }, sai = () => setFoco(null);
+    r.addEventListener("pointerover", ve); r.addEventListener("pointerleave", sai);
+    return () => { r.removeEventListener("pointerover", ve); r.removeEventListener("pointerleave", sai); };
+  }, [raiz]);
   useEffect(() => {
     let q = 0;
     const lista = fiosNaTela(fios, arquivo);
@@ -943,7 +951,8 @@ function Fios({ raiz, fios, arquivo }: { raiz: React.RefObject<HTMLDivElement | 
   const lista = fiosNaTela(fios, arquivo);
   return (
     <svg ref={svg} className="pointer-events-none absolute inset-0 z-30 h-full w-full overflow-visible">
-      {lista.map((f) => <path key={f.id} data-id={f.id} fill="none" stroke={f.cor} strokeWidth={1.3} strokeOpacity={0.85} strokeLinecap="round" />)}
+      {foco && <style>{["num", "alvo"].map((x) => `[data-fio-${x}]:not([data-fio-${x}^=${JSON.stringify(foco)}])`).join() + "{opacity:.25}"}</style>}
+      {lista.map((f) => { const dele = !!foco && f.id.startsWith(foco); return <path key={f.id} data-id={f.id} fill="none" stroke={f.cor} strokeWidth={dele ? 2.8 : 1.3} strokeOpacity={dele ? 1 : foco ? 0.12 : 0.85} strokeLinecap="round" />; })}
     </svg>
   );
 }

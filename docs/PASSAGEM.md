@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Fio em destaque (23/12):** mouse num número destaca os fios dele e apaga o resto (`Fios` em `Leitor.tsx`).
+
 - **Poste com legenda em toda obra (23/12):** `src/posteDaObra.ts` + `public/galerias/legendas.json` + `salas/poste-placa.glb` (tirado do modelo do usuário por `scripts/poste-placa.py`, 29 KB). Os Embaixadores foram para o fundo da parede direita (`NA_PAREDE`). Obra nova: pôr a legenda no JSON (o teste cobra). Falta conferir na ficha do museu de Lyon (site bloqueado aqui) as medidas do Chinard, vindas só do resumo da busca.
 
 - **Os Embaixadores (23/12):** `galerias/empresarial-2-frente#300` (imagem do usuário, `scripts/quadro-glb.py`, 2,1 m), Empresarial Intensivo II aula 1, parede da direita. Cartão na apostila em "Sociedade simples" (escolha minha; muda em `obras-apostila.json`). Suporte de plaquinha do usuário: `public/modelos/pedestais/poste-cordao-veludo.glb` (ainda não usado em nenhuma sala).
