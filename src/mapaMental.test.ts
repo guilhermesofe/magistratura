@@ -1,7 +1,7 @@
 import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSeta";
 import * as THREE from "three";
 import { describe, expect, it } from "vitest";
-import { ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -131,4 +131,49 @@ it("ramos dos dois lados: escolhe-se o lado; arrastado para lá, passa a ser de 
     for (const id of ["r", "a", "b", ...(espelhar ? [] : ["x"])]) { expect(Math.abs(d.get(id)!.x - a.get(id)!.x), id).toBeLessThan(0.5); expect(Math.abs(d.get(id)!.y - a.get(id)!.y), id).toBeLessThan(0.5); }
     if (espelhar) expect(d.get("x")!.x).toBeLessThan(d.get("a")!.x); expect(colchetes([...d.values()]).filter((k) => k.p.no.id === "r").map((k) => k.s)).toEqual([-1]);
     expect(onde(comLugar(q, comFilho(q, "r", no("c", "novo")), "c", medir)).get("c")!.x).toBeGreaterThan(0); expect(ladosCertos(q, medir, espelhar)).toBe(q); }
+});
+
+describe("ramos para baixo e para cima", () => {
+  const onde = (r: No) => new Map(arranjar(r, medir).map((c) => [c.no.id, c])), limpo = (r: No) => { const cs = arranjar(r, medir); cs.forEach((a, i) => cs.slice(i + 1).forEach((b) => expect(encosta(a, b), `${a.no.id} × ${b.no.id}`).toBe(false))); };
+  const cheio = () => { let r = no("r", "Tema"); for (const l of ["d", "e", "b", "c"] as const) for (let i = 0; i < 4; i++) { r = comFilho(r, "r", no(`${l}${i}`, "ideia número " + i), undefined, l); for (const [j, q] of (["d", "e", "b", "c"] as const).entries()) if (podeSair(r, `${l}${i}`, q)) for (let n = 0; n <= j % 2; n++) r = comFilho(r, `${l}${i}`, no(`${l}${i}${q}${n}`, "de dentro"), undefined, q); } return r; };
+  it("os quatro lados cheios, em todos os níveis: cada ramo sai para onde foi pedido e nada se encosta", () => {
+    const r = cheio(), o = onde(r); limpo(r); for (const c of o.values()) if (c.pai) { const p = c.pai; expect({ d: c.x - p.x, e: p.x - c.x, b: c.y - p.y, c: p.y - c.y }[c.lado], c.no.id).toBeGreaterThan(0); }
+    expect(onde(arrumado(r)).get("b2")!.y).toBe(o.get("b2")!.y); expect(podeSair(r, "b0", "c")).toBe(false); expect(ladoDe(r, "r")).toBeNull(); expect(ladoDe(r, "c1")).toBe("c");
+  });
+  it("Tab e Enter seguem o lado; pôr ramo embaixo não mexe nos que já estavam dos lados", () => {
+    let r = comFilho(comFilho(no("r"), "r", no("a")), "r", no("b")); const a = onde(r); r = comFilho(r, "r", no("x"), undefined, "b"); for (const id of ["a", "b"]) expect([onde(r).get(id)!.x, onde(r).get(id)!.y]).toEqual([a.get(id)!.x, a.get(id)!.y]);
+    r = comFilho(r, "x", no("y")); r = comFilho(r, "r", no("z"), "x"); r = comFilho(comFilho(r, "a", no("p"), undefined, "c"), "a", no("q")); for (const [id, l] of [["y", "b"], ["z", "b"], ["p", "c"], ["q", "c"]]) expect(ladoDe(r, id), id).toBe(l); limpo(r);
+  });
+  it("arrastar para baixo do tema vira ramo de baixo, sem ninguém sair do lugar; e volta", () => {
+    const r = comFilho(comFilho(no("r", "Tema"), "r", no("a", "um"), undefined, "d"), "a", no("x", "dentro")), p = onde(r).get("a")!, b = mudarNo(r, "a", (n) => ({ ...n, dx: -p.x, dy: 200 })), q = ladosCertos(b, medir, true, "a"); expect(ladoDe(q, "a")).toBe("b"); expect(ladoDe(q, "x")).toBe("d");
+    for (const id of ["r", "a", "x"]) { expect(onde(q).get(id)!.x).toBeCloseTo(onde(b).get(id)!.x, 0); expect(onde(q).get(id)!.y).toBeCloseTo(onde(b).get(id)!.y, 0); } expect(ladosCertos(b, medir)).toBe(b); // mapa salvo não muda sozinho
+    const e = ladosCertos(mudarNo(q, "a", (n) => ({ ...n, dx: (n.dx ?? 0) - 300, dy: (n.dy ?? 0) - 200 })), medir, true, "a"); expect(ladoDe(e, "a")).toBe("e"); expect(onde(e).get("x")!.x).toBeLessThan(onde(e).get("a")!.x);
+    const c = ladosCertos(mudarNo(q, "a", (n) => ({ ...n, dy: (n.dy ?? 0) - 400 })), medir, true, "a"); expect(ladoDe(c, "a")).toBe("c");
+  });
+  it("colchete deitado abraça a fila; ideia nova em mapa mexido acha lugar ao lado", () => {
+    let r: No = { ...no("r", "Tema"), c: 1 }; for (const i of ["a", "b", "c"]) r = comFilho(r, "r", no(i, "ideia " + i), undefined, "b"); const o = onde(r), [k] = colchetes([...o.values()]); expect(k.v).toBe(true); expect(k.y0).toBeCloseTo(o.get("a")!.x - o.get("a")!.w / 2); expect(k.x).toBeGreaterThan(o.get("r")!.h / 2); expect(k.x).toBeLessThan(o.get("a")!.y - o.get("a")!.h / 2);
+    const m = mudarNo(r, "b", (n) => ({ ...n, dx: 5 })); limpo(comLugar(m, comFilho(m, "r", no("n", "nova"), undefined, "b"), "n", medir));
+  });
+  it("puxar a bolinha para fora aumenta, para dentro diminui, em cima e embaixo", () => {
+    for (const [l, s] of [["b", 1], ["c", -1]] as const) { const c = onde(comFilho(no("r"), "r", no("a", "ideia"), undefined, l)).get("a")!; expect(Math.sign(alcaDe(c).y - c.y)).toBe(s); expect(tamanhoPuxado(c, 10, 10 * s)).toBeGreaterThan(1); expect(tamanhoPuxado(c, -10, -10 * s)).toBeLessThan(1); }
+  });
+});
+
+it("marca-texto no balão: grifa, troca de cor, apaga só um pedaço e acompanha as palavras quando o texto muda", () => {
+  const t = "Prazo de cinco anos", n = grifar(no("a", t), 9, 14, 0), dito = (q: No) => (q.g ?? []).map(([a, b, c]) => `${q.t.slice(a, b)}:${c}`); expect(dito(n)).toEqual(["cinco:0"]); expect(dito(grifar(n, 9, 19, 1))).toEqual(["cinco anos:1"]); expect(dito(grifar(n, 11, 12, null))).toEqual(["ci:0", "co:0"]); expect(grifar(n, 0, 99, null).g).toBeUndefined();
+  expect(dito(comTexto(n, "O prazo é de cinco anos"))).toEqual(["cinco:0"]); expect(dito(comTexto(n, t + " e seis meses"))).toEqual(["cinco:0"]); expect(dito(comTexto(n, "Prazo de cinnco anos"))).toEqual(["cinnco:0"]); expect(comTexto(n, "Prazo de anos").g).toBeUndefined(); expect(comTexto(n, "").g).toBeUndefined();
+  expect(palavraEm(t, 10)).toEqual([9, 14]); expect(dito(grifar(grifar(no("b", t), 0, 5, 2), 5, 8, 2))).toEqual(["Prazo de:2"]);
+});
+
+it("depois do balão branco, cada ideia tem cor própria, sem repetir nenhuma; apagar ou criar outra não troca as cores", () => {
+  const cor = (r: No) => new Map(arranjar(r, medir).map((c) => [c.no.id, c.cor])), sub = arranjar(grande(), medir), velho = (n: No, v = 0): No => { const { cor: _c, ...q } = n; return { ...(v > 1 ? q : n), f: n.f.map((f) => velho(f, v + 1)) }; };
+  const proprias = sub.filter((c) => c.nivel === 1 || c.nivel > 2).map((c) => c.cor); expect(new Set(proprias).size).toBe(proprias.length); for (const c of sub) if (c.nivel === 2) expect(c.cor).toBe(c.pai!.cor); // o branco segue a cor do ramo
+  const v = velho(grande()), a = cor(v), f = comCores(v); expect(cor(f)).toEqual(a); expect(comCores(f)).toBe(f); const s = cor(semNo(f, "a0")); for (const [id, c] of s) expect(c, id).toBe(a.get(id));
+  const n = comFilho(f, "a1b1c", no("z")), z = cor(n); expect([...a.values()]).not.toContain(z.get("z")); for (const [id, c] of a) expect(z.get(id)).toBe(c);
+  expect(cor(mudarNo(f, "a1b1c", (q) => ({ ...q, cor: CORES_RAMO[0] }))).get("a1b1c")).toBe(CORES_RAMO[0]);
+});
+
+it("cor só de um balão: ouro ou outra, sem mudar o ramo nem as ideias de dentro", () => {
+  const r = grande(), a = arranjar(r, medir), b = arranjar(mudarNo(mudarNo(r, "a1", (n) => ({ ...n, p: "ouro" })), "a2b0", (n) => ({ ...n, p: "#1f5fa8" })), medir); expect(b.map((c) => c.cor)).toEqual(a.map((c) => c.cor));
+  const de = (id: string) => corDoTexto(b.find((c) => c.no.id === id)!); expect(de("a1")).toBe("#33200a"); expect(de("a2b0")).toBe("#ffffff"); expect(de("a3b0")).toBe("#2b2520"); expect(de("a3")).toBe("#ffffff");
 });

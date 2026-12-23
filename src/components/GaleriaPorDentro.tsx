@@ -1235,7 +1235,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const pdown = (e: PointerEvent) => { e.preventDefault() /* não começa a selecionar texto da apostila */; if (!mao.current) r.domElement.focus({ preventScroll: true });
       if (mao.current) { // escrevendo na parede: o mouse numa ideia mexe nela; fora, olha em volta
         mao.current.focar(); const { a, seta } = ideiaNoMouse(e);
-        if (a?.id === mao.current.id) { agarrar(e, a, !mao.current.ligando && a.c.no.id === mao.current.sel && naAlca(a.c, a.x, a.y)); return; }
+        if (a?.id === mao.current.id) { agarrar(e, a, mao.current.grifando || !mao.current.ligando && a.c.no.id === mao.current.sel && naAlca(a.c, a.x, a.y)); return; }
         if (a && mao.current.ligando) { mao.current.ligar(a.id, a.c.no.id); ini = null; return; } // a seta termina em outro mapa
         const longa = a || seta ? null : setaNoMouse(e); if (longa?.dono === mao.current.id) { mao.current.seta(longa.id); ini = null; return; }
         if (seta) { mao.current.seta(seta); ini = null; return; }
