@@ -24,7 +24,7 @@ import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
-import { colunasDaSala, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
+import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
 
 /** Os comandos vão para o lado onde o MOUSE está (galeria ou apostila), menos quando se está escrevendo num campo. */
@@ -310,6 +310,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const colunas = new Map<THREE.Object3D, [number, number][]>(); let moldeColuna: Promise<THREE.Object3D> | null = null;
     const montarColunas = async (g: THREE.Object3D) => { const l = colunas.get(g); if (!l) return; moldeColuna ??= new GLTFLoader().loadAsync("/galerias/salas/civica/coluna.glb").then((x) => x.scene);
       try { const m = await moldeColuna; if (!vivo) return; leoesPostos.push(...porColunas(g, l, ALT, m, civ!.coluna)); acomodarMapas(); } catch { moldeColuna = null; } };
+    const figuras = new Map<THREE.Object3D, { est: string; C: number }>();
+    const montarFigura = async (g: THREE.Object3D) => { const l = figuras.get(g); if (!l) return;
+      try { const m = (await new GLTFLoader().loadAsync(`/galerias/salas/civica/figuras/${FIGURAS[l.est]}.glb`)).scene; if (!vivo) return; leoesPostos.push(porFigura(g, l.est, l.C, m, civ!)); acomodarMapas(); } catch (e) { console.error("figura", e); } };
     const fontes = new Map<THREE.Object3D, { x: number; z: number }[]>(); let moldeFonte: Promise<THREE.Object3D> | null = null;
     const montarFontes = async (g: THREE.Object3D) => { const l = fontes.get(g); if (!l) return; moldeFonte ??= new GLTFLoader().loadAsync("/galerias/salas/civica/fonte-tres-tacas.glb").then((x) => x.scene);
       try { const m = await moldeFonte; if (vivo) porFontes(g, l, m); } catch { moldeFonte = null; } };
@@ -318,6 +321,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       bx: (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => THREE.Mesh) => {
       const H = ALT + SANCA_ALT, bl: [number, number, number, number][] = []; blocos.set(g, bl);
       const cols = civ ? colunasDaSala(est, C) : []; if (cols.length) { colunas.set(g, cols); for (const [x, z] of cols) bl.push([x, z, RAIO_COLUNA * ALT, RAIO_COLUNA * ALT]); }
+      if (civ && FIGURAS[est]) { figuras.set(g, { est, C }); if (est !== "nichos") bl.push([0, -C + 0.35, 0.78, 0.35]); }
       if (civ) { const as = aguasDaSala(est, L, C), ag = est === "noturna" ? civ.aguaNoite : civ.agua; bl.push(...blocosDaAgua(as)); const tr = as.flatMap((a) => (a.t === "taca" && a.tres ? [a] : [])); if (tr.length) fontes.set(g, tr); for (const a of as) montarAgua(g, a, ag, a.t === "taca" ? civ.liso : est === "noturna" ? civ.noite : est === "cubo" || est === "divisoria" || est === "plintos" ? civ.arenito : civ.parede, civ.latao); } // água
       const naPorta = (lado: number, z: number, folga = 0.4) => lado < 0 && pe !== null && Math.abs(z - pe) < PORTA_L / 2 + folga;
       const fita = (w: number, h: number, d: number, x: number, y: number, z: number) => { const f = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), fitaLuz); f.position.set(x, y, z); g.add(f); };
@@ -1128,7 +1132,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const acender = (v: Vista) => { salas.forEach((sa, i) => { sa.g.visible = v.salas.has(i); }); corredores.forEach((c) => { c.g.visible = v.salas.has(c.para); }); for (const f of focos) f.s.castShadow = [...v.sombras].some((i) => salas[i]?.g === f.sala); };
     const chegadas = new Map<number, Promise<unknown>>();
     const montarNogueira = async (i: number) => { const sa = salas[i]; if (ehNogueira(sa.est)) await construirNogueira(sa.g, sa.est, madeira(), { primeira: !i, ultima: sa.pe === null }, async () => { await quadroSeguinte(); return vivo; }, aberta1 ? 6 : 60); };
-    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g)]))); } return p; };
+    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g)]))); } return p; };
     const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
     const carregarFoto = async (t: THREE.Texture) => { // baixa e descomprime fora da vez do desenho
       const url = t.userData.url as string | undefined;

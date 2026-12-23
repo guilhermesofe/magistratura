@@ -22,3 +22,21 @@ Créditos dos modelos 3D
 - `galerias/salas/civica/coluna.glb`: "Marfil01", Nol22 (https://sketchfab.com/manoloescobedo22) — Sketchfab, CC-BY 4.0 (reduzida).
 - `modelos/fontes/fonte-tres-tacas.glb` (e a versão leve, com a cor clareada, `galerias/salas/civica/fonte-tres-tacas.glb`): "Fountain", Andrii Kryshtop (https://sketchfab.com/Senetin) — Sketchfab, CC-BY 4.0.
 - `modelos/fontes/fonte-agua-animada.glb`: "fountain water simulation", UJJWAL CHAUHAN (https://sketchfab.com/Ujjwal-Chauhan) — Sketchfab, CC-BY 4.0.
+- `galerias/salas/civica/figuras/` (reduzidas): Natural History Museum Vienna (https://sketchfab.com/NHMWien) — Sketchfab, CC-BY-NC 4.0 (só uso NÃO comercial):
+  - `ouro-1.glb`: Figure embodying the element "Gold" — https://sketchfab.com/3d-models/figure-embodying-the-element-gold-26bca882dde44251a9fe3e2b98d0c968
+  - `ouro-2.glb`: Figure embodying the element "Gold" — https://sketchfab.com/3d-models/figure-embodying-the-element-gold-63e618881b2c48fcb6a6ba22bfe82eba
+  - `cobre-1.glb`: Figure embodying the element "Copper" — https://sketchfab.com/3d-models/figure-embodying-the-element-copper-8ae0462b8b514ea6b7196cc6f2e3ac1a
+  - `cobre-2.glb`: Figure embodying the element "Copper" — https://sketchfab.com/3d-models/figure-embodying-the-element-copper-dff7f23913fa4a81bdc1f8da1782c2c7
+  - `ferro-1.glb`: Figure embodying the element "Iron" — https://sketchfab.com/3d-models/figure-embodying-the-element-iron-8ab0bdc55db541b3a406472f576ccb45
+  - `ferro-2.glb`: Figure embodying the element "Iron" — https://sketchfab.com/3d-models/figure-embodying-the-element-iron-d94645a3074c489292d6226267a5ac7a
+  - `prata-1.glb`: Figure embodying the element "Silver" — https://sketchfab.com/3d-models/figure-embodying-the-element-silver-eb1aeae97d81489e92b2c9e8d7cf1749
+  - `prata-2.glb`: Figure embodying the element "Silver" — https://sketchfab.com/3d-models/figure-embodying-the-element-silver-70f3021a17a047b3b4c86f56285541fd
+  - `chumbo-1.glb`: Figure embodying the element "Lead" — https://sketchfab.com/3d-models/figure-embodying-the-element-lead-8d61de64adc84cf484892994ad1834b1
+  - `chumbo-2.glb`: Figure embodying "Lead" - Saturn ♄ — https://sketchfab.com/3d-models/figure-embodying-lead-saturn-8563078399194e32b2f2b9d00b084e6a
+  - `estanho.glb`: Figure embodying the element "Tin" — https://sketchfab.com/3d-models/figure-embodying-the-element-tin-1413735f057a4fbfbc963e31c1a53627
+  - `mercurio.glb`: Figure embodying the element "Mercury" — https://sketchfab.com/3d-models/figure-embodying-the-element-mercury-2bd3d183e8c94f0482eb25be4ee499da
+  - `arsenico.glb`: Figure embodying the element "Arsenic" — https://sketchfab.com/3d-models/figure-embodying-the-element-arsenic-adf6eb51f2c640ad93d5c9ac6cd4f7e7
+  - `fogo.glb`: Figure embodying the element fire — https://sketchfab.com/3d-models/figure-embodying-the-element-fire-e7af1eb584234f0e9121189838199e26
+  - `agua.glb`: Figure embodying the element water — https://sketchfab.com/3d-models/figure-embodying-the-element-water-904931d28af54bdea7a76d3beaa4240c
+  - `ar-1.glb`: Figure embodying "Air" (NHMW-DOC-00051) — https://sketchfab.com/3d-models/figure-embodying-air-nhmw-doc-00051-c0aa60cfb5ea4cdcb5cefe68a4c22547
+  - `ar-2.glb`: Figure embodying "Air" (NHMW-DOC-00052) — https://sketchfab.com/3d-models/figure-embodying-air-nhmw-doc-00052-7833a95144c34e6386ab0a3ed65dea79

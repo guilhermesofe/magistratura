@@ -68,4 +68,21 @@ export const colunasDaSala = (est: string, C: number): [number, number][] => (es
 export const porColunas = (sala: THREE.Object3D, lugares: [number, number][], alt: number, molde: THREE.Object3D, m: THREE.Material) => lugares.map(([x, z]) => {
   const c = molde.clone(); c.scale.setScalar(alt); c.position.set(x, 0, z); c.userData.rente = true; // os mapas mentais desviam dela
   c.traverse((o) => { const q = o as THREE.Mesh; if (q.isMesh) { q.material = m; q.receiveShadow = true; } }); sala.add(c); return c; });
+/** FIGURAS DOS ELEMENTOS (Museu de História Natural de Viena, enviadas pelo usuário): uma por sala, no eixo da parede do fundo, só onde ela está livre
+ *  (as salas 6, 17, 18 e 20 têm janela, leões ou o mar ali). Os modelos são relevos, abertos atrás: ficam SEMPRE encostados numa parede ou laje. */
+export const FIGURAS: Record<string, string> = { sanca: "ouro-1", claraboia: "ouro-2", lisa: "prata-1", pilares: "ferro-2", divisoria: "arsenico", vidro: "ar-1", zenital: "ar-2", ripado: "cobre-1", oculo: "agua", caixotoes: "ferro-1", plintos: "cobre-2", nichos: "prata-2", translucidas: "estanho", arcadas: "chumbo-1", cubo: "chumbo-2", shed: "mercurio", noturna: "fogo" };
+export function porFigura(sala: THREE.Object3D, est: string, C: number, molde: THREE.Object3D, m: MateriaisCivicos) {
+  // a peça vai INTEIRA, com a tábua e os painéis do original; em volta: fundo do mesmo gesso, moldura de mármore, filete de ouro, base e cimalha
+  let med = { x0: -0.45, x1: 0.45, gesso: "#f3e8cf" }; molde.traverse((o) => { if (o.userData.gesso) med = o.userData as typeof med; });
+  const g = new THREE.Group(), noNicho = est === "nichos", noite = est === "noturna", k = noNicho ? 0.82 : 1.12, L = (med.x1 - med.x0) * k, A = 2.46 * k, base = noNicho ? 0.79 : 0.36, fundo = 0.05, B = noNicho ? 0.09 : 0.13; g.userData.rente = true; // os mapas mentais desviam dela
+  const luz = (t: THREE.MeshStandardMaterial) => { t.emissiveIntensity = 0.78; t.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", "#include <emissivemap_fragment>\ntotalEmissiveRadiance *= clamp(0.62 + 0.62 * dot(normalize((vec4(normal, 0.0) * viewMatrix).xyz), vec3(0.42, 0.52, 0.74)), 0.2, 1.3);"); }; t.customProgramCacheKey = () => "figura"; return t; }; // a luz própria desenha o corpo
+  const caixa = (w: number, h: number, d: number, x: number, y: number, mat: THREE.Material) => { const q = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); q.position.set(x, y, d / 2); q.castShadow = q.receiveShadow = true; g.add(q); };
+  const pedra = noite ? m.noite : m.coluna, my = base + A / 2, LT = L + 2 * B, fio = 0.018, d = fundo + 0.09;
+  caixa(L, A, fundo, 0, my, luz(new THREE.MeshStandardMaterial({ color: med.gesso, emissive: med.gesso, roughness: 0.5 })));
+  for (const s of [-1, 1]) { caixa(B, A + 2 * B, d, (s * (L + B)) / 2, my, pedra); caixa(L, B, d, 0, my + (s * (A + B)) / 2, pedra); caixa(fio, A, d + 0.012, (s * (L + fio)) / 2, my, m.latao); caixa(L + 2 * fio, fio, d + 0.012, 0, my + (s * (A + fio)) / 2, m.latao); }
+  if (!noNicho) { caixa(LT + 0.16, base - B, 0.66, 0, (base - B) / 2, pedra); if (!noite) { const t = base + A + B; caixa(LT + 0.08, 0.07, 0.4, 0, t + 0.035, pedra); caixa(LT + 0.2, 0.1, 0.48, 0, t + 0.12, pedra); } } // a lança do Fogo passa da cabeça: sem cimalha
+  molde.scale.setScalar(k); molde.position.set((-(med.x0 + med.x1) / 2) * k, base + 0.02 * k, fundo);
+  molde.traverse((o) => { const q = o as THREE.Mesh; if (!q.isMesh) return; q.castShadow = q.receiveShadow = true; const t = q.material as THREE.MeshStandardMaterial; t.emissive.set(0xffffff); t.emissiveMap = t.map; luz(t); });
+  g.add(molde); g.position.set(0, 0, -C); sala.add(g); return g;
+}
 export type MateriaisCivicos = ReturnType<typeof materiaisCivicos>;
