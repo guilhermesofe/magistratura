@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Largura e altura do balão (23/12):** pela própria bolinha (`puxado`). Campos novos na ideia: `kw` e `kh` (sem nada = 1); mapas antigos não mudam.
+
 - **Pinturas mais claras (23/12):** `telaClara`/`clareiaSombras` em `src/molduras.ts` (Embaixadores e Síndicos). O do fundo (Amor Sacro) segue com o ajuste próprio dele.
 
 - **Fio em destaque (23/12):** mouse num número destaca os fios dele e apaga o resto (`Fios` em `Leitor.tsx`).

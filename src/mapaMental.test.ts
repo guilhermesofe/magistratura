@@ -2,7 +2,7 @@ import { aparar, corta, rotaDaSeta, tamanhoDoFio, type Ponto } from "./rotaDaSet
 import * as THREE from "three";
 import { describe, expect, it } from "vitest";
 import { pontosDoContorno } from "./placaDoBalao";
-import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, tamanhoPuxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
+import { contornoDoBalao, comAlvo, setasDe, ehPlaca, corDoTexto, comCores, CORES_RAMO, grifar, comTexto, palavraEm, ladoDe, podeSair, ladosCertos, chaveEsticada, naAlca as naBolinha, novaChave, pontasDaChave, tracoDaChave, comLugar, semMexer, alcaDe, colchetes, naAlca, puxado, TAMANHOS, comTamanho, comSeta, curvaDaSeta, setaEm, acharNo, arranjar, arrumado, comFilho, folha, ideiaEm, letraEm, marcasDoTexto, mudarNo, novoNo, paiDe, semNo, vazio, type Caixa, type No } from "./mapaMental";
 import { acharParede, medidasDoPapel, medidasLivres, esticarTrilha, naTrilha, retDaObra, type Ret, type Trilha, papelNaParede, pontoDaTrilha, trilhaDaParede } from "./mapaNaParede";
 const medir = (t: string) => t.length * 8;
 const no = (id: string, t = id): No => ({ ...novoNo(t), id });
@@ -81,16 +81,26 @@ it("escultura solta no chão também conta; a obra do outro lado da sala, não",
   const em = (z: number) => { const o = new THREE.Mesh(new THREE.BoxGeometry(0.6, 2, 0.6)); o.position.set(1, 1, z); o.updateMatrixWorld(); return retDaObra(reta(), o, 3); };
   const r = em(1.8)!; expect(r.x0).toBeLessThan(0.7); expect(r.x1).toBeGreaterThan(1.3); expect(r.y0).toBeLessThan(-1.6); expect(em(5.5)).toBeNull();
 });
-it("bolinha do balão: puxar para dentro diminui balão e letra juntos, o canto acompanha o mouse, e há limite", () => {
-  const regua = (t: string, f: string) => (t.length * parseFloat(f.split(" ")[1])) / 2; // a letra menor ocupa menos
-  let r = no("r", "Tema"); r = comFilho(r, "r", no("a", "autonomia patrimonial da sociedade perante os sócios")); r = comFilho(r, "r", no("b", "outro lado"));
-  for (const id of ["r", "a", "b"]) { const c = arranjar(r, regua).find((q) => q.no.id === id)!, a = alcaDe(c); expect(naAlca(c, a.x, a.y)).toBe(true); expect(naAlca(c, c.x, c.y)).toBe(false);
-    const s = c.lado === "e" ? -1 : 1, dx = -s * c.w * 0.4 * (c.pai ? 1 : 0.5), dy = -c.h * 0.2, k = tamanhoPuxado(c, dx, dy); expect(k).toBeCloseTo(0.6, 1);
-    const d = arranjar(mudarNo(r, id, (n) => ({ ...n, k })), regua).find((q) => q.no.id === id)!; expect(d.tam / c.tam).toBeCloseTo(k, 2); expect(Math.abs(alcaDe(d).x - a.x - dx)).toBeLessThan(1.5); expect(tamanhoPuxado(c, -s * 9999, 0)).toBe(TAMANHOS[0]); }
-});
-it("bolinha da nuvem fica na borda dela e o canto acompanha o mouse", () => {
-  const regua = (t: string, f: string) => (t.length * parseFloat(f.split(" ")[1])) / 2, r = { ...no("r", "Se levada a registro"), b: "nuvem" as const }, c = arranjar(r, regua)[0], a = alcaDe(c); expect(a.x - c.x).toBeLessThan(c.w * 0.4);
-  const k = tamanhoPuxado(c, -c.w * 0.1, -c.h * 0.1), d = arranjar({ ...r, k }, regua)[0]; expect(k).toBeLessThan(0.8); expect(Math.abs(alcaDe(d).x - (a.x - c.w * 0.1))).toBeLessThan(3);
+describe("bolinha do balão", () => {
+  const regua = (t: string, f: string) => (t.length * parseFloat(f.split(" ")[1])) / 2, texto = "autonomia patrimonial da sociedade perante os sócios"; // a letra menor ocupa menos
+  const caixa = (r: No, id: string) => arranjar(r, regua).find((q) => q.no.id === id)!, puxa = (r: No, id: string, fx: number, fy: number) => { const c = caixa(r, id), s = c.lado === "e" ? -1 : 1, z = c.lado === "c" ? -1 : 1, a = alcaDe(c), dx = s * c.w * fx, dy = z * c.h * fy, d = caixa(puxado(r, c, dx, dy, regua), id), b = alcaDe(d); return { c, d, ex: b.x - a.x - dx, ey: b.y - a.y - dy }; };
+  let r = no("r", texto); r = comFilho(r, "r", no("a", texto)); r = comFilho(r, "r", no("e", texto), undefined, "e"); r = comFilho(r, "r", no("b", texto), undefined, "b"); r = comFilho(r, "r", no("c", texto), undefined, "c"); const ids = ["r", "a", "e", "b", "c"];
+  it("para o lado: só a largura; a letra fica igual, o texto se arruma e o canto acompanha o mouse", () => {
+    for (const id of ids) { const { c, d, ex } = puxa(r, id, 0.5, 0.02); expect(naAlca(c, alcaDe(c).x, alcaDe(c).y)).toBe(true); expect(d.w).toBeGreaterThan(c.w * 1.4); expect(d.tam).toBe(c.tam); expect(Math.abs(d.h - c.h), id).toBeLessThan(1); expect(Math.abs(ex), id).toBeLessThan(3); expect(d.linhas.join(" ")).toBe(texto);
+      const p = puxa(r, id, -0.15, 0).d; expect(p.w).toBeLessThan(c.w); expect(p.tam).toBe(c.tam); expect(p.linhas.length).toBeGreaterThanOrEqual(c.linhas.length); expect(p.h).toBeGreaterThanOrEqual(c.h - 1); expect(p.linhas.length * p.tam * 1.25).toBeLessThanOrEqual(p.h); }
+  });
+  it("para cima ou para baixo: só a altura", () => {
+    for (const id of ids) { const { c, d, ey } = puxa(r, id, 0.01, 0.6); expect(d.h).toBeGreaterThan(c.h * 1.5); expect(d.w).toBeCloseTo(c.w, 0); expect(d.tam).toBe(c.tam); expect(Math.abs(ey), id).toBeLessThan(3); }
+    const { c, d } = puxa(r, "r", 0, -0.2); expect(d.h).toBeLessThan(c.h * 0.65); expect(d.tam).toBeLessThan(c.tam); expect(d.linhas.length * d.tam * 1.25).toBeLessThanOrEqual(d.h); // letra só diminui para caber
+  });
+  it("na diagonal: tudo junto, com a letra; e há limite", () => {
+    for (const id of ids) { const c = caixa(r, id), cx = c.pai && !"bc".includes(c.lado) ? 1 : 0.5, cy = "bc".includes(c.lado) ? 1 : 0.5, { d } = puxa(r, id, cx, cy); expect(d.tam / c.tam, id).toBeCloseTo(2, 1); expect(d.w / c.w).toBeCloseTo(2, 1); expect(d.h / c.h).toBeCloseTo(2, 1); expect(puxa(r, id, -99, -99).d.no.k).toBe(TAMANHOS[0]); }
+  });
+  it("nuvem, losango, redondo e placa: o canto acompanha; sem pulos no meio do caminho; puxar de novo continua de onde estava", () => {
+    for (const b of ["nuvem", "losango", "redondo", "fala", undefined] as const) { const q: No = { ...no("r", texto), b, u: 1 }; for (const [x, y] of [[0.6, 0], [0, 0.6], [0.4, 0.4], [0.5, 0.2]]) { const { c, d, ex, ey } = puxa(q, "r", x, y); expect(Math.abs(ex), `${b} ${x} ${y}`).toBeLessThan(c.w * 0.12); if (y) expect(Math.abs(ey), `${b} ${x} ${y}`).toBeLessThan(c.h * 0.2); expect(Math.min(d.w, d.h)).toBeGreaterThan(0); }
+      const c = caixa(q, "r"); let ant = c; for (let g = 0; g <= 90; g += 1) { const n = (g * Math.PI) / 180, d = caixa(puxado(q, c, Math.cos(n) * 120, Math.sin(n) * 120, regua), "r"); if (g) { expect(Math.abs(d.w - ant.w), `${b} ${g}`).toBeLessThan(60); expect(Math.abs(d.h - ant.h), `${b} ${g}`).toBeLessThan(60); } ant = d; } }
+    const um = puxado(r, caixa(r, "a"), 150, 0, regua), dois = puxado(um, caixa(um, "a"), 0, 0, regua); expect(dois).toEqual(um);
+  });
 });
 it("seta: nasce colada no balão, chega reta, contorna os outros balões e ida e volta não se sobrepõem", () => {
   const C = (x: number, y: number, w = 160, h = 60) => ({ x, y, w, h }), livre = (l: Ponto[], b: { x: number; y: number; w: number; h: number }) => l.every((p, i) => !i || !corta({ x0: b.x - b.w / 2, x1: b.x + b.w / 2, y0: b.y - b.h / 2, y1: b.y + b.h / 2 }, l[i - 1], p));
@@ -156,7 +166,7 @@ describe("ramos para baixo e para cima", () => {
     const m = mudarNo(r, "b", (n) => ({ ...n, dx: 5 })); limpo(comLugar(m, comFilho(m, "r", no("n", "nova"), undefined, "b"), "n", medir));
   });
   it("puxar a bolinha para fora aumenta, para dentro diminui, em cima e embaixo", () => {
-    for (const [l, s] of [["b", 1], ["c", -1]] as const) { const c = onde(comFilho(no("r"), "r", no("a", "ideia"), undefined, l)).get("a")!; expect(Math.sign(alcaDe(c).y - c.y)).toBe(s); expect(tamanhoPuxado(c, 10, 10 * s)).toBeGreaterThan(1); expect(tamanhoPuxado(c, -10, -10 * s)).toBeLessThan(1); }
+    for (const [l, s] of [["b", 1], ["c", -1]] as const) { const c = onde(comFilho(no("r"), "r", no("a", "ideia"), undefined, l)).get("a")!; expect(Math.sign(alcaDe(c).y - c.y)).toBe(s); const h = (d: number) => arranjar(puxado(comFilho(no("r"), "r", no("a", "ideia"), undefined, l), c, d, d * s, medir), medir).find((x) => x.no.id === "a")!.h; expect(h(10)).toBeGreaterThan(c.h); expect(h(-10)).toBeLessThan(c.h); }
   });
 });
 

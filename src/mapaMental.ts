@@ -1,7 +1,7 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** só na placa (balão individual): "ouro", "prata", "bronze" ou uma cor */ p?: string; /** na ideia de fora: 1, é placa; 0, é mapa (sem nada: placa se não tiver ramo) */ u?: 0 | 1; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
+export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** só na placa (balão individual): "ouro", "prata", "bronze" ou uma cor */ p?: string; /** na ideia de fora: 1, é placa; 0, é mapa (sem nada: placa se não tiver ramo) */ u?: 0 | 1; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** só a largura e só a altura, por cima do tamanho (sem nada: 1). A letra não estica: o texto se arruma no novo formato */ kw?: number; kh?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
 /** d: { · e: } · b: abre para baixo · c: abre para cima */
 export type Abre = "d" | "e" | "b" | "c";
 /** Balão individual, solto na parede: tem textura, entalhe na borda e cor à escolha. O mapa (e a chave) não. */
@@ -88,23 +88,32 @@ export const setasDe = (r: No, l?: Seta[]) => l?.filter((s) => acharNo(r, s.de) 
 /** Aumenta (+1) ou diminui (-1) uma ideia, em degraus. */
 export const TAMANHOS = [0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7, 0.85, 1, 1.2, 1.45, 1.7, 2, 2.4, 2.9, 3.5, 4.2, 5, 6, 7.2, 8.6, 10, 12, 14.5, 17, 20, 24, 29, 35, 42, 50]; // na prática, sem limite para cima
 export const comTamanho = (r: No, id: string, passo: 1 | -1): No => mudarNo(r, id, ({ k = 1, ...n }) => { const i = TAMANHOS.reduce((m, v, j) => (Math.abs(v - k) < Math.abs(TAMANHOS[m] - k) ? j : m), 0), v = TAMANHOS[Math.min(TAMANHOS.length - 1, Math.max(0, i + passo))]; return v === 1 ? n : { ...n, k: v }; });
-/** Bolinha no canto de fora do balão escolhido: puxar muda o tamanho dele (balão, letra e adesivo juntos). */
+/** Bolinha no canto de fora do balão escolhido: puxar muda a largura, a altura ou tudo (ver `puxado`). */
 const canto = (c: Caixa) => (c.no.b === "nuvem" ? 0.71 : c.no.b === "losango" ? 0.5 : 1); // na nuvem e no losango, a bolinha fica na borda de verdade
 export const alcaDe = (c: Caixa) => ({ x: c.x + ((c.lado === "e" ? -1 : 1) * c.w * canto(c)) / 2, y: c.y + ((c.lado === "c" ? -1 : 1) * c.h * canto(c)) / 2, r: Math.max(Math.min(7, Math.max(3.5, c.h * 0.22)), c.h * 0.05) });
 /** A chave tem uma bolinha em cada ponta: puxar estica. */
 export const pontasDaChave = (c: Caixa) => [-1, 1].map((s) => (emPe(c.no) ? { x: c.x, y: c.y + (s * c.h) / 2 } : { x: c.x + (s * c.w) / 2, y: c.y }));
 export const chaveEsticada = (c: Caixa, x: number, y: number, dx: number, dy: number) => { const d = emPe(c.no) ? dy * Math.sign(y - c.y || 1) : dx * Math.sign(x - c.x || 1); return Math.round(Math.min(30000, Math.max(50, (c.no.a ?? 200) + (2 * d) / (c.no.k ?? 1)))); };
 export const naAlca = (c: Caixa, x: number, y: number) => { if (c.no.b === "chave") return pontasDaChave(c).some((p) => Math.abs(p.x - x) < 14 && Math.abs(p.y - y) < 14); const a = alcaDe(c), r = Math.max(Math.min(14, Math.max(5, Math.min(c.w, c.h) * 0.45)), a.r * 1.6); return Math.abs(x - a.x) < r && Math.abs(y - a.y) < r; };
-/** Tamanho da ideia depois de puxar a bolinha (dx, dy): o canto acompanha o mouse. */
-export function tamanhoPuxado(c: Caixa, dx: number, dy: number) {
-  const v = !!c.pai && vert(c.lado), gx = (c.lado === "e" ? -dx : dx) * (c.pai && !v ? 1 : 2), gy = (c.lado === "c" ? -dy : dy) * (v ? 1 : 2), f = 1 + (gx * c.w + gy * c.h) / (c.w * c.w + c.h * c.h) / (c.pai ? (1 + canto(c)) / 2 : canto(c)); // o balão do ramo cresce para fora; o do tema, para os dois lados
-  return +Math.min(TAMANHOS[TAMANHOS.length - 1], Math.max(TAMANHOS[0], (c.no.k ?? 1) * f)).toFixed(2);
+/** A árvore depois de puxar a bolinha (dx, dy). Para o lado: só a largura; para cima ou para baixo: só a altura; na diagonal: tudo junto, com a letra.
+ *  O canto acompanha o mouse. c: o balão como estava. Passa de um jeito para o outro sem pulo (a mão nunca anda bem reta). */
+export function puxado(r: No, c: Caixa, dx: number, dy: number, medir: Medir): No {
+  if (!dx && !dy) return r; const v = !!c.pai && vert(c.lado), q = canto(c), { k = 1, kw = 1, kh = 1 } = c.no, lim = (n: number, a: number, b: number) => Math.min(b, Math.max(a, n));
+  // o balão do ramo cresce para fora; o do tema, para os dois lados
+  const u = (2 * (c.lado === "e" ? -dx : dx)) / (c.pai && !v ? 1 + q : q) / c.w, w = (2 * (c.lado === "c" ? -dy : dy)) / (v ? 1 + q : q) / c.h;
+  const peso = (a: number, b: number) => { const x = lim((Math.abs(a) / (Math.abs(b) || 1e-9) - 0.25) / 0.3, 0, 1); return x * x * (3 - 2 * x); }, pw = peso(u, w), ph = peso(w, u), fw = Math.max(0.03, 1 + u * pw), fh = Math.max(0.03, 1 + w * ph);
+  const s = +lim(k * (fw > 1 && fh > 1 ? Math.min(fw, fh) : fw < 1 && fh < 1 ? Math.max(fw, fh) : 1), TAMANHOS[0], TAMANHOS[TAMANHOS.length - 1]).toFixed(2) / k, [bx, by] = c.fixo ?? [0, 0];
+  const com = (n: No, qual: "k" | "kw" | "kh", x: number): No => { const { [qual]: _, ...o } = n; return Math.abs(x - 1) < 0.004 ? (o as No) : { ...(o as No), [qual]: +x.toFixed(3) }; };
+  const largo = mudarNo(r, c.no.id, (n) => com(com(n, "k", +(k * s).toFixed(2)), "kw", lim((kw * (c.w * fw - s * bx)) / (s * (c.w - bx)), 0.1, 60)));
+  const a = arranjar(mudarNo(largo, c.no.id, (n) => com(n, "kh", 1)), medir).find((x) => x.no.id === c.no.id)!, alto = a.h - (a.fixo?.[1] ?? 0); // a altura que o texto pede sozinho
+  const quer = (c.h * fh - s * by) / alto; // puxou só para o lado: a altura fica; só cresce se o texto, mais apertado, precisar de mais linhas
+  return mudarNo(largo, c.no.id, (n) => com(n, "kh", lim(quer < 1 ? quer * ph + Math.max(quer, Math.min(1, kh)) * (1 - ph) : quer, 0.1, 60)));
 }
 export const vazio = (r: No) => r.b !== "chave" && !r.t.trim() && !r.s && !r.f.length;
 
 // ——— arranjo ———
 export type Medir = (texto: string, fonte: string) => number;
-export interface Caixa { no: No; pai: Caixa | null; nivel: number; cor: string; lado: Lado; x: number; y: number; w: number; h: number; linhas: string[]; tam: number; larg: number; /** centro do texto, a partir do centro da caixa */ tx: number; fig: number }
+export interface Caixa { no: No; pai: Caixa | null; nivel: number; cor: string; lado: Lado; x: number; y: number; w: number; h: number; linhas: string[]; tam: number; /** tamanho da letra (igual ao da ideia; menor quando o balão ficou baixo ou estreito demais para ela) */ kl?: number; larg: number; /** centro do texto, a partir do centro da caixa */ tx: number; fig: number; /** parte da largura e da altura que não estica (entalhe, borda da nuvem) */ fixo?: [number, number] }
 export const fonteDe = (nivel: number, k = 1) => `${nivel === 0 ? 600 : nivel === 1 ? 600 : 550} ${+((nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * k).toFixed(2)}px ${FONTE}`;
 const quebrar = (t: string, max: number, mede: (s: string) => number) => t.split("\n").flatMap((p) => { const l: string[] = []; let a = "";
   for (const w of p.split(" ")) { const b = a ? `${a} ${w}` : w; if (a && mede(b) > max) { l.push(a); a = w; } else a = b; } return [...l, a]; });
@@ -114,12 +123,19 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
   const cores = coresQueFaltam(raiz);
   const todas: Caixa[] = [], esp = new Map<Caixa, Espaco>(), filhos = new Map<Caixa, Caixa[]>();
   const fazer = (no: No, pai: Caixa | null, nivel: number, cor: string, lado: Lado): Caixa => {
-    const k = no.k ?? 1, tam = (nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * k, [px, py] = (nivel === 0 ? [22, 14] : nivel === 1 ? [14, 8] : [11, 6]).map((v) => v * k), mede = (s: string) => medir(s, fonteDe(nivel, no.k));
-    const linhas = no.t ? quebrar(no.t, (nivel === 0 ? 300 : 230) * k, mede) : [], larg = linhas.length ? Math.max(...linhas.map(mede)) : no.s ? 0 : tam * 3;
-    const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 * k : 0;
-    const c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w: larg + fig + vao + 2 * px, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) + 2 * py, linhas, tam, larg, tx: (fig + vao) / 2, fig };
-    if (no.b === "nuvem") { c.w = c.w * 1.22 + 14 * k; c.h = c.h * 1.35 + 14 * k; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += c.h * 0.4;
+    const k = no.k ?? 1, { kw = 1, kh = 1 } = no, [px, py] = (nivel === 0 ? [22, 14] : nivel === 1 ? [14, 8] : [11, 6]).map((v) => v * k);
+    /** O texto e o adesivo com a letra do tamanho kl, quebrando as linhas em max. */
+    const miolo = (kl: number | undefined, max: number) => { const tam = (nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * (kl ?? 1), mede = (q: string) => medir(q, fonteDe(nivel, kl)), linhas = no.t ? quebrar(no.t, max, mede) : [], larg = linhas.length ? Math.max(...linhas.map(mede)) : no.s ? 0 : tam * 3;
+      const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 * (kl ?? 1) : 0; return { kl, tam, linhas, larg, fig, vao, w: larg + fig + vao, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) }; };
+    let q = miolo(no.k, (nivel === 0 ? 300 : 230) * k), w = q.w + 2 * px, h = q.h + 2 * py;
+    if (kw !== 1 || kh !== 1) { // largura e altura escolhidas: o texto se arruma em novas linhas; a letra só diminui se não couber
+      const auto = q, ew = (w *= kw) - 2 * px * Math.min(1, kw); let l = k, eh = Infinity; const arruma = () => { for (let i = 0; i < 60; i++, l *= 0.94) { const f = auto.fig ? (l / k) * (auto.fig + auto.vao) : 0; q = miolo(l === k ? no.k : +l.toFixed(3), Math.max(1, ew - f) + 0.5); if (q.w <= ew + 1 && q.h <= eh + 0.5) return; } };
+      arruma(); h = (q.h + 2 * py) * kh; if (kh < 1) { eh = h - 2 * py * kh; arruma(); }
+    }
+    const { tam, linhas, larg, fig, vao } = q, c: Caixa = { no, pai, nivel, cor, lado, x: 0, y: 0, w, h, linhas, tam, larg, tx: (fig + vao) / 2, fig, ...(q.kl === no.k ? {} : { kl: q.kl }) };
+    if (no.b === "nuvem") { c.w = c.w * 1.22 + 14 * k; c.h = c.h * 1.35 + 14 * k; } else if (no.b === "losango") { c.w *= 1.5; c.h *= 1.9; } else if (no.b === "redondo") c.w += (c.h / Math.max(1, kh)) * 0.4;
     if (!pai && ehPlaca(no) && no.b !== "livre") { const T = larguraDoEntalhe(c); c.w += 2 * T; c.h += 2 * T; }
+    c.fixo = [c.w - w * (no.b === "nuvem" ? 1.22 : no.b === "losango" ? 1.5 : 1), c.h - h * (no.b === "nuvem" ? 1.35 : no.b === "losango" ? 1.9 : 1)];
     if (no.b === "chave") { const l = (no.a ?? 200) * k, g = 30 * k; c.cor = no.cor ?? COR_CENTRO; c.linhas = []; c.w = emPe(no) ? g : l; c.h = emPe(no) ? l : g; }
     todas.push(c); const fs = no.f.map((f, i) => fazer(f, c, nivel + 1, f.cor ?? cores.get(f.id) ?? (nivel ? cor : CORES_RAMO[i % CORES_RAMO.length]), f.l ?? (nivel ? lado : "d")));
     filhos.set(c, fs); esp.set(c, espaco(c, fs)); return c;
@@ -204,12 +220,12 @@ const inicioDaLinha = (c: Caixa, i: number) => c.linhas.slice(0, i).reduce((s, l
 const topoDaLinha = (c: Caixa, i: number) => c.y + (i - Math.max(1, c.linhas.length) / 2) * c.tam * LINHA;
 /** Letra do texto mais perto do ponto clicado. */
 export function letraEm(c: Caixa, x: number, y: number, medir: Medir) {
-  if (!c.linhas.length) return 0; const f = fonteDe(c.nivel, c.no.k), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], e = c.x + c.tx - medir(l, f) / 2;
+  if (!c.linhas.length) return 0; const f = fonteDe(c.nivel, c.kl ?? c.no.k), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], e = c.x + c.tx - medir(l, f) / 2;
   let melhor = 0; for (let k = 1; k <= l.length; k++) if (Math.abs(e + medir(l.slice(0, k), f) - x) < Math.abs(e + medir(l.slice(0, melhor), f) - x)) melhor = k; return inicioDaLinha(c, i) + melhor;
 }
 /** Traços do cursor (a = b) ou do trecho selecionado, por linha. */
 export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
-  const f = fonteDe(c.nivel, c.no.k), h = c.tam * LINHA; if (!c.linhas.length) return [{ x: c.x + c.tx, y: topoDaLinha(c, 0), w: 0, h }];
+  const f = fonteDe(c.nivel, c.kl ?? c.no.k), h = c.tam * LINHA; if (!c.linhas.length) return [{ x: c.x + c.tx, y: topoDaLinha(c, 0), w: 0, h }];
   const r: { x: number; y: number; w: number; h: number }[] = [];
   c.linhas.forEach((l, i) => { const o = inicioDaLinha(c, i), e = c.x + c.tx - medir(l, f) / 2, p = Math.max(a, o), q = Math.min(b, o + l.length); if (p > q || (a !== b && p === q) || (a === b && r.length)) return; const x = e + medir(l.slice(0, p - o), f); r.push({ x, y: topoDaLinha(c, i), w: e + medir(l.slice(0, q - o), f) - x, h }); }); return r;
 }
@@ -261,7 +277,7 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
     const f = foco?.id === c.no.id ? foco : null, cor = corDoTexto(c);
     if (f) { cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; contornoDoBalao(cx, c, 5); cx.stroke();
       if (f.a !== f.b) { cx.fillStyle = cheio(c) && c.no.b !== "livre" ? "rgba(255,255,255,0.35)" : "rgba(31,95,168,0.25)"; for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x, q.y, q.w, q.h); } }
-    cx.font = fonteDe(c.nivel, c.no.k); cx.fillStyle = cor;
+    cx.font = fonteDe(c.nivel, c.kl ?? c.no.k); cx.fillStyle = cor;
     if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
     if (f) { const a = alcaDe(c); cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); cx.fillStyle = cor; }
     if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA, texto = () => c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
