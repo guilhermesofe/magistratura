@@ -2,7 +2,7 @@
 A cor de cada foto é respeitada (nada de "lavar" e repintar: foi o erro de 24/12, o corten ficou laranja aceso).
   python3 scripts/pedra-tributario.py PASTA_DAS_FONTES      (pip install numpy pillow scipy)
 PASTA_DAS_FONTES: slate.jpg (slate.glb do usuário), travertino.png e travertino-normal.png (imagens 0 e 2 de travertine_bathroom_showroom.glb),
-pirineo.png (imagem 0 de beige_pirineo_sawn.glb) e as pastas corten, ardosia, concreto e tabuas
+pirineo.png (imagem 0 de beige_pirineo_sawn.glb), brutalista.jpg e brutalista-normal.png (imagens 0 e 3 de brutalist_interior.glb) e as pastas corten, ardosia, concreto e tabuas
 baixadas com scripts/blenderkit.py (códigos em public/modelos/CREDITOS.txt).
   X.jpg = cor | X-relevo.jpg = R,G inclinação da superfície, B aspereza (128 = a do material)"""
 import sys
@@ -48,8 +48,20 @@ c = lin(abre("travertino.png", N)); c = leva(tom(c, .8), "C8B9A6", .75, .55); sa
 # CALCÁRIO do piso: o Pirineo serrado do usuário
 c = repete(plana(lin(abre("pirineo.png", 1200)), 120)); k = cinzento(lin(abre("travertino.png", N))); k = borra(k, 14, mode="wrap") / k.mean(); c = leva(c * (k ** .6)[..., None], "A89C8A", .6)
 salva("calcario", srgb(np.clip(c, 0, 1)), 84); gl = cinzento(c); relevo("calcario", inclina(gl - borra(gl, 8, mode="wrap"), .25), (gl - gl.mean()) * -.3)
-# CONCRETO de fôrma: a cor manchada do concreto + as tábuas
-b = np.tile(lin(abre("tabuas/foto0.png", 1024)), (2, 2, 1)); k = lin(abre("concreto/foto0.png", N)); m = abre("concreto/foto1.png", N)[..., 0]
-salva("concreto", srgb(media((b / b.mean()) ** .8 * (k / k.mean()) * (.8 + .2 * m / m.mean())[..., None]))[::2, ::2])
-nt = np.tile(abre("tabuas/foto2.png", 1024), (2, 2, 1)); nk = abre("concreto/foto2.png", N); relevo("concreto", (nt[..., :2] - .5 + (nk[..., :2] - .5) * .5 + .5)[::2, ::2], m[::2, ::2] * .4)
+# CONCRETO: as manchas e o desgaste do "Brutalist Interior" do usuário (24 placas, sem as juntas) + o grão fino e as tábuas de fôrma. 2048 px = 4,8 m
+def placas(arq, linear):
+    t = Image.open(F + arq).convert("RGB"); l, a = t.width / 6, t.height / 4; out = []
+    for i in range(6):
+        for j in range(4): c = np.asarray(t.crop((int(i * l + 22), int(j * a + 22), int((i + 1) * l - 22), int((j + 1) * a - 22))).resize((620, 980), Image.BICUBIC)).astype(np.float32) / 255; out.append(lin(c) if linear else c)
+    return out
+def mosaico(ps, sem):
+    r = np.random.default_rng(sem); h, w = ps[0].shape[:2]; y, x = np.mgrid[0:h, 0:w]; b = (np.minimum(np.minimum(x, w - 1 - x) / w, np.minimum(y, h - 1 - y) / h) * 4).clip(1e-3, 1); out = np.zeros((N, N, 3), np.float32); s = np.zeros((N, N, 1), np.float32)
+    for i in range(6):
+        for j in range(5): c = ps[r.integers(24)]; m = zoom(r.random((7, 5)), (h / 7, w / 5), order=1)[:h, :w]; p = ((b * (.4 + m)) ** 4)[..., None].astype(np.float32); ix = np.ix_((np.arange(h) + j * N // 5 + (i % 2) * N // 10) % N, (np.arange(w) + i * N // 6) % N); out[ix] += c * p; s[ix] += p
+    return out / s
+dobra = lambda a: np.tile(a, (2, 2, 1)); m = mosaico([c / c.mean() for c in placas("brutalista.jpg", True)], 4)
+b = np.tile(lin(abre("tabuas/foto0.png", 512)), (4, 4, 1)); k = dobra(lin(abre("concreto/foto0.png", 1024))); asp = dobra(abre("concreto/foto1.png", 1024))[..., 0]; gm = cinzento(m)
+salva("concreto", srgb(media(m ** 1.5 * (b / b.mean()) ** .35 * (k / k.mean()))), 85)
+n = mosaico(placas("brutalista-normal.png", False), 4)[..., :2]; nt = np.tile(abre("tabuas/foto2.png", 512), (4, 4, 1))[..., :2]; nk = dobra(abre("concreto/foto2.png", 1024))[..., :2]
+relevo("concreto", .5 + (n - n.mean((0, 1))) * 1.05 + (nt - .5) * .6 + (nk - .5) * .6, asp * .3 - gm * .2)
 # (a vista das janelas, desfiladeiro.jpg, vem de scripts/canion-tributario.html)
