@@ -1,11 +1,12 @@
 <!-- Vista das janelas da Sala 1 de Tributário, "fotografada" de dentro do cânion enviado pelo usuário (grampians_grand_canyon_australia.glb). Servir numa pasta com:
  three -> node_modules/three · o .glb na raiz · tex -> public/galerias/salas/tributario
  Abrir: ?w=5120&k=grampians_grand_canyon_australia&z=1.3&nev=0.010&fecha=1.5&sat=0.55&tinta=[0.72,0.76,0.80]&sol=[0.05,0.3,0.95]&v=[[20,-20,180,8,18]] e salvar o canvas como desfiladeiro.jpg (qualidade 86).
+ Sala 2 (vale.jpg, do horseshoe_bend_near_grand_canyon.glb): ?w=3584&k=hb&z=1&cv=-0.03&nev=0.0055&sat=0.85&baixo=26&tinta=[1.04,1,0.95]&sol=[-0.5,0.5,0.45]&v=[[60,-72,17,10]]
  Depois, os furinhos claros do paredão da esquerda foram tapados com a mediana da vizinhança. -->
 <body style="margin:0"><script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script><script type="module">
 import * as T from "three";import {GLTFLoader} from "three/addons/loaders/GLTFLoader.js";
 // panorâmica CILÍNDRICA de 180 graus: igual ao cilindro de trás das janelas (raio 26, de -13 a +27 m em volta dos olhos)
-const q=new URLSearchParams(location.search),W=+(q.get("w")??1000),H=Math.round(W*40/(Math.PI*26)),V=JSON.parse(q.get("v"));
+const q=new URLSearchParams(location.search),W=+(q.get("w")??1000),B=+(q.get("baixo")??13)/26,H=Math.round(W*(27/26+B)/Math.PI),V=JSON.parse(q.get("v"));
 const r=new T.WebGLRenderer({preserveDrawingBuffer:true,antialias:true});r.setSize(W,H*V.length);document.body.append(r.domElement);r.setScissorTest(true);
 const tx=async u=>{const t=await new T.TextureLoader().loadAsync(u);t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=8;return t};const map=await tx("tex/rocha.jpg");map.colorSpace=T.SRGBColorSpace;const rel=await tx("tex/rocha-relevo.jpg");
 const o=(await new GLTFLoader().loadAsync(q.get("k")+".glb")).scene,s=new T.Scene();o.updateMatrixWorld(true);
@@ -22,5 +23,5 @@ s.add(new T.Mesh(new T.SphereGeometry(400,48,24),new T.ShaderMaterial({uniforms:
 }`})));
 const rc=new T.Raycaster(),bx=new T.Box3().setFromObject(o),alt=(x,z)=>{rc.set(new T.Vector3(x,bx.max.y+5,z),new T.Vector3(0,-1,0));const h=rc.intersectObjects(L);return h.length?h[h.length-1].point.y:NaN};
 window.g=[];const Z=+(q.get('z')??1),CV=+(q.get('cv')??0);const N=q.get("w")>2000?64:40;V.forEach(([x,z,rumo,h,busca],k)=>{if(busca){let m=1e9,mx=x;for(let i=-10;i<=10;i++){const a=alt(x+i/10*busca,z);if(a<m){m=a;mx=x+i/10*busca}}x=mx}const y=alt(x,z)+h;window.g.push([x,z,+(y-h).toFixed(1)]);U.olho.value.set(x,y,z);
-for(let i=0;i<N;i++){const a=(i+.5)/N*Math.PI*Z-Math.PI*Z/2+rumo*Math.PI/180,c=new T.PerspectiveCamera(),n=.05,t=Math.tan(Math.PI*Z/N/2)*n;c.projectionMatrix.makePerspective(-t,t,n*(27/26+CV)*Z,n*(-13/26+CV)*Z,n,900);c.projectionMatrixInverse.copy(c.projectionMatrix).invert();c.position.set(x,y,z);c.rotation.y=-a;c.updateMatrixWorld();const x0=Math.round(i*W/N),x1=Math.round((i+1)*W/N),b=H*(V.length-1-k);r.setViewport(x0,b,x1-x0,H);r.setScissor(x0,b,x1-x0,H);r.render(s,c)}});window.ok=1;
+for(let i=0;i<N;i++){const a=(i+.5)/N*Math.PI*Z-Math.PI*Z/2+rumo*Math.PI/180,c=new T.PerspectiveCamera(),n=.05,t=Math.tan(Math.PI*Z/N/2)*n;c.projectionMatrix.makePerspective(-t,t,n*(27/26+CV)*Z,n*(-B+CV)*Z,n,900);c.projectionMatrixInverse.copy(c.projectionMatrix).invert();c.position.set(x,y,z);c.rotation.y=-a;c.updateMatrixWorld();const x0=Math.round(i*W/N),x1=Math.round((i+1)*W/N),b=H*(V.length-1-k);r.setViewport(x0,b,x1-x0,H);r.setScissor(x0,b,x1-x0,H);r.render(s,c)}});window.ok=1;
 </script>

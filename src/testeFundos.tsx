@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
+import { SALAS_TRIBUTARIO } from "./salasTributario";
 import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
 import type { MapasPorSala } from "./mapaMental";
 import GaleriaPorDentro, { SALAS_EMPRESARIAL, type EstiloSala } from "./components/GaleriaPorDentro";
@@ -27,6 +28,6 @@ function Teste() {
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
     onMoverNumero={(chave, n, p, i) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...(i ? { mais: (x as { mais?: [number, number, number][] }).mais?.map((q, j) => (j === i - 1 ? p : q)) } : { p }) } : x)) }))}
     onTirarNumero={(chave, n) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).filter((x) => x.n !== n) }))}
-    salas={Array.from({ length: Number(q.get("salas") ?? 4) }, (_, i) => ({ titulo: `Aula ${i + 1}`, obras: i === Number(q.get("obrasEm") ?? 0) ? obras : [], atual: i === Number(q.get("atual") ?? 0), estilo: q.get("tributario") ? "fortaleza" as const : q.get("administrativo") ? SALAS_ADMINISTRATIVO[(Number(q.get("de") ?? 0) + i) % 8] /* &administrativo=1&de=k */ : q.get("empresarial") ? SALAS_EMPRESARIAL[(Number(q.get("de") ?? 0) + i) % SALAS_EMPRESARIAL.length] /* &empresarial=1&de=k: salas de Empresarial a partir da k */ : i ? undefined : (q.get("estilo") as EstiloSala | null) ?? undefined, arvore: !i && q.get("arvore") ? "/galerias/salas/arvore-1.glb" : undefined }))} /></div>;
+    salas={Array.from({ length: Number(q.get("salas") ?? 4) }, (_, i) => ({ titulo: `Aula ${i + 1}`, obras: i === Number(q.get("obrasEm") ?? 0) ? obras : [], atual: i === Number(q.get("atual") ?? 0), estilo: q.get("tributario") ? SALAS_TRIBUTARIO[(Number(q.get("de") ?? 0) + i) % SALAS_TRIBUTARIO.length] /* &tributario=1&de=k */ : q.get("administrativo") ? SALAS_ADMINISTRATIVO[(Number(q.get("de") ?? 0) + i) % 8] /* &administrativo=1&de=k */ : q.get("empresarial") ? SALAS_EMPRESARIAL[(Number(q.get("de") ?? 0) + i) % SALAS_EMPRESARIAL.length] /* &empresarial=1&de=k: salas de Empresarial a partir da k */ : i ? undefined : (q.get("estilo") as EstiloSala | null) ?? undefined, arvore: !i && q.get("arvore") ? "/galerias/salas/arvore-1.glb" : undefined }))} /></div>;
 }
 createRoot(document.getElementById("raiz")!).render(<Teste />);
