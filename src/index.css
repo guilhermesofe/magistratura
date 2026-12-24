@@ -143,33 +143,6 @@ body {
 .documento strong { @apply text-ink; }
 .documento img { @apply my-4 rounded-sm; }
 
-/* ---------- Jogos ---------- */
-.jogo-palco { background: radial-gradient(120% 90% at 50% 0%, #21423a 0%, #0f1f1a 70%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 18px 40px -20px rgba(0,0,0,.6); }
-.jogo-palco[data-cenario="tribunal"] { background: radial-gradient(120% 90% at 50% 0%, #3a2a1c 0%, #140e09 75%); }
-.jogo-palco[data-cenario="biblioteca"] { background: radial-gradient(120% 90% at 50% 0%, #2a2440 0%, #0f0d1a 75%); }
-.jogo-palco[data-cenario="cofre"] { background: radial-gradient(120% 90% at 50% 0%, #1d2a3a 0%, #0a1018 75%); }
-.jogo-palco[data-cenario="noite"] { background: radial-gradient(120% 90% at 50% 0%, #3a1d2a 0%, #12080d 75%); }
-@keyframes jogo-pulsa { 50% { transform: scale(1.08); } }
-.jogo-pulsa { animation: jogo-pulsa .9s ease-in-out infinite; }
-@keyframes jogo-ganho { 0% { opacity: 0; transform: translateY(10px) scale(.8); } 20% { opacity: 1; transform: translateY(0) scale(1.15); } 100% { opacity: 0; transform: translateY(-40px) scale(1); } }
-.jogo-ganho { animation: jogo-ganho 1s ease-out forwards; }
-@keyframes jogo-sacode { 20%, 60% { transform: translateX(-7px); } 40%, 80% { transform: translateX(7px); } }
-.jogo-sacode { animation: jogo-sacode .35s; }
-@keyframes jogo-brilha { 0% { box-shadow: 0 0 0 0 rgba(95,211,154,.7); } 100% { box-shadow: 0 0 0 18px rgba(95,211,154,0); } }
-.jogo-brilha { animation: jogo-brilha .6s; }
-@keyframes jogo-entra { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: none; } }
-.jogo-entra { animation: jogo-entra .35s ease-out; }
-@keyframes jogo-estrela { 0% { transform: scale(0) rotate(-90deg); } 70% { transform: scale(1.3) rotate(10deg); } 100% { transform: scale(1); } }
-.jogo-estrela { animation: jogo-estrela .5s backwards; }
-@keyframes jogo-confete { from { transform: translateY(-20px) rotate(0); opacity: 1; } to { transform: translateY(520px) rotate(720deg); opacity: 0; } }
-.jogo-confete { animation: jogo-confete 2s ease-in forwards; }
-.carta-3d { perspective: 900px; }
-.carta-3d > .miolo { position: relative; width: 100%; height: 100%; transition: transform .45s cubic-bezier(.2,.8,.2,1); transform-style: preserve-3d; }
-.carta-3d.virada > .miolo { transform: rotateY(180deg); }
-.carta-3d .face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 10px; }
-.carta-3d .verso { transform: rotateY(180deg); }
-@media (prefers-reduced-motion: reduce) { .jogo-pulsa, .jogo-ganho, .jogo-sacode, .jogo-brilha, .jogo-confete, .jogo-estrela { animation: none; } .carta-3d > .miolo { transition: none; } }
-
 /* Barra de rolagem mais larga e fácil de pegar com o mouse */
 ::-webkit-scrollbar { width: 14px; height: 14px; }
 ::-webkit-scrollbar-track { background: var(--sunken); }

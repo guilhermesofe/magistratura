@@ -31,10 +31,15 @@ export async function registrarRevisaoCiclo(a: AulaCiclo, lembrouBem: boolean, h
   return r;
 }
 
-/** O que você esqueceu nesta aula: fica guardado para reforçar o palácio. */
+/** O que você esqueceu nesta aula: fica guardado e volta na próxima revisão dela. */
 export async function guardarEsquecidos(itemId: number, linhas: string[]) {
   if (!linhas.length) return;
   const chave = `palacio.reforco.${itemId}`;
   const antes: string[] = JSON.parse((await lerPreferencia(chave)) ?? "[]");
   await salvarPreferencia(chave, JSON.stringify([...antes, ...linhas.map((l) => `${dataLocal()} · ${l}`)]));
+}
+/** O que você já esqueceu nesta aula (sem a data), do mais antigo ao mais novo. */
+export async function esquecidosDe(itemId: number): Promise<string[]> {
+  const l = JSON.parse((await lerPreferencia(`palacio.reforco.${itemId}`)) ?? "[]") as string[];
+  return [...new Set(l.map((t) => t.replace(/^\d{4}-\d{2}-\d{2} · /, "")))];
 }

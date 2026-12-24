@@ -17,34 +17,6 @@ export async function conteudo(): Promise<Record<string, ConteudoAula>> {
 }
 export const chaveAula = (a: { materia: string; curso: string | null; aula: number | null }) => `${a.materia}|${a.curso}|${a.aula}`;
 
-export interface AulaVista { id: number; materia: string; curso: string | null; aula: number | null; titulo: string }
-
-/** Só o que já foi visto em aula ou revisado (nunca matéria ainda não estudada). */
-export async function aulasVistas(): Promise<AulaVista[]> {
-  return (await db()).select(
-    `SELECT i.id, m.nome AS materia, i.curso, i.aula, i.titulo FROM itens i JOIN materias m ON m.id = i.materia_id
-     JOIN sm2_estado s ON s.item_id = i.id WHERE s.status = 'revisao' AND i.aula IS NOT NULL ORDER BY m.nome, i.curso, i.aula`);
-}
-
-export async function conteudoDe(aulas: AulaVista[]): Promise<(AulaVista & { c: ConteudoAula })[]> {
-  const todos = await conteudo();
-  return aulas.map((a) => ({ ...a, c: todos[chaveAula(a)] })).filter((a) => a.c);
-}
-
-/** Decisões vigentes (superadas e canceladas ficam de fora dos jogos). */
-export interface JurisJogo { id: number; tribunal: string; tipo: string; numero: string; materia: string; assunto: string; enunciado: string }
-export async function jurisVigentes(materias?: string[]): Promise<JurisJogo[]> {
-  const todas = await (await db()).select<JurisJogo[]>(
-    "SELECT id, tribunal, tipo, numero, materia, assunto, enunciado FROM juris WHERE situacao NOT IN ('superada','cancelada') AND length(enunciado) BETWEEN 30 AND 600");
-  return materias?.length ? todas.filter((j) => materias.includes(j.materia)) : todas;
-}
-
-export const embaralhar = <T,>(a: T[]): T[] => {
-  const b = [...a];
-  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
-  return b;
-};
-
 const sem = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 /** Resposta digitada confere com a esperada? Tolera acento, caixa e um erro de digitação a cada 6 letras. */
 export function confere(digitado: string, esperado: string): boolean {
@@ -91,60 +63,6 @@ export function lacunas(texto: string, n: number): { partes: string[]; respostas
   return { partes, respostas };
 }
 
-/** Pegadinha: adultera o enunciado como fazem as bancas (troca de palavra-chave). Devolve null se não houver como. */
-/** Fronteira de palavra que entende acentos: "até" não pode virar "at" + "é". */
-const w = (palavra: string) => new RegExp("(?<![\\p{L}\\d])" + palavra + "(?![\\p{L}\\d])", "u");
-const TROCAS: [RegExp, string][] = [
-  [w("não pode"), "pode"], [w("pode"), "não pode"], [w("não incide"), "incide"], [w("incide"), "não incide"],
-  [w("não é"), "é"], [w("é"), "não é"], [w("deve"), "não deve"], [w("compete"), "não compete"],
-  [w("sempre"), "nunca"], [w("nunca"), "sempre"], [w("constitucional"), "inconstitucional"], [w("inconstitucional"), "constitucional"],
-  [w("obrigatória"), "facultativa"], [w("facultativa"), "obrigatória"], [w("absoluta"), "relativa"], [w("relativa"), "absoluta"],
-  [w("Justiça Federal"), "Justiça Estadual"], [w("Justiça Estadual"), "Justiça Federal"], [w("prescrição"), "decadência"], [w("decadência"), "prescrição"],
-  [w("dolo"), "culpa"], [w("culpa"), "dolo"], [w("solidária"), "subsidiária"], [w("subsidiária"), "solidária"],
-  [w("objetiva"), "subjetiva"], [w("subjetiva"), "objetiva"], [w("nula"), "anulável"], [w("anulável"), "nula"],
-  [w("(\\d+) dias"), "$1 meses"], [w("(\\d+) anos"), "$1 meses"], [w("dispensa"), "exige"], [w("exige"), "dispensa"],
-  [w("admite"), "não admite"], [w("não admite"), "admite"], [w("cabe"), "não cabe"], [w("não cabe"), "cabe"],
-];
-export function adulterar(enunciado: string): { texto: string; trocado: string; original: string } | null {
-  for (const [re, por] of embaralhar(TROCAS)) {
-    const m = enunciado.match(re);
-    if (!m) continue;
-    const novo = m[0].replace(re, por);
-    return { texto: enunciado.replace(re, por), trocado: novo.trim() || "(palavra retirada)", original: m[0].trim() };
-  }
-  return null;
-}
-
-/** Questões oficiais ligadas a aulas já vistas ou revisadas (sem anuladas). */
-export interface QuestaoJogo { id: number; prova: string; materia: string | null; enunciado: string; alternativas: Record<string, string>; gabarito: string }
-export async function questoesVistas(): Promise<QuestaoJogo[]> {
-  const l = await (await db()).select<(Omit<QuestaoJogo, "alternativas"> & { alternativas: string })[]>(
-    `SELECT DISTINCT q.id, q.prova, m.nome AS materia, q.enunciado, q.alternativas, q.gabarito FROM questoes q
-     JOIN questao_itens qi ON qi.questao_id = q.id JOIN sm2_estado s ON s.item_id = qi.item_id
-     LEFT JOIN materias m ON m.id = q.materia_id
-     WHERE s.status = 'revisao' AND q.gabarito IS NOT NULL AND COALESCE(q.anulada, 0) = 0`);
-  return l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
-}
-
-/** Quem julga? Enunciados vigentes que definem competência, com o órgão escondido. */
-export const ORGAOS = ["Supremo Tribunal Federal", "Superior Tribunal de Justiça", "Justiça Federal", "Justiça Estadual", "Justiça do Trabalho", "Justiça Militar", "Justiça Eleitoral", "Tribunal do Júri", "Juizado Especial"];
-const RE_ORGAO = /(Justiça Estadual Militar|Justiça Militar Estadual|Supremo Tribunal Federal|Superior Tribunal de Justiça|Justiça Federal|Justiça Comum Estadual|Justiça Estadual|Justiça do Trabalho|Justiça Militar|Justiça Eleitoral|Tribunal do Júri|Juizados? Especia(?:l|is)(?: Cíve(?:l|is)| Crimina(?:l|is))?)/;
-export function casoDeCompetencia(enunciado: string): { texto: string; orgao: string } | null {
-  if (!/(compet|julgar)/i.test(enunciado)) return null;
-  const m = enunciado.match(RE_ORGAO);
-  if (!m) return null;
-  const bruto = m[1];
-  const orgao = /Militar/.test(bruto) ? "Justiça Militar" : /Estadual/.test(bruto) ? "Justiça Estadual" : /Juizado/.test(bruto) ? "Juizado Especial" : bruto;
-  return { texto: enunciado.replace(bruto, "▢▢▢▢▢"), orgao };
-}
-
-/** Prazos: dispositivos com prazo numérico; o número some e você digita. */
-const RE_PRAZO = /(\d{1,3})\s*(\([a-zçãéêíóú\s-]+\)\s*)?(dias|meses|anos|horas)/i;
-export function casoDePrazo(texto: string): { texto: string; numero: string; unidade: string } | null {
-  const m = texto.match(RE_PRAZO);
-  if (!m) return null;
-  return { texto: texto.replace(m[0], `▢▢ ${m[3]}`), numero: m[1], unidade: m[3] };
-}
 
 // ---------- Cronograma do Sucesso ----------
 export interface Cobertura { total: number; semAula: number; cobertos: number; revisados: number }

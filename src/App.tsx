@@ -95,7 +95,7 @@ export default function App() {
 
   useEffect(() => {
     recarregar();
-    // Apostilas da pasta do PC entram sozinhas nas aulas (alimentam o palácio e os jogos)
+    // Apostilas da pasta do PC entram sozinhas nas aulas
     sincronizarApostilas().then((n) => { if (n) { setAviso(`${n} apostilas novas ligadas às aulas.`); recarregar(); } }).catch(() => {})
       // depois: apaga apostilas/slides idênticos repetidos na mesma aula (mesmo conteúdo, mesmo com nome diferente)
       .then(() => apagarArquivosIdenticos()).then((n) => { if (n) { setAviso(`${n} arquivos repetidos apagados das aulas.`); recarregar(); } }).catch(() => {});

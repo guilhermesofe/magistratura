@@ -1,7 +1,9 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Prazo das aulas novas = 30/11/2027 (decisão do usuário, 24/12):** `FIM_AULAS` em `cronograma.ts`, igual à meta do G7.
+- **Apagados do repositório (usuário, 24/12):** prova escrita, jogos (`components/jogos/`, `jogos/`), Caderno de erros e a lista "Galeria das apostilas". As galerias da apostila continuam. Tabelas do banco intocadas. Na revisão guiada, o que você esqueceu fica guardado na aula e reaparece na revisão seguinte (`esquecidosDe`). Modelos 3D sem uso em `public/modelos` (cidade, jogos, personagem, móveis) e `public/lofts` ainda estão lá: perguntar antes de apagar.
+
 - **Fila fixa e código morto apagado (24/12, pedido do usuário):** "Arrumar" saiu; a fila é sempre aula → revisão (`sequencia.ts`; a preferência `agora.passos` não é mais lida). Apagados do repositório (recuperáveis pelo Git): trilha com jogos, prática e guia de sentença e treino de juris (só abriam pela trilha), `MontarObras`, `ObraDaNoite`, `cena3d`, `montagem`, `palacioDb`, `folha`, `transcricao` e funções sem uso de `db.ts`/`vidaDb.ts`. Tabelas e dados do banco NÃO foram tocados.
-- **Sem tela, esperando o usuário decidir se apaga:** Prova escrita (`ProvaDoDia`), jogos (`JogoDoDia` e `components/jogos/`), Caderno de erros (`CadernoErros`), lista "Galeria das apostilas" (`GaleriaDoDia`).
 
 - **O dia é AULA e REVISÃO (24/12, regra do usuário):** a fila do Agora vem só com esses dois passos; os outros continuam desligados em Meu dia → Arrumar. Preferência `agora.passos` passou a `{v:2, passos}`; a antiga é lida com só os dois ligados (passos próprios ficam). A revisão junta as aulas que vencem hoje (`RevisaoDoDia`) e depois o rodízio do Intensivo I. A **Rotina** (casa) é obrigação, mas fora da fila: lista simples embaixo do passo.
 

@@ -108,29 +108,6 @@ export function arvore(decisoes: Decisao[]): No {
   return raiz;
 }
 
-/**
- * Sistema fonético (major system) em português: cada algarismo vira um som de consoante,
- * e o estudante monta uma palavra ou frase com esses sons (vogais à vontade) para lembrar o número.
- */
-export const FONEMAS: Record<string, string> = {
-  "0": "S/Z/Ç", "1": "T/D", "2": "N/NH", "3": "M", "4": "R", "5": "L/LH", "6": "J/CH/X", "7": "C/K/Q/G", "8": "F/V", "9": "P/B",
-};
-
-export function codigoFonetico(numero: string): { algarismo: string; som: string }[] {
-  return [...numero.replace(/\D/g, "")].map((a) => ({ algarismo: a, som: FONEMAS[a] }));
-}
-
-/** Tira do enunciado o próprio número (para o treino tese → número não entregar a resposta). */
-export function esconderNumero(texto: string, numero: string): string {
-  const n = numero.replace(/\D/g, "");
-  if (!n) return texto;
-  const comPonto = Number(n).toLocaleString("pt-BR");
-  return texto.split(comPonto).join("▢▢▢").split(n).join("▢▢▢");
-}
-
-/** Caixas do treino de números: dias até a próxima vez, conforme a caixa. */
-export const INTERVALO_CAIXA = [0, 1, 3, 7, 21, 60];
-
 const PESO_TIPO: Record<TipoJuris, number> = { sumula_vinculante: 0, controle_concentrado: 1, tema_rg: 2, repetitivo: 3, iac: 4, sumula: 5, outro: 6 };
 function ordemNumero(a: No, b: No) {
   const x = a.decisao!, y = b.decisao!;

@@ -5,17 +5,18 @@
  */
 export const INICIO = "2026-12-19";
 export const FIM = "2027-12-18";
+/** Prazo das aulas novas (decidido pelo usuário em 24/12/2026; o mesmo da meta do G7). */
+export const FIM_AULAS = "2027-11-30";
 
 export interface FaseAno { id: "base" | "cobertura" | "consolidacao" | "reta"; nome: string; meses: [number, number]; foco: string }
 export const FASES_ANO: FaseAno[] = [
-  { id: "base", nome: "Base", meses: [1, 4], foco: "Aula nova todo dia (Intensivo II e complementares por importância) e revisão em jogos de tudo o que já foi visto." },
-  { id: "cobertura", nome: "Cobertura", meses: [5, 8], foco: "Fechar o Intensivo II e cobrir os buracos do edital com lei seca e jurisprudência vigente." },
-  { id: "consolidacao", nome: "Consolidação", meses: [9, 11], foco: "Mais revisão e questões; palácios revisitados; sentenças semanais completas." },
-  { id: "reta", nome: "Reta final", meses: [12, 12], foco: "Simulados, revisão dos erros e dos palácios, só o que mais cai." },
+  { id: "base", nome: "Base", meses: [1, 4], foco: "Aula nova (Intensivo II e complementares por importância) e revisão de tudo o que já foi visto." },
+  { id: "cobertura", nome: "Cobertura", meses: [5, 8], foco: "Seguir com as aulas novas e cobrir os buracos do edital com lei seca e jurisprudência vigente." },
+  { id: "consolidacao", nome: "Consolidação", meses: [9, 11], foco: "Terminar as aulas novas até 30/11, com mais revisão e questões." },
+  { id: "reta", nome: "Reta final", meses: [12, 12], foco: "Simulados e revisão: só o que mais cai." },
 ];
 
 const dia = (iso: string) => new Date(iso + "T12:00:00");
-const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
 /** Mês do cronograma (1–12) para uma data; 0 antes do início, 13 depois do fim. */
 export function mesDoAno(data: string): number {
@@ -56,13 +57,13 @@ export function pesos(des: Desempenho[]): Record<string, number> {
 }
 
 /**
- * Ritmo das aulas novas até o fim da Cobertura (mês 8). "saldo" compara com o recomeço (INICIO):
+ * Ritmo das aulas novas até FIM_AULAS. "saldo" compara com o recomeço (INICIO):
  * aulas feitas menos as que já deveriam estar feitas, contando só os dias que já terminaram (>0 na frente, <0 atrás).
  */
 export function ritmoNecessario(faltam: number, hoje: string, feitas = 0) {
-  const inicio = dia(INICIO), fimCobertura = dia(INICIO); fimCobertura.setMonth(fimCobertura.getMonth() + 8);
+  const inicio = dia(INICIO), fim = dia(FIM_AULAS);
   const entre = (a: Date, b: Date) => Math.round((b.getTime() - a.getTime()) / 86_400_000);
-  const dias = Math.max(1, entre(dia(hoje), fimCobertura)), todos = entre(inicio, fimCobertura);
+  const dias = Math.max(1, entre(dia(hoje), fim)), todos = entre(inicio, fim);
   const passados = Math.min(todos, Math.max(0, entre(inicio, dia(hoje))));
-  return { dias, porSemana: (faltam / dias) * 7, saldo: feitas - Math.floor(((faltam + feitas) * passados) / todos), fimCobertura: iso(fimCobertura) };
+  return { dias, porSemana: (faltam / dias) * 7, saldo: feitas - Math.floor(((faltam + feitas) * passados) / todos) };
 }

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { CalendarRange, ChevronDown, Target, TrendingUp } from "lucide-react";
-import { FASES_ANO, INICIO, faseDoAno, focoEnam, mesDoAno, pesos, primeiroSabado, progressoDoTempo, ritmoNecessario } from "../cronograma";
+import { FASES_ANO, FIM_AULAS, INICIO, faseDoAno, focoEnam, mesDoAno, pesos, primeiroSabado, progressoDoTempo, ritmoNecessario } from "../cronograma";
 import { aulasConcluidasDesde, aulasNovasQueFaltam, buracosDoEdital, coberturaDoEdital, desempenhoSemana, type Cobertura } from "../conteudo";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
@@ -64,7 +64,7 @@ export default function CronogramaAno() {
       <p className="mt-2 text-[12.5px] text-ink-2">
         {faltam === 0 ? "Todas as aulas novas foram vistas." : <>
           <b>{ritmo.saldo > 0 ? `${ritmo.saldo} ${ritmo.saldo === 1 ? "aula" : "aulas"} na frente` : ritmo.saldo < 0 ? `${-ritmo.saldo} ${ritmo.saldo === -1 ? "aula" : "aulas"} para alcançar o plano` : "No ritmo do plano"}</b>
-          {" · "}faltam {faltam} aulas novas até {br(ritmo.fimCobertura)} (cerca de {ritmo.porSemana.toFixed(1).replace(".", ",")} por semana)</>}
+          {" · "}faltam {faltam} aulas novas até {br(FIM_AULAS)} (cerca de {ritmo.porSemana.toFixed(1).replace(".", ",")} por semana)</>}
       </p>
 
       {aberto && (

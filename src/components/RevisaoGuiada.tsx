@@ -4,9 +4,7 @@ import { BookOpen, Check, Landmark, PenLine, Plus, Timer, X } from "lucide-react
 import { openPath } from "@tauri-apps/plugin-opener";
 import { caminhoArquivo, lerArquivo, listarArquivos, type Arquivo } from "../db";
 import { tipoDeRevisao } from "../ciclo";
-import { guardarEsquecidos, registrarRevisaoCiclo, type AulaCiclo } from "../cicloDb";
-import { anotarErro, resumoErros } from "../errosDb";
-import { novosRestantes } from "../erros";
+import { esquecidosDe, guardarEsquecidos, registrarRevisaoCiclo, type AulaCiclo } from "../cicloDb";
 import Leitor from "./Leitor";
 
 type Passo = "escrever" | "conferir" | "esqueci" | "fim";
@@ -21,10 +19,10 @@ export default function RevisaoGuiada({ aula, onFechar, onErro }: {
   const [inicio, setInicio] = useState(Date.now());
   const [agora, setAgora] = useState(Date.now());
   const [linhas, setLinhas] = useState<{ errei: string; certo: string }[]>([{ errei: "", certo: "" }]);
-  const [cabem, setCabem] = useState(5);
+  const [antes, setAntes] = useState<string[]>([]); // o que você esqueceu nas revisões passadas desta aula
   const [resultado, setResultado] = useState<string | null>(null);
   useEffect(() => { const t = setInterval(() => setAgora(Date.now()), 1000); return () => clearInterval(t); }, []);
-  useEffect(() => { resumoErros().then((r) => setCabem(novosRestantes(r.criadosHoje))).catch(() => {}); }, []);
+  useEffect(() => { esquecidosDe(aula.item_id).then(setAntes).catch(() => {}); }, [aula.item_id]);
 
   const ir = (p: Passo) => { setPasso(p); setInicio(Date.now()); };
   const limite = passo === "escrever" ? MIN.escrever : passo === "conferir" ? MIN.conferir : 0;
@@ -44,9 +42,6 @@ export default function RevisaoGuiada({ aula, onFechar, onErro }: {
     try {
       const validas = linhas.filter((l) => l.errei.trim());
       await guardarEsquecidos(aula.item_id, validas.map((l) => (l.certo.trim() ? `${l.errei.trim()} → ${l.certo.trim()}` : l.errei.trim())));
-      for (const l of validas.filter((l) => l.certo.trim()).slice(0, cabem)) {
-        await anotarErro({ disciplina: aula.materia, pergunta: l.errei, regra: l.certo, motivo: "regra", origem: `Revisão · ${aula.curso} · aula ${aula.aula}` });
-      }
       const r = await registrarRevisaoCiclo(aula, bem);
       setResultado(r.proxima.split("-").reverse().join("/"));
       setPasso("fim");
@@ -121,9 +116,14 @@ export default function RevisaoGuiada({ aula, onFechar, onErro }: {
           </div>
         )}
 
+        {passo === "conferir" && antes.length > 0 && (
+          <div className="mt-5 rounded-md bg-sunken px-4 py-3 text-[13.5px]"><b>Da outra vez você esqueceu:</b>
+            <ul className="mt-1 list-disc pl-5">{antes.slice(-6).map((t, i) => <li key={i}>{t}</li>)}</ul></div>
+        )}
+
         {passo === "esqueci" && (
           <div className="mt-6">
-            <p className="text-[15px]">O que você <b>esqueceu ou errou</b>? Uma linha para cada. Com a regra certa preenchida, vira cartão no Caderno de erros{cabem ? ` (cabem ${cabem} hoje)` : " (limite de hoje atingido: fica só anotado)"}.</p>
+            <p className="text-[15px]">O que você <b>esqueceu ou errou</b>? Uma linha para cada. Na próxima revisão desta aula, isto aparece para você conferir.</p>
             <div className="mt-3 grid gap-2">
               {linhas.map((l, i) => (
                 <div key={i} className="grid gap-2 sm:grid-cols-2">
