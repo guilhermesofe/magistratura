@@ -45,7 +45,7 @@ salva("rocha", srgb(media(np.repeat(cinza[..., None] ** .55, 3, 2)))[::2, ::2]);
 alto = lambda a, n: np.asarray(Image.open(F + "enviados/" + a + "_disp_2k.png").convert("I").resize((n, n), Image.BICUBIC)).astype(np.float32) / 65535
 def polido(nome, a, forca, q=84):
     c = lin(abre(f"enviados/{a}_diff_2k.jpg", N)); g = cinzento(c / c.mean()); h = alto(a, N); salva(nome, srgb(media(c ** 1.3)), q); relevo(nome, inclina(h - borra(h, 40, mode="wrap"), forca), (g - g.mean()) * -.3)
-polido("forma", "concrete_wall_009", 9); polido("escovado", "brushed_concrete_04", 5)
+polido("forma", "concrete_wall_009", 9); polido("escovado", "brushed_concrete_04", 5); polido("seixo", "gravel_concrete_04", 5)
 # CORTEN: o "Rust Coarse 01" do usuário, com a cor da própria foto; só se igualam os clarões largos, para as placas casarem
 c = lin(abre("enviados/rust_coarse_01_diff_2k.jpg", N)); m = c.mean((0, 1)); print("corten, cor média", m); c = c / (borra(c, (260, 260, 0), mode="wrap") / m) ** .5; c = c * .4 / c.mean((0, 1)).max(); h = alto("rust_coarse_01", N); g = cinzento(c); g = g / g.mean()
 salva("corten", srgb(np.clip(c, 0, 1)), 86); relevo("corten", inclina(borra(h, .7) - borra(h, 40, mode="wrap"), 9), (g - 1) * -.25)
