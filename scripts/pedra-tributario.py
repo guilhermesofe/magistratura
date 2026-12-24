@@ -2,7 +2,7 @@
 A cor de cada foto é respeitada (nada de "lavar" e repintar: foi o erro de 24/12, o corten ficou laranja aceso).
   python3 scripts/pedra-tributario.py PASTA_DAS_FONTES      (pip install numpy pillow scipy)
 PASTA_DAS_FONTES: slate.jpg (slate.glb do usuário), travertino.png e travertino-normal.png (imagens 0 e 2 de travertine_bathroom_showroom.glb),
-pirineo.png (imagem 0 de beige_pirineo_sawn.glb), brutalista.jpg e brutalista-normal.png (imagens 0 e 3 de brutalist_interior.glb) e as pastas corten, ardosia, concreto e tabuas
+pirineo.png (imagem 0 de beige_pirineo_sawn.glb), brutalista.jpg e brutalista-normal.png (imagens 0 e 3 de brutalist_interior.glb) a pasta enviados (cor "_diff_2k.jpg" e altura "_disp_2k.png" dos .zip do Poly Haven mandados pelo usuário) e as pastas corten, ardosia, concreto e tabuas
 baixadas com scripts/blenderkit.py (códigos em public/modelos/CREDITOS.txt).
   X.jpg = cor | X-relevo.jpg = R,G inclinação da superfície, B aspereza (128 = a do material)"""
 import sys
@@ -41,8 +41,18 @@ gl = cinzento(g); h1 = gl - borra(gl, 6, mode="wrap"); nr = abre("ardosia/foto2.
 # BASALTO dos expositores: a rocha lascada, com pouco contraste
 cinza = lin(abre("ardosia/foto0.png", N))[..., 0]; amb = abre("ardosia/foto4.png", N)[..., 0]
 salva("rocha", srgb(media(np.repeat(cinza[..., None] ** .55, 3, 2)))[::2, ::2]); relevo("rocha", abre("ardosia/foto2.png", N)[::2, ::2], amb[::2, ::2] * .2)
-# CORTEN: a foto como ela é, só um pouco menos laranja, puxada para #8A3B28
-c = leva(tom(lin(abre("corten/foto0.png", N)), .8), "8A3B28", .55); c = c.mean((0, 1)) + (c - c.mean((0, 1))) * .75; salva("corten", srgb(np.clip(c, 0, 1)), 86); relevo("corten", abre("corten/foto2.png", 1024), abre("corten/foto1.png", 1024)[..., 0] * .8, 1.4)
+# do Poly Haven (enviados pelo usuário): cor e altura (16 bits)
+alto = lambda a, n: np.asarray(Image.open(F + "enviados/" + a + "_disp_2k.png").convert("I").resize((n, n), Image.BICUBIC)).astype(np.float32) / 65535
+def polido(nome, a, forca, q=84):
+    c = lin(abre(f"enviados/{a}_diff_2k.jpg", N)); g = cinzento(c / c.mean()); h = alto(a, N); salva(nome, srgb(media(c ** 1.3)), q); relevo(nome, inclina(h - borra(h, 40, mode="wrap"), forca), (g - g.mean()) * -.3)
+polido("forma", "concrete_wall_009", 9); polido("escovado", "brushed_concrete_04", 5)
+# CORTEN: as manchas da ferrugem do usuário (rusty_metal_05). A metade de baixo (riscada) vira a de cima, espelhada; os restos de tinta clara são tapados pela ferrugem em volta
+def sem_riscos(a): o = np.roll(a, 960, 0)[:, ::-1]; y = np.arange(N); k = np.clip(np.minimum(y - 1000, 2030 - y) / 60, 0, 1).astype(np.float32).reshape(-1, *[1] * (a.ndim - 1)); return a * (1 - k) + o * k
+c = sem_riscos(lin(abre("enviados/rusty_metal_05_diff_2k.jpg", N))); h = sem_riscos(alto("rusty_metal_05", N)); g = cinzento(c)
+f = borra(np.clip((c[..., 0] / (c[..., 2] + .01) - 1.8) / 2, 0, 1) * np.clip((.34 - g) / .14, 0, 1), 1.5)[..., None]; fundo = borra(c * f, (30, 30, 0), mode="wrap") / (borra(f, (30, 30, 0), mode="wrap") + 1e-3)
+r = c * f + fundo * (1 - f); r = np.clip(r / r.mean((0, 1)), .2, 2.2) ** .42                    # inteira, ela vira camuflagem: entra como mancha sobre a chapa lisa (corten do BlenderKit)
+c = leva(tom(lin(abre("corten/foto0.png", N)), .8), "7E3A26", .6); c = c.mean((0, 1)) + (c - c.mean((0, 1))) * .6; c = c * r / r.mean((0, 1))
+salva("corten", srgb(np.clip(c, 0, 1)), 86); g = cinzento(c); n = inclina(borra(h, 1) - borra(h, 30, mode="wrap"), 5); n[..., :2] += (abre("corten/foto2.png", N)[..., :2] - .5) * .9; relevo("corten", n, (g - g.mean()) * -.6)
 # TRAVERTINO do usuário (Travertine Cross Cut), com o relevo dele, puxado para #C8B9A6
 c = lin(abre("travertino.png", N)); c = leva(tom(c, .8), "C8B9A6", .75, .55); salva("travertino", srgb(np.clip(c.mean((0, 1)) + (c - c.mean((0, 1))) * 1.25, 0, 1)), 86); relevo("travertino", abre("travertino-normal.png", N), cinzento(c) * -.4, 1.3)
 # CALCÁRIO do piso: o Pirineo serrado do usuário
