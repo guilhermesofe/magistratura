@@ -40,7 +40,6 @@ Créditos dos modelos 3D
   - `ar-2.glb`: Figure embodying "Air" (NHMW-DOC-00052) — https://sketchfab.com/3d-models/figure-embodying-air-nhmw-doc-00052-7833a95144c34e6386ab0a3ed65dea79
 - `galerias/salas/tributario/ardosia.jpg`: "Slate", visualmotions (https://sketchfab.com/visualmotions) — Sketchfab, CC-BY 4.0, enviado pelo usuário. `rocha.jpg` e ondas do relevo: "Slate Rock Dark", James Middleton — BlenderKit (9360f06c-2b88-46b1-8389-ef61c15a82dd), Royalty Free.
 - `galerias/salas/tributario/travertino.jpg` e `calcario.jpg`: de `superfícies/marmores/travertine_bathroom_showroom.glb` e `beige_pirineo_sawn.glb`, enviados pelo usuário.
-- `galerias/salas/tributario/corten.jpg`: "Corroded Corten Steel", KID — BlenderKit (5fdf400a-363f-4392-80b9-cd62a0fa149c), Royalty Free.
 - `galerias/salas/tributario/concreto.jpg`: manchas e desgaste de "Brutalist Interior", vslite (https://sketchfab.com/vslite) — Sketchfab, CC-BY 4.0, enviado pelo usuário; grão e fôrma: "Brutalist Board-Formed Concrete", CAN OF TEXTURES (ee4ed152-f92a-4eb5-9ac7-ea7ed0f70830), e "Rough Concrete", KID (6ea264f8-75c0-40c6-bfd7-8d1df7ec7c30) — BlenderKit, Royalty Free.
 - `galerias/salas/tributario/desfiladeiro.jpg`: vista renderizada de "Grampians Grand Canyon, Australia", Lionel (https://sketchfab.com/Lionel) — Sketchfab, CC-BY-NC 4.0 (só uso não comercial), enviado pelo usuário.
 - `waterfalls_of_upper_part_of_kanoto_iwa.glb` (raiz, não usado): "Waterfalls of upper part of Kanoto Iwa", TerraPictures (https://sketchfab.com/TerraPictures) — Sketchfab, CC-BY 4.0.
