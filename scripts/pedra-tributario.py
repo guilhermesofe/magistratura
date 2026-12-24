@@ -63,4 +63,5 @@ for i, (abert, alt, esc, nev) in enumerate([(.05, .60, .30, .80), (.10, .72, .42
         nm = np.clip(nev + (1 - nev) * (np.exp(-v * 3.4) * .75 + .1 * ruido(H, 7 * i + 1, 4)[:, None]), 0, 1); ouro = np.array([.95, .80, .58]) * (.55 + .5 * sol)[..., None] + np.array([.12, .15, .17]) * (v * .6)[..., None]
         p = pedra * (1 - nm)[..., None] + ouro * nm[..., None]; img = img * (1 - mas)[..., None] + p * mas[..., None]
     img = borra(img, (1.6 - .4 * i, 1.6 - .4 * i, 0)) if i < 3 else img
-salva("desfiladeiro", srgb(np.clip(img, 0, 1)), 84)
+# (não usado: a vista agora vem do cânion do usuário, scripts/canion-tributario.html)
+# salva("desfiladeiro", srgb(np.clip(img, 0, 1)), 84)

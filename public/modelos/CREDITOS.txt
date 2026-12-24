@@ -41,3 +41,5 @@ Créditos dos modelos 3D
 - `galerias/salas/tributario/ardosia.jpg` (grão): "Slate", visualmotions (https://sketchfab.com/visualmotions) — Sketchfab, CC-BY 4.0, enviado pelo usuário. Relevo das lascas e `rocha.jpg`: "Slate Rock Dark", James Middleton — BlenderKit (9360f06c-2b88-46b1-8389-ef61c15a82dd), Royalty Free.
 - `galerias/salas/tributario/corten.jpg`: "Corroded Corten Steel", KID — BlenderKit (5fdf400a-363f-4392-80b9-cd62a0fa149c), Royalty Free.
 - `galerias/salas/tributario/concreto.jpg`: "Brutalist Board-Formed Concrete", CAN OF TEXTURES (ee4ed152-f92a-4eb5-9ac7-ea7ed0f70830), e "Rough Concrete", KID (6ea264f8-75c0-40c6-bfd7-8d1df7ec7c30) — BlenderKit, Royalty Free.
+- `galerias/salas/tributario/desfiladeiro.jpg`: vista renderizada a partir de "Canyon.obj" (`OBJ.zip`), enviado pelo usuário; autor e licença não informados.
+- `waterfalls_of_upper_part_of_kanoto_iwa.glb` (raiz, não usado): "Waterfalls of upper part of Kanoto Iwa", TerraPictures (https://sketchfab.com/TerraPictures) — Sketchfab, CC-BY 4.0.

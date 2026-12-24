@@ -134,7 +134,7 @@ export function materiaisTributario() {
     basalto: mineral(`${T}rocha.jpg`, 0x55585b, { rough: 0.9, lado: 1.3, relevo: 0.9 }), bronze: bronze(),
     latao: ouro({ color: 0xc5a059, metalness: 0.95, roughness: 0.3 }), // latão escovado desta sala (cor pedida pelo usuário), com os riscos do ouro
     ceu: new THREE.MeshBasicMaterial({ color: 0xf2f7fb }), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
-    nevoa: new THREE.MeshBasicMaterial({ color: 0xb6a892 }), // a névoa no fundo do vale, para quem olha do alto
+    nevoa: new THREE.MeshBasicMaterial({ color: 0x7e6f5a }), // a névoa no fundo do vale, para quem olha do alto
     fora: new THREE.MeshBasicMaterial({ map: foto(`${T}desfiladeiro.jpg`, true), side: THREE.BackSide, fog: false }) };
 }
 export type MateriaisTributario = ReturnType<typeof materiaisTributario>;
