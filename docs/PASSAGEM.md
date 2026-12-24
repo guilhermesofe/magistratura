@@ -1,7 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
 - **Prazo das aulas novas = 30/11/2027 (decisão do usuário, 24/12):** `FIM_AULAS` em `cronograma.ts`, igual à meta do G7.
-- **Apagados do repositório (usuário, 24/12):** prova escrita, jogos (`components/jogos/`, `jogos/`), Caderno de erros e a lista "Galeria das apostilas". As galerias da apostila continuam. Tabelas do banco intocadas. Na revisão guiada, o que você esqueceu fica guardado na aula e reaparece na revisão seguinte (`esquecidosDe`). Modelos 3D sem uso em `public/modelos` (cidade, jogos, personagem, móveis) e `public/lofts` ainda estão lá: perguntar antes de apagar.
+- **Apagados do repositório (usuário, 24/12):** prova escrita, jogos (`components/jogos/`, `jogos/`), Caderno de erros e a lista "Galeria das apostilas". As galerias da apostila continuam. Tabelas do banco intocadas. Na revisão guiada, o que você esqueceu fica guardado na aula e reaparece na revisão seguinte (`esquecidosDe`). Os modelos 3D que só os jogos usavam (`public/lofts`, cidade, prancheta, personagem e móveis do Poly Haven, 84 MB) também foram apagados. O panorama da cidade visto das janelas do Constitucional já está em imagem; para refazê-lo por `ferramentas/galeria/vista-constitucional/cidade.html`, recuperar `cidade.glb` pelo Git.
 
 - **Fila fixa e código morto apagado (24/12, pedido do usuário):** "Arrumar" saiu; a fila é sempre aula → revisão (`sequencia.ts`; a preferência `agora.passos` não é mais lida). Apagados do repositório (recuperáveis pelo Git): trilha com jogos, prática e guia de sentença e treino de juris (só abriam pela trilha), `MontarObras`, `ObraDaNoite`, `cena3d`, `montagem`, `palacioDb`, `folha`, `transcricao` e funções sem uso de `db.ts`/`vidaDb.ts`. Tabelas e dados do banco NÃO foram tocados.
 

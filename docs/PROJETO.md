@@ -29,13 +29,8 @@ Documento para quem continuar o trabalho (outra conversa / outro assistente). Le
   **bateria ENAM**, **prática e guia de sentença** com correção.
 - **Videoaulas G7** (cursos do g7jurídico), **Sites e contas**, **Tempo de tela**, **Curiosidades**, **Desafio do dia**.
 
-### 2.2 Jogos e ambientes 3D (`src/components/jogos/`)
-- **Lofts** por matéria (`Loft.tsx`, modelos em `public/lofts`), **Cidade**, **Arena**, **Palco**.
-- Jogos que ficaram: **Caça à pegadinha**, **Lacunas**, **Número da tese**, **Dosimetria**, **Rodadas**.
-  Forca, Memória de cartas e Duelo foram **retirados** (PR #1).
-- **Prova do pavilhão** (`ProvaPavilhao.tsx` + `Prancheta.tsx`): na saída de cada pavilhão da galeria, uma prova numa
-  prancheta 3D — "lembrar no lugar" (obras/notas do pavilhão) e questões reais FGV/Cebraspe (peso 2). 80% para aprovar;
-  o pavilhão seguinte só abre depois. Obras e questões: `public/galerias/constitucional-1.obras.json` e `.questoes.json`.
+### 2.2 Jogos e ambientes 3D
+Retirados em 24/12/2026 a pedido do usuário (código e modelos; recuperáveis pelo Git). As galerias continuam.
 
 ## 3. A Galeria Constitucional (museu 3D — "palácio da memória")
 
