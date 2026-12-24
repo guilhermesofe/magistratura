@@ -357,7 +357,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Sala 1 = A FORTALEZA DAS LIMITAÇÕES (`src/salasTributario.ts`). ZERO parede branca e ZERO piso espelhado nesta ala.
 - Paredes em talude: contrafortes de ardósia verde-petróleo fosca com faixa de travertino; entre eles, painéis verticais de corten com luz âmbar rasante no pé e sombra no rodapé.
 - Piso de calcário fosco com filetes de latão. Teto de caixotões de concreto escuro com fendas de luz fria. Janelas estreitas e altas para um desfiladeiro de basalto com névoa dourada.
-- Expositores baixos de basalto bruto com tampo de latão (rocha solta escaneada como pedestal: REPROVADA pelo usuário em 24/12); bancos de bronze envelhecido. Latão desta sala: #C5A059, metalness 0,95, roughness 0,30 (pedido expresso), feito com `ouro()`.
+- Expositores baixos e largos de CONCRETO COM FRISOS verticais quebrados (tirados do vaso enviado pelo usuário), cantos lisos e tampo de latão — aprovado pelo usuário em 24/12, no lugar do basalto (rocha solta escaneada como pedestal: REPROVADA pelo usuário em 24/12); bancos de bronze envelhecido. Latão desta sala: #C5A059, metalness 0,95, roughness 0,30 (pedido expresso), feito com `ouro()`.
 - Dois níveis: térreo e passarela. Anda-se por altura de piso (`pisoTributario`): a escada é uma rampa lisa e os guarda-corpos são barreiras. Mudou a passarela, mudar `MEZ`/`ESC`.
 - Mezanino em `.glb`: caminho, posição, rotação, escala e bronze em `MEZANINO_GLB`. Sem arquivo, fica a passarela feita em código.
 - Uma obra por contraforte, abaixo do trilho de bronze, deitada junto com a parede; escultura nunca fecha a passarela.

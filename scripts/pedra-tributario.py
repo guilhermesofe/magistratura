@@ -38,7 +38,7 @@ t = Image.open(F + "slate.jpg"); g = lin(np.asarray(t.crop((2050, 900, 3850, 270
 nuvem = borra(rng.random((N, N)), (26, 150), mode="wrap"); nuvem = (nuvem - nuvem.mean()) / nuvem.std()
 salva("ardosia", srgb(media(g ** 1.35 * (1 + .07 * nuvem)[..., None])), 86)
 gl = cinzento(g); h1 = gl - borra(gl, 6, mode="wrap"); nr = abre("ardosia/foto2.png", N); nr = nr - nr.mean((0, 1)); n = inclina(h1, .5); n[..., :2] += nr[..., :2] * .16; relevo("ardosia", n, (gl - gl.mean()) * .5)
-# BASALTO dos expositores: a rocha lascada, com pouco contraste
+# ROCHA (só a vista do cânion usa, scripts/canion-tributario.html): a rocha lascada, com pouco contraste
 cinza = lin(abre("ardosia/foto0.png", N))[..., 0]; amb = abre("ardosia/foto4.png", N)[..., 0]
 salva("rocha", srgb(media(np.repeat(cinza[..., None] ** .55, 3, 2)))[::2, ::2]); relevo("rocha", abre("ardosia/foto2.png", N)[::2, ::2], amb[::2, ::2] * .2)
 # do Poly Haven (enviados pelo usuário): cor e altura (16 bits)
@@ -57,3 +57,18 @@ c = lin(abre("travertino.png", N)); c = leva(tom(c, .8), "C8B9A6", .75, .55); sa
 c = repete(plana(lin(abre("pirineo.png", 1200)), 120)); k = cinzento(lin(abre("travertino.png", N))); k = borra(k, 14, mode="wrap") / k.mean(); c = leva(c * (k ** .6)[..., None], "A89C8A", .6)
 salva("calcario", srgb(np.clip(c, 0, 1)), 84); gl = cinzento(c); relevo("calcario", inclina(gl - borra(gl, 8, mode="wrap"), .25), (gl - gl.mean()) * -.3)
 # (a vista das janelas, desfiladeiro.jpg, vem de scripts/canion-tributario.html)
+# FRISO DOS PEDESTAIS: concreto do vaso enviado pelo usuário (ferramentas/galeria/pedestais/vaso-concreto-hexagonal.glb). friso/faceNc.png e faceNp.png = cada face do vaso vista de frente (0,6 x 0,9 m, 1200 x 1800),
+# cor e profundidade (R + G/255, de 0,3 a 0,8 m). Seis trechos inteiros, lado a lado, viram uma faixa de 3 x 0,35 m que se repete; a mancha grande (chuva, musgo) é igualada, o grão e as sombras são os da foto.
+import cv2
+FW, FH, E = 4096, 512, 40; cor = np.zeros((FH, FW, 3)); alt = np.zeros((FH, FW)); peso = np.zeros((FH, FW)); lar = FW / 6
+for k, (i, y0, y1) in enumerate([(0, 1000, 1630), (4, 180, 750), (2, 1080, 1640), (5, 180, 760), (1, 1210, 1640), (2, 180, 770)]):
+    c = (cv2.imread(f"{F}friso/face{i}c.png")[..., ::-1] / 255.) ** 2.2; q = cv2.imread(f"{F}friso/face{i}p.png")[..., ::-1].astype(float); h = -(q[..., 0] + q[..., 1] / 255) / 255 * .5
+    a, b = c[y0:y1, 120:1090], h[y0:y1, 120:1090]; b = b - cv2.GaussianBlur(b, (0, 0), 90); m = cv2.GaussianBlur(a, (0, 0), 90); a = a / m; l = a.mean(2, keepdims=True); a = 1 + (l - 1) * .27 / l.std() + (a - l) * .5
+    w = int(round(lar)) + E; a = cv2.resize(a, (w, FH), interpolation=cv2.INTER_AREA); b = cv2.resize(b, (w, FH), interpolation=cv2.INTER_AREA); r = np.clip(np.minimum(np.arange(w) + 1, w - np.arange(w)) / E, 0, 1)
+    x = (np.arange(w) + int(round(k * lar))) % FW; cor[:, x] += a * r[None, :, None]; alt[:, x] += b * r; peso[:, x] += r
+cor /= peso[..., None]; alt /= peso; cor = cor * np.array([1.03, 1., .95]); cor = np.clip(cor / cor.mean() * .5, 0, 1)
+g = cor.mean(2); fino = g - cv2.GaussianBlur(g, (0, 0), 3); H_ = alt + fino * .0016; mpp = 3 / FW
+dx = (np.roll(H_, -1, 1) - np.roll(H_, 1, 1)) / (2 * mpp); dy = np.gradient(H_, axis=0) / (.35 / FH)
+salva("friso", srgb(cor), 86); relevo("friso", np.dstack([.5 - dx * .4, .5 + dy * .4, np.ones_like(dx)]), (g - g.mean()) * -.2)
+# LISO: a moldura dos pedestais é o concreto escovado, menor para carregar depressa
+for x in ("", "-relevo"): Image.open(OUT + "escovado" + x + ".jpg").resize((1024, 1024), Image.LANCZOS).save(OUT + "liso" + x + ".jpg", quality=80, optimize=True, progressive=True)

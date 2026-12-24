@@ -102,10 +102,10 @@ vec3 luzDaFortaleza(vec3 p, vec3 n, vec3 g) {
   total += vec3(1.0, 0.66, 0.36) * dentro * (clamp(dot(n, f / max(r, 0.01)), 0.0, 1.0) + 0.3) * 1.7 / (0.25 + r + 0.75 * r * r) * smoothstep(5.5, 1.0, r);
   return total * 3.14159;
 }`;
-interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number; /** a foto já traz as juntas: corre inteira pela parede, medida na sala, virada ao acaso em cada módulo */ inteira?: boolean }
+interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number; /** a foto já traz as juntas: corre inteira pela parede, medida na sala, virada ao acaso em cada módulo */ inteira?: boolean; /** foto que é uma faixa: largura e altura (m); corre deitada pela peça */ faixa?: [number, number] }
 export function materiaisTributario() {
   const paraSala = { value: new THREE.Matrix4() };
-  const mineral = (url: string, hex: number, { rough, metal = 0, placa = [60, 60, 0], relevo = 1, lado = 3, brilho = 0.5, inteira = false }: OpMineral, claro = 0.5) => {
+  const mineral = (url: string, hex: number, { rough, metal = 0, placa = [60, 60, 0], relevo = 1, lado = 3, brilho = 0.5, inteira = false, faixa }: OpMineral, claro = 0.5) => {
     const rel = foto(url.replace(".jpg", "-relevo.jpg"), false), cor = new THREE.Color(hex).multiplyScalar(1 / claro); // a foto tem média 0,5: a cor pedida é a que se vê
     const m = new THREE.MeshStandardMaterial({ color: cor, map: foto(url, true), roughness: rough, metalness: metal, ...(metal ? { envMap: cofre(), envMapIntensity: brilho } : {}) });
     m.onBeforeCompile = (s) => {
@@ -117,6 +117,7 @@ export function materiaisTributario() {
           vec2 pl = vMed / placa.xy; pl.x += 0.5 * placa.z * mod(floor(pl.y), 2.0); vec2 id = floor(pl), de = (fract(pl) - 0.5) * placa.xy, falta = placa.xy * 0.5 - abs(de);
           vec4 sorte = fract(fract(sin(dot(id, vec2(127.1, 311.7))) * 43758.5453) * vec4(1.0, 57.31, 113.7, 239.1));
           vec2 uvp = vMed / ${lado.toFixed(2)} + sorte.xy;
+          ${faixa ? `uvp = vec2(vMed.x / ${faixa[0].toFixed(2)}, clamp(vMed.y / ${faixa[1].toFixed(2)}, 0.004, 0.996)); sorte.w = 0.5;` : ""}
           ${inteira ? `vec3 an = abs(vNs); uvp = (an.y > 0.7 ? vPs.xz : an.x > 0.7 ? vPs.zy : vPs.xy + vec2(${FUNDO_BAIA.toFixed(2)}, 0.0)) / ${lado.toFixed(2)}; sorte = fract(sin(dot(floor(uvp), vec2(127.1, 311.7))) * vec4(43758.5453, 1.0, 1.0, 2357.77)); float vira = sorte.x < 0.5 ? -1.0 : 1.0; uvp.x *= vira; sorte.w = 0.25 + 0.5 * sorte.w;` : "float vira = 1.0;"}
           diffuseColor.rgb *= texture2D(map, uvp).rgb * (0.86 + 0.28 * sorte.w);
           vec3 rl = texture2D(relevoMap, uvp).rgb * 2.0 - 1.0; rl.x *= vira; float junta = min(falta.x, falta.y), tapa = clamp((0.004 - junta) / px + 0.5, 0.0, 1.0) * min(1.0, 0.3 + 0.004 / px);
@@ -127,7 +128,7 @@ export function materiaisTributario() {
         .replace("#include <normal_fragment_maps>", "normal = normalize((viewMatrix * vec4(Np, 0.0)).xyz);")
         .replace("#include <lights_fragment_end>", "irradiance = luzDaFortaleza(vPs, Nps, Ns);\n#include <lights_fragment_end>");
     };
-    m.customProgramCacheKey = () => `tributario${lado}${inteira}`; return Object.assign(m, { relevo: rel });
+    m.customProgramCacheKey = () => `tributario${lado}${inteira}${faixa}`; return Object.assign(m, { relevo: rel });
   };
   /** Céu nas fendas do teto: um disco visto pela direção do olhar, como se estivesse muito longe (scripts/ceu-tributario.py). */
   const ceuDasFendas = (url: string) => { const m = new THREE.MeshBasicMaterial({ map: foto(url, true), fog: false }); m.onBeforeCompile = (s) => { s.uniforms.paraSala = paraSala;
@@ -140,7 +141,7 @@ export function materiaisTributario() {
     travertino: mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
     calcario: mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }),
     concreto: mineral(`${T}forma.jpg`, 0x918b83, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }), viga: mineral(`${T}forma.jpg`, 0x827c74, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }),
-    basalto: mineral(`${T}rocha.jpg`, 0x46484a, { rough: 0.9, lado: 1.3, relevo: 0.8 }), bronze: ouro({ color: 0x84684a, metalness: 0.9, roughness: 0.4, envMap: cofre(), envMapIntensity: 1.5 }, { mapa: largo(foto(`${T}corten.jpg`, true), 0.7), media: 0.2 }), // bronze envelhecido: o metal polido das galerias, em tom de bronze, com a pátina lisa da chapa do usuário
+    friso: mineral(`${T}friso.jpg`, 0xc2baac, { rough: 0.92, faixa: [3, 0.35] }), quadro: mineral(`${T}liso.jpg`, 0xb3a899, { rough: 0.92, lado: 1.6, relevo: 0.12 }), bronze: ouro({ color: 0x84684a, metalness: 0.9, roughness: 0.4, envMap: cofre(), envMapIntensity: 1.5 }, { mapa: largo(foto(`${T}corten.jpg`, true), 0.7), media: 0.2 }), // bronze envelhecido: o metal polido das galerias, em tom de bronze, com a pátina lisa da chapa do usuário
     latao: ouro({ color: 0xc5a059, metalness: 0.95, roughness: 0.3 }, { mapa: largo(foto(`${T}latao.jpg`, true), 0.9), media: 0.4 }), // latão desta sala (cor pedida pelo usuário): os riscos do ouro + a pátina do Metal042A que ele enviou
     ceu: ceuDasFendas(`${T}ceu.jpg`), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
     nevoa: new THREE.MeshBasicMaterial({ color: 0x706558 }), // a névoa no fundo do vale, para quem olha do alto
@@ -222,14 +223,17 @@ function pisoEFiletes(p: Pedreiro) {
   for (let k = 0; k < N - 1; k++) { const z = -(k * PASSO + CF + BAIA / 2); p.caixa("latao", -PE, PE, 0, 0.004, z - 0.014, z + 0.014); }
 }
 function expositores(p: Pedreiro) {
-  let s = 11; const sorteio = () => ((s = (s * 16807) % 2147483647) / 2147483647) - 0.5;
-  for (const { x, z, w, d, h } of EXPOSITORES) { // bloco de basalto lascado, tampo de latão embutido
-    const nx = 9, nz = 6, ny = 3, por = (a: V3, n: V3): V3 => { const e = a[1] < 0.07 || a[1] > h - 0.01 ? 0.02 : 0.09; return [a[0] + n[0] * sorteio() * e + sorteio() * 0.04 * Math.abs(n[2]), a[1] + (a[1] < 0.07 || a[1] > h - 0.01 ? 0 : sorteio() * 0.06), a[2] + n[2] * sorteio() * e + sorteio() * 0.04 * Math.abs(n[0])]; };
-    const quina = new Map<string, V3>(), pt = (a: V3, n: V3) => { const k = a.map((q) => q.toFixed(3)).join(); let v = quina.get(k); if (!v) quina.set(k, (v = por(a, n))); return v; };
-    const lado = (n: V3, q: (u: number, v: number) => V3, nu: number) => { for (let i = 0; i < nu; i++) for (let j = 0; j < ny; j++) { const [a, b, c, e] = [q(i / nu, j / ny), q((i + 1) / nu, j / ny), q((i + 1) / nu, (j + 1) / ny), q(i / nu, (j + 1) / ny)].map((t) => pt(t, n)); p.poly("basalto", [a, b, c], n, [x, 0, z]); p.poly("basalto", [a, c, e], n, [x, 0, z]); } }, y = (v: number) => 0.06 + v * (h - 0.06);
-    for (const k of [-1, 1]) { lado([0, 0, k], (u, v) => [x - w / 2 + u * w, y(v), z + (k * d) / 2], nx); lado([k, 0, 0], (u, v) => [x + (k * w) / 2, y(v), z - d / 2 + u * d], nz); }
-    p.poly("basalto", [[x - w / 2, h - 0.004, z - d / 2], [x + w / 2, h - 0.004, z - d / 2], [x + w / 2, h - 0.004, z + d / 2], [x - w / 2, h - 0.004, z + d / 2]], [0, 1, 0]);
-    p.caixa("sombra", x - w / 2 + 0.1, x + w / 2 - 0.1, 0, 0.07, z - d / 2 + 0.1, z + d / 2 - 0.1); p.caixa("latao", x - w / 2 + 0.07, x + w / 2 - 0.07, h - 0.02, h + 0.018, z - d / 2 + 0.07, z + d / 2 - 0.07);
+  const Q: Nome = "quadro", B = 0.075, F = 0.018, y0 = 0.05; // B: canto liso; F: quanto o friso entra; y0: sombra no pé
+  for (const [i, { x, z, w, d, h }] of EXPOSITORES.entries()) { // concreto com frisos verticais quebrados (do vaso enviado pelo usuário), cantos lisos e tampo de latão embutido
+    const X = w / 2, Z = d / 2, a = y0 + 0.03, b = h - 0.05;
+    p.caixa("sombra", x - X + 0.1, x + X - 0.1, 0, y0 + 0.02, z - Z + 0.1, z + Z - 0.1);
+    p.caixa(Q, x - X, x + X, b, h, z - Z, z + Z, i); p.caixa(Q, x - X, x + X, y0, a, z - Z, z + Z, i);
+    for (const s of [-1, 1]) {
+      for (const t of [-1, 1]) p.caixa(Q, x + s * (X - B / 2) - B / 2, x + s * (X - B / 2) + B / 2, a, b, z + t * (Z - B / 2) - B / 2, z + t * (Z - B / 2) + B / 2, i);
+      p.poly("friso", [[x - X + B, a, z + s * (Z - F)], [x + X - B, a, z + s * (Z - F)], [x + X - B, b, z + s * (Z - F)], [x - X + B, b, z + s * (Z - F)]], [0, 0, s], [x - X, a, z], i + (s > 0 ? 0 : 5));
+      p.poly("friso", [[x + s * (X - F), a, z - Z + B], [x + s * (X - F), a, z + Z - B], [x + s * (X - F), b, z + Z - B], [x + s * (X - F), b, z - Z + B]], [s, 0, 0], [x, a, z - Z], i + (s > 0 ? 3 : 8));
+    }
+    p.caixa("latao", x - X + 0.07, x + X - 0.07, h - 0.02, h + 0.012, z - Z + 0.07, z + Z - 0.07);
   }
   const { x, z, w, d, h } = BANCO; p.caixa("bronze", x - w / 2, x + w / 2, h - 0.05, h, z - d / 2, z + d / 2); for (const k of [-1, 1]) p.caixa("bronze", x - w / 2, x + w / 2, 0, h - 0.05, z + k * (d / 2 - 0.05) - 0.025, z + k * (d / 2 - 0.05) + 0.025);
 }
