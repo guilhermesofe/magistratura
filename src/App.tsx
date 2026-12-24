@@ -20,18 +20,15 @@ import SitesContas from "./components/SitesContas";
 import Questoes from "./components/Questoes";
 import { openUrl } from "@tauri-apps/plugin-opener";
 import RitmoG7 from "./components/RitmoG7";
-import CadernoErros from "./components/CadernoErros";
 import DiaADia from "./components/DiaADia";
 import Vida from "./components/Vida";
 import { sincronizarApostilas } from "./apostilasAuto";
-import GaleriaDoDia from "./components/GaleriaDoDia";
 import BlocosAula from "./components/BlocosAula";
 import { VideoFlutuante } from "./components/TelaDividida";
-import ProvaDoDia from "./components/ProvaDoDia";
-import JogoDoDia from "./components/JogoDoDia";
 import AgoraFaca from "./components/AgoraFaca";
 import { CasaHoje } from "./components/DiaADia";
 import { dataLocal } from "./sm2";
+import RevisaoDoDia from "./components/RevisaoDoDia";
 import CicloIntensivoI from "./components/CicloIntensivoI";
 import type { PedidoQuestoes } from "./components/AgendaDia";
 
@@ -209,13 +206,8 @@ export default function App() {
             {/* Uma coisa de cada vez: terminou, aparece a próxima (a fila é do usuário: "Meu dia" → Arrumar) */}
             {aba === "hoje" && <AgoraFaca cartoes={{
               aula: (a) => <BlocosAula onErro={setErro} onCompleta={a.feito} onOutra={a.mais} />,
-              prova: (a) => <ProvaDoDia onFeita={a.feito} />,
-              jogo: (a) => <JogoDoDia onFim={a.seguir} />,
-              ciclo: (a) => <CicloIntensivoI umaPorVez onVazio={a.vazio} onErro={setErro} />,
-              erros: (a) => <CadernoErros onVazio={a.vazio} onErro={setErro} />,
-              galeria: (a) => <GaleriaDoDia onVazio={a.vazio} onErro={setErro} />,
-              casa: () => <CasaHoje hoje={dataLocal()} onErro={setErro} />,
-            }} gavetas={[
+              ciclo: (a) => <RevisaoDoDia itens={painel.fila.filter((i) => i.status === "revisao")} onIniciar={setItem}><CicloIntensivoI umaPorVez onVazio={a.vazio} onErro={setErro} /></RevisaoDoDia>,
+            }} rotina={() => <CasaHoje hoje={dataLocal()} onErro={setErro} />} gavetas={[
               { rotulo: "Vida", corpo: () => <><DiaADia onErro={setErro} /><Vida onErro={setErro} /></> },
               { rotulo: "Andamento", corpo: () => <><RitmoG7 onErro={setErro} />
                 <MetaDoDia painel={painel} materias={materias} onIniciar={setItem} onAtualizar={recarregar}

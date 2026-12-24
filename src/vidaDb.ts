@@ -1,14 +1,13 @@
 // Prumo — acesso ao banco local para a parte da vida (tabelas da migração 138).
-import { db, lerPreferencia, salvarPreferencia } from "./db";
+import { db, lerPreferencia } from "./db";
 import { dataLocal } from "./sm2";
-import { estadoDoDia, proximoVencimento, somarDias, type EstadoDia, type Repete } from "./vida";
+import { proximoVencimento, somarDias, type Repete } from "./vida";
 
 export interface Entrada { id: number; texto: string; criado_em: string }
 export interface Conta { id: number; nome: string; valor_centavos: number | null; vencimento: string; repete: Repete; paga_em: string | null; observacao: string | null }
 export interface Compromisso { id: number; titulo: string; data: string; hora: string | null; duracao_min: number; local: string | null; sair_antes_min: number; feito: number }
 export interface Passo { t: string; ok: boolean }
 export interface Tarefa { id: number; titulo: string; data: string | null; minutos: number; passos: Passo[]; feito_em: string | null }
-export interface ItemRotina { id: number; titulo: string; hora: string | null; ordem: number; feito: boolean }
 export interface Trabalho { inicio: string; fim: string; dias: number[]; titulo: string }
 
 const agoraLocal = () => {
@@ -108,28 +107,6 @@ export async function passarTarefasParaAmanha() {
   await (await db()).execute("UPDATE vida_tarefas SET data = $1 WHERE feito_em IS NULL AND data IS NOT NULL AND data <= $2", [somarDias(hoje, 1), hoje]);
 }
 
-// ---------- Rotina
-export async function rotinaDoDia(data = dataLocal()): Promise<ItemRotina[]> {
-  const r = await (await db()).select<(Omit<ItemRotina, "feito"> & { feito: number })[]>(
-    `SELECT r.id, r.titulo, r.hora, r.ordem, (m.rotina_id IS NOT NULL) AS feito
-       FROM vida_rotina r LEFT JOIN vida_rotina_marcas m ON m.rotina_id = r.id AND m.data = $1
-      WHERE r.ativo = 1 ORDER BY r.hora IS NULL, r.hora < '05:00', r.hora, r.ordem`, [data]);
-  return r.map((x) => ({ ...x, feito: !!x.feito }));
-}
-export async function marcarRotina(id: number, feito: boolean, data = dataLocal()) {
-  const d = await db();
-  if (feito) await d.execute("INSERT OR IGNORE INTO vida_rotina_marcas (rotina_id, data) VALUES ($1, $2)", [id, data]);
-  else await d.execute("DELETE FROM vida_rotina_marcas WHERE rotina_id = $1 AND data = $2", [id, data]);
-}
-export async function salvarItemRotina(i: { id?: number; titulo: string; hora: string | null; ordem: number }) {
-  const d = await db();
-  if (i.id) await d.execute("UPDATE vida_rotina SET titulo = $1, hora = $2, ordem = $3 WHERE id = $4", [i.titulo, i.hora, i.ordem, i.id]);
-  else await d.execute("INSERT INTO vida_rotina (titulo, hora, ordem) VALUES ($1, $2, $3)", [i.titulo, i.hora, i.ordem]);
-}
-export async function removerItemRotina(id: number) {
-  await (await db()).execute("UPDATE vida_rotina SET ativo = 0 WHERE id = $1", [id]);
-}
-
 // ---------- Constância
 export async function registrarFoco(minutos: number, data = dataLocal()) {
   if (minutos <= 0) return;
@@ -137,57 +114,10 @@ export async function registrarFoco(minutos: number, data = dataLocal()) {
     `INSERT INTO vida_dias (data, minutos_foco, blocos) VALUES ($1, $2, 1)
      ON CONFLICT(data) DO UPDATE SET minutos_foco = minutos_foco + excluded.minutos_foco, blocos = blocos + 1`, [data, Math.round(minutos)]);
 }
-export async function marcarFolga(data: string, folga: boolean) {
-  await (await db()).execute(
-    `INSERT INTO vida_dias (data, folga) VALUES ($1, $2) ON CONFLICT(data) DO UPDATE SET folga = excluded.folga`, [data, folga ? 1 : 0]);
-}
 export async function encerrarDia(data = dataLocal()) {
   await (await db()).execute(
     `INSERT INTO vida_dias (data, encerrado_em) VALUES ($1, $2) ON CONFLICT(data) DO UPDATE SET encerrado_em = excluded.encerrado_em`, [data, agoraLocal()]);
 }
-export async function diasDeEstudo(desde: string): Promise<{ data: string; minutos_foco: number; folga: number }[]> {
-  return (await db()).select("SELECT data, minutos_foco, folga FROM vida_dias WHERE data >= $1 ORDER BY data", [desde]);
-}
-/** Estados dos dias desde `desde`: minutos do modo foco e, para não perder o histórico antigo, dias com revisão concluída. */
-export async function estadosDosDias(desde: string, metaMin: number): Promise<Record<string, EstadoDia>> {
-  const d = await db();
-  const [dias, revisoes] = await Promise.all([
-    diasDeEstudo(desde),
-    d.select<{ data: string }[]>(
-      `SELECT date(revisado_em) AS data FROM revisoes_log WHERE date(revisado_em) >= $1
-       UNION SELECT data_zero FROM itens WHERE data_zero >= $1`, [desde]).catch(() => [] as { data: string }[]),
-  ]);
-  const r: Record<string, EstadoDia> = {};
-  for (const x of revisoes) if (x.data) r[x.data] = "minimo";
-  for (const x of dias) {
-    const e = estadoDoDia(x.minutos_foco, !!x.folga, metaMin);
-    // Um dia com revisão concluída vale pelo menos "mínimo", mesmo sem o modo foco
-    if (e !== "vazio") r[x.data] = e === "folga" && r[x.data] ? r[x.data] : e;
-  }
-  return r;
-}
-
-// ---------- Preferências da vida
-export async function lerTrabalho(): Promise<Trabalho | null> {
-  const v = await lerPreferencia("vida.trabalho");
-  try { return v ? JSON.parse(v) : null; } catch { return null; }
-}
 export async function lerHoraParar(): Promise<string> {
   return (await lerPreferencia("vida.parar")) ?? "22:30";
-}
-export async function lerMetaFoco(): Promise<number> {
-  return Number((await lerPreferencia("vida.meta_foco")) ?? 120) || 120;
-}
-
-export async function salvarTrabalho(t: Trabalho | null) {
-  await salvarPreferencia("vida.trabalho", t ? JSON.stringify(t) : null);
-  // A rotina do Dia a dia acompanha: um horário só
-  if (t) await (await db()).execute("UPDATE vida_rotina SET hora = $1, titulo = $2 WHERE titulo LIKE 'Trabalho na Prefeitura%' AND ativo = 1",
-    [t.inicio, `Trabalho na Prefeitura (até ${t.fim.replace(":", "h").replace("h00", "h")})`]);
-}
-export async function salvarHoraParar(h: string) {
-  await salvarPreferencia("vida.parar", h);
-}
-export async function salvarMetaFoco(min: number) {
-  await salvarPreferencia("vida.meta_foco", String(Math.max(5, Math.round(min))));
 }

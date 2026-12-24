@@ -58,17 +58,6 @@ export interface Arquivo {
   arquivo: string;
 }
 
-export interface NovoItem {
-  materia_id: number;
-  fonte: Fonte;
-  titulo: string;
-  curso?: string;
-  aula?: number;
-  frente?: string;
-  verso?: string;
-  url_caderno?: string;
-}
-
 let conexao: Promise<Database> | null = null;
 export function db() {
   conexao ??= Database.load("sqlite:verlex.db").then(async (d) => {
@@ -80,11 +69,6 @@ export function db() {
 
 export async function listarMaterias(): Promise<Materia[]> {
   return (await db()).select("SELECT * FROM materias ORDER BY nome");
-}
-
-/** Guarda o endereço da videoaula do G7 para esta aula. */
-export async function salvarLinkG7(itemId: number, link: string | null) {
-  await (await db()).execute("UPDATE itens SET link_g7 = $1 WHERE id = $2", [link?.trim() || null, itemId]);
 }
 
 /** Guarda o filtro do Qconcursos ou a busca do Dizer o Direito de uma matéria. */
@@ -108,23 +92,6 @@ export async function salvarPreferencia(chave: string, valor: string | null) {
     "INSERT INTO preferencias (chave, valor) VALUES ($1, $2) ON CONFLICT(chave) DO UPDATE SET valor = excluded.valor",
     [chave, valor?.trim() || null],
   );
-}
-
-export async function salvarMateria(m: Pick<Materia, "nome" | "gatilho_sonoro" | "gatilho_olfativo"> & { id?: number }) {
-  const d = await db();
-  const sonoro = m.gatilho_sonoro?.trim() || null;
-  const olfativo = m.gatilho_olfativo?.trim() || null;
-  if (m.id) {
-    await d.execute(
-      "UPDATE materias SET nome = $1, gatilho_sonoro = $2, gatilho_olfativo = $3 WHERE id = $4",
-      [m.nome.trim(), sonoro, olfativo, m.id],
-    );
-  } else {
-    await d.execute(
-      "INSERT INTO materias (nome, gatilho_sonoro, gatilho_olfativo) VALUES ($1, $2, $3)",
-      [m.nome.trim(), sonoro, olfativo],
-    );
-  }
 }
 
 const SELECT_ITENS = `
@@ -216,23 +183,6 @@ export async function contarAgendadas(): Promise<number> {
     [dataLocal()],
   );
   return r[0]?.n ?? 0;
-}
-
-/**
- * Aulas em PDF entram na Fila Inédita. As demais fontes entram direto
- * na Fila de Revisões, vencendo hoje.
- */
-export async function adicionarItem(n: NovoItem) {
-  const d = await db();
-  const r = await d.execute(
-    `INSERT INTO itens (materia_id, fonte, titulo, curso, aula, frente, verso, url_caderno)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
-    [n.materia_id, n.fonte, n.titulo.trim(), n.curso?.trim() || null, n.aula ?? null, n.frente || null, n.verso || null, n.url_caderno || null],
-  );
-  await d.execute(
-    "INSERT INTO sm2_estado (item_id, proxima_revisao, status) VALUES ($1, $2, $3)",
-    [r.lastInsertId, dataLocal(), n.fonte === "pdf" ? "inedita" : "revisao"],
-  );
 }
 
 
@@ -495,10 +445,6 @@ export async function glossarioDoItem(itemId: number, limite = 6): Promise<Verbe
   );
 }
 
-export async function glossarioCompleto(): Promise<Verbete[]> {
-  return (await db()).select("SELECT id, termo, origem, sentido FROM glossario ORDER BY termo");
-}
-
 // ---------- Curiosidades jurídicas (pacote local) ----------
 
 export interface Curiosidade {
@@ -663,13 +609,6 @@ const SELECT_QUESTAO = `SELECT q.id, q.prova, q.numero, m.nome AS materia, q.enu
 type QuestaoBruta = Omit<Questao, "alternativas"> & { alternativas: string };
 const converter = (l: QuestaoBruta[]): Questao[] => l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
 
-/** Questões da aula, primeiro as nunca respondidas ou erradas. */
-export async function questoesDoItem(itemId: number): Promise<Questao[]> {
-  return converter(await (await db()).select<QuestaoBruta[]>(
-    `SELECT * FROM (${SELECT_QUESTAO} JOIN questao_itens qi ON qi.questao_id = q.id WHERE qi.item_id = $1)
-     ORDER BY (respondidas > 0 AND acertos = respondidas), id`, [itemId]));
-}
-
 export async function listarQuestoes(): Promise<Questao[]> {
   return converter(await (await db()).select<QuestaoBruta[]>(`${SELECT_QUESTAO} WHERE ${SEM_TRABALHISTA} ORDER BY m.nome, q.prova, q.numero`));
 }
@@ -711,31 +650,6 @@ export async function questoesDasAulas(itemIds: number[]): Promise<{ aula: strin
     out.push({ aula: `${i.titulo} · ${i.materia}`, ...(await questoesParaSessao(id, i.materia_id)) });
   }
   return out;
-}
-
-// ---------- Edital (cobertura por bloco) ----------
-
-export interface BlocoEdital {
-  id: number;
-  materia: string;
-  bloco: string;
-  observacao: string | null;
-  aulas: number;
-  vistas: number;
-  rotulos: string | null;
-}
-
-export async function coberturaEdital(edital = "TJMG"): Promise<BlocoEdital[]> {
-  return (await db()).select(
-    `SELECT b.id, b.materia, b.bloco, b.observacao,
-            COUNT(x.item_id) AS aulas,
-            SUM(CASE WHEN s.status = 'revisao' THEN 1 ELSE 0 END) AS vistas,
-            GROUP_CONCAT(i.curso || ' ' || i.aula, ', ') AS rotulos
-     FROM edital_blocos b
-     LEFT JOIN edital_bloco_itens x ON x.bloco_id = b.id
-     LEFT JOIN itens i ON i.id = x.item_id
-     LEFT JOIN sm2_estado s ON s.item_id = i.id
-     WHERE b.edital = $1 GROUP BY b.id ORDER BY b.id`, [edital]);
 }
 
 // ---------- Pacotes preparados (biblioteca, questões, curiosidades) ----------
@@ -850,15 +764,6 @@ export async function excluirAnotacao(id: number) {
   await (await db()).execute("DELETE FROM anotacoes WHERE id = $1", [id]);
 }
 
-// ---------- Treino de prova escrita e oral ----------
-
-export interface QuestaoTreino {
-  id: number; item_id: number | null; modo: "escrita" | "oral"; enunciado: string; espelho: string | null; pontos: string | null;
-  refs: string | null; aprofundamento: string | null; tempo: string | null;
-  materia: string; aula_titulo: string; respostas: number; ultima_nota: number | null;
-}
-export interface RespostaTreino { id: number; questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: string | null; segundos: number | null; modo: string; materia: string; enunciado: string }
-
 export async function importarTreino(caminho: string): Promise<{ total: number }> {
   const p = lerPacoteJson(await invoke<string>("ler_pacote", { caminho })) as { tipo: string; questoes: { chave: string; materia: string; curso: string; aula: number; modo: string; enunciado: string; espelho: string | null; pontos: unknown[]; refs?: string[]; aprofundamento?: unknown[]; tempo?: unknown }[] };
   if (p.tipo !== "prumo-treino") throw new Error("Este arquivo não é um pacote de treino do Prumo.");
@@ -872,66 +777,6 @@ export async function importarTreino(caminho: string): Promise<{ total: number }
       [q.chave, q.materia, q.curso, q.aula, q.modo, q.enunciado, q.espelho, JSON.stringify(q.pontos), JSON.stringify(q.refs ?? []), JSON.stringify(q.aprofundamento ?? []), JSON.stringify(q.tempo ?? null)]);
   }
   return { total: p.questoes.length };
-}
-
-const SELECT_TREINO = `SELECT q.*, m.nome AS materia, i.titulo AS aula_titulo,
-    (SELECT COUNT(*) FROM treino_respostas r WHERE r.questao_id = q.id) AS respostas,
-    (SELECT r.nota FROM treino_respostas r WHERE r.questao_id = q.id ORDER BY r.id DESC LIMIT 1) AS ultima_nota
-  FROM treino_questoes q JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id
-  JOIN sm2_estado s ON s.item_id = i.id`;
-
-/**
- * Sorteia o treino de um dia: 1 questão escrita e 1 ponto oral (3 perguntas da mesma aula),
- * só de aulas já vistas, girando as matérias (a menos treinada recentemente vem primeiro).
- * O ponto oral sai, de preferência, de uma aula revisada na véspera.
- * O sorteio fica gravado, para o dia não mudar ao reabrir o app.
- */
-export async function treinoDoDia(data: string): Promise<{ escrita: QuestaoTreino | null; oral: QuestaoTreino[] }> {
-  const chave = `treino.dia.${data}`;
-  const salvo = await lerPreferencia(chave);
-  const d = await db();
-  const porIds = async (ids: number[]) => ids.length
-    ? d.select<QuestaoTreino[]>(`${SELECT_TREINO} WHERE q.id IN (${ids.map(Number).join(",")}) ORDER BY q.id`) : Promise.resolve([]);
-  if (salvo) {
-    const { escrita, oral } = JSON.parse(salvo) as { escrita: number | null; oral: number[] };
-    const [e] = escrita ? await porIds([escrita]) : [null];
-    return { escrita: e ?? null, oral: await porIds(oral) };
-  }
-  const candidatas = await d.select<QuestaoTreino[]>(`${SELECT_TREINO} WHERE s.status = 'revisao'`);
-  const ultimos = await d.select<{ materia: string; modo: string; ultima: string }[]>(
-    `SELECT m.nome AS materia, q.modo, MAX(r.data) AS ultima FROM treino_respostas r JOIN treino_questoes q ON q.id = r.questao_id
-     JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id GROUP BY m.nome, q.modo`);
-  const ultima = (materia: string, modo: string) => ultimos.find((u) => u.materia === materia && u.modo === modo)?.ultima ?? "";
-  // O ponto oral vem de uma aula revisada no dia anterior, para a arguição reforçar o que acabou de ser estudado
-  const ontem = new Set((await d.select<{ item_id: number }[]>(
-    "SELECT DISTINCT item_id FROM revisoes_log WHERE date(revisado_em) = date($1, '-1 day')", [data])).map((r) => r.item_id));
-  const escolher = (modo: "escrita" | "oral", evitarMateria?: string) => {
-    const daVez = candidatas.filter((q) => q.modo === modo && (modo !== "oral" || (q.item_id !== null && ontem.has(q.item_id))));
-    const base = modo === "oral" && daVez.length ? daVez : candidatas.filter((q) => q.modo === modo);
-    const outras = base.filter((q) => q.materia !== evitarMateria);
-    const lista = outras.length ? outras : base;
-    lista.sort((x, y) => ultima(x.materia, modo).localeCompare(ultima(y.materia, modo)) || x.respostas - y.respostas || Math.random() - 0.5);
-    return lista[0] ?? null;
-  };
-  const escrita = escolher("escrita");
-  const primeira = escolher("oral", escrita?.materia);
-  const oral = primeira
-    ? candidatas.filter((q) => q.modo === "oral" && q.item_id === primeira.item_id).sort((x, y) => x.respostas - y.respostas || Math.random() - 0.5).slice(0, 3)
-    : [];
-  await salvarPreferencia(chave, JSON.stringify({ escrita: escrita?.id ?? null, oral: oral.map((q) => q.id) }));
-  return { escrita: escrita ?? null, oral };
-}
-
-export async function salvarRespostaTreino(r: { questao_id: number; data: string; texto: string | null; audio: string | null; nota: number | null; criterios: Record<string, number>; segundos: number }) {
-  await (await db()).execute(
-    "INSERT INTO treino_respostas (questao_id, data, texto, audio, nota, criterios, segundos) VALUES ($1, $2, $3, $4, $5, $6, $7)",
-    [r.questao_id, r.data, r.texto, r.audio, r.nota, JSON.stringify(r.criterios), r.segundos]);
-}
-
-export async function historicoTreino(limite = 30): Promise<RespostaTreino[]> {
-  return (await db()).select(
-    `SELECT r.*, q.modo, q.enunciado, m.nome AS materia FROM treino_respostas r JOIN treino_questoes q ON q.id = r.questao_id
-     JOIN itens i ON i.id = q.item_id JOIN materias m ON m.id = i.materia_id ORDER BY r.id DESC LIMIT $1`, [limite]);
 }
 
 export async function salvarAudio(bytes: Uint8Array): Promise<string> {
@@ -1051,13 +896,6 @@ export async function extrasDoItem(itemId: number): Promise<Extra[]> {
     ...mn.map((m) => ({ tipo: "mnemonico" as const, titulo: `${m.sigla} · ${m.tema}`, texto: m.significado + (m.dispositivo ? ` (${m.dispositivo})` : ""), chave: `${m.tema} ${m.significado}` })),
     ...gl.map((g) => ({ tipo: "termo" as const, titulo: g.termo, texto: `${g.sentido}${g.origem ? ` · Origem: ${g.origem}` : ""}`, chave: g.termo })),
   ];
-}
-
-/** Remarca revisões para daqui a N dias (botão "Diluir atraso"). Não mexe no intervalo nem no fator do SM-2. */
-export async function remarcarRevisoes(lista: { id: number; emDias: number }[]) {
-  const d = await db();
-  for (const r of lista)
-    await d.execute("UPDATE sm2_estado SET proxima_revisao = date('now', 'localtime', '+' || $1 || ' days') WHERE item_id = $2", [r.emDias, r.id]);
 }
 
 // ---------- Vade Mecum: marca-texto e anotações por artigo ----------
@@ -1303,13 +1141,6 @@ export async function apostilasDaJuris(jurisId: number): Promise<ApostilaDaJuris
      WHERE ja.juris_id = $1 ORDER BY titulo`, [jurisId]);
 }
 
-/** Questões oficiais cujo comentário cita a decisão, para treinar o entendimento. */
-export async function questoesDaJuris(termos: string[]): Promise<{ id: number; prova: string; numero: number }[]> {
-  if (!termos.length) return [];
-  const cond = termos.map((_, i) => `comentario LIKE $${i + 1}`).join(" OR ");
-  return (await db()).select(`SELECT id, prova, numero FROM questoes WHERE ${cond} ORDER BY prova, numero LIMIT 30`, termos.map((t) => `%${t}%`));
-}
-
 /** Inclui ou edita uma decisão pelo próprio Prumo (a chave é montada do tribunal, tipo e número). */
 export async function salvarJuris(j: Omit<Decisao, "id" | "chave"> & { id?: number }): Promise<number> {
   const d = await db();
@@ -1338,31 +1169,6 @@ export async function vincularJuris(de: number, para: number, tipo: VinculoJuris
 
 export async function desvincularJuris(de: number, para: number, tipo: VinculoJuris["tipo"]) {
   await (await db()).execute("DELETE FROM juris_vinculos WHERE de = $1 AND para = $2 AND tipo = $3", [de, para, tipo]);
-}
-
-export async function salvarMnemonicoJuris(id: number, mnemonico: string) {
-  await (await db()).execute("UPDATE juris SET mnemonico = $1 WHERE id = $2", [mnemonico.trim() || null, id]);
-}
-
-/** Decisões a treinar hoje (vencidas ou nunca treinadas), dentro do filtro escolhido. */
-export async function jurisParaTreinar(filtro: { materia?: string; tribunal?: string }, limite = 20): Promise<(Decisao & { mnemonico: string | null; caixa: number })[]> {
-  const cond: string[] = ["j.numero GLOB '*[0-9]*'"], args: unknown[] = [];
-  if (filtro.materia) { args.push(filtro.materia); cond.push(`j.materia = $${args.length}`); }
-  if (filtro.tribunal) { args.push(filtro.tribunal); cond.push(`j.tribunal = $${args.length}`); }
-  args.push(limite);
-  return (await db()).select(
-    `SELECT j.*, COALESCE(t.caixa, 0) AS caixa FROM juris j LEFT JOIN juris_treino t ON t.juris_id = j.id
-     WHERE ${cond.join(" AND ")} AND (t.proxima IS NULL OR t.proxima <= date('now', 'localtime'))
-     ORDER BY t.proxima IS NOT NULL DESC, t.proxima, RANDOM() LIMIT $${args.length}`, args);
-}
-
-export async function responderTreinoJuris(id: number, acertou: boolean, caixaAtual: number, intervalos: number[]) {
-  const caixa = acertou ? Math.min(intervalos.length - 1, caixaAtual + 1) : 0;
-  await (await db()).execute(
-    `INSERT INTO juris_treino (juris_id, caixa, proxima, acertos, erros) VALUES ($1, $2, date('now', 'localtime', '+' || $3 || ' days'), $4, $5)
-     ON CONFLICT (juris_id) DO UPDATE SET caixa = excluded.caixa, proxima = excluded.proxima,
-       acertos = juris_treino.acertos + excluded.acertos, erros = juris_treino.erros + excluded.erros`,
-    [id, caixa, intervalos[caixa], acertou ? 1 : 0, acertou ? 0 : 1]);
 }
 
 export interface ComentarioJuris { id: number; juris_id: number; texto: string; criado_em: string; alterado_em: string }
@@ -1407,24 +1213,6 @@ export async function importarSentencas(caminho: string): Promise<number> {
   return p.casos.length;
 }
 
-export async function listarSentencas(): Promise<CasoSentenca[]> {
-  return (await db()).select(
-    `SELECT s.*, (SELECT COUNT(*) FROM sentenca_respostas r WHERE r.sentenca_id = s.id) AS feitas FROM sentencas s
-     ORDER BY s.tipo, s.ano DESC, s.tribunal`);
-}
-
-export interface RespostaSentenca { id: number; sentenca_id: string; texto: string; minutos: number; itens_ok: number; itens_total: number; nota: number | null; feito_em: string }
-
-export async function salvarRespostaSentenca(r: Omit<RespostaSentenca, "id" | "feito_em">) {
-  await (await db()).execute(
-    "INSERT INTO sentenca_respostas (sentenca_id, texto, minutos, itens_ok, itens_total, nota) VALUES ($1, $2, $3, $4, $5, $6)",
-    [r.sentenca_id, r.texto, r.minutos, r.itens_ok, r.itens_total, r.nota]);
-}
-
-export async function respostasSentenca(id: string): Promise<RespostaSentenca[]> {
-  return (await db()).select("SELECT * FROM sentenca_respostas WHERE sentenca_id = $1 ORDER BY id DESC", [id]);
-}
-
 export type TipoQuestaoJuris = "cita" | "mesmo_ponto" | "distorcida";
 
 /** Questões em que a decisão aparece, com o modo (citada, cobrada certa ou distorcida) e a alternativa. */
@@ -1433,12 +1221,6 @@ export async function questoesLigadasJuris(jurisId: number): Promise<(Questao & 
     `SELECT * FROM (${SELECT_QUESTAO.replace("FROM questoes q", ", jq.tipo AS ligacao, jq.alternativa AS alternativa_ligada FROM questoes q JOIN juris_questoes jq ON jq.questao_chave = q.chave")} WHERE jq.juris_id = $1)
      ORDER BY CASE ligacao WHEN 'cita' THEN 0 WHEN 'distorcida' THEN 1 ELSE 2 END, ano DESC`, [jurisId]);
   return l.map((q) => ({ ...q, alternativas: JSON.parse(q.alternativas) }));
-}
-
-/** Quantas questões cada decisão tem (para o mapa mostrar quem cai em prova). */
-export async function contagemQuestoesJuris(): Promise<Map<number, number>> {
-  const l = await (await db()).select<{ juris_id: number; n: number }[]>("SELECT juris_id, COUNT(*) AS n FROM juris_questoes GROUP BY juris_id");
-  return new Map(l.map((x) => [x.juris_id, x.n]));
 }
 
 export async function todasApostilasDaJuris(): Promise<{ juris_id: number; arquivo_id: number; pagina: number }[]> {

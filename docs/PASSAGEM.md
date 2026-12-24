@@ -1,5 +1,10 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Fila fixa e código morto apagado (24/12, pedido do usuário):** "Arrumar" saiu; a fila é sempre aula → revisão (`sequencia.ts`; a preferência `agora.passos` não é mais lida). Apagados do repositório (recuperáveis pelo Git): trilha com jogos, prática e guia de sentença e treino de juris (só abriam pela trilha), `MontarObras`, `ObraDaNoite`, `cena3d`, `montagem`, `palacioDb`, `folha`, `transcricao` e funções sem uso de `db.ts`/`vidaDb.ts`. Tabelas e dados do banco NÃO foram tocados.
+- **Sem tela, esperando o usuário decidir se apaga:** Prova escrita (`ProvaDoDia`), jogos (`JogoDoDia` e `components/jogos/`), Caderno de erros (`CadernoErros`), lista "Galeria das apostilas" (`GaleriaDoDia`).
+
+- **O dia é AULA e REVISÃO (24/12, regra do usuário):** a fila do Agora vem só com esses dois passos; os outros continuam desligados em Meu dia → Arrumar. Preferência `agora.passos` passou a `{v:2, passos}`; a antiga é lida com só os dois ligados (passos próprios ficam). A revisão junta as aulas que vencem hoje (`RevisaoDoDia`) e depois o rodízio do Intensivo I. A **Rotina** (casa) é obrigação, mas fora da fila: lista simples embaixo do passo.
+
 - **Sem descer a tela (24/12, usuário):** Agora · Meu dia · Vida · Andamento ficam no cabeçalho fixo (`#abas-agora`, preenchido pelo `AgoraFaca`) e cada um abre no lugar do passo, que continua montado. Cartão do passo mais baixo quando há conteúdo. Questões da aula/revisão: uma por vez, com os números em cima (`QuestoesDaSessao`); as opções da aula ficam acima das questões.
 
 - **Claro e escuro (24/12):** conferidas todas as telas nos dois. Letras apagadas (`--ink-3`) com contraste de leitura; dourado de letra no claro é `--brass-letra`; o cartão do passo é escuro nos dois (`--heroi`), nada de caixa branca à noite. Trocar numa janela troca nas outras. Visual e Celular saíram do menu e estão em Configurações.
