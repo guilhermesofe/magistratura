@@ -10,6 +10,7 @@
   - Pedestais clássicos enviados em 24/12: nenhum usado na Sala 1; dois guardados em `ferramentas/galeria/pedestais/` (ver REGRAS.md).
   - PEDESTAIS (pedido do usuário, 24/12): concreto com os FRISOS do vaso que ele enviou (`friso.jpg`, faixa de 3 x 0,35 m), moldura lisa (`liso.jpg`) e tampo de latão (`expositores` em salasTributario.ts). O basalto saiu.
   - Vaso hexagonal de concreto e duas salas com luz em faixas (24/12): guardados como ideia (ver o fim de REGRAS.md).
+  - GEMINI (24/12, usuário): as próximas salas nascem de uma imagem do Gemini. Pedidos prontos, sala por sala (2 a 7), em `docs/gemini-tributario.md`; as 5 pranchas de imagens foram enviadas ao usuário (não estão no repositório: mostram modelos sem licença de redistribuição). Esperar a imagem aprovada antes de construir.
   - PRÓXIMO: Sala 2 com a ideia e a estrutura de `brutalist_interior_vr_room.glb` (água, passeio, parede inclinada, árvore sob a fenda); ver REGRAS.md. Falta o usuário dizer o tema/aulas. `concrete_wall_protection.glb` fica guardado, sem uso. Não apagar nenhum dos dois.
   - MATERIAIS REFEITOS (24/12, o usuário achou os primeiros horríveis): ardósia, travertino, calcário e bronze são os ENVIADOS POR ELE, com a cor da foto respeitada. Antes a cor era "lavada" e repintada (corten laranja aceso) e a ardósia vinha de outro pacote.
   - TETO: mesmo concreto de fôrma das paredes (`forma.jpg`), pedido do usuário; o fundo dos caixotões recebe o claro que volta do piso e as laterais das vigas acendem com as fendas (`luzDaFortaleza`).
