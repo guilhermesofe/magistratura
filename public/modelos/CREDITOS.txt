@@ -45,3 +45,5 @@ Créditos dos modelos 3D
 - `galerias/salas/tributario/forma.jpg` (concreto de fôrma), `escovado.jpg` (concreto escovado, para o passeio da Sala 2), `seixo.jpg` (concreto com pedrinhas, para o fundo da água da Sala 2) e `corten.jpg` (painéis e pátina do bronze): "Concrete Wall 009", "Brushed Concrete 04", "Gravel Concrete 04" e "Rust Coarse 01", Poly Haven (https://polyhaven.com), CC0, enviados pelo usuário.
 - `galerias/salas/tributario/latao.jpg` (pátina do latão): "Metal042A", ambientCG (https://ambientcg.com), CC0, enviado pelo usuário.
 - `galerias/salas/tributario/ceu.jpg`: "Gold Sky Clouds HDRI", Ibrohim Toxirov — BlenderKit (0d3b4f5d-9770-4124-9579-48da7469164a), Royalty Free.
+- `ferramentas/galeria/pedestais/marmore-vermelho.glb` (guardado, não usado): "Pedestal", Treleau (https://sketchfab.com/Treleau) — Sketchfab, CC-BY 4.0.
+- `ferramentas/galeria/pedestais/mastro-leoes.glb` (guardado, não usado): "Pedestal to the flag pole", Geoffrey Marchal (https://sketchfab.com/geoffreymarchal) — Sketchfab, CC-BY-NC-SA 4.0 (só uso não comercial).
