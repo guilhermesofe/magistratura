@@ -38,3 +38,7 @@ Créditos dos modelos 3D
   - `agua.glb`: Figure embodying the element water — https://sketchfab.com/3d-models/figure-embodying-the-element-water-904931d28af54bdea7a76d3beaa4240c
   - `ar-1.glb`: Figure embodying "Air" (NHMW-DOC-00051) — https://sketchfab.com/3d-models/figure-embodying-air-nhmw-doc-00051-c0aa60cfb5ea4cdcb5cefe68a4c22547
   - `ar-2.glb`: Figure embodying "Air" (NHMW-DOC-00052) — https://sketchfab.com/3d-models/figure-embodying-air-nhmw-doc-00052-7833a95144c34e6386ab0a3ed65dea79
+- `galerias/salas/tributario/ardosia.jpg` (grão): "Slate", visualmotions (https://sketchfab.com/visualmotions) — Sketchfab, CC-BY 4.0, enviado pelo usuário. Relevo das lascas e `rocha.jpg`: "Slate Rock Dark", James Middleton — BlenderKit (9360f06c-2b88-46b1-8389-ef61c15a82dd), Royalty Free.
+- `galerias/salas/tributario/corten.jpg`: "Corroded Corten Steel", KID — BlenderKit (5fdf400a-363f-4392-80b9-cd62a0fa149c), Royalty Free.
+- `galerias/salas/tributario/concreto.jpg`: "Brutalist Board-Formed Concrete", CAN OF TEXTURES (ee4ed152-f92a-4eb5-9ac7-ea7ed0f70830), e "Rough Concrete", KID (6ea264f8-75c0-40c6-bfd7-8d1df7ec7c30) — BlenderKit, Royalty Free.
+- `chatham_historic_dockyard_slip_3_mezzanine.glb` (raiz do repositório): "Chatham Historic Dockyard Slip 3 Mezzanine", artfletch (https://sketchfab.com/artfletch) — Sketchfab, CC-BY 4.0. Enviado pelo usuário; NÃO usado (é o sótão inteiro do galpão, sem passarela nem escada).

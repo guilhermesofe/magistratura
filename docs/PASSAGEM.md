@@ -1,5 +1,9 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **TRIBUTÁRIO, SALA 1 · A FORTALEZA DAS LIMITAÇÕES (24/12):** `src/salasTributario.ts` (planta, piso em dois níveis, materiais, luz calculada no shader) ligada em `GaleriaPorDentro.tsx` (`ehPropria`, `pisoProprio`, `lugarProprio`) e no `Leitor.tsx` (`porTema`). Abre nas aulas 1 e 4 a 8 do Intensivo I. Texturas: `scripts/pedra-tributario.py`. Teste visual: `fundos-teste.html?tributario=1&salas=1&obras=1`.
+  - O mezanino enviado (95 MB, raiz do repositório) é o SÓTÃO INTEIRO do galpão: 928 mil triângulos, sem passarela nem escada; não serve. A vaga é `MEZANINO_GLB`.
+  - O desfiladeiro das janelas (`desfiladeiro.jpg`) é PROVISÓRIO: o usuário vai mandar um cânion. Trocar essa imagem (panorâmica) ou `fora` em `construirTributario`.
+
 - **Prazo das aulas novas = 30/11/2027 (decisão do usuário, 24/12):** `FIM_AULAS` em `cronograma.ts`, igual à meta do G7.
 - **Apagados do repositório (usuário, 24/12):** prova escrita, jogos (`components/jogos/`, `jogos/`), Caderno de erros e a lista "Galeria das apostilas". As galerias da apostila continuam. Tabelas do banco intocadas. Na revisão guiada, o que você esqueceu fica guardado na aula e reaparece na revisão seguinte (`esquecidosDe`). Os modelos 3D que só os jogos usavam (`public/lofts`, cidade, prancheta, personagem e móveis do Poly Haven, 84 MB) também foram apagados. O panorama da cidade visto das janelas do Constitucional já está em imagem; para refazê-lo por `ferramentas/galeria/vista-constitucional/cidade.html`, recuperar `cidade.glb` pelo Git.
 

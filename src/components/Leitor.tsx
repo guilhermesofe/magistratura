@@ -13,6 +13,8 @@ import { apostilaDaAula, aulasDaMateria, aulasDoCurso, aulasEmpresarial, itemFil
 import { useCasaDoVade, VadeVivo, type CasaDoVade } from "./VadeVivo";
 import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from "./GaleriaViva";
 import { SALAS_ADMINISTRATIVO, salaAdministrativo, TITULO_DA_SALA } from "../salasNogueira";
+import type { ItemFila } from "../db";
+import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTributario";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import type { NumeroNaObra } from "./ObraEm3D";
 import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
@@ -304,13 +306,16 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       // Empresarial: Intensivo I (1 a 8) e depois Intensivo II, numa galeria só
       const empresarial = !!item && /empresarial/i.test(item.materia);
       // Administrativo: 8 salas de nogueira, uma por TEMA (cada sala reúne as aulas do tema; salasNogueira.ts)
-      if (item && /direito administrativo/i.test(item.materia)) aulasDaMateria(item.id).then(async (todas) => {
-        const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, sala: salaAdministrativo(a.curso, a.titulo), obras: await obrasDaAula(a).catch(() => []) })));
-        if (!todas.some((a) => a.id === item.id)) lidas.push({ id: item.id, sala: salaAdministrativo(item.curso, item.titulo), obras });
-        if (vivo) setSalasCurso(SALAS_ADMINISTRATIVO.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
-          return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:adm-${estilo}`, titulo: TITULO_DA_SALA[estilo], estilo,
+      // Tributário: Sala 1 · A Fortaleza das Limitações, para as aulas de poder de tributar e limitações (salasTributario.ts)
+      const porTema = (estilos: EstiloSala[], sala: (a: ItemFila) => EstiloSala | undefined, titulo: (e: EstiloSala) => string, prefixo: string) => aulasDaMateria(item!.id).then(async (todas) => {
+        const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, sala: sala(a), obras: await obrasDaAula(a).catch(() => []) })));
+        if (!todas.some((a) => a.id === item!.id)) lidas.push({ id: item!.id, sala: sala(item!), obras });
+        if (vivo) setSalasCurso(estilos.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
+          return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:${prefixo}-${estilo}`, titulo: titulo(estilo), estilo,
             obras: l.flatMap((a) => a.obras).map((o, i) => { const chave = chaveObra(o.galeria, o.obra); return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] }; }) }; }));
       }).catch(() => { if (vivo) setSalasCurso([]); });
+      if (item && /direito administrativo/i.test(item.materia)) porTema(SALAS_ADMINISTRATIVO, (a) => salaAdministrativo(a.curso, a.titulo), (e) => TITULO_DA_SALA[e as keyof typeof TITULO_DA_SALA], "adm");
+      else if (item && /direito tribut/i.test(item.materia)) porTema(SALAS_TRIBUTARIO.filter(() => !!salaTributario(item.curso, item.aula)), (a) => salaTributario(a.curso, a.aula), (e) => TITULO_TRIBUTARIO[e as keyof typeof TITULO_TRIBUTARIO], "trib");
       else if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
         // uma sala por NÚMERO de aula de cada curso (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
         const chaveAula = (a: (typeof todas)[number]) => `${(a.curso ?? "").trim().toLowerCase()}#${a.aula ?? -1}`;
@@ -453,7 +458,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
   const escala = ZOOM[nivel];
 
   // a galeria (a mesma, viva) ocupa a vaga ao lado da apostila; enquanto a apostila nova abre, ela continua com as salas que já tinha
-  const temVaga = (materia === null ? !!casa.props : temGaleria(materia, curso)) && (!!doc || !!casa.props), vaga = useRef<HTMLDivElement>(null);
+  const temVaga = (materia === null ? !!casa.props : temGaleria(materia, curso, aulaAtual)) && (!!doc || !!casa.props), vaga = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => { if (vaga.current && casa.no.parentElement !== vaga.current) { vaga.current.appendChild(casa.no); galeriaContinua(); } }, [temVaga, casa]);
   useLayoutEffect(() => {
     if (!temVaga) { casa.por(null); return; }
@@ -537,7 +542,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "nota" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <StickyNote size={13} />
           </button>
-          {temGaleria(materia, curso) && <button onClick={() => { setAfixando(null); setFerramenta(ferramenta.tipo === "numero" ? { tipo: "nenhuma" } : { tipo: "numero" }); }}
+          {temGaleria(materia, curso, aulaAtual) && <button onClick={() => { setAfixando(null); setFerramenta(ferramenta.tipo === "numero" ? { tipo: "nenhuma" } : { tipo: "numero" }); }}
             aria-label="Número na obra" title="Número na obra: clique no trecho da apostila e depois no ponto da obra, na galeria ao lado"
             className={`grid h-6 w-6 place-items-center rounded ${ferramenta.tipo === "numero" ? "bg-ink text-paper" : "text-ink-3 hover:text-ink"}`}>
             <span className="grid h-[15px] w-[15px] place-items-center rounded-full border border-current text-[9px] font-bold leading-none">1</span>

@@ -352,3 +352,12 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - FONTE DA SALA 3 (22/12, aprovado pelo usuário): fonte esculpida de três taças enviada por ele (`salas/civica/fonte-tres-tacas.glb`), só na sala 3 de Constitucional, com o mármore claro dela e a nossa água (azul do mar). O véu de água ali é fino, para deixar ver os gomos da pedra. A sala 10 continua com a de duas taças.
 - PINGOS NATURAIS (22/12, usuário: "não gosto de pingos não naturais"): gota sempre pequena (3 a 8 mm), transparente, riscada pela velocidade e espalhada ao acaso, sem repetir o voo. Água acelera ao cair e se rompe em fios. Nunca bolinha azul, cacho de bolinhas nem queda em velocidade constante. Tudo em `materiaisDaAgua` (`src/agua.ts`).
 - ÁGUA DO LEÃO (22/12, usuário: "esse detalhe é importante"): a água nasce DENTRO da garganta (abertura escura no fundo da boca), passa por cima da língua e só então cai. Nunca sai da língua, do lábio nem da frente da boca. Medidas em `GARGANTA` (`src/pedraCivica.ts`).
+
+## TRIBUTÁRIO (24/12, definido pelo usuário): Cofre Cívico / Brutalismo Mineral
+- Sala 1 = A FORTALEZA DAS LIMITAÇÕES (`src/salasTributario.ts`). ZERO parede branca e ZERO piso espelhado nesta ala.
+- Paredes em talude: contrafortes de ardósia verde-petróleo fosca com faixa de travertino; entre eles, painéis verticais de corten com luz âmbar rasante no pé e sombra no rodapé.
+- Piso de calcário fosco com filetes de latão. Teto de caixotões de concreto escuro com fendas de luz fria. Janelas estreitas e altas para um desfiladeiro de basalto com névoa dourada.
+- Expositores baixos de basalto bruto com tampo de latão; bancos de bronze envelhecido. Latão desta sala: #C5A059, metalness 0,95, roughness 0,30 (pedido expresso), feito com `ouro()`.
+- Dois níveis: térreo e passarela. Anda-se por altura de piso (`pisoTributario`): a escada é uma rampa lisa e os guarda-corpos são barreiras. Mudou a passarela, mudar `MEZ`/`ESC`.
+- Mezanino em `.glb`: caminho, posição, rotação, escala e bronze em `MEZANINO_GLB`. Sem arquivo, fica a passarela feita em código.
+- Uma obra por contraforte, abaixo do trilho de bronze, deitada junto com a parede; escultura nunca fecha a passarela.
