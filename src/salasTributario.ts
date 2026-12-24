@@ -129,6 +129,10 @@ export function materiaisTributario() {
     };
     m.customProgramCacheKey = () => `tributario${lado}${inteira}`; return Object.assign(m, { relevo: rel });
   };
+  /** Céu nas fendas do teto: um disco visto pela direção do olhar, como se estivesse muito longe (scripts/ceu-tributario.py). */
+  const ceuDasFendas = (url: string) => { const m = new THREE.MeshBasicMaterial({ map: foto(url, true), fog: false }); m.onBeforeCompile = (s) => { s.uniforms.paraSala = paraSala;
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 olhar; uniform mat4 paraSala;").replace("#include <begin_vertex>", "#include <begin_vertex>\nolhar = mat3(paraSala) * ((modelMatrix * vec4(transformed, 1.0)).xyz - cameraPosition);");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 olhar;").replace("#include <map_fragment>", "vec3 o = normalize(olhar); vec2 uc = 0.5 + 0.5 * vec2(o.x, -o.z) / max(length(o.xz), 1e-4) * min(acos(clamp(o.y, 0.0, 1.0)) / 1.4661, 0.995); diffuseColor.rgb *= texture2D(map, uc).rgb;"); }; m.customProgramCacheKey = () => "tributario-ceu"; return m; };
   const T = "/galerias/salas/tributario/", ardosia: OpMineral = { rough: 0.9, lado: 2.6 }; // as pedras são as do usuário (scripts/pedra-tributario.py): a cor da foto manda, aqui só se acerta o claro
   return { paraSala,
     ardosia: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 1.72, 0] }), ardosiaAlta: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 3.2, 0] }),
@@ -138,7 +142,7 @@ export function materiaisTributario() {
     concreto: mineral(`${T}forma.jpg`, 0x918b83, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }), viga: mineral(`${T}forma.jpg`, 0x827c74, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }),
     basalto: mineral(`${T}rocha.jpg`, 0x46484a, { rough: 0.9, lado: 1.3, relevo: 0.8 }), bronze: ouro({ color: 0x84684a, metalness: 0.9, roughness: 0.4, envMap: cofre(), envMapIntensity: 1.5 }, { mapa: largo(foto(`${T}corten.jpg`, true), 0.7), media: 0.2 }), // bronze envelhecido: o metal polido das galerias, em tom de bronze, com a pátina lisa da chapa do usuário
     latao: ouro({ color: 0xc5a059, metalness: 0.95, roughness: 0.3 }, { mapa: largo(foto(`${T}latao.jpg`, true), 0.9), media: 0.4 }), // latão desta sala (cor pedida pelo usuário): os riscos do ouro + a pátina do Metal042A que ele enviou
-    ceu: new THREE.MeshBasicMaterial({ color: 0xf2f7fb }), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
+    ceu: ceuDasFendas(`${T}ceu.jpg`), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
     nevoa: new THREE.MeshBasicMaterial({ color: 0x706558 }), // a névoa no fundo do vale, para quem olha do alto
     fora: new THREE.MeshBasicMaterial({ map: foto(`${T}desfiladeiro.jpg`, true), side: THREE.BackSide, fog: false }) };
 }
