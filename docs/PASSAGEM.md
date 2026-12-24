@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Vida (24/12, usuário):** o bloco Rotina saiu da tela (a fila "Meu dia" faz esse papel; a tabela `vida_rotina` continua no banco). "Casa hoje" fica, aberta, e agora se chama "Rotina" (são as tarefas da casa, `CasaHoje`).
+
 - **Prumo minimalista (23/12, pedido do usuário):** a tela inicial ("Agora") é uma FILA sem relógio: uma coisa de cada vez, terminou aparece a próxima (`src/sequencia.ts`, `AgoraFaca.tsx`; substitui `ordens.ts`). "Deixar para depois" joga o passo para o fim. Preferências: `agora.passos` (ordem, ligados, passos próprios "meu:…") e `agora.dia.AAAA-MM-DD` (feitos/pulados; antes das 5h vale o dia anterior). Embaixo, fechadas, abre uma por vez: Meu dia (com "Arrumar"), Vida (Dia a dia + Vida juntos, blocos recolhidos) e Andamento (ritmo do G7, cronograma, filas, trilha). Menu: Agora, Biblioteca, Questões, Configurações.
 - **Próxima aula (23/12):** ao concluir, `BlocosAula` oferece a próxima da ordem e a próxima da mesma matéria. No fim da apostila há "Terminei a leitura: ir para as questões" (`aoFim` do Leitor).
 - **Barra da apostila:** Vade Mecum fica; Biblioteca, G7, Dizer o Direito e Qconcursos no "Mais"; páginas marcadas atrás do botão do marcador. Na galeria, Mapa/Chave/Balão só com o desenho, e a ajuda do teclado some em 12 s.
