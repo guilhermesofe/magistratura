@@ -361,3 +361,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Dois níveis: térreo e passarela. Anda-se por altura de piso (`pisoTributario`): a escada é uma rampa lisa e os guarda-corpos são barreiras. Mudou a passarela, mudar `MEZ`/`ESC`.
 - Mezanino em `.glb`: caminho, posição, rotação, escala e bronze em `MEZANINO_GLB`. Sem arquivo, fica a passarela feita em código.
 - Uma obra por contraforte, abaixo do trilho de bronze, deitada junto com a parede; escultura nunca fecha a passarela.
+- IDEIA GUARDADA para uma próxima sala de Tributário (aprovada pelo usuário em 24/12): telhado de arcos de madeira repetidos, com claraboias entre eles, como um galpão naval antigo. Fazer do zero, leve (inspiração: Slip 3 do estaleiro de Chatham).

@@ -1,7 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
 - **TRIBUTÁRIO, SALA 1 · A FORTALEZA DAS LIMITAÇÕES (24/12):** `src/salasTributario.ts` (planta, piso em dois níveis, materiais, luz calculada no shader) ligada em `GaleriaPorDentro.tsx` (`ehPropria`, `pisoProprio`, `lugarProprio`) e no `Leitor.tsx` (`porTema`). Abre nas aulas 1 e 4 a 8 do Intensivo I. Texturas: `scripts/pedra-tributario.py`. Teste visual: `fundos-teste.html?tributario=1&salas=1&obras=1`.
-  - O mezanino enviado (95 MB, raiz do repositório) é o SÓTÃO INTEIRO do galpão: 928 mil triângulos, sem passarela nem escada; não serve. A vaga é `MEZANINO_GLB`.
+  - O mezanino enviado (95 MB) era o SÓTÃO INTEIRO do galpão: 928 mil triângulos, sem passarela nem escada; não servia e foi apagado a pedido do usuário. A ideia do telhado ficou em `public/galerias/REGRAS.md`. A vaga é `MEZANINO_GLB`.
   - O desfiladeiro das janelas (`desfiladeiro.jpg`) é PROVISÓRIO: o usuário vai mandar um cânion. Trocar essa imagem (panorâmica) ou `fora` em `construirTributario`.
 
 - **Prazo das aulas novas = 30/11/2027 (decisão do usuário, 24/12):** `FIM_AULAS` em `cronograma.ts`, igual à meta do G7.
