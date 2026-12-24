@@ -49,6 +49,8 @@ polido("forma", "concrete_wall_009", 9); polido("escovado", "brushed_concrete_04
 # CORTEN: o "Rust Coarse 01" do usuário, com a cor da própria foto; só se igualam os clarões largos, para as placas casarem
 c = lin(abre("enviados/rust_coarse_01_diff_2k.jpg", N)); m = c.mean((0, 1)); print("corten, cor média", m); c = c / (borra(c, (260, 260, 0), mode="wrap") / m) ** .5; c = c * .4 / c.mean((0, 1)).max(); h = alto("rust_coarse_01", N); g = cinzento(c); g = g / g.mean()
 salva("corten", srgb(np.clip(c, 0, 1)), 86); relevo("corten", inclina(borra(h, .7) - borra(h, 40, mode="wrap"), 9), (g - 1) * -.25)
+# LATÃO: só a pátina do Metal042A (ambientCG, enviado pelo usuário), com o contraste acentuado; a cor é a do ouro()
+g = cinzento(lin(abre("enviados/metal042a.jpg", 1024))); g = g / g.mean(); g = np.clip(1 + (g - 1) * 7, .3, 1.7) * .4; salva("latao", srgb(np.repeat(g[..., None], 3, 2)), 86)
 # TRAVERTINO do usuário (Travertine Cross Cut), com o relevo dele, puxado para #C8B9A6
 c = lin(abre("travertino.png", N)); c = leva(tom(c, .8), "C8B9A6", .75, .55); salva("travertino", srgb(np.clip(c.mean((0, 1)) + (c - c.mean((0, 1))) * 1.25, 0, 1)), 86); relevo("travertino", abre("travertino-normal.png", N), cinzento(c) * -.4, 1.3)
 # CALCÁRIO do piso: o Pirineo serrado do usuário
