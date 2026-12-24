@@ -22,5 +22,12 @@ describe("cronograma do sucesso", () => {
   it("pesos pelo desempenho", () => {
     expect(pesos([{ materia: "Penal", feitas: 10, acertos: 4 }, { materia: "Civil", feitas: 10, acertos: 9 }])).toEqual({ Penal: 2, Civil: 0.75 });
   });
-  it("ritmo", () => { expect(ritmoNecessario(100, "2026-11-19").cabe).toBe(true); });
+  it("ritmo: por semana e saldo desde o recomeço", () => {
+    const r = ritmoNecessario(152, "2026-12-24", 0); // 5 de 243 dias: 3 aulas já deveriam estar feitas
+    expect(r.fimCobertura).toBe("2027-08-19");
+    expect(r.porSemana).toBeCloseTo(4.47, 1);
+    expect(r.saldo).toBe(-3);
+    expect(ritmoNecessario(145, "2026-12-24", 7).saldo).toBe(4);
+    expect(ritmoNecessario(152, "2026-12-19", 0).saldo).toBe(0);
+  });
 });

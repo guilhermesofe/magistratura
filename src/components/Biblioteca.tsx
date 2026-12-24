@@ -1,7 +1,8 @@
 import InventarioMateriais from "./InventarioMateriais";
 import { useCallback, useEffect, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
-import { BookOpen, Check, ChevronDown, FolderInput, Presentation } from "lucide-react";
+import { ChevronDown, FolderInput } from "lucide-react";
+import { useLembrado } from "../lembrar";
 import MaterialDaAula from "./MaterialDaAula";
 import {
   importarLote, itemFilaPorId, listarAulasDoCurso, listarCursos,
@@ -15,9 +16,9 @@ const campo = "rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] 
 export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
   materias: Materia[]; onErro: (e: string) => void; onSalvo: (msg: string) => void; onIniciar?: (i: ItemFila) => void;
 }) {
-  const [materiaId, setMateriaId] = useState<number | null>(null);
+  const [materiaId, setMateriaId] = useLembrado<number | null>("bib.materia", null); // volta onde você parou
   const [cursos, setCursos] = useState<string[]>([]);
-  const [curso, setCurso] = useState("");
+  const [curso, setCurso] = useLembrado("bib.curso", "");
   const [aulas, setAulas] = useState<AulaDoCurso[]>([]);
   const [relatorio, setRelatorio] = useState<RelatorioImportacao | null>(null);
   const [importando, setImportando] = useState(false);
@@ -70,40 +71,31 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
 
   return (
     <div>
-      <div className="eyebrow"><span className="text-brass">§</span> Biblioteca</div>
-      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Apostilas, slides e material de apoio</h1>
-      <button onClick={() => setInventario((v) => !v)} className="mt-3 rounded-md border border-brass/60 bg-brass/10 px-3 py-1.5 text-[13px] text-ink hover:bg-brass/20">
-        {inventario ? "Voltar à biblioteca" : "Conferir materiais: o que falta de apostila e slide em cada curso"}
-      </button>
-      {inventario && <div className="mt-4"><InventarioMateriais onErro={onErro} /></div>}
+      <div className="mb-6 flex items-baseline gap-4">
+        <h1 className="font-display text-[34px] font-normal tracking-tight">Biblioteca</h1>
+        <button onClick={() => setInventario((v) => !v)} className="ml-auto text-[13px] text-ink-3 underline hover:text-ink">{inventario ? "Voltar às aulas" : "O que falta"}</button>
+      </div>
+      {inventario && <InventarioMateriais onErro={onErro} />}
       {!inventario && <>
-      <p className="mb-8 mt-2 max-w-xl text-[14px] leading-relaxed text-ink-2">
-        Os arquivos são copiados para dentro do Prumo e abrem no próprio programa, mesmo sem internet.
-        Selecione vários de uma vez: cada <span className="font-medium text-ink">Aula_N.pdf</span> e{" "}
-        <span className="font-medium text-ink">Slide_N.pdf</span> vai para a aula N do curso escolhido. Contos, músicas
-        e mapas mentais sem número no nome são adicionados pela própria aula, em <span className="font-medium text-ink">Material da aula</span>.
-      </p>
-
-      <div className="mb-6 flex flex-wrap items-end gap-3">
-        <label className="flex flex-col gap-1.5 text-[12.5px] font-medium text-ink-2">
-          Matéria
-          <select id="bib-materia" className={campo} value={materiaId ?? ""} onChange={(e) => { setMateriaId(Number(e.target.value)); setRelatorio(null); }}>
+      <div className="mb-6 flex flex-wrap items-center gap-3">
+        <label>
+          <select id="bib-materia" aria-label="Matéria" className={campo} value={materiaId ?? ""} onChange={(e) => { setMateriaId(Number(e.target.value)); setRelatorio(null); }}>
             {materias.map((m) => <option key={m.id} value={m.id}>{m.nome}</option>)}
           </select>
         </label>
-        <label className="flex flex-col gap-1.5 text-[12.5px] font-medium text-ink-2">
-          Curso
-          <select id="bib-curso" className={campo} value={curso} onChange={(e) => { setCurso(e.target.value); setRelatorio(null); }} disabled={!cursos.length}>
+        <label>
+          <select id="bib-curso" aria-label="Curso" className={campo} value={curso} onChange={(e) => { setCurso(e.target.value); setRelatorio(null); }} disabled={!cursos.length}>
             {cursos.length === 0 && <option value="">Nenhum curso nesta matéria</option>}
             {cursos.map((c) => <option key={c}>{c}</option>)}
           </select>
         </label>
         <button
           onClick={importar}
+          title="Pode escolher vários de uma vez: Aula_N.pdf e Slide_N.pdf vão para a aula N deste curso. O resto se adiciona dentro da aula."
           disabled={!curso || importando}
-          className="flex items-center gap-2 rounded-md bg-brand px-4 py-2.5 text-[13.5px] font-semibold text-brand-ink hover:opacity-90 disabled:opacity-40"
+          className="ml-auto flex items-center gap-2 rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass hover:text-ink disabled:opacity-40"
         >
-          <FolderInput size={16} /> {importando ? "Guardando…" : "Importar arquivos"}
+          <FolderInput size={16} /> {importando ? "Guardando…" : "Importar"}
         </button>
       </div>
 
@@ -124,8 +116,7 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
       {aulas.length > 0 && (
         <>
           <div className="mb-3 flex items-baseline gap-3">
-            <h2 className="font-display text-[22px] font-normal tracking-tight">{curso}</h2>
-            <span className="num text-[13px] text-ink-3">{completas} de {aulas.length} aulas com apostila e slide</span>
+            <span className="num text-[13px] text-ink-3">{completas === aulas.length ? `${aulas.length} aulas, todas com apostila e slide` : `${completas} de ${aulas.length} aulas com apostila e slide`}</span>
           </div>
           <ul className="overflow-hidden rounded-md border border-line bg-surface">
             {aulas.map((a) => (
@@ -134,20 +125,18 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
                   className={`flex w-full items-center gap-4 px-4 py-3 text-left hover:bg-sunken/60 ${aberta === a.id ? "bg-sunken/60" : ""}`}>
                   <span className="num w-8 font-display text-[18px] text-ink-3">{String(a.aula).padStart(2, "0")}</span>
                   <span className="min-w-0 flex-1 truncate text-[13.5px]">{a.titulo.replace(/^Aula \d+ · /, "")}</span>
-                  <Selo ok={a.apostilas > 0} Icone={BookOpen} rotulo="Apostila" />
-                  <Selo ok={a.slides > 0} Icone={Presentation} rotulo="Slide" />
+                  {(!a.apostilas || !a.slides) && <span className="shrink-0 text-[12px] text-ink-3">{!a.apostilas && !a.slides ? "sem material" : !a.apostilas ? "sem apostila" : "sem slide"}</span>}
                   <ChevronDown size={15} className={`shrink-0 text-ink-3 transition-transform ${aberta === a.id ? "rotate-180" : ""}`} />
                 </button>
                 {aberta === a.id && (
                   <div className="border-t border-line px-4 pb-4">
                     {onIniciar && (
-                      <div className="mt-3 flex flex-wrap items-center gap-3 rounded-md bg-sunken/60 px-3 py-2.5 text-[12.5px] text-ink-2">
-                        <span className="flex-1">Estudar este tema agora, fora da programação: mesma preparação de ambiente, material, questões e registro.</span>
+                      <div className="mt-3 flex justify-end">
                         <button onClick={async () => { const it = await itemFilaPorId(a.id); if (it) onIniciar(it); }}
-                          className="rounded-md bg-brand px-3 py-1.5 font-semibold text-brand-ink hover:opacity-90">Começar</button>
+                          title="Estudar esta aula agora, com material, questões e registro" className="rounded-md border border-line px-3 py-1.5 text-[12.5px] text-ink-2 hover:border-brass hover:text-ink">Estudar esta aula</button>
                       </div>
                     )}
-                    <MaterialDaAula itemId={a.id} titulo={a.titulo} onErro={onErro} />
+                    <MaterialDaAula semTitulo itemId={a.id} titulo={a.titulo} onErro={onErro} />
                   </div>
                 )}
               </li>
@@ -157,13 +146,5 @@ export default function Biblioteca({ materias, onErro, onSalvo, onIniciar }: {
       )}
       </>}
     </div>
-  );
-}
-
-function Selo({ ok, Icone, rotulo }: { ok: boolean; Icone: typeof BookOpen; rotulo: string }) {
-  return (
-    <span className={`flex w-[88px] items-center gap-1.5 text-[12px] ${ok ? "text-flash" : "text-ink-3/60"}`}>
-      {ok ? <Check size={13} /> : <Icone size={13} strokeWidth={1.75} />} {rotulo}
-    </span>
   );
 }

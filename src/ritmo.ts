@@ -1,7 +1,7 @@
 // Ritmo até o fim do acesso ao G7: quantas horas de vídeo por semana para terminar a tempo.
 import { diasAte } from "./vida";
 
-export interface ConfigRitmo { fim: string; base: string; horasBase: number; horasRestantes: number; velocidade: number; limite?: string }
+export interface ConfigRitmo { fim: string; base: string; horasBase: number; horasRestantes: number; velocidade: number; limite?: string; /** dia em que você digitou as horas; sem ele, vale a base */ em?: string }
 export interface Ritmo {
   semanas: number;          // semanas que faltam (mínimo 1)
   horasReais: number;       // horas de vídeo que faltam, já na velocidade escolhida
@@ -34,6 +34,9 @@ export function calcularRitmo(c: ConfigRitmo, hoje: string): Ritmo {
   const esperado = c.horasBase * (1 - passados / total);
   return { semanas, horasReais, porSemana, porDiaUtil: porSemana / 5, esperado, folga: esperado - c.horasRestantes, prazo, ajustado };
 }
+
+/** Horas que faltam hoje: tira, das horas digitadas, a parte das aulas concluídas depois disso (duração média). */
+export const horasEstimadas = (horas: number, faltam: number, feitas: number) => (faltam + feitas > 0 ? (horas * faltam) / (faltam + feitas) : horas);
 
 /** "1h30", "45 min" */
 export function formatarHoras(h: number): string {

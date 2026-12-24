@@ -4,7 +4,6 @@ import type { Painel } from "../App";
 import type { ItemFila, Materia } from "../db";
 import { FONTES } from "../fontes";
 import AgendaDia, { type PedidoQuestoes } from "./AgendaDia";
-import TrilhaDoDia from "./TrilhaDoDia";
 import CronogramaAno from "./CronogramaAno";
 
 interface Props {
@@ -21,15 +20,13 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
   const { fila, carga } = painel;
   const ineditas = fila.filter((i) => i.status === "inedita");
   const revisoes = fila.filter((i) => i.status === "revisao");
-  const [trilha, setTrilha] = useState(false);
 
   return (
     <div className="flex flex-col gap-6">
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_260px]">
         <div className="flex flex-col gap-6">
           <CronogramaAno />
-          {trilha && <TrilhaDoDia fila={fila} materias={materias} onIniciar={onIniciar} onErro={(e) => onAviso?.(e)} onFechar={() => setTrilha(false)} />}
-          {/* A programação por horários foi trocada pela trilha; continua calculando a meta do dia por trás */}
+          {/* A programação por horários não aparece mais; continua calculando a meta do dia por trás */}
           <div className="hidden"><AgendaDia fila={fila} onIniciar={onIniciar} onAtualizar={onAtualizar} onQuestoes={onQuestoes} onAviso={onAviso} onMeta={(ids) => onMeta?.(ids)} /></div>
           <Fila titulo="Todas as aulas novas ainda não assistidas" legenda="" itens={ineditas} onIniciar={onIniciar} />
           <Fila titulo="Revisões de hoje" legenda="" itens={revisoes} onIniciar={onIniciar} />
@@ -54,7 +51,6 @@ export default function MetaDoDia({ painel, materias, onIniciar, onMeta, onAtual
               ))}
             </ul>
           </details>
-          <button onClick={() => setTrilha(true)} className="justify-self-start text-left text-[13px] text-ink-3 underline hover:text-ink">Abrir a trilha com jogos</button>
         </aside>
       </div>
     </div>

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Target, Timer } from "lucide-react";
+import { ArrowLeft, Timer } from "lucide-react";
 import type { Questao } from "../db";
 import { PESO_ENAM } from "../agenda";
 import UmaPorVez from "./UmaPorVez";
@@ -50,17 +50,10 @@ export default function BateriaEnam({ lista, onFim, onAtiva, iniciarCom }: { lis
 
   if (!bateria) {
     return (
-      <section className="mt-6 rounded-md border border-brass/50 bg-brass/5 p-4">
-        <div className="flex flex-wrap items-center gap-3">
-          <Target size={18} className="text-brass" />
-          <div className="min-w-0 flex-1">
-            <div className="font-display text-[19px]">Modo ENAM</div>
-            <p className="text-[12.5px] text-ink-3">Questões de juiz de direito (TJs) nas proporções do ENAM, intercaladas, priorizando as inéditas e as que você errou. Tempo de prova: 3min45 por questão.</p>
-          </div>
-          <button onClick={() => iniciar(16)} className="rounded-md bg-brand px-3 py-2 text-[13px] font-semibold text-brand-ink">Bateria diária (16)</button>
-          <button onClick={() => iniciar(40)} className="rounded-md border border-brass px-3 py-2 text-[13px] font-semibold text-ink">Simulado de sábado (40)</button>
-          <button onClick={() => iniciar(80)} className="rounded-md border border-line px-3 py-2 text-[13px] text-ink-2">Prova completa (80 · 5h)</button>
-        </div>
+      <section className="mt-5 flex flex-wrap items-center gap-5" title="Questões de juiz de direito nas proporções do ENAM: primeiro as inéditas e as que você errou. 3min45 por questão.">
+        <button onClick={() => iniciar(16)} className="rounded-md bg-brand px-4 py-2.5 text-[14px] font-semibold text-brand-ink">Bateria de hoje · 16</button>
+        <button onClick={() => iniciar(40)} className="text-[13px] text-ink-2 hover:text-ink">Simulado · 40</button>
+        <button onClick={() => iniciar(80)} className="text-[13px] text-ink-2 hover:text-ink">Prova completa · 80</button>
       </section>
     );
   }

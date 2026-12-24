@@ -147,14 +147,25 @@ export function casoDePrazo(texto: string): { texto: string; numero: string; uni
 }
 
 // ---------- Cronograma do Sucesso ----------
-export interface Cobertura { total: number; cobertos: number; revisados: number }
-/** Blocos do edital (TJMG + TJBA) cobertos (aula vista) e revisados (2 ou mais revisões). */
+export interface Cobertura { total: number; semAula: number; cobertos: number; revisados: number }
+/**
+ * Temas do edital (TJMG + TJBA) que têm aula: cada tema vale a parte das aulas dele já vista (1 de 7 aulas = 1/7, não o tema inteiro).
+ * Revisado: a aula passou por 2 ou mais revisões (nas revisões do dia ou no rodízio do Intensivo I). Temas sem aula contam à parte.
+ */
 export async function coberturaDoEdital(): Promise<Cobertura> {
   const [r] = await (await db()).select<Cobertura[]>(
-    `SELECT COUNT(*) AS total, SUM(coberto) AS cobertos, SUM(revisado) AS revisados FROM (
-       SELECT b.id, MAX(CASE WHEN s.status = 'revisao' THEN 1 ELSE 0 END) AS coberto, MAX(CASE WHEN s.repeticoes >= 2 THEN 1 ELSE 0 END) AS revisado
-       FROM edital_blocos b LEFT JOIN edital_bloco_itens x ON x.bloco_id = b.id LEFT JOIN sm2_estado s ON s.item_id = x.item_id GROUP BY b.id)`);
-  return { total: r?.total ?? 0, cobertos: r?.cobertos ?? 0, revisados: r?.revisados ?? 0 };
+    `SELECT COUNT(v) AS total, COUNT(*) - COUNT(v) AS semAula, SUM(v) AS cobertos, SUM(r) AS revisados FROM (
+       SELECT b.id, AVG(CASE WHEN x.item_id IS NULL THEN NULL WHEN s.status = 'revisao' THEN 1.0 ELSE 0 END) AS v,
+              AVG(CASE WHEN x.item_id IS NULL THEN NULL WHEN s.repeticoes >= 2 OR f.etapa >= 2 THEN 1.0 ELSE 0 END) AS r
+       FROM edital_blocos b LEFT JOIN edital_bloco_itens x ON x.bloco_id = b.id LEFT JOIN sm2_estado s ON s.item_id = x.item_id
+       LEFT JOIN ciclo_fixo f ON f.item_id = x.item_id GROUP BY b.id)`);
+  return { total: r?.total ?? 0, semAula: r?.semAula ?? 0, cobertos: r?.cobertos ?? 0, revisados: r?.revisados ?? 0 };
+}
+/** Aulas concluídas a partir de uma data (inclusive). */
+export async function aulasConcluidasDesde(data: string): Promise<number> {
+  const [r] = await (await db()).select<{ n: number }[]>(
+    "SELECT COUNT(*) AS n FROM itens i JOIN sm2_estado s ON s.item_id = i.id WHERE s.status = 'revisao' AND i.data_zero >= $1", [data]);
+  return r?.n ?? 0;
 }
 /** Buracos do edital: blocos sem nenhuma aula ligada (cobrir com lei seca e jurisprudência vigente). */
 export async function buracosDoEdital(): Promise<{ edital: string; materia: string; bloco: string }[]> {

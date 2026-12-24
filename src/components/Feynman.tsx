@@ -55,7 +55,7 @@ export default function Feynman({ itemId, tema, onErro }: { itemId: number; tema
   }
   const fracos = topicos.filter((t) => !t.ok);
   const botaoGravar = (destino: "principal" | "reforco", rotulo: string) => (
-    <button onClick={() => gravar(destino)} className={`flex items-center gap-1.5 rounded-md px-3 py-2 text-[13px] font-semibold ${g.gravando ? "bg-q1 text-white" : "bg-brand text-brand-ink"}`}>
+    <button onClick={() => gravar(destino)} className={`flex items-center gap-1.5 rounded-md px-3 py-2 text-[13px] font-semibold ${g.gravando ? "bg-q1 text-paper" : "bg-brand text-brand-ink"}`}>
       {g.gravando ? <><Square size={13} /> Parar ({mmss(g.decorrido)} de 05:00)</> : <><Mic size={13} /> {rotulo}</>}
     </button>
   );

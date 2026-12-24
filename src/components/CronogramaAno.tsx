@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { CalendarRange, ChevronDown, Target, TrendingUp } from "lucide-react";
-import { FASES_ANO, faseDoAno, focoEnam, mesDoAno, pesos, primeiroSabado, progressoDoTempo, ritmoNecessario } from "../cronograma";
-import { aulasNovasQueFaltam, buracosDoEdital, coberturaDoEdital, desempenhoSemana, type Cobertura } from "../conteudo";
+import { FASES_ANO, INICIO, faseDoAno, focoEnam, mesDoAno, pesos, primeiroSabado, progressoDoTempo, ritmoNecessario } from "../cronograma";
+import { aulasConcluidasDesde, aulasNovasQueFaltam, buracosDoEdital, coberturaDoEdital, desempenhoSemana, type Cobertura } from "../conteudo";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
 
@@ -18,6 +18,7 @@ export default function CronogramaAno() {
   const fase = faseDoAno(hoje), mes = mesDoAno(hoje);
   const [cob, setCob] = useState<Cobertura | null>(null);
   const [faltam, setFaltam] = useState(0);
+  const [feitas, setFeitas] = useState(0);
   const [des, setDes] = useState<{ materia: string; feitas: number; acertos: number }[]>([]);
   const [buracos, setBuracos] = useState<{ edital: string; materia: string; bloco: string }[]>([]);
   const [enam, setEnam] = useState<string[]>(["2026-11-29"]);
@@ -25,6 +26,7 @@ export default function CronogramaAno() {
   useEffect(() => {
     coberturaDoEdital().then(setCob).catch(() => {});
     aulasNovasQueFaltam().then(setFaltam).catch(() => {});
+    aulasConcluidasDesde(INICIO).then(setFeitas).catch(() => {});
     buracosDoEdital().then(setBuracos).catch(() => {});
     lerPreferencia("cronograma.enam").then((v) => v && setEnam(JSON.parse(v))).catch(() => {});
     desempenhoSemana().then((d) => {
@@ -34,7 +36,7 @@ export default function CronogramaAno() {
   }, []);
   const tempo = progressoDoTempo(hoje);
   const pc = cob && cob.total ? cob.cobertos / cob.total : 0, pr = cob && cob.total ? cob.revisados / cob.total : 0;
-  const ritmo = ritmoNecessario(faltam, hoje);
+  const ritmo = ritmoNecessario(faltam, hoje, feitas);
   const simulado = proximoSimulado(hoje);
   const emEnam = focoEnam(hoje, enam);
   const ps = pesos(des);
@@ -56,12 +58,13 @@ export default function CronogramaAno() {
       </div>
       <div className="mt-3 grid gap-2 text-[12.5px]">
         <Barra rotulo="Tempo do ano" v={tempo} cor="bg-ink-3" />
-        <Barra rotulo="Edital coberto" v={pc} cor="bg-brass" />
-        <Barra rotulo="Edital revisado" v={pr} cor="bg-[#2f7a4f]" />
+        <Barra rotulo="Edital visto" v={pc} cor="bg-brass" />
+        <Barra rotulo="Edital revisado" v={pr} cor="bg-q4" />
       </div>
       <p className="mt-2 text-[12.5px] text-ink-2">
-        {pc >= tempo ? "Você está à frente do tempo." : `Faltam ${Math.round((tempo - pc) * 100)} pontos de edital para alcançar o tempo.`}{" "}
-        {faltam > 0 && (ritmo.cabe ? `${faltam} aulas novas até ${br(ritmo.fimCobertura)}: cabe 1 por dia.` : `${faltam} aulas novas em ${ritmo.dias} dias: as de baixa incidência ficam por último.`)}
+        {faltam === 0 ? "Todas as aulas novas foram vistas." : <>
+          <b>{ritmo.saldo > 0 ? `${ritmo.saldo} ${ritmo.saldo === 1 ? "aula" : "aulas"} na frente` : ritmo.saldo < 0 ? `${-ritmo.saldo} ${ritmo.saldo === -1 ? "aula" : "aulas"} para alcançar o plano` : "No ritmo do plano"}</b>
+          {" · "}faltam {faltam} aulas novas até {br(ritmo.fimCobertura)} (cerca de {ritmo.porSemana.toFixed(1).replace(".", ",")} por semana)</>}
       </p>
 
       {aberto && (
@@ -92,7 +95,7 @@ export default function CronogramaAno() {
           </div>
           {(fase.id === "cobertura" || buracos.length > 0) && (
             <details>
-              <summary className="cursor-pointer font-semibold">Buracos do edital sem aula ({buracos.length}): cobrir com lei seca e jurisprudência vigente</summary>
+              <summary className="cursor-pointer font-semibold" title="Estes temas não entram no percentual do edital visto">Buracos do edital sem aula ({buracos.length}): cobrir com lei seca e jurisprudência vigente</summary>
               <ul className="mt-2 max-h-56 overflow-y-auto columns-1 sm:columns-2">{buracos.map((b, k) => <li key={k} className="break-inside-avoid py-0.5 text-[12px]"><b>{b.edital}</b> · {b.materia}: {b.bloco}</li>)}</ul>
             </details>
           )}

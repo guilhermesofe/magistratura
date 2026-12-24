@@ -25,9 +25,9 @@ export default function InventarioMateriais({ onErro }: { onErro: (e: string) =>
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
-        {cursos.map((c) => (
-          <button key={c} onClick={() => setCurso(c)} className={`rounded-md border px-3 py-1.5 text-[13px] ${curso === c ? "border-brass bg-brass/15 text-ink" : "border-line text-ink-2"}`}>{c}</button>
-        ))}
+        <select aria-label="Curso" value={curso} onChange={(e) => setCurso(e.target.value)} className="rounded-md border border-line bg-surface px-3 py-2 text-[13.5px] outline-none focus:border-brass">
+          {cursos.map((c) => { const f = (linhas ?? []).filter((l) => l.curso === c && (!l.apostilas || !l.slides)).length; return <option key={c} value={c}>{c}{f ? ` (${f})` : " ✓"}</option>; })}
+        </select>
         <span className="ml-2 text-[13px] text-ink-2">{doCurso.length} aulas · <b className="text-q1">{semApostila}</b> sem apostila · <b className="text-q1">{semSlide}</b> sem slide</span>
         <span className="ml-auto flex gap-1">
           {(["faltando", "tudo"] as const).map((v) => (

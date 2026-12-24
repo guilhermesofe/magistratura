@@ -8,8 +8,8 @@ import { EXTENSOES } from "../nomes";
 import Visualizador from "./Visualizador";
 
 /** Apostila, slide, contos, músicas e imagens guardados no Prumo para uma aula. */
-export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro = false }: {
-  itemId: number; titulo: string; onErro: (e: string) => void; abrirPrimeiro?: boolean;
+export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro = false, semTitulo }: {
+  itemId: number; titulo: string; onErro: (e: string) => void; abrirPrimeiro?: boolean; semTitulo?: boolean;
 }) {
   const [arquivos, setArquivos] = useState<Arquivo[] | null>(null);
   const [aberto, setAberto] = useState<Arquivo | null>(null);
@@ -57,8 +57,8 @@ export default function MaterialDaAula({ itemId, titulo, onErro, abrirPrimeiro =
   const carregar = useCallback(() => (aberto ? lerArquivo(aberto) : Promise.reject("nenhum arquivo")), [aberto]);
 
   return (
-    <div className="mt-8">
-      <div className="eyebrow mb-3">Material da aula</div>
+    <div className={semTitulo ? "mt-3" : "mt-8"}>
+      {!semTitulo && <div className="eyebrow mb-3">Material da aula</div>}
       <ul className="overflow-hidden rounded-md border border-line bg-surface">
         {arquivos?.map((a) => {
           const { rotulo, Icone } = MATERIAL[a.tipo];

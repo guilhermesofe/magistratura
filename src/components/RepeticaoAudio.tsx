@@ -113,7 +113,7 @@ function Gravar({ frases, onMudou, onPronto, onErro }: { frases: Frase[]; onMudo
         <div className="num text-[12px] text-ink-3">Frase {atual + 1} de {frases.length}</div>
         <p className="mt-1 font-display text-[21px] leading-snug">{f.texto}</p>
         <div className="mt-4 flex flex-wrap items-center gap-2">
-          <button onClick={alternar} className={`flex items-center gap-1.5 rounded-md px-3 py-2 text-[13px] font-semibold ${g.gravando ? "bg-q1 text-white" : "bg-brand text-brand-ink"}`}>
+          <button onClick={alternar} className={`flex items-center gap-1.5 rounded-md px-3 py-2 text-[13px] font-semibold ${g.gravando ? "bg-q1 text-paper" : "bg-brand text-brand-ink"}`}>
             {g.gravando ? <><Square size={13} /> Parar ({mmss(g.decorrido)})</> : <><Mic size={13} /> {f.audio ? "Regravar" : "Gravar"}</>}
           </button>
           {ouvindo && !g.gravando && <audio controls src={ouvindo} className="h-9" />}

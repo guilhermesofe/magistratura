@@ -35,7 +35,7 @@ export default function Vida({ onErro }: { onErro: (e: string) => void }) {
             return (
               <div key={c.id} className="group flex items-center gap-2 border-b border-line py-2 text-[14px] last:border-0">
                 <div className="min-w-0 flex-1">{c.nome} <span className="text-ink-3">{c.valor_centavos != null && `· ${reais(c.valor_centavos)} `}· {REPETE[c.repete]}</span></div>
-                <span className={`text-[12px] ${n < 0 ? "font-semibold text-red-600" : n <= 2 ? "font-semibold text-brass" : "text-ink-3"}`}>{n < 0 ? `venceu há ${-n}d` : dataBr(c.vencimento)}</span>
+                <span className={`text-[12px] ${n < 0 ? "font-semibold text-q1" : n <= 2 ? "font-semibold text-brass" : "text-ink-3"}`}>{n < 0 ? `venceu há ${-n}d` : dataBr(c.vencimento)}</span>
                 <button onClick={() => setEditConta(c)} title="Editar" className="text-ink-3 hover:text-ink"><Pencil size={13} /></button>
                 <button onClick={async () => (await perguntar(`Excluir a conta "${c.nome}"?`, "Excluir")) && fazer(excluirConta(c.id), "Conta excluída.")} title="Excluir" className="text-ink-3 hover:text-ink"><Trash2 size={13} /></button>
                 <button className={botao} onClick={() => fazer(pagarConta(c).then((p) => p), proximoVencimento(c.vencimento, c.repete) ? `Paga. A próxima vence em ${dataBr(proximoVencimento(c.vencimento, c.repete)!)}.` : "Paga.")}>Paguei</button>

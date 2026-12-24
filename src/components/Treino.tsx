@@ -228,7 +228,7 @@ function Oral({ perguntas, hoje, onFeito, onErro }: { perguntas: QuestaoTreino[]
         {!gravando ? (
           <button onClick={gravar} disabled={!!status} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 py-2 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Mic size={14} /> {feito ? "Gravar de novo" : "Começar a responder"}</button>
         ) : (
-          <button onClick={parar} className="flex items-center gap-1.5 rounded-md bg-q1 px-3.5 py-2 text-[13px] font-semibold text-white">
+          <button onClick={parar} className="flex items-center gap-1.5 rounded-md bg-q1 px-3.5 py-2 text-[13px] font-semibold text-paper">
             <Square size={13} /> Encerrar resposta · <span className="num">{mmss(decorrido)}</span>
             {decorrido >= 180 && decorrido <= 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">tempo ideal</span>}
             {decorrido > 300 && <span className="ml-1 rounded-sm bg-white/20 px-1 text-[11px]">passou de 5 min</span>}

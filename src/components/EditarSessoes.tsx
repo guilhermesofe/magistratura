@@ -20,9 +20,8 @@ export function EditarSessoes({ onSalvo, onErro }: { onSalvo: (m: string) => voi
     } catch (e) { onErro(`Não salvou: ${e}`); }
   }
   return (
-    <div className="mb-10 rounded-md border border-line p-5">
-      <h2 className="font-display text-[22px] font-normal tracking-tight">Sessões do Arthur</h2>
-      <div className="mt-3 flex flex-col gap-2">
+    <div>
+      <div className="flex flex-col gap-2">
         {lista.map((s, i) => (
           <div key={i} className="flex flex-wrap items-center gap-2">
             <select className={campo} value={s.dia} onChange={(e) => mudar(i, { dia: Number(e.target.value) })}>

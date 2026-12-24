@@ -1,8 +1,6 @@
 import { abrirVadeMecum } from "./components/BotaoVadeMecum";
 import { useCallback, useEffect, useState } from "react";
 import { useLembrado } from "./lembrar";
-import SyncCelular from "./components/SyncCelular";
-import EscolhaTema from "./components/EscolhaTema";
 import { backupNoDrive, sincronizar } from "./syncDb";
 import { AvisoSessao } from "./components/AvisoSessao";
 import { CircleCheck, Globe, LayoutDashboard, Library, ListChecks, Menu as MenuIcone, Scale, X } from "lucide-react";
@@ -41,7 +39,7 @@ type Aba = "hoje" | "biblioteca" | "sites" | "questoes";
 const ABAS = [
   { id: "hoje", rotulo: "Agora", Icone: LayoutDashboard },
   { id: "biblioteca", rotulo: "Biblioteca", Icone: Library },
-  { id: "questoes", rotulo: "Questões comentadas", Icone: ListChecks },
+  { id: "questoes", rotulo: "Questões", Icone: ListChecks },
   { id: "sites", rotulo: "Configurações", Icone: Globe },
 ] as const;
 
@@ -167,8 +165,6 @@ export default function App() {
           <Scale size={16} strokeWidth={1.75} className="text-brass" /> Vade Mecum
         </button>
 
-        <SyncCelular />
-        <EscolhaTema />
       </aside>
 
       <div className="min-w-0 flex-1">

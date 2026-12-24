@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
-import { Smartphone } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { linkValido } from "../sync";
 import { CHAVE_LINK, sincronizar, backupNoDrive } from "../syncDb";
 
-/** Menu: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 2 min). */
+/** Configurações: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 2 min). */
 export default function SyncCelular() {
   const [link, setLink] = useState("");
   const [msg, setMsg] = useState("");
@@ -27,8 +26,7 @@ export default function SyncCelular() {
     setOcupado(false);
   }
   return (
-    <div className="mt-3 rounded-md border border-line p-3.5">
-      <div className="eyebrow flex items-center gap-1.5"><Smartphone size={12} /> Celular</div>
+    <div className="max-w-md">
       <input value={link} onChange={(e) => setLink(e.target.value)} placeholder="Link da ponte do Drive"
         className="mt-2 w-full rounded border border-line bg-paper px-2 py-1 text-[12px] outline-none focus:border-brass" />
       <button onClick={agora} disabled={ocupado}

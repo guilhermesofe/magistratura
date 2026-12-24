@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { open } from "@tauri-apps/plugin-dialog";
-import { BookOpen, Check, FileUp, X } from "lucide-react";
+import { BookOpen, Check, ChevronDown, FileUp, X } from "lucide-react";
 import { importarQuestoes, listarQuestoes, questoesDasAulas, responderQuestao, type Questao } from "../db";
 import type { PedidoQuestoes } from "./AgendaDia";
 import { misturar } from "../alternativas";
@@ -21,6 +21,7 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
   const [tema, setTema] = useState("");
   const [aviso, setAviso] = useState("");
   const [naBateria, setNaBateria] = useState(false); // com a bateria (ou as da aula) aberta, a lista comum some: uma questão na tela
+  const [filtrar, setFiltrar] = useState(false);
   const [importando, setImportando] = useState(false);
 
   const carregar = () => listarQuestoes().then(setLista).catch((e) => onErro(String(e)));
@@ -53,20 +54,9 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
 
   return (
     <div>
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <div className="eyebrow">Juiz de Direito · TJs (FGV, Vunesp, Cebraspe e outras)</div>
-          <h1 className="mt-1 font-display text-[30px] font-normal tracking-tight">Questões comentadas</h1>
-          {lista.length > 0 && (
-            <p className="mt-1 text-[13.5px] text-ink-3">
-              {lista.length} questões · {feitas.length} resolvidas{feitas.length ? ` · ${Math.round((acertos / feitas.length) * 100)}% de acerto` : ""}
-            </p>
-          )}
-        </div>
-        <button onClick={importar} disabled={importando}
-          className="flex items-center gap-1.5 rounded-md border border-line px-3 py-2 text-[13px] text-ink-2 hover:border-brass hover:text-ink disabled:opacity-50">
-          <FileUp size={14} /> {importando ? "Importando…" : "Importar pacote (.json)"}
-        </button>
+      <div className="flex flex-wrap items-baseline gap-4">
+        <h1 className="font-display text-[34px] font-normal tracking-tight">Questões</h1>
+        {feitas.length > 0 && <span className="text-[13px] text-ink-3">{feitas.length} resolvidas · {Math.round((acertos / feitas.length) * 100)}% de acerto</span>}
       </div>
       {aviso && <p className="mt-3 text-[13px] text-brass">{aviso}</p>}
       {dasAulas && (
@@ -87,10 +77,13 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
       )}
       {lista.length > 0 && <BateriaEnam lista={lista} onFim={carregar} onAtiva={setNaBateria} iniciarCom={pedido?.tipo === "bateria" ? pedido.n : undefined} />}
       {lista.length === 0 ? (
-        <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. Importe o arquivo <b>prumo-questoes.json</b>.</p>
+        <p className="mt-10 text-[14px] text-ink-3">Nenhuma questão ainda. <button onClick={importar} disabled={importando} className="underline hover:text-ink">{importando ? "Importando…" : "Importar o pacote (.json)"}</button></p>
       ) : !naBateria && !dasAulas?.some((a) => a.lista.length) && (
         <>
-          <div className="mt-6 flex flex-wrap gap-2">
+          <button onClick={() => setFiltrar(!filtrar)} aria-expanded={filtrar} className="mt-6 flex items-center gap-1 text-[13px] text-ink-3 hover:text-ink">
+            {[materia || "Todas as matérias", tema, prova, so === "novas" ? "não resolvidas" : so === "erradas" ? "que errei" : ""].filter(Boolean).join(" · ")} <ChevronDown size={14} className={`transition-transform ${filtrar ? "rotate-180" : ""}`} />
+          </button>
+          {filtrar && <div className="surgir mt-3 flex flex-wrap items-center gap-2">
             <select id="q-materia" value={materia} onChange={(e) => { setMateria(e.target.value); setTema(""); }} className={sel}>
               <option value="">Todas as matérias</option>
               {materias.map((m) => <option key={m}>{m}</option>)}
@@ -110,9 +103,9 @@ export default function Questoes({ onErro, pedido }: { onErro: (e: string) => vo
               <option value="novas">Não resolvidas</option>
               <option value="erradas">Que errei</option>
             </select>
-            <span className="self-center text-[12.5px] text-ink-3">{visiveis.length} questões</span>
-          </div>
-          <div className="mt-5">
+            <button onClick={importar} disabled={importando} title="Importar um pacote de questões (.json)" className="ml-auto flex items-center gap-1.5 text-[12.5px] text-ink-3 hover:text-ink disabled:opacity-50"><FileUp size={14} /> {importando ? "Importando…" : "Importar pacote"}</button>
+          </div>}
+          <div className="mt-4">
             <UmaPorVez key={[materia, tema, prova, so].join("|")} lista={visiveis} onRespondida={carregar} />
           </div>
         </>

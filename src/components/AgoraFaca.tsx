@@ -50,20 +50,20 @@ export default function AgoraFaca({ cartoes, gavetas }: { cartoes: Record<string
 
   return (
     <>
-      <section data-agora className="mb-6 rounded-xl bg-ink p-6 text-paper">
-        <div className="flex items-center gap-3 text-[12px] text-paper/60">
+      <section data-agora className="mb-6 rounded-xl bg-heroi p-6 text-heroi-tinta">
+        <div className="flex items-center gap-3 text-[12px] text-heroi-tinta/60">
           <span className="num shrink-0">{passo ? `${Math.max(1, hoje.indexOf(passo) + 1)} de ${hoje.length}` : "Dia completo"}</span>
-          <div className="h-1 flex-1 overflow-hidden rounded-full bg-paper/15"><div className="h-full rounded-full bg-brass transition-[width] duration-500" style={{ width: `${hoje.length ? (prontos / hoje.length) * 100 : 100}%` }} /></div>
+          <div className="h-1 flex-1 overflow-hidden rounded-full bg-heroi-tinta/15"><div className="h-full rounded-full bg-brass transition-[width] duration-500" style={{ width: `${hoje.length ? (prontos / hoje.length) * 100 : 100}%` }} /></div>
         </div>
         <h1 className="mt-3 font-display text-[34px] leading-tight">{!passo ? "Por hoje é só." : feito ? (extra ? "Mais uma aula." : "Feito.") : `${passo.titulo}.`}</h1>
-        <p className="mt-1 text-[14.5px] text-paper/75">{!passo ? "Você terminou tudo. Pode descansar." : feito ? (daVez ? `Agora vem: ${daVez.titulo.toLowerCase()}.` : "Era o último passo de hoje.") : detalheDe(passo.id)}</p>
+        <p className="mt-1 text-[14.5px] text-heroi-tinta/75">{!passo ? "Você terminou tudo. Pode descansar." : feito ? (daVez ? `Agora vem: ${daVez.titulo.toLowerCase()}.` : "Era o último passo de hoje.") : detalheDe(passo.id)}</p>
         {passo && (
           <div className="mt-4 flex flex-wrap items-center gap-2">
-            {passo.id === "simulado" && !feito && <button onClick={() => openUrl("https://g7juridico.com.br").catch(() => {})} className="rounded-md bg-brass px-4 py-2.5 text-[14px] font-semibold text-ink">Abrir o G7</button>}
-            {(feito || !COM_BOTAO.includes(passo.id)) && <button onClick={terminei} className={`flex items-center gap-1.5 rounded-md px-4 py-2.5 text-[14px] font-semibold ${cartao && !feito ? "border border-paper/30 text-paper hover:border-paper" : "bg-brass text-ink"}`}>
+            {passo.id === "simulado" && !feito && <button onClick={() => openUrl("https://g7juridico.com.br").catch(() => {})} className="rounded-md bg-brass px-4 py-2.5 text-[14px] font-semibold text-[#171a21]">Abrir o G7</button>}
+            {(feito || !COM_BOTAO.includes(passo.id)) && <button onClick={terminei} className={`flex items-center gap-1.5 rounded-md px-4 py-2.5 text-[14px] font-semibold ${cartao && !feito ? "border border-heroi-tinta/30 text-heroi-tinta hover:border-heroi-tinta" : "bg-brass text-[#171a21]"}`}>
               {feito ? <>Próximo <ArrowRight size={15} /></> : <><Check size={15} /> Terminei</>}
             </button>}
-            {!feito && daVez && hoje.length - prontos > 1 && <button onClick={() => { gravar(pular(agora.current, passo.id)); setPreso(null); }} className={`py-2.5 text-[13px] text-paper/60 hover:text-paper ${COM_BOTAO.includes(passo.id) ? "" : "px-3"}`}>Deixar para depois</button>}
+            {!feito && daVez && hoje.length - prontos > 1 && <button onClick={() => { gravar(pular(agora.current, passo.id)); setPreso(null); }} className={`py-2.5 text-[13px] text-heroi-tinta/60 hover:text-heroi-tinta ${COM_BOTAO.includes(passo.id) ? "" : "px-3"}`}>Deixar para depois</button>}
           </div>
         )}
       </section>

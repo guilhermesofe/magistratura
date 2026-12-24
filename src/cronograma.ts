@@ -55,9 +55,14 @@ export function pesos(des: Desempenho[]): Record<string, number> {
   return out;
 }
 
-/** Ritmo necessário: aulas novas que faltam ÷ dias até o fim da Cobertura (mês 8). */
-export function ritmoNecessario(faltam: number, hoje: string) {
-  const fimCobertura = dia(INICIO); fimCobertura.setMonth(fimCobertura.getMonth() + 8);
-  const dias = Math.max(1, Math.round((fimCobertura.getTime() - dia(hoje).getTime()) / 86_400_000));
-  return { dias, porDia: faltam / dias, cabe: faltam <= dias, fimCobertura: iso(fimCobertura) };
+/**
+ * Ritmo das aulas novas até o fim da Cobertura (mês 8). "saldo" compara com o recomeço (INICIO):
+ * aulas feitas menos as que já deveriam estar feitas, contando só os dias que já terminaram (>0 na frente, <0 atrás).
+ */
+export function ritmoNecessario(faltam: number, hoje: string, feitas = 0) {
+  const inicio = dia(INICIO), fimCobertura = dia(INICIO); fimCobertura.setMonth(fimCobertura.getMonth() + 8);
+  const entre = (a: Date, b: Date) => Math.round((b.getTime() - a.getTime()) / 86_400_000);
+  const dias = Math.max(1, entre(dia(hoje), fimCobertura)), todos = entre(inicio, fimCobertura);
+  const passados = Math.min(todos, Math.max(0, entre(inicio, dia(hoje))));
+  return { dias, porSemana: (faltam / dias) * 7, saldo: feitas - Math.floor(((faltam + feitas) * passados) / todos), fimCobertura: iso(fimCobertura) };
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { calcularRitmo, formatarHoras } from "./ritmo";
+import { calcularRitmo, formatarHoras, horasEstimadas } from "./ritmo";
 
 const base = { fim: "2027-05-25", base: "2026-12-02", horasBase: 343, horasRestantes: 343, velocidade: 1.5 };
 
@@ -41,4 +41,10 @@ describe("prazo que estica até o limite", () => {
     const r = calcularRitmo(c, "2027-09-01");
     expect(r.prazo).toBe("2028-03-22");
   });
+});
+
+it("horas que faltam descontam as aulas concluídas", () => {
+  expect(horasEstimadas(398, 152, 0)).toBe(398);
+  expect(horasEstimadas(400, 150, 50)).toBe(300);
+  expect(horasEstimadas(10, 0, 0)).toBe(10);
 });

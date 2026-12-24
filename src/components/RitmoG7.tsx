@@ -2,27 +2,35 @@ import { useEffect, useState } from "react";
 import { Hourglass } from "lucide-react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { dataLocal } from "../sm2";
-import { calcularRitmo, formatarHoras, type ConfigRitmo } from "../ritmo";
+import { aulasConcluidasDesde, aulasNovasQueFaltam } from "../conteudo";
+import { somarDias } from "../vida";
+import { calcularRitmo, formatarHoras, horasEstimadas, type ConfigRitmo } from "../ritmo";
 
 const CHAVE = "g7.ritmo";
 
 /** Faixa no topo de "Revisões de hoje": horas de vídeo do G7 que faltam e a meta da semana até o fim do acesso (g7.ritmo.fim). */
 export default function RitmoG7({ onErro }: { onErro: (e: string) => void }) {
-  const [c, setC] = useState<ConfigRitmo | null>(null);
+  const [c, setC] = useState<ConfigRitmo | null>(null); // com as horas de hoje já estimadas
+  const [guardado, setGuardado] = useState<ConfigRitmo | null>(null);
   const [editando, setEditando] = useState(false);
   const [texto, setTexto] = useState("");
-  useEffect(() => { lerPreferencia(CHAVE).then((v) => v && setC(JSON.parse(v))).catch((e) => onErro(String(e))); }, []);
-  if (!c) return null;
+  const estimar = async (g: ConfigRitmo) => {
+    // as aulas do próprio dia (o digitado ou o da base) já estão na conta; por isso só vale o que for concluído a partir do dia seguinte
+    const [faltam, feitas] = await Promise.all([aulasNovasQueFaltam(), aulasConcluidasDesde(somarDias(g.em ?? g.base, 1))]);
+    setGuardado(g); setC({ ...g, horasRestantes: horasEstimadas(g.horasRestantes, faltam, feitas) });
+  };
+  useEffect(() => { lerPreferencia(CHAVE).then((v) => (v ? estimar(JSON.parse(v)) : undefined)).catch((e) => onErro(String(e))); }, []);
+  if (!c || !guardado) return null;
 
   const r = calcularRitmo(c, dataLocal());
-  // Folga de até uma semana de meta conta como "no ritmo" (as horas só são atualizadas uma vez por semana).
+  // Folga de até uma semana de meta conta como "no ritmo" (as horas são estimadas pelas aulas concluídas).
   const tolerancia = r.porSemana * c.velocidade;
   const atrasado = r.folga < -tolerancia;
   const salvar = async () => {
     const h = Number(texto.replace(",", "."));
     if (!(h >= 0)) return;
-    const novo = { ...c, horasRestantes: h };
-    try { await salvarPreferencia(CHAVE, JSON.stringify(novo)); setC(novo); setEditando(false); } catch (e) { onErro(String(e)); }
+    const novo = { ...guardado, horasRestantes: h, em: dataLocal() };
+    try { await salvarPreferencia(CHAVE, JSON.stringify(novo)); await estimar(novo); setEditando(false); } catch (e) { onErro(String(e)); }
   };
 
   return (

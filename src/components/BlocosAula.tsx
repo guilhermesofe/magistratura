@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { ArrowRight, BookOpen, Check, ListChecks } from "lucide-react";
-import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, proximaAulaNova, salvarPreferencia, listarAulas, anotacoesDoItem, type PdfDaBiblioteca, type ProximaAula } from "../db";
+import { concluirInedita, lerArquivo, lerPreferencia, listarPdfsDaBiblioteca, aulaDoDia, proximaAulaNova, salvarPreferencia, listarAulas, type PdfDaBiblioteca, type ProximaAula } from "../db";
 import { registrarFoco } from "../vidaDb";
 import { dataLocal } from "../sm2";
 import { abrirVadeMecum } from "./BotaoVadeMecum";
@@ -25,11 +25,7 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
   const [buscaAula, setBuscaAula] = useState("");
   const abrirLista = () => listarAulas().then((l) => { setBuscaAula(""); setAulas(l); }).catch((e) => onErro(String(e)));
   const [jaVista, setJaVista] = useState(false);
-  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setFicha(null); setInicio(null); setFeitos(0); setProxima(a); };
-
-  // Ficha da aula: as anotações presas a ela (doutrina, resumos)
-  const [ficha, setFicha] = useState<{ id: number; tipo: string; texto: string }[] | null>(null);
-  const verFicha = () => { if (ficha) { setFicha(null); return; } if (proxima) anotacoesDoItem(proxima.id).then(setFicha).catch((e) => onErro(String(e))); };
+  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setInicio(null); setFeitos(0); setProxima(a); };
 
   // Passo da aula: guardado na aula (continua no outro dia) e no dia (o "Agora" sabe se terminou)
   const chaveDia = `aula.leitura.${dataLocal()}`;
@@ -134,12 +130,6 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
 
       {aulas && <ListaAulas aulas={aulas} busca={buscaAula} setBusca={setBuscaAula} escolher={escolher} />}
 
-      {ficha && (
-        <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-paper px-4 py-3 text-[13.5px]">
-          {ficha.length === 0 ? <div className="text-ink-3">Esta aula ainda não tem anotações.</div>
-            : ficha.map((n) => <div key={n.id} className="mb-3 whitespace-pre-wrap border-b border-line pb-3 last:border-0">{n.texto.replace(/\n?🔎.*$/s, "")}</div>)}
-        </div>
-      )}
 
       {pdfs && (
         <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-surface px-4 py-2 text-[13px]">
@@ -170,7 +160,6 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
           { rotulo: "Escolher outra aula", fazer: aulas ? () => setAulas(null) : abrirLista },
           ...(!mais ? [{ rotulo: "Mais…", fazer: () => setMais(true) }] : [
           ...(feitos > 0 ? [{ rotulo: "← Voltar à leitura", fazer: () => salvar(0) }] : []),
-          { rotulo: ficha ? "Fechar a ficha" : "Ficha da aula", fazer: verFicha },
           ...(feitos !== 1 && proxima ? [{ rotulo: "Questões", fazer: () => salvar(1) }] : []),
           { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
           { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) }]),

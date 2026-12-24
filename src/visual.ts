@@ -7,5 +7,5 @@ export function aplicarTema() {
   document.documentElement.dataset.tema = escuroAgora(temaEscolhido(), new Date().getHours()) ? "escuro" : "claro";
 }
 export function escolherTema(t: Tema) { localStorage.setItem(CHAVE, t); aplicarTema(); }
-/** Liga o tema e confere a hora a cada minuto (o "dia e noite" troca sozinho). */
-export function iniciarTema() { aplicarTema(); setInterval(aplicarTema, 60_000); }
+/** Liga o tema e confere a hora a cada minuto (o "dia e noite" troca sozinho). Trocou numa janela, troca nas outras na hora. */
+export function iniciarTema() { aplicarTema(); setInterval(aplicarTema, 60_000); window.addEventListener("storage", (e) => { if (e.key === CHAVE) aplicarTema(); }); }

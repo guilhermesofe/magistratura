@@ -1,3 +1,5 @@
+import EscolhaTema from "./EscolhaTema";
+import SyncCelular from "./SyncCelular";
 import { EditarSessoes } from "./EditarSessoes";
 import { useEffect, useState } from "react";
 import { Check, ChevronDown, ExternalLink, KeyRound, Link2, Search } from "lucide-react";
@@ -16,9 +18,9 @@ export default function SitesContas({ materias, onSalvo, onErro }: {
 }) {
   return (
     <div>
-      <div className="eyebrow"><span className="text-brass">§</span> Configurações</div>
-      <h1 className="mt-2 font-display text-[34px] font-normal tracking-tight">Logins, sessões e filtros</h1>
-      <div className="mb-6" />
+      <h1 className="mb-6 font-display text-[34px] font-normal tracking-tight">Configurações</h1>
+      <EscolhaTema />
+      <Dobra titulo="Celular"><SyncCelular /></Dobra>
       <Dobra titulo="Sessões do Arthur"><EditarSessoes onSalvo={onSalvo} onErro={onErro} /></Dobra>
       <Dobra titulo="Logins dos sites">
       <p className="mb-4 max-w-2xl text-[13px] text-ink-3">A senha fica no cofre do Windows e só preenche a tela de entrada; você clica em “Entrar”.</p>
