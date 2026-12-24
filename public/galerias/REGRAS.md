@@ -362,3 +362,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Mezanino em `.glb`: caminho, posição, rotação, escala e bronze em `MEZANINO_GLB`. Sem arquivo, fica a passarela feita em código.
 - Uma obra por contraforte, abaixo do trilho de bronze, deitada junto com a parede; escultura nunca fecha a passarela.
 - IDEIA GUARDADA para uma próxima sala de Tributário (aprovada pelo usuário em 24/12): telhado de arcos de madeira repetidos, com claraboias entre eles, como um galpão naval antigo. Fazer do zero, leve (inspiração: Slip 3 do estaleiro de Chatham).
+- MATERIAIS (24/12, regra do usuário): usar primeiro os que ELE enviou (`public/modelos/superfícies` e os `.glb` do repositório), com a cor e o relevo da própria foto; nunca "lavar" a cor e repintar. Conferir de perto antes de publicar.

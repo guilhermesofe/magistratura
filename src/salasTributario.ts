@@ -68,6 +68,7 @@ export const lugarTributario = (i: number) => LUGARES_TRIBUTARIO[i % LUGARES_TRI
 
 /* ============ MATERIAIS ============ */
 const foto = (url: string, cor: boolean) => { const t = new THREE.Texture(); t.userData.url = url; if (cor) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = cor ? 4 : 1; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
+const largo = (t: THREE.Texture, k: number) => { t.repeat.set(k, k); return t; };
 /** O que o metal reflete: fendas frias em cima, pedra escura em volta e o âmbar do rodapé. */
 let reflexo: THREE.CanvasTexture | null = null;
 const cofre = () => { if (reflexo) return reflexo; const c = document.createElement("canvas"); c.width = 256; c.height = 128; const x = c.getContext("2d")!, g = x.createLinearGradient(0, 0, 0, 128);
@@ -95,7 +96,7 @@ vec3 luzDaFortaleza(vec3 p, vec3 n, vec3 g) {
   float k = clamp(floor((-p.z - ${(CF / 2).toFixed(1)}) / ${PASSO.toFixed(1)}), 0.0, ${(N - 2).toFixed(1)}), zc = -(k * ${PASSO.toFixed(1)} + ${(CF + BAIA / 2).toFixed(2)}); // a fita no pé do painel de corten mais perto
   vec3 f = vec3(s * 7.22, 0.02, clamp(p.z, zc - ${(BAIA / 2 - 0.05).toFixed(2)}, zc + ${(BAIA / 2 - 0.05).toFixed(2)})) - p; float r = length(f);
   float dentro = max(step(${(PE - 0.02).toFixed(2)}, ax) * step(abs(p.z - zc), ${(BAIA / 2 + 0.02).toFixed(2)}), piso);
-  total += vec3(1.0, 0.56, 0.22) * dentro * (clamp(dot(n, f / max(r, 0.01)), 0.0, 1.0) + 0.3) * 2.6 / (0.25 + r + 0.75 * r * r) * smoothstep(5.5, 1.0, r);
+  total += vec3(1.0, 0.66, 0.36) * dentro * (clamp(dot(n, f / max(r, 0.01)), 0.0, 1.0) + 0.3) * 1.7 / (0.25 + r + 0.75 * r * r) * smoothstep(5.5, 1.0, r);
   return total * 3.14159;
 }`;
 interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number }
@@ -123,18 +124,17 @@ export function materiaisTributario() {
     };
     m.customProgramCacheKey = () => `tributario${lado}`; return Object.assign(m, { relevo: rel });
   };
-  const T = "/galerias/salas/tributario/", trav = "/galerias/salas/civica/travertino.jpg", ardosia: OpMineral = { rough: 0.9, relevo: 0.8, lado: 4 };
-  const bronze = () => mineral(`${T}concreto.jpg`, 0x94785c, { rough: 0.4, metal: 0.9, relevo: 0.4, lado: 2.4, brilho: 1.6 });
+  const T = "/galerias/salas/tributario/", ardosia: OpMineral = { rough: 0.9, lado: 2.6 }; // as pedras são as do usuário (scripts/pedra-tributario.py): a cor da foto manda, aqui só se acerta o claro
   return { paraSala,
-    ardosia: mineral(`${T}ardosia.jpg`, 0x4a5351, { ...ardosia, placa: [CF / 2, 1.72, 0] }), ardosiaAlta: mineral(`${T}ardosia.jpg`, 0x4a5351, { ...ardosia, placa: [CF / 2, 3.2, 0] }),
-    corten: mineral(`${T}corten.jpg`, 0x84452f, { rough: 0.65, metal: 0.45, placa: [BAIA / 2, 2.6, 0], lado: 2.6, brilho: 0.7 }),
-    travertino: mineral(trav, 0xc8b9a6, { rough: 0.85, placa: [CF / 2, 1.25, 0], relevo: 2.4 }, 0.75),
-    calcario: mineral(trav, 0x8a847b, { rough: 0.95, placa: [1.8, 0.9, 1], relevo: 0.7 }, 0.75),
-    concreto: mineral(`${T}concreto.jpg`, 0x8b8781, { rough: 0.92, placa: [2.55, 2.45, 0], lado: 2.4 }), viga: mineral(`${T}concreto.jpg`, 0x6d6964, { rough: 0.92, lado: 2.4 }),
-    basalto: mineral(`${T}rocha.jpg`, 0x55585b, { rough: 0.9, lado: 1.3, relevo: 0.9 }), bronze: bronze(),
+    ardosia: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 1.72, 0] }), ardosiaAlta: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 3.2, 0] }),
+    corten: mineral(`${T}corten.jpg`, 0x75807c, { rough: 0.65, metal: 0.3, placa: [BAIA / 2, 2.6, 0], lado: 2.4, brilho: 0.7 }),
+    travertino: mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
+    calcario: mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }),
+    concreto: mineral(`${T}concreto.jpg`, 0x85817b, { rough: 0.92, placa: [2.55, 2.45, 0], lado: 2.4 }), viga: mineral(`${T}concreto.jpg`, 0x6d6964, { rough: 0.92, lado: 2.4 }),
+    basalto: mineral(`${T}rocha.jpg`, 0x46484a, { rough: 0.9, lado: 1.3, relevo: 0.8 }), bronze: ouro({ color: 0x84684a, metalness: 0.9, roughness: 0.4, envMap: cofre(), envMapIntensity: 1.5 }, { mapa: largo(foto("/galerias/placas/bronze.webp", true), 0.45), media: 0.12 }), // bronze envelhecido: o metal polido das galerias, em tom de bronze
     latao: ouro({ color: 0xc5a059, metalness: 0.95, roughness: 0.3 }), // latão escovado desta sala (cor pedida pelo usuário), com os riscos do ouro
     ceu: new THREE.MeshBasicMaterial({ color: 0xf2f7fb }), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
-    nevoa: new THREE.MeshBasicMaterial({ color: 0x7e6f5a }), // a névoa no fundo do vale, para quem olha do alto
+    nevoa: new THREE.MeshBasicMaterial({ color: 0x706558 }), // a névoa no fundo do vale, para quem olha do alto
     fora: new THREE.MeshBasicMaterial({ map: foto(`${T}desfiladeiro.jpg`, true), side: THREE.BackSide, fog: false }) };
 }
 export type MateriaisTributario = ReturnType<typeof materiaisTributario>;
