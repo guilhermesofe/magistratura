@@ -1,15 +1,16 @@
+import { perguntar } from "../perguntar";
 import { useEffect, useState } from "react";
-import { Check, ChevronDown, ChevronRight, Inbox, Plus, Trash2 } from "lucide-react";
+import { Check, ChevronDown, ChevronRight, Inbox, Trash2 } from "lucide-react";
 import { dataLocal } from "../sm2";
 import { horaDoTurno, tresDeHoje, type Turno } from "../casa";
 import { adiarCasa, casaDoDia, marcarCasa, type CasaDoDia } from "../casaDb";
 import { sincronizar } from "../syncDb";
-import { diasAte, duracao, interpretar, minutos, passosPara, reais, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
+import { diasAte, duracao, interpretar, minutos, passosPara, somarDias, deIso, cabeNoDia, type Sugestao } from "../vida";
 import {
-  anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, excluirTarefa, lerHoraParar, listarEntrada,
-  marcarCompromisso, pagarConta, passarTarefasParaAmanha, salvarCompromisso, salvarConta,
+  compromissosDe, concluirTarefa, excluirCompromisso, excluirTarefa, lerHoraParar, listarEntrada,
+  marcarCompromisso, passarTarefasParaAmanha, salvarCompromisso, salvarConta,
   salvarTarefa, tarefasAbertas, encerrarDia, tarefasFeitasHoje, triarEntrada,
-  type Compromisso, type Conta, type Entrada, type Tarefa,
+  type Compromisso, type Entrada, type Tarefa,
 } from "../vidaDb";
 
 const TIPO = { tarefa: "Tarefa", compromisso: "Compromisso", conta: "Conta" } as const;
@@ -21,21 +22,20 @@ const dataCurta = (d: string, hoje: string) => {
   return deIso(d).toLocaleDateString("pt-BR", { weekday: "short", day: "2-digit", month: "2-digit" });
 };
 
-/** Primeira parte da gaveta Vida (tela inicial): casa, o que fazer hoje, compromissos, contas e a caixa de entrada. Uma coisa de cada vez. */
+/** Gaveta Vida (tela inicial): Rotina (casa) e Sessões do Arthur; tarefas, outros compromissos e recados do celular só aparecem quando existem. */
 export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
   const hoje = dataLocal();
   const [tarefas, setTarefas] = useState<Tarefa[]>([]);
   const [feitas, setFeitas] = useState<Tarefa[]>([]);
   const [comps, setComps] = useState<Compromisso[]>([]);
-  const [contas, setContas] = useState<Conta[]>([]);
   const [caixa, setCaixa] = useState<Entrada[]>([]);
   const [parar, setParar] = useState("22:30");
 
   const carregar = () => Promise.all([
-    tarefasAbertas(), tarefasFeitasHoje(), compromissosDe(hoje, somarDias(hoje, 1)), contasAbertas(), listarEntrada(),
+    tarefasAbertas(), tarefasFeitasHoje(), compromissosDe(hoje, somarDias(hoje, 30)), listarEntrada(),
     lerHoraParar(),
-  ]).then(([t, f, c, ct, cx, p]) => {
-    setTarefas(t); setFeitas(f); setComps(c); setContas(ct); setCaixa(cx); setParar(p);
+  ]).then(([t, f, c, cx, p]) => {
+    setTarefas(t); setFeitas(f); setComps(c); setCaixa(cx); setParar(p);
   }).catch((e) => onErro(String(e)));
   useEffect(() => { carregar(); }, []);
   const fazer = (p: Promise<unknown>) => p.then(carregar).catch((e) => onErro(String(e)));
@@ -43,24 +43,25 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
   const deHoje = tarefas.filter((t) => t.data && t.data <= hoje);
   const semData = tarefas.filter((t) => !t.data);
   const depois = tarefas.filter((t) => t.data && t.data > hoje).slice(0, 5);
-  const contasPerto = contas.filter((c) => diasAte(c.vencimento, hoje) <= 3);
+  const sessoes = comps.filter((c) => c.titulo.startsWith("Sessões do Arthur") && c.data <= somarDias(hoje, 6)), outros = comps.filter((c) => !c.titulo.startsWith("Sessões do Arthur"));
+  const ate = (c: Compromisso) => { const m = (minutos(c.hora!) + c.duracao_min) % 1440; return `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`; };
   const agora = new Date();
   const cabe = cabeNoDia(deHoje.reduce((s, t) => s + (t.minutos || 0), 0), agora.getHours() * 60 + agora.getMinutes(), minutos(parar));
 
   return (
     <div className="mb-3 grid gap-3">
       {deHoje.length > 0 && <p className="text-[13px] text-ink-3">{deHoje.length} {deHoje.length === 1 ? "tarefa" : "tarefas"} ({duracao(cabe.planejados)}) · livre até {parar}: {duracao(cabe.livres)}{!cabe.cabe && <span className="font-semibold text-brass"> — não cabe tudo; escolha o que passa para amanhã</span>}</p>}
-      <Anotar hoje={hoje} onSalvo={carregar} onErro={onErro} />
-
       <div className="grid gap-3">
         <CasaHoje hoje={hoje} onErro={onErro} />
 
-        {comps.length > 0 && <Bloco titulo="Compromissos" extra="hoje e amanhã">
-          {comps.map((c) => (
-            <Linha key={c.id} feito={!!c.feito} onMarcar={() => fazer(marcarCompromisso(c.id, !c.feito))}>
-              <span className="mr-2 tabular-nums text-ink-3">{c.data === hoje ? "" : "amanhã "}{c.hora ?? ""}</span>{c.titulo}
-              {c.local && <span className="text-ink-3"> · {c.local}</span>}
-              {c.sair_antes_min > 0 && c.hora && <span className="text-brass"> · sair {String(Math.floor((minutos(c.hora) - c.sair_antes_min) / 60)).padStart(2, "0")}:{String((minutos(c.hora) - c.sair_antes_min) % 60).padStart(2, "0")}</span>}
+        {sessoes.length > 0 && <Bloco titulo="Sessões do Arthur" extra="silêncio, não entrar no quarto">
+          {sessoes.map((c) => <div key={c.id} className="flex gap-3 py-1.5 text-[14px]"><span className="w-28 text-ink-3 first-letter:uppercase">{dataCurta(c.data, hoje)}</span>{c.hora && <span className="tabular-nums">{c.hora}{c.duracao_min ? ` às ${ate(c)}` : ""}</span>}</div>)}
+        </Bloco>}
+        {/* só aparece se você tiver marcado outro compromisso (ex.: pelo celular) */}
+        {outros.length > 0 && <Bloco titulo="Outros compromissos">
+          {outros.map((c) => (
+            <Linha key={c.id} feito={!!c.feito} onMarcar={() => fazer(marcarCompromisso(c.id, !c.feito))} onExcluir={async () => (await perguntar(`Excluir "${c.titulo}"?`, "Excluir")) && fazer(excluirCompromisso(c.id))}>
+              <span className="mr-2 tabular-nums text-ink-3">{dataCurta(c.data, hoje)} {c.hora ?? ""}</span>{c.titulo}{c.local && <span className="text-ink-3"> · {c.local}</span>}
             </Linha>
           ))}
         </Bloco>}
@@ -71,19 +72,6 @@ export default function DiaADia({ onErro }: { onErro: (e: string) => void }) {
           {deHoje.length > 0 && (
             <button onClick={() => fazer(passarTarefasParaAmanha().then(() => encerrarDia()))} className="mt-2 text-[12.5px] text-ink-3 underline hover:text-ink">Encerrar o dia: passar o que sobrou para amanhã</button>
           )}
-        </Bloco>}
-
-        {contasPerto.length > 0 && <Bloco titulo="Contas" extra="vencendo">
-          {contasPerto.map((c) => {
-            const n = diasAte(c.vencimento, hoje);
-            return (
-              <div key={c.id} className="flex items-center gap-3 border-b border-line py-2 text-[14px] last:border-0">
-                <div className="min-w-0 flex-1">{c.nome} <span className="text-ink-3">· {reais(c.valor_centavos)}</span></div>
-                <span className={`text-[12px] ${n < 0 ? "font-semibold text-red-600" : n <= 2 ? "font-semibold text-brass" : "text-ink-3"}`}>{n < 0 ? `venceu há ${-n}d` : dataCurta(c.vencimento, hoje)}</span>
-                <button onClick={() => fazer(pagarConta(c))} className="rounded-md border border-line px-2.5 py-1 text-[12.5px] hover:border-brass">Paguei</button>
-              </div>
-            );
-          })}
         </Bloco>}
 
         {(semData.length > 0 || depois.length > 0) && (
@@ -116,32 +104,6 @@ async function salvarSugestao(s: Sugestao) {
   if (s.tipo === "conta") return salvarConta({ nome: s.titulo, valor_centavos: s.valor, vencimento: s.data ?? dataLocal(), repete: s.repete, observacao: null });
   if (s.tipo === "compromisso") return salvarCompromisso({ titulo: s.titulo, data: s.data ?? dataLocal(), hora: s.hora, duracao_min: 60, local: null, sair_antes_min: 0 });
   return salvarTarefa({ titulo: s.titulo, data: s.data ?? dataLocal(), minutos: 15, passos: passosPara("tarefa", s.titulo).map((t) => ({ t, ok: false })) });
-}
-
-/** Uma linha só: escreve do jeito que fala ("pagar luz dia 10 R$ 180", "dentista sexta 16h", "limpar o Jimmy"). */
-function Anotar({ hoje, onSalvo, onErro }: { hoje: string; onSalvo: () => void; onErro: (e: string) => void }) {
-  const [texto, setTexto] = useState("");
-  const s = texto.trim() ? interpretar(texto, hoje) : null;
-  const ok = (p: Promise<unknown>) => p.then(() => { setTexto(""); onSalvo(); }).catch((e) => onErro(String(e)));
-  return (
-    <section className="rounded-lg border border-line bg-surface p-4">
-      <div className="flex gap-2">
-        <input value={texto} onChange={(e) => setTexto(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && s) ok(salvarSugestao(s)); }}
-          placeholder='Anote aqui: "pagar luz dia 10 R$ 180", "dentista sexta 16h", "limpar o Jimmy"'
-          className="w-full rounded-md border border-line bg-paper px-3 py-2.5 text-[14px] outline-none focus:border-brass" />
-        <button disabled={!s} onClick={() => s && ok(salvarSugestao(s))} className="flex items-center gap-1.5 rounded-md bg-brand px-3.5 text-[13px] font-semibold text-brand-ink disabled:opacity-40"><Plus size={14} /> Salvar</button>
-      </div>
-      {s && (
-        <div className="mt-2 flex flex-wrap items-center gap-2 text-[12.5px] text-ink-3">
-          Vai virar <span className="rounded-full border border-brass px-2 py-0.5 text-ink">{TIPO[s.tipo]}</span>
-          <b className="text-ink">{s.titulo || "…"}</b>
-          {s.data && <span>· {dataCurta(s.data, hoje)}</span>}{s.hora && <span>· {s.hora}</span>}
-          {s.valor != null && <span>· {reais(s.valor)}</span>}{s.repete !== "nao" && <span>· {s.repete}</span>}
-          <button onClick={() => ok(anotarEntrada(texto))} className="ml-auto underline hover:text-ink">Só guardar na caixa de entrada</button>
-        </div>
-      )}
-    </section>
-  );
 }
 
 function ItemTarefa({ t, hoje, fazer }: { t: Tarefa; hoje: string; fazer: (p: Promise<unknown>) => void }) {
