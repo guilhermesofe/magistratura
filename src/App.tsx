@@ -174,6 +174,8 @@ export default function App() {
             <div className="flex min-w-0 flex-1 items-center gap-3">
               <button onClick={() => setMenu(!menu)} aria-label={menu ? "Fechar menu" : "Menu"} title="Menu" className="rounded-md p-1.5 text-ink-3 hover:bg-sunken hover:text-ink">{menu ? <X size={18} /> : <MenuIcone size={18} />}</button>
               {aba !== "hoje" && <button onClick={() => { setAba("hoje"); setMenu(false); }} className="text-[13px] text-ink-2 hover:text-ink">← Agora</button>}
+              {/* Agora · Meu dia · Vida · Andamento: sempre à vista, sem descer a tela (quem preenche é o AgoraFaca) */}
+              <div id="abas-agora" className={aba === "hoje" ? "" : "hidden"} />
             </div>
             <span className="hidden text-[13px] text-ink-3 sm:block">{new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" })}</span>
             <RelogioTimer />

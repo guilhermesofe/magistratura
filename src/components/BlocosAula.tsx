@@ -128,6 +128,18 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
         </div>
       )}
 
+      <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[12.5px]">
+        {[
+          { rotulo: "Escolher outra aula", fazer: aulas ? () => setAulas(null) : abrirLista },
+          ...(!mais ? [{ rotulo: "Mais…", fazer: () => setMais(true) }] : [
+          ...(feitos > 0 ? [{ rotulo: "← Voltar à leitura", fazer: () => salvar(0) }] : []),
+          ...(feitos !== 1 && proxima ? [{ rotulo: "Questões", fazer: () => salvar(1) }] : []),
+          { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
+          { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) }]),
+        ].map((b) => (
+          <button key={b.rotulo} onClick={b.fazer} className="text-ink-3 hover:text-ink">{b.rotulo}</button>
+        ))}
+      </div>
       {aulas && <ListaAulas aulas={aulas} busca={buscaAula} setBusca={setBuscaAula} escolher={escolher} />}
 
 
@@ -152,21 +164,8 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
       )}
 
       {feitos === 1 && proxima && (
-        <QuestoesDaSessao itemId={proxima.id} materiaId={proxima.materia_id} inedita onPendentes={onPendentes} onErro={onErro} />
+        <QuestoesDaSessao itemId={proxima.id} materiaId={proxima.materia_id} onPendentes={onPendentes} onErro={onErro} />
       )}
-
-      <div className="mt-3 flex flex-wrap gap-2 text-[12.5px]">
-        {[
-          { rotulo: "Escolher outra aula", fazer: aulas ? () => setAulas(null) : abrirLista },
-          ...(!mais ? [{ rotulo: "Mais…", fazer: () => setMais(true) }] : [
-          ...(feitos > 0 ? [{ rotulo: "← Voltar à leitura", fazer: () => salvar(0) }] : []),
-          ...(feitos !== 1 && proxima ? [{ rotulo: "Questões", fazer: () => salvar(1) }] : []),
-          { rotulo: "Vade Mecum", fazer: () => abrirVadeMecum() },
-          { rotulo: "Dizer o Direito", fazer: () => abrirSite("dizer", SITES.dizer.inicio).catch((e) => onErro(String(e))) }]),
-        ].map((b) => (
-          <button key={b.rotulo} onClick={b.fazer} className="rounded-md border border-line px-2.5 py-1.5 text-ink-2 hover:border-brass hover:text-ink">{b.rotulo}</button>
-        ))}
-      </div>
     </section>
   );
 }

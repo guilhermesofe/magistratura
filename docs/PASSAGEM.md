@@ -1,5 +1,7 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **Sem descer a tela (24/12, usuário):** Agora · Meu dia · Vida · Andamento ficam no cabeçalho fixo (`#abas-agora`, preenchido pelo `AgoraFaca`) e cada um abre no lugar do passo, que continua montado. Cartão do passo mais baixo quando há conteúdo. Questões da aula/revisão: uma por vez, com os números em cima (`QuestoesDaSessao`); as opções da aula ficam acima das questões.
+
 - **Claro e escuro (24/12):** conferidas todas as telas nos dois. Letras apagadas (`--ink-3`) com contraste de leitura; dourado de letra no claro é `--brass-letra`; o cartão do passo é escuro nos dois (`--heroi`), nada de caixa branca à noite. Trocar numa janela troca nas outras. Visual e Celular saíram do menu e estão em Configurações.
 - **Percentual do edital corrigido (24/12):** antes 1 aula vista já contava o tema inteiro, e os temas SEM aula seguravam o total em ~50%. Agora cada tema vale a fração de aulas vistas, só entre os temas com aula (`coberturaDoEdital`); os sem aula ficam na lista "Buracos". Revisado passa a contar o rodízio do Intensivo I (`ciclo_fixo.etapa >= 2`). O texto compara aulas FEITAS com o plano desde 19/12 (`ritmoNecessario().saldo`), não mais edital × tempo. `RitmoG7` desconta sozinho as horas das aulas concluídas (`horasEstimadas`; preferência ganhou `em`).
 - **Biblioteca e Questões enxutas (24/12):** Biblioteca: matéria, curso, lista; só avisa o que falta; "O que falta" abre a conferência. Questões: "Bateria de hoje", simulado e prova; filtros e importar ficam recolhidos.
