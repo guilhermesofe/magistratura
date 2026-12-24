@@ -46,13 +46,9 @@ alto = lambda a, n: np.asarray(Image.open(F + "enviados/" + a + "_disp_2k.png").
 def polido(nome, a, forca, q=84):
     c = lin(abre(f"enviados/{a}_diff_2k.jpg", N)); g = cinzento(c / c.mean()); h = alto(a, N); salva(nome, srgb(media(c ** 1.3)), q); relevo(nome, inclina(h - borra(h, 40, mode="wrap"), forca), (g - g.mean()) * -.3)
 polido("forma", "concrete_wall_009", 9); polido("escovado", "brushed_concrete_04", 5)
-# CORTEN: as manchas da ferrugem do usuário (rusty_metal_05). A metade de baixo (riscada) vira a de cima, espelhada; os restos de tinta clara são tapados pela ferrugem em volta
-def sem_riscos(a): o = np.roll(a, 960, 0)[:, ::-1]; y = np.arange(N); k = np.clip(np.minimum(y - 1000, 2030 - y) / 60, 0, 1).astype(np.float32).reshape(-1, *[1] * (a.ndim - 1)); return a * (1 - k) + o * k
-c = sem_riscos(lin(abre("enviados/rusty_metal_05_diff_2k.jpg", N))); h = sem_riscos(alto("rusty_metal_05", N)); g = cinzento(c)
-f = borra(np.clip((c[..., 0] / (c[..., 2] + .01) - 1.8) / 2, 0, 1) * np.clip((.34 - g) / .14, 0, 1), 1.5)[..., None]; fundo = borra(c * f, (30, 30, 0), mode="wrap") / (borra(f, (30, 30, 0), mode="wrap") + 1e-3)
-r = c * f + fundo * (1 - f); r = np.clip(r / r.mean((0, 1)), .2, 2.2) ** .42                    # inteira, ela vira camuflagem: entra como mancha sobre a chapa lisa (corten do BlenderKit)
-c = leva(tom(lin(abre("corten/foto0.png", N)), .8), "7E3A26", .6); c = c.mean((0, 1)) + (c - c.mean((0, 1))) * .6; c = c * r / r.mean((0, 1))
-salva("corten", srgb(np.clip(c, 0, 1)), 86); g = cinzento(c); n = inclina(borra(h, 1) - borra(h, 30, mode="wrap"), 5); n[..., :2] += (abre("corten/foto2.png", N)[..., :2] - .5) * .9; relevo("corten", n, (g - g.mean()) * -.6)
+# CORTEN: o "Rust Coarse 01" do usuário, com a cor da própria foto; só se igualam os clarões largos, para as placas casarem
+c = lin(abre("enviados/rust_coarse_01_diff_2k.jpg", N)); m = c.mean((0, 1)); print("corten, cor média", m); c = c / (borra(c, (260, 260, 0), mode="wrap") / m) ** .5; c = c * .4 / c.mean((0, 1)).max(); h = alto("rust_coarse_01", N); g = cinzento(c); g = g / g.mean()
+salva("corten", srgb(np.clip(c, 0, 1)), 86); relevo("corten", inclina(borra(h, .7) - borra(h, 40, mode="wrap"), 9), (g - 1) * -.25)
 # TRAVERTINO do usuário (Travertine Cross Cut), com o relevo dele, puxado para #C8B9A6
 c = lin(abre("travertino.png", N)); c = leva(tom(c, .8), "C8B9A6", .75, .55); salva("travertino", srgb(np.clip(c.mean((0, 1)) + (c - c.mean((0, 1))) * 1.25, 0, 1)), 86); relevo("travertino", abre("travertino-normal.png", N), cinzento(c) * -.4, 1.3)
 # CALCÁRIO do piso: o Pirineo serrado do usuário
