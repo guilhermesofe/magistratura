@@ -47,3 +47,5 @@ Créditos dos modelos 3D
 - `galerias/salas/tributario/ceu.jpg`: "Gold Sky Clouds HDRI", Ibrohim Toxirov — BlenderKit (0d3b4f5d-9770-4124-9579-48da7469164a), Royalty Free.
 - `ferramentas/galeria/pedestais/marmore-vermelho.glb` (guardado, não usado): "Pedestal", Treleau (https://sketchfab.com/Treleau) — Sketchfab, CC-BY 4.0.
 - `ferramentas/galeria/pedestais/mastro-leoes.glb` (guardado, não usado): "Pedestal to the flag pole", Geoffrey Marchal (https://sketchfab.com/geoffreymarchal) — Sketchfab, CC-BY-NC-SA 4.0 (só uso não comercial).
+- `ferramentas/galeria/pedestais/vaso-concreto-hexagonal.glb` (guardado, não usado): "Dual Brutal outdoor concrete hexagon flower pot", matousekfoto (https://sketchfab.com/matousekfoto) — Sketchfab, CC-BY 4.0.
+- `ferramentas/galeria/ideias/sala-luz-rasante.glb` (guardado, não usado): "VR Room [Light Baked]", abhayexe (https://sketchfab.com/abhayexe) — Sketchfab, CC-BY 4.0.
