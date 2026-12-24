@@ -80,7 +80,7 @@ const cofre = () => { if (reflexo) return reflexo; const c = document.createElem
 const LUZ = `
 vec3 luzDaFortaleza(vec3 p, vec3 n, vec3 g) {
   float ax = abs(p.x), s = p.x < 0.0 ? -1.0 : 1.0, piso = smoothstep(0.6, 0.9, g.y), forro = smoothstep(0.6, 0.9, -g.y), desce = max(12.2 - p.y, 0.0);
-  float ceu = mix(mix(0.34 + 1.25 * exp(-desce / 3.4), 0.36 + 0.34 * smoothstep(2.6, 6.4, ax) + 0.5 * smoothstep(3.5, 6.0, p.y) * smoothstep(3.8, 5.0, ax), piso), 0.09, forro);
+  float ceu = mix(mix(0.34 + 1.25 * exp(-desce / 3.4), 0.36 + 0.34 * smoothstep(2.6, 6.4, ax) + 0.5 * smoothstep(3.5, 6.0, p.y) * smoothstep(3.8, 5.0, ax), piso), 0.17, forro);
   float ritmo = smoothstep(0.55, 0.1, abs(mod(-p.z, 5.1) - 2.55)); // as vigas das fendas fazem sombra no alto da parede
   ceu *= 1.0 - 0.5 * ritmo * exp(-desce / 1.7) * (1.0 - piso);
   ceu *= clamp(0.34 + 1.36 * dot(n, normalize(vec3(-s * 0.55, 1.0, 0.12))), 0.04, 2.0) * mix(1.0, 0.7, piso);
@@ -88,6 +88,8 @@ vec3 luzDaFortaleza(vec3 p, vec3 n, vec3 g) {
   ceu *= 1.0 - 0.6 * sob;
   float canto = 1.0 - 0.45 * piso * exp(-max(${PE.toFixed(2)} - ax, 0.0) / 0.4) * step(p.y, 0.3) - 0.3 * (1.0 - piso) * exp(-p.y / 0.5);
   vec3 total = vec3(0.86, 0.94, 1.0) * ceu * canto + vec3(1.0, 0.86, 0.7) * 0.07;
+  float viga = smoothstep(9.9, 10.5, p.y) * (1.0 - piso) * (1.0 - forro); // as laterais das vigas acendem com o céu das fendas (ideia do "Brutalist Interior" do usuário)
+  total += vec3(0.88, 0.95, 1.0) * viga * (0.95 * clamp(n.x * s, 0.0, 1.0) * exp(-max(4.2 - ax, 0.0) / 1.7) + 0.38 * abs(n.z) * smoothstep(1.5, 4.2, ax));
   vec3 v = vec3(clamp(p.x, -5.0, 5.0), 4.5, -${C.toFixed(1)}) - p; float d = length(v); // janelas do fundo
   total += vec3(1.0, 0.9, 0.74) * 0.95 * exp(-d / 6.5) * clamp(dot(n, v / d) + 0.2, 0.0, 1.0) * canto;
   vec3 S = vec3(-0.40, 0.86, -0.32); float t = (10.9 - p.y) / S.y; vec3 q = p + S * t; float qx = abs(q.x); // sol pela fenda
@@ -130,7 +132,7 @@ export function materiaisTributario() {
     corten: mineral(`${T}corten.jpg`, 0x75807c, { rough: 0.65, metal: 0.3, placa: [BAIA / 2, 2.6, 0], lado: 2.4, brilho: 0.7 }),
     travertino: mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
     calcario: mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }),
-    concreto: mineral(`${T}concreto.jpg`, 0x85817b, { rough: 0.92, placa: [2.55, 2.45, 0], lado: 2.4 }), viga: mineral(`${T}concreto.jpg`, 0x6d6964, { rough: 0.92, lado: 2.4 }),
+    concreto: mineral(`${T}concreto.jpg`, 0x85817b, { rough: 0.92, placa: [2.55, 2.45, 0], lado: 4.8 }), viga: mineral(`${T}concreto.jpg`, 0x6d6964, { rough: 0.92, lado: 4.8 }),
     basalto: mineral(`${T}rocha.jpg`, 0x46484a, { rough: 0.9, lado: 1.3, relevo: 0.8 }), bronze: ouro({ color: 0x84684a, metalness: 0.9, roughness: 0.4, envMap: cofre(), envMapIntensity: 1.5 }, { mapa: largo(foto("/galerias/placas/bronze.webp", true), 0.45), media: 0.12 }), // bronze envelhecido: o metal polido das galerias, em tom de bronze
     latao: ouro({ color: 0xc5a059, metalness: 0.95, roughness: 0.3 }), // latão escovado desta sala (cor pedida pelo usuário), com os riscos do ouro
     ceu: new THREE.MeshBasicMaterial({ color: 0xf2f7fb }), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),
