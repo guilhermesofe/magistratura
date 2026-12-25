@@ -6,7 +6,7 @@ import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { ouro } from "./ouro";
 import { Pedreiro, type V3 } from "./pedreiro";
-import { folhaDeCorrer, FUROS, LUZ_FORA, pintarCanion, ROCHA_GLSL, solDeFora } from "./escadaNaRocha";
+import { aguaDoRio, folhaDeCorrer, FUROS, LUZ_FORA, pintarCanion, pintarMoita, ROCHA_GLSL, solDeFora } from "./escadaNaRocha";
 import { aguaDaNascente, construirNascente, GIRA_CEU, lugaresNascente, LUZ_NASCENTE, NASCENTE, pisoNascente, PORTA_NASCENTE, valeDaNascente } from "./salaNascente";
 
 // Sala 2 · A Nascente dos Tributos: planta, luz e água em salaNascente.ts.
@@ -152,7 +152,8 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
     // a parte de fora (escadaNaRocha.ts): a rocha de perto, o aço da escada do usuário, os batentes e o cânion
     penhasco: Object.assign(mineral(`${FORA}penhasco.jpg`, 0xffffff, { rough: 0.95, placa: largo2, lado: 7, relevo: 1.1, rocha: true }), { color: new THREE.Color(1.75, 1.85, 2.9) }) /* a foto é ocre: o rosado do cânion */, aco: mineral(`${FORA}aco.jpg`, 0x75787b, { rough: 0.5, metal: 0.55, placa: largo2, lado: 1, relevo: 0.4, brilho: 1.3 }),
     portal: mineral(`${T}liso.jpg`, 0xa39d94, { rough: 0.92, placa: largo2, lado: 1.6, relevo: 0.2 }), pisoTunel: mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }), folha: mineral(`${T}corten.jpg`, 0x777a78, { rough: 0.65, metal: 0.3, placa: largo2, lado: 2.4, brilho: 0.7 }),
-    canion: pintarCanion(new THREE.MeshBasicMaterial({ map: sala === "fora" ? fotoDoCanion(foto(`${FORA}canion.jpg`, true)) : null, side: THREE.DoubleSide, fog: false }), paraSala), ceuAberto: ceuDasFendas(`${T}ceu.jpg`),
+    canion: pintarCanion(new THREE.MeshBasicMaterial({ map: sala === "fora" ? fotoDoCanion(foto(`${FORA}canion.jpg`, true)) : null, side: THREE.DoubleSide, fog: false }), paraSala, foto(`${FORA}penhasco.jpg`, true)), ceuAberto: ceuDasFendas(`${T}ceu.jpg`),
+    rio: aguaDoRio(paraSala, foto("/galerias/salas/civica/ondas.jpg", false), foto(`${T}ceu.jpg`, true), ""), moita: pintarMoita(new THREE.MeshBasicMaterial({ map: foto(`${FORA}moita.webp`, true), alphaTest: 0.45, side: THREE.DoubleSide, fog: false })),
     ardosia: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 1.72, 0] }), ardosiaAlta: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 3.2, 0] }),
     corten: mineral(`${T}corten.jpg`, 0x777a78, { rough: 0.65, metal: 0.3, placa: n2 ? [1.3, 2.9, 0] : [BAIA / 2, 2.6, 0], lado: 2.4, brilho: 0.7 }),
     travertino: mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: n2 ? [2.4, 1.25, 0] : [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
@@ -170,7 +171,7 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
     fora: new THREE.MeshBasicMaterial({ map: foto(`${T}desfiladeiro.jpg`, true), side: THREE.BackSide, fog: false }) };
 }
 export type MateriaisTributario = ReturnType<typeof materiaisTributario>;
-type Nome = Exclude<keyof MateriaisTributario, "paraSala" | "sol" | "canion" | "fora" | "nevoa">;
+type Nome = Exclude<keyof MateriaisTributario, "paraSala" | "sol" | "canion" | "rio" | "moita" | "fora" | "nevoa">;
 
 /* ============ PEÇAS ============ */
 function paredeLateral(p: Pedreiro, s: number, porta: boolean) {

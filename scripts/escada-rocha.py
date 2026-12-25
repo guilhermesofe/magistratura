@@ -108,8 +108,39 @@ for i in sorted(range(len(j["images"])), key=lambda i: tuple(-v for v in foto(j,
     im = foto(j, b, i); w, a = im.size
     if x + w > L: x, y, alto = 0, y + alto, 0
     tela.paste(im, (x, y)); lug[i] = (x, y, w, a); x += w; alto = max(alto, a)
-usado = y + alto; print("foto do cânion", L, usado); L2 = 1 << int(np.ceil(np.log2(usado))); tela.crop((0, 0, L, L2)).save(OUT + "canion.jpg", quality=86, optimize=True, progressive=True)
+from PIL import ImageFilter
+tela = tela.filter(ImageFilter.UnsharpMask(1.6, 90, 2)); usado = y + alto; print("foto do cânion", L, usado); L2 = 1 << int(np.ceil(np.log2(usado))); tela.crop((0, 0, L, L2)).save(OUT + "canion.jpg", quality=86, optimize=True, progressive=True)
 ls = []
 for _, P, N, U, I, f in pecas(j, b):
     X0, Y0_, w, a = lug[f]; assert U.min() > -.01 and U.max() < 1.01, (U.min(), U.max()); uv = np.stack([(X0 + .5 + np.clip(U[:, 0], 0, 1) * (w - 1)) / L, (Y0_ + .5 + np.clip(U[:, 1], 0, 1) * (a - 1)) / L2], 1); ls.append((P, np.zeros_like(P), uv, I))
-P, _, U, I = junta(ls); grava("canion.glb", {"canion": (P, None, U, I)}, j["asset"]["extras"])
+P, _, U, I = junta(ls)
+
+# ———————————— RIO E PLANTAS (25/12: a foto aérea do rio ficava borrada vista da escada) ————————————
+from scipy.interpolate import LinearNDInterpolator
+from scipy.ndimage import binary_closing, binary_dilation, binary_fill_holes, binary_opening, distance_transform_edt, label, map_coordinates, uniform_filter
+q = .25; gx, gz = np.meshgrid(np.arange(-36, 122, q), np.arange(-185, -12, q)); H = LinearNDInterpolator(P[:, [0, 2]], P[:, 1])(gx, gz); furo = np.isnan(H); H[furo] = 9
+base = lambda m: np.stack([m[0] * 0 + 1, m[0], m[1], m[0] ** 2, m[0] * m[1], m[1] ** 2, m[0] ** 3, m[1] ** 3, m[0] ** 2 * m[1], m[0] * m[1] ** 2], -1)  # a água do escaneamento é levemente empenada: acha-se a superfície dela
+nx, nz = (gx - 43) / 80, (gz + 98) / 90; gy_, gx_ = np.gradient(H, q); plano = np.hypot(gx_, gy_) < .22; m = plano & (H < -18.4); BB = base((nx, nz))
+for _ in range(12): c, *_r = np.linalg.lstsq(BB[m], H[m], rcond=None); F_ = BB @ c; m = (np.abs(H - F_) < .22) & (H < -17.9)
+m = binary_opening(m, iterations=2); l, k = label(m); m = l == np.argmax(np.bincount(l.ravel())[1:]) + 1; m = binary_fill_holes(binary_closing(m, iterations=5)) & (H < F_ + .4); print("rio:", round(m.sum() * q * q * 16), "m2")
+margem = distance_transform_edt(m) * q * 4; larga = binary_dilation(m, iterations=3) & ~furo; idc = -np.ones(m.shape, int); passo = 2; vs, us, tr = [], [], []
+def vert(a, b):
+    if idc[a, b] < 0: idc[a, b] = len(vs); vs.append((gx[a, b], F_[a, b] + .07, gz[a, b])); us.append((min(margem[a, b], 40) / 40, 0))
+    return idc[a, b]
+for a in range(0, m.shape[0] - passo, passo):
+    for b_ in range(0, m.shape[1] - passo, passo):
+        if larga[a:a + passo + 1, b_:b_ + passo + 1].any(): v = [vert(a, b_), vert(a + passo, b_), vert(a + passo, b_ + passo), vert(a, b_ + passo)]; tr += [v[0], v[1], v[2], v[0], v[2], v[3]]
+vi, vj = (P[:, 2] + 185) / q, (P[:, 0] + 36) / q; mg = map_coordinates(margem, [vi, vj], order=1, mode="nearest"); fv = map_coordinates(F_, [vi, vj], order=1, mode="nearest"); fundo = (mg > .3) & (P[:, 1] < fv + 1.2); P2 = P.copy(); P2[fundo, 1] = np.minimum(P[fundo, 1], fv[fundo]) - np.clip(mg[fundo] / 8, .12, .6)  # o leito desce: nada fura a água
+grava("canion.glb", {"canion": (P2, None, U, I)}, j["asset"]["extras"]); agua = (np.array(vs), None, np.array(us), np.array(tr))
+# plantas: onde a foto é verde, perto da escada, fora da água
+im = np.asarray(tela.crop((0, 0, L, L2))).astype("f4"); T = P[I.reshape(-1, 3)]; X_ = np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]); ar = np.linalg.norm(X_, axis=1) / 2; rng = np.random.default_rng(5)
+perto = np.hypot(T[:, :, 0].mean(1) + 5, T[:, :, 2].mean(1) + 86) < 48; n = rng.poisson(np.where(perto, ar * 70, 0)); t = np.repeat(np.arange(len(T)), n); w = rng.random((len(t), 2)); w = np.where(w.sum(1, keepdims=True) > 1, 1 - w, w); w = np.c_[1 - w.sum(1), w]
+pp = (T[t] * w[..., None]).sum(1); uv = (U[I.reshape(-1, 3)][t] * w[..., None]).sum(1); suave = np.dstack([uniform_filter(im[..., e], 5) for e in range(3)]); cc = suave[(uv[:, 1] * L2).astype(int) % L2, (uv[:, 0] * L).astype(int) % L]
+ia, ib = ((pp[:, 2] + 185) / q).round().astype(int).clip(0, m.shape[0] - 1), ((pp[:, 0] + 36) / q).round().astype(int).clip(0, m.shape[1] - 1)
+verde = (cc[:, 1] > cc[:, 0] * .965) & (cc[:, 1] > cc[:, 2] * 1.1) & ~m[ia, ib] & (pp[:, 1] < -13) & (np.abs(X_[t, 1]) / np.maximum(ar[t] * 2, 1e-9) > .45); pp = pp[verde]; pp = pp[rng.permutation(len(pp))[:2600]]; print("plantas", len(pp), "de", verde.sum())
+tam = (.7 + 1.5 * rng.random(len(pp)) ** 2.2); grava("rio.glb", {"agua": agua, "plantas": (pp, None, np.c_[tam, rng.random(len(pp))], np.arange(len(pp) // 3 * 3))}, j["asset"]["extras"])
+# a moita: muitos ramos da árvore da Sala 2, juntos numa figura só
+aj, ab = abre("public/galerias/salas/tributario/arvore.glb"); v = aj["bufferViews"][aj["images"][0]["bufferView"]]; o = v.get("byteOffset", 0); ramo = Image.open(io.BytesIO(ab[o:o + v["byteLength"]])).convert("RGBA"); moita = Image.new("RGBA", (512, 512))
+for i in range(210):
+    y = i / 210; ang = rng.normal(0, 48); r = int(120 - 34 * y); x = 256 + np.sin(np.radians(ang)) * rng.random() ** .6 * 200; yy = 470 - np.cos(np.radians(ang)) * rng.random() ** .5 * 380; g = ramo.resize((r, r), Image.LANCZOS).rotate(-ang + rng.normal(0, 25), Image.BICUBIC, True); a = np.asarray(g).astype("f4"); a[..., :3] *= (.35 + .75 * y) * np.array([1.02, .95, .72]); g = Image.fromarray(a.clip(0, 255).astype("u1")); moita.alpha_composite(g, (int(np.clip(x - g.width / 2, 0, 511 - g.width)), int(np.clip(yy - g.height / 2, 0, 511 - g.height))))
+a = np.asarray(moita).astype("f4"); cheio = a[..., 3:] / 255; cor = np.dstack([borra(a[..., e] * cheio[..., 0], 6) / (borra(cheio[..., 0], 6) + .02) for e in range(3)]); a[..., :3] = a[..., :3] * cheio + cor * (1 - cheio); Image.fromarray(a.clip(0, 255).astype("u1")).save(OUT + "moita.webp", quality=82)

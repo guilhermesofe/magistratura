@@ -57,16 +57,62 @@ float nuvem(vec2 v) { vec2 i = floor(v), q = fract(v); q = q * q * (3.0 - 2.0 * 
 export const FUROS = `{ float yf = mod(vPs.y + 0.3, ${f(ANDAR)}) - 0.3; if (yf < ${f(VAO.H + 0.2)} && min(abs(vPs.x), abs(vPs.x - ${f(PORTA_DE_CIMA)})) < ${f(VAO.L / 2 + 0.2)}) discard; }`;
 
 /* ============ PEÇAS ============ */
-export interface MateriaisDeFora { paraSala: { value: THREE.Matrix4 }; penhasco: THREE.Material; aco: THREE.Material; portal: THREE.Material; pisoTunel: THREE.Material; folha: THREE.Material; canion: THREE.MeshBasicMaterial; ceuAberto: THREE.Material; fita: THREE.Material; sol: SolDeFora }
-/** O cânion ao longe: a foto do usuário, com a bruma dourada da distância. Some por trás da rocha de perto. */
-export function pintarCanion(m: THREE.MeshBasicMaterial, paraSala: { value: THREE.Matrix4 }) {
-  m.onBeforeCompile = (s) => { s.uniforms.paraSala = paraSala;
+export interface MateriaisDeFora { paraSala: { value: THREE.Matrix4 }; penhasco: THREE.Material; aco: THREE.Material; portal: THREE.Material; pisoTunel: THREE.Material; folha: THREE.Material; canion: THREE.MeshBasicMaterial; ceuAberto: THREE.Material; rio: THREE.Material; moita: THREE.Material; fita: THREE.Material; sol: SolDeFora }
+const BRUMA = "vec3 bruma(vec3 c, float longe) { return mix(c, vec3(0.80, 0.68, 0.56), 0.5 * (1.0 - exp(-longe / 420.0))); }";
+/** O cânion: a foto aérea do usuário dá a cor; de perto, a pedra nítida (a mesma da escada, em três tamanhos) dá o grão que falta à foto. Some por trás da rocha de perto. */
+export function pintarCanion(m: THREE.MeshBasicMaterial, paraSala: { value: THREE.Matrix4 }, pedra: THREE.Texture) {
+  m.onBeforeCompile = (s) => { Object.assign(s.uniforms, { paraSala, pedra: { value: pedra } });
     s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 pc; uniform mat4 paraSala;").replace("#include <begin_vertex>", "#include <begin_vertex>\npc = (paraSala * modelMatrix * vec4(transformed, 1.0)).xyz;");
-    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 pc;").replace("#include <map_fragment>", `#include <map_fragment>
-      if (pc.z > -13.0 && pc.x > -34.0 && pc.x < 46.0) discard;
-      diffuseColor.rgb = pow(diffuseColor.rgb, vec3(1.0, 1.04, 1.1)) * vec3(1.32, 1.18, 1.06);
-      float longe = length(pc); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.80, 0.68, 0.56), 0.5 * (1.0 - exp(-longe / 420.0)));`); };
-  m.customProgramCacheKey = () => "tributario-canion"; return m;
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec3 pc; uniform mat4 paraSala; uniform sampler2D pedra; ${BRUMA}
+      float grao(vec2 v) { return (texture2D(pedra, v).g + 0.02) / (textureLod(pedra, v, 7.0).g + 0.02); } // 1 = igual à média: clareia e escurece, sem mudar a cor
+      float graoEmVolta(vec3 p, vec3 w) { return grao(p.xy) * w.z + grao(p.zy) * w.x + grao(p.xz) * w.y; }`).replace("#include <map_fragment>", `#include <map_fragment>
+      if ((pc.z > -1.0 && abs(pc.x - 6.0) < 26.0) || (pc.z > 1.5 && pc.y > -3.0 && abs(pc.x - 6.0) < 40.0)) discard; // o chão passa por baixo da escada; só some dentro da rocha, onde ficam as salas
+      float longe = distance(pc, (paraSala * vec4(cameraPosition, 1.0)).xyz); vec3 nf = normalize(cross(dFdx(pc), dFdy(pc))), w = pow(abs(nf), vec3(4.0)); w /= w.x + w.y + w.z;
+      float colado = exp(-pow(longe / 75.0, 2.0)); diffuseColor.rgb = mix(diffuseColor.rgb, textureLod(map, vMapUv, 3.2).rgb, 0.9 * colado); // bem perto, a foto só dá a cor; o desenho é da pedra nítida
+      float verde = smoothstep(-0.02, 0.05, diffuseColor.g - max(diffuseColor.r * 0.93, diffuseColor.b * 1.05));
+      float g1 = graoEmVolta(pc / 5.5, w), g2 = graoEmVolta(pc.yzx * vec3(1.0, 1.0, 1.0) / 19.0, w.yzx), g3 = graoEmVolta(pc / 1.6 + 0.31, w);
+      float fino = mix(1.0, g1, 0.75 * exp(-longe / 230.0)) * mix(1.0, g2, 0.6 * exp(-longe / 520.0)) * mix(1.0, g3, 0.6 * exp(-longe / 45.0));
+      vec3 a1 = texture2D(pedra, pc.xz / 7.0).rgb * w.y + texture2D(pedra, pc.xy / 7.0).rgb * w.z + texture2D(pedra, pc.zy / 7.0).rgb * w.x, m1 = textureLod(pedra, vec2(0.5), 11.0).rgb;
+      diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * mix(vec3(dot(a1 / m1, vec3(0.4, 0.45, 0.15))), a1 / m1, 0.45), 0.95 * colado); fino = mix(fino, mix(1.0, g3, 0.35) * mix(1.0, g2, 0.35), colado);
+      diffuseColor.rgb *= clamp(fino, 0.25, 2.2) * mix(vec3(1.0), vec3(0.62, 0.70, 0.50), verde * exp(-longe / 300.0));
+      diffuseColor.rgb *= mix(vec3(1.0), vec3(1.0, 0.68, 0.60), 0.85 * exp(-longe / 120.0) * (1.0 - verde)); // de perto a terra é vermelha (foto do lugar)
+      diffuseColor.rgb = bruma(pow(diffuseColor.rgb, vec3(1.0, 1.04, 1.1)) * vec3(1.32, 1.18, 1.06), length(pc));`); };
+  m.customProgramCacheKey = () => "tributario-canion2"; return m;
+}
+/** O rio: água funda, verde-azulada, que corre; reflete o céu e os paredões. Rasa e transparente na margem. */
+export function aguaDoRio(paraSala: { value: THREE.Matrix4 }, ondas: THREE.Texture, ceu: THREE.Texture, giraCeu: string, tempo = { value: 0 }) {
+  const m = new THREE.ShaderMaterial({ transparent: true, side: THREE.DoubleSide, uniforms: { paraSala, ondas: { value: ondas }, ceu: { value: ceu }, tempo },
+    vertexShader: "uniform mat4 paraSala; varying vec3 p, olho; varying float margem; void main() { vec4 w = modelMatrix * vec4(position, 1.0); p = (paraSala * w).xyz; olho = (paraSala * vec4(cameraPosition, 1.0)).xyz; margem = uv.x * 40.0; gl_Position = projectionMatrix * viewMatrix * w; }",
+    fragmentShader: `uniform sampler2D ondas, ceu; uniform float tempo; varying vec3 p, olho; varying float margem; ${BRUMA}
+vec3 noCeu(vec3 o) { ${giraCeu} return texture2D(ceu, 0.5 + 0.5 * vec2(o.x, -o.z) / max(length(o.xz), 1e-4) * min(acos(clamp(o.y, 0.0, 1.0)) / 1.4661, 0.995)).rgb; }
+vec2 onda(vec2 q, vec2 v) { return texture2D(ondas, q + tempo * v).xy - 0.5; }
+void main() {
+  vec3 v = normalize(p - olho); float longe = length(p - olho);
+  vec2 o = onda(p.xz / 13.0, vec2(0.018, 0.026)) + 0.8 * onda(p.zx / 5.1, vec2(-0.035, 0.022)) + 0.6 * onda(p.xz / 1.9, vec2(0.05, -0.06)) * exp(-longe / 60.0), lento = onda(p.xz / 71.0, vec2(0.003, 0.005));
+  vec3 n = normalize(vec3(o * 0.30 / (1.0 + longe * 0.004) + lento * 0.1, 1.0).xzy), r = reflect(v, n); r.y = abs(r.y) + 0.01;
+  float F = 0.03 + 0.97 * pow(1.0 - clamp(dot(-v, n), 0.0, 1.0), 4.0), ceuVe = smoothstep(0.10, 0.34, r.y + lento.x * 0.2); // baixo: o paredão refletido; alto: o céu
+  vec3 paredao = mix(vec3(0.10, 0.055, 0.045), vec3(0.22, 0.11, 0.08), smoothstep(0.0, 0.25, r.y)), refl = mix(paredao, noCeu(r) * vec3(0.42, 0.50, 0.62), ceuVe);
+  float funda = smoothstep(1.0, 17.0, margem + lento.y * 12.0); vec3 agua = mix(vec3(0.075, 0.095, 0.022), vec3(0.008, 0.021, 0.034), funda) * (1.0 + 1.6 * (o.x + o.y) * 0.5);
+  float brilho = pow(max(dot(r, normalize(vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)}))), 0.0), 260.0);
+  vec3 c = mix(agua, refl, F) + vec3(1.0, 0.85, 0.6) * brilho * 1.4; float raso = smoothstep(0.0, 5.0, margem + o.x * 2.0);
+  c += vec3(0.42, 0.38, 0.32) * smoothstep(0.55, 0.9, 1.0 - abs(margem - 0.7 - o.x * 1.6)) * 0.35; // fio claro onde a água toca a margem
+  gl_FragColor = vec4(bruma(c, length(p)), mix(0.55, 0.985, raso));
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
+}` });
+  return Object.assign(m, { fotos1: ondas, fotos2: ceu, tempo }); // soltas no material: é assim que a galeria acha as fotos para carregar
+}
+/** Moita: folhas recortadas; escura embaixo, clara em cima, cada uma no seu tom. */
+export function pintarMoita(m: THREE.MeshBasicMaterial) {
+  m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <begin_vertex>", "#include <begin_vertex>\nalto = position.y; tom = fract(sin(dot(instanceMatrix[3].xz, vec2(12.98, 78.23))) * 4375.85);");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\ndiffuseColor.rgb *= (0.4 + 0.75 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.0, 0.92, 0.95), vec3(0.72, 0.80, 0.85), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))), diffuseColor.rgb, 0.62);"); }; m.customProgramCacheKey = () => "tributario-moita"; return m;
+}
+/** Cinco cartões cruzados: três em pé e dois deitados, para a moita parecer cheia também vista de cima. */
+function formaDaMoita() {
+  const P: number[] = [], U: number[] = [], I: number[] = [], v = new THREE.Vector3(), e = new THREE.Euler();
+  for (const [giro, deita, sobe] of [[0, 0, 0], [1.05, 0, 0], [2.1, 0, 0], [0.5, -1.15, 0.42], [2.2, -1.2, 0.55]]) { const b = P.length / 3; e.set(deita, giro, 0, "YXZ");
+    for (const [a, h] of [[-0.6, 0], [0.6, 0], [0.6, 1], [-0.6, 1]]) { v.set(a, deita ? h - 0.5 : h, 0).applyEuler(e); P.push(v.x, v.y + sobe - (deita ? 0 : 0.06), v.z); U.push(a / 1.2 + 0.5, h); } I.push(b, b + 1, b + 2, b, b + 2, b + 3); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(U, 2)); g.setIndex(I); return g;
 }
 const portas = (): [number, number][] => { const l: [number, number][] = []; for (let k = -ABAIXO; k <= ACIMA; k++) l.push([0, k], [PORTA_DE_CIMA, k]); return l; };
 /** Batentes de concreto em todos os andares; os dois túneis abertos; portas fechadas nos outros andares. */
@@ -106,13 +152,17 @@ const lerAltura = async () => { const im = await new THREE.ImageLoader().loadAsy
 /** Monta a parte de fora no grupo g (na porta de saída da sala de baixo). nivel: o andar da sala de baixo (0 = a primeira). Devolve quem prepara a sombra do sol, uma vez só. */
 export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number): Promise<(r: THREE.WebGLRenderer) => void> {
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
-  const [esc, can, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), lerAltura()]);
+  const [esc, can, rio, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), lerAltura()]);
   const p = new Pedreiro(); vaos(p); p.montar(g, mats as unknown as Record<string, unknown>);
   const n = ABAIXO + ACIMA + 1, torre = new THREE.InstancedMesh(esc.andar, mats.aco, n), m = new THREE.Matrix4(); torre.name = "escada"; torre.frustumCulled = false;
   for (let i = 0; i < n; i++) torre.setMatrixAt(i, m.makeTranslation(0, (i - ABAIXO) * ANDAR, -D)); g.add(torre);
   for (const [nome, k] of [["fecha-desce", 0], ["fecha-sobe", 1]] as const) { const q = new THREE.Mesh(esc[nome], mats.aco); q.position.set(0, k * ANDAR, -D); q.name = nome; g.add(q); } // a escada continua, mas o passeio é só entre as duas salas
   const r = new THREE.Mesh(rocha(altura), mats.penhasco); r.name = "penhasco"; g.add(r);
   const c = new THREE.Mesh(can.canion, mats.canion), { p: s, rumo, k } = SITIO; c.name = "canion"; c.scale.setScalar(k); c.rotation.y = rumo + Math.PI / 2; c.position.set(-s[0] * k, -s[1] * k - nivel * ANDAR, -s[2] * k).applyAxisAngle(new THREE.Vector3(0, 1, 0), c.rotation.y); c.frustumCulled = false; g.add(c);
+  const tras = c.clone(); tras.name = "canion-tapa"; tras.position.y -= 0.12; tras.position.x += 0.1; c.renderOrder = 2; tras.renderOrder = 3; g.add(tras); /* por último: o que a escada e a rocha tapam nem é pintado */ // a mesma malha um dedo atrás: tapa as frestas entre os pedaços do escaneamento
+  const agua = new THREE.Mesh(rio.agua, mats.rio), l = rio.plantas.getAttribute("position"), lu = rio.plantas.getAttribute("uv"), moitas = new THREE.InstancedMesh(formaDaMoita(), mats.moita, l.count), o = new THREE.Object3D();
+  c.updateMatrix(); agua.name = "rio"; agua.matrixAutoUpdate = false; agua.matrix.copy(c.matrix); agua.frustumCulled = false; g.add(agua);
+  for (let i = 0; i < l.count; i++) { o.position.fromBufferAttribute(l, i).applyMatrix4(c.matrix); o.rotation.y = lu.getY(i) * 6.28; const e = lu.getX(i); o.scale.set(e * 1.25, e * (0.75 + 0.4 * lu.getY(i)), e * 1.25); o.updateMatrix(); moitas.setMatrixAt(i, o.matrix); } moitas.name = "moitas"; moitas.frustumCulled = false; g.add(moitas);
   const ceu = new THREE.Mesh(new THREE.SphereGeometry(760, 48, 24), mats.ceuAberto); ceu.name = "ceu-de-fora"; ceu.frustumCulled = false; g.add(ceu);
   return (rr) => { // sombra da escada na rocha e nela mesma: um desenho só, visto do sol (nada se mexe ali)
     const alvo = new THREE.WebGLRenderTarget(1024 * 2, 1024 * 2, { depthTexture: new THREE.DepthTexture(2048, 2048, THREE.UnsignedIntType) }), R = 13, cam = new THREE.OrthographicCamera(-R, R, R, -R, 1, 61), meio = new THREE.Vector3(5.2, ANDAR / 2, -D - 2), so = new THREE.Scene();

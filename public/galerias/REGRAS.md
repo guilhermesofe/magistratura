@@ -386,3 +386,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A parte de fora SÓ APARECE quando se sai para a escada: portas de correr de corten abrem sozinhas quando se chega perto. Lá fora, as salas não são desenhadas.
 - Sala nova de Tributário: basta entrar em SALAS_TRIBUTARIO, na ordem; a escada até ela nasce sozinha (`src/escadaNaRocha.ts`). Conferir: a porta de saída fica na parede da esquerda e sobram 12,6 m entre as duas portas (há teste).
 - A escada de madeira (`claudia_-_house_a_-_steel_balustrade_-_v2.glb`, na raiz) está GUARDADA para a galeria de outra matéria. Não apagar.
+- De perto, nada de foto esticada: água é água (com movimento), planta é planta em 3D e a pedra tem textura nítida. Cores do cânion: rio azul bem escuro, verde só no raso, terra vermelha.
+- `date_palm_and_vegetation.glb` (tamareiras e plantas tropicais, na raiz) está GUARDADO para outra galeria: o estilo é de oásis, não do cânion.
