@@ -52,6 +52,13 @@ jobs:
         run: |
           mkdir -p saida
           find src-tauri/gen/android -name "*.apk" -exec cp {} saida/Prumo-celular.apk \;
+          # A máquina do GitHub pode ignorar a chave de ~/.android: assina aqui, sempre com a mesma, e confere (senão: "pacote inválido" no celular)
+          BT="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)"
+          "$BT/apksigner" sign --ks android-extra/debug.keystore --ks-pass pass:android --key-pass pass:android --min-sdk-version 24 saida/Prumo-celular.apk
+          rm -f saida/*.idsig
+          "$BT/apksigner" verify --print-certs saida/Prumo-celular.apk | tee /tmp/cert.txt
+          grep -q 98332e6c4d58725033c6ea2faa8753da41dba6069e371e6fbefbc899b528efe4 /tmp/cert.txt
+          "$BT/zipalign" -c -P 16 4 saida/Prumo-celular.apk
           ls -la saida
       - uses: actions/upload-artifact@v4
         with:
