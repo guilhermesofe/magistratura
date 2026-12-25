@@ -13,10 +13,10 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { bolinhas, carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
 import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
-import { direcao, distancias, fotografarCubo, nomeDaSala, olharPara, type Dir, type PontoDaSala, type SalaFotografada } from "../fotosDaSala";
+import { direcao, distancias, maquina, marcaDe, nomeDaSala, olharPara, oQueMandar, VERSAO_DAS_FOTOS, type Dir, type PontoDaSala, type SalaFotografada, type SalaNoCelular } from "../fotosDaSala";
 import { Destaque } from "./Destaque";
 import { contornosDe, pintarDestaque } from "../contorno";
-import { Braces, MessageCircle, Smartphone, Network } from "lucide-react";
+import { Braces, MessageCircle, Network } from "lucide-react";
 import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
@@ -102,7 +102,7 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, onTirarPonto, onAfixarNoNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos, mapas, onMapa, onCelular }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, onTirarPonto, onAfixarNoNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos, mapas, onMapa, celular }: {
   salas: SalaDaGaleria[];
   /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
   onEntrarSala?: (sala: SalaDaGaleria) => void;
@@ -120,8 +120,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   adesivos?: AdesivosPorObra; onAdesivos?: (chave: string, l: Adesivo[]) => void;
   /** mapas mentais nas paredes (por sala); null apaga */
   mapas?: MapasPorSala; onMapa?: (sala: string, id: string, mapa: MapaMental | null) => void;
-  /** guarda no Drive as fotos 360° da sala, para ver no celular */
-  onCelular?: (s: SalaFotografada, andou: (feitas: number) => void) => Promise<void>;
+  /** galeria no celular (automático): o que já está no Drive (null: sem link ou sem o script novo) e como mandar uma sala */
+  celular?: { salas: () => Promise<Map<string, SalaNoCelular> | null>; mandar: (s: SalaFotografada) => Promise<void> };
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
@@ -136,18 +136,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const parede3D = useRef<ParedeDoMapa | null>(null), mao = useRef<MaoDoMapa | null>(null); // escrever na parede: a galeria pinta, o editor cuida do texto
   useEffect(() => { porMapas.current(); }, [mapas, mapaAberto]);
   useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
-  const fotografar = useRef<((andou: (i: number, de: number) => void) => Promise<SalaFotografada>) | null>(null), [recado, setRecado] = useState<{ t: string; cobre?: boolean; fim?: boolean } | null>(null);
-  const mandarAoCelular = async () => {
-    if (!fotografar.current || !onCelular || (recado && !recado.fim)) return;
-    try {
-      setRecado({ t: "Fotografando a sala…", cobre: true });
-      const s = await fotografar.current((i, de) => setRecado({ t: `Fotografando a sala… ${i} de ${de}`, cobre: true }));
-      setRecado({ t: "Guardando no Drive…" });
-      await onCelular(s, (n) => setRecado({ t: `Guardando no Drive… ${n} de ${s.fotos.length}` }));
-      setRecado({ t: "Pronto: a sala está no celular.", fim: true });
-    } catch (e) { setRecado({ t: e instanceof Error ? e.message : String(e), fim: true }); }
-  };
-  useEffect(() => { if (!recado?.fim) return; const t = setTimeout(() => setRecado(null), 9000); return () => clearTimeout(t); }, [recado]);
+  const celularRef = useRef(celular); celularRef.current = celular;
   const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   // a galeria só é refeita se as salas mudarem ou se outra aula for aberta por fora; ANDAR até outra sala troca a apostila, mas não refaz nada
@@ -1390,42 +1379,55 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const k = salas.findIndex((x) => x.est === "fortaleza"), a = salas[k];
         if (a) { tmp.set(pos.x, 0, pos.z); a.g.worldToLocal(tmp); const dentro = Math.abs(tmp.x) < a.L / 2 && tmp.z > -a.C && tmp.z < 0.5, longe = dentro && Math.hypot(tmp.x + a.L / 2, tmp.z - (a.pe ?? 0)) > 3.6;
           a.g.children.forEach((o) => { if (o.name === "desfiladeiro") o.visible = dentro; }); salas.forEach((x, j) => { if (j !== k) x.g.visible = vista.salas.has(j) && !longe; }); } } };
-    // ——— fotos 360° da sala onde você está, para o celular: da entrada e da frente de cada obra ———
-    let fotografando = false;
-    fotografar.current = async (andou) => {
-      const i = naSala, sa = salas[i], info = lista.current[i]; if (!aberta1 || !sa || !info) throw new Error("Espere a sala terminar de abrir.");
-      await chegadas.get(i); const antesDe = { pos: pos.clone(), andar }, ordem = sa.ordem, V = () => new THREE.Vector3();
-      const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo);
-      type Onde = { chave?: string; nome: string; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number };
-      const ondes: Onde[] = [{ nome: "Entrada", olho: V(), yaw: 0, pitch: 0 }];
-      try {
-        const [ex, ez] = [0, 0.5, -0.5, 1, -1, 2, -2, 3, -3].flatMap((x) => [-1.4, -2.2, -3, -4.2, -5.5].map((z) => [x, z])).find(([x, z]) => { andar = sa.g.position.y; const p = sa.g.localToWorld(V().set(x, 0, z)); return pode(p.x, p.z); }) ?? [0, -1.4];
-        { andar = sa.g.position.y; const p = sa.g.localToWorld(V().set(ex, 0, ez)), q = sa.g.getWorldQuaternion(new THREE.Quaternion()); ondes[0].olho.set(p.x, OLHO + chao(p.x, p.z), p.z); ondes[0].yaw = +new THREE.Euler().setFromQuaternion(q, "YXZ").y.toFixed(4); }
-        for (const o of ordem) { const chave = `${o.galeria}#${o.obra}`, f = frentes.get(chave); if (!f || !grupos.has(chave)) continue;
-          const bb = meio(chave), c = bb.getCenter(V()), t = bb.getSize(V()), dir = V().set(-f.lado, 0, 0).transformDirection(f.suporte.matrixWorld).setY(0).normalize();
-          for (const [d, giro] of [0, 0.35, -0.35, 0.7, -0.7].flatMap((g) => distancias(Math.max(t.x, t.y, t.z)).map((d) => [d, g]))) {
-            const v = dir.clone().applyAxisAngle(V().set(0, 1, 0), giro), x = c.x + v.x * d, z = c.z + v.z * d; andar = sa.g.position.y + f.piso; sa.g.worldToLocal(tmp.set(x, 0, z)); if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue; // na mesma sala e em chão livre
-            const olho = V().set(x, OLHO + chao(x, z), z); ondes.push({ chave, nome: titulosRef.current?.[chave] || (await nomeDaObra(chave)) || o.texto.split("\n")[0], olho, ...olharPara(direcao(olho, c)), larg: +(2 * Math.atan(Math.hypot(t.x * v.z, t.z * v.x) / 2 / Math.max(0.6, d - Math.hypot(t.x * v.x, t.z * v.z) / 2))).toFixed(3) }); break; } }
-        const id = nomeDaSala(chaveDaSala(info)), fotos: SalaFotografada["fotos"] = [], pontos: PontoDaSala[] = [];
-        fotografando = true;
-        for (const [k, w] of ondes.entries()) { andou(k + 1, ondes.length); if (!vivo) throw new Error("A galeria foi fechada antes de terminar.");
-          pos.copy(w.olho); soDoLado(); const nome = `${id}-${k}`;
-          fotos.push({ nome, dados: await fotografarCubo(r, cena, w.olho, quadroSeguinte) });
-          const g = w.chave ? grupos.get(w.chave)!.grupo : null, obra = w.chave ? info.obras.find((o) => `${o.galeria}#${o.obra}` === w.chave) : undefined, para = (p: [number, number, number]) => direcao(w.olho, g!.localToWorld(V().set(...p)));
-          pontos.push({ nome: w.nome, foto: nome, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
-            saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) }])),
-            nums: (obra?.numeros ?? []).map((nn) => ({ n: nn.n, cor: tomDoNumero(obra!.cor, nn.n), texto: limparTextoNumero(nn.texto ?? ""),
-              d: [nn.p, ...(nn.mais ?? [])].map(para), contornos: contornosDe(nn).map((l) => l.map((p): Dir => para(p))) })) });
-        }
-        return { fotos, sala: { id, titulo: info.titulo, materia: "", em: new Date().toISOString(), pontos } };
-      } finally { fotografando = false; andar = antesDe.andar; pos.copy(antesDe.pos); r.setPixelRatio(Math.min(devicePixelRatio, 2)); ajustar(); }
+    // ——— galeria no celular: a sala onde você está mudou? Fotografa por trás (entrada + frente de cada obra) e manda para o Drive ———
+    let mexeu = Date.now(), mandando = false, esperaAte = Date.now() + 15_000;
+    const tocou = () => { mexeu = Date.now(); }, GESTOS = ["pointerdown", "pointermove", "keydown", "wheel"] as const; GESTOS.forEach((g) => window.addEventListener(g, tocou, { capture: true, passive: true }));
+    const parado = (ms: number) => Date.now() - mexeu > ms && !document.hidden && !pausada.current && !mao.current;
+    const vezDaFoto = async () => { do { await new Promise((ok) => setTimeout(ok, 120)); if (!vivo) throw new Error("fechou"); } while (!parado(1500)); await quadroSeguinte(); };
+    const marcasDaSala = (info: SalaDaGaleria) => { const ch = [...new Set(info.obras.map((o) => `${o.galeria}#${o.obra}`))].sort(), so = (m?: Record<string, unknown>) => ch.map((c) => m?.[c] ?? null);
+      return { marca: marcaDe([VERSAO_DAS_FOTOS, info.titulo, info.estilo, info.arvore, ch, so(titulosRef.current), so(adesivosRef.current), mapasRef.current?.[chaveDaSala(info)] ?? []]), marcaNums: marcaDe(info.obras.map((o) => [o.chave, o.cor, o.numeros])) }; };
+    const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo), V = () => new THREE.Vector3();
+    /** De onde se fotografa: a entrada e a frente de cada obra, em chão livre da própria sala. */
+    const pontosDeFoto = (sa: Sala, nomes: Map<string, string>) => {
+      const andarAntes = andar, ondes: { chave?: string; nome: string; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number }[] = [];
+      const [ex, ez] = [0, 0.5, -0.5, 1, -1, 2, -2, 3, -3].flatMap((x) => [-1.4, -2.2, -3, -4.2, -5.5].map((z) => [x, z])).find(([x, z]) => { andar = sa.g.position.y; const p = sa.g.localToWorld(V().set(x, 0, z)); return pode(p.x, p.z); }) ?? [0, -1.4];
+      andar = sa.g.position.y; const e = sa.g.localToWorld(V().set(ex, 0, ez));
+      ondes.push({ nome: "Entrada", olho: V().set(e.x, OLHO + chao(e.x, e.z), e.z), yaw: +new THREE.Euler().setFromQuaternion(sa.g.getWorldQuaternion(new THREE.Quaternion()), "YXZ").y.toFixed(4), pitch: 0 });
+      for (const chave of nomes.keys()) { const f = frentes.get(chave); if (!f || !grupos.has(chave)) continue;
+        const bb = meio(chave), c = bb.getCenter(V()), t = bb.getSize(V()), dir = V().set(-f.lado, 0, 0).transformDirection(f.suporte.matrixWorld).setY(0).normalize();
+        for (const [d, giro] of [0, 0.35, -0.35, 0.7, -0.7].flatMap((g) => distancias(Math.max(t.x, t.y, t.z)).map((d) => [d, g]))) {
+          const v = dir.clone().applyAxisAngle(V().set(0, 1, 0), giro), x = c.x + v.x * d, z = c.z + v.z * d; andar = sa.g.position.y + f.piso; sa.g.worldToLocal(tmp.set(x, 0, z));
+          if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue;
+          const olho = V().set(x, OLHO + chao(x, z), z), larg = +(2 * Math.atan(Math.hypot(t.x * v.z, t.z * v.x) / 2 / Math.max(0.6, d - Math.hypot(t.x * v.x, t.z * v.z) / 2))).toFixed(3);
+          ondes.push({ chave, nome: nomes.get(chave)!, olho, ...olharPara(direcao(olho, c)), larg }); break; } }
+      andar = andarAntes; return ondes;
     };
+    const mandarAoCelular = async () => {
+      const i = naSala, sa = salas[i], info = lista.current[i], cel = celularRef.current; if (!cel || !sa || !info?.obras.length || !aberta1 || !vista.sombras.has(i)) return;
+      const la = await cel.salas(); if (!la || !vivo) return void (esperaAte = Date.now() + 600_000);
+      const id = nomeDaSala(chaveDaSala(info)), marcas = marcasDaSala(info), antiga = la.get(id), que = oQueMandar(marcas, antiga); if (!que) return;
+      await chegadas.get(i); await quadroSeguinte(); if (!vivo || naSala !== i) return;
+      const nomes = new Map<string, string>(); for (const o of sa.ordem) { const c = `${o.galeria}#${o.obra}`; nomes.set(c, titulosRef.current?.[c] || (await nomeDaObra(c)) || o.texto.split("\n")[0]); }
+      const ondes = pontosDeFoto(sa, nomes), fotos: SalaFotografada["fotos"] = [];
+      const pontos = ondes.map((w, k): PontoDaSala => {
+        const g = w.chave ? grupos.get(w.chave)!.grupo : null, obra = w.chave ? info.obras.find((o) => `${o.galeria}#${o.obra}` === w.chave) : undefined, para = (p: [number, number, number]): Dir => direcao(w.olho, g!.localToWorld(V().set(...p)));
+        return { nome: w.nome, foto: `${id}-${k}`, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
+          saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) }])),
+          nums: (obra?.numeros ?? []).map((nn) => ({ n: nn.n, cor: tomDoNumero(obra!.cor, nn.n), texto: limparTextoNumero(nn.texto ?? ""), d: [nn.p, ...(nn.mais ?? [])].map(para), contornos: contornosDe(nn).map((l) => l.map(para)) })) };
+      });
+      if (que === "tudo") { const m = maquina(r, cena);
+        try { for (const [k, w] of ondes.entries()) fotos.push({ nome: `${id}-${k}`, dados: await m.cubo(w.olho, async () => { do await vezDaFoto(); while (naSala === i && !vista.sombras.has(i)); if (naSala !== i) throw new Error("fechou"); }, (foto) => {
+          const aqui = pos.clone(), viam = salas.map((x) => x.g.visible); pos.copy(w.olho); soDoLado(); foto(); pos.copy(aqui); salas.forEach((x, j) => { x.g.visible = viam[j]; }); }) }); } finally { m.guardar(); } }
+      await cel.mandar({ fotos, sala: { id, titulo: info.titulo, materia: "", em: new Date().toISOString(), ...marcas, pontos } });
+    };
+    const vigia = window.setInterval(() => { if (mandando || Date.now() < esperaAte || !parado(5000)) return; mandando = true;
+      mandarAoCelular().catch((e) => { if ((e as Error).message !== "fechou") { console.warn("celular", e); esperaAte = Date.now() + 600_000; } /* sem internet: tenta de novo em 10 min */ }).finally(() => { mandando = false; }); }, 4000);
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
       if (mudouTamanho) { mudouTamanho = false; ajustar(); }
       if (espiar) { const f = espiar; espiar = null; f(); }
-      if (pausada.current || !aberta1 || fotografando) { antes = performance.now(); return; }
+      if (pausada.current || !aberta1) { antes = performance.now(); return; }
       conta++;
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
       const f = (teclas.has("w") ? 1 : 0) - (teclas.has("s") ? 1 : 0);
@@ -1498,7 +1500,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     preparar(ate).catch((e) => { console.error("galeria", e); acender(vista = { salas: new Set([ate - 1, ate]), sombras: new Set([ate]) }); aberta1 = true; setAbrindo(false); });
     passo();
-    return () => { window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; parede3D.current = null; longas.forEach((l) => descartarSeta(l.obj)); papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); alvoReflexo.dispose(); r.dispose(); r.forceContextLoss(); /* devolve a memória da placa de vídeo */ r.domElement.remove(); retomar = () => {}; window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { clearInterval(vigia); GESTOS.forEach((g) => window.removeEventListener(g, tocou, true)); window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = () => {}; parede3D.current = null; longas.forEach((l) => descartarSeta(l.obj)); papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); alvoReflexo.dispose(); r.dispose(); r.forceContextLoss(); /* devolve a memória da placa de vídeo */ r.domElement.remove(); retomar = () => {}; window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
@@ -1518,10 +1520,6 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           className="absolute left-[48px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Braces size={15} /></button>}
         {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaPlaca() })} aria-label="Balão" title="Pôr um balão solto na parede: placa com entalhe na borda"
           className="absolute left-[88px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} /></button>}
-        {onCelular && !mapaAberto && !marcando && <button onClick={mandarAoCelular} disabled={!!recado && !recado.fim} aria-label="Mandar para o celular" title="Mandar esta sala para o celular (fotos 360° no seu Drive)"
-          className="absolute left-[128px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Smartphone size={15} /></button>}
-        {recado?.cobre && <div className="absolute inset-0 z-30 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/60" role="status">{recado.t}</div>}
-        {recado && !recado.cobre && <div role="status" className="pointer-events-none absolute left-1/2 top-12 z-30 max-w-[80%] -translate-x-1/2 rounded bg-black/65 px-3 py-1.5 text-center text-[13px] text-white">{recado.t}</div>}
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
           className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}

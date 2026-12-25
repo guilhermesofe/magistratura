@@ -4,11 +4,13 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import { SALAS_TRIBUTARIO } from "./salasTributario";
 import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
+import type { SalaNoCelular } from "./fotosDaSala";
 import type { MapasPorSala } from "./mapaMental";
 import GaleriaPorDentro, { SALAS_EMPRESARIAL, type EstiloSala } from "./components/GaleriaPorDentro";
 
 const q = new URLSearchParams(location.search);
 const OBRAS = ["100", "200", "300", "400", "500", "600", "700", "820", "900"];
+const NO_DRIVE = new Map<string, SalaNoCelular>();
 function Teste() {
   // &afixar=1: o clique numa obra prende um número ali (com o quadro), como no Leitor
   const [nums, setNums] = useState<Record<string, { n: number; p: [number, number, number]; texto?: string; tam?: number }[]>>(JSON.parse(q.get("nums") ?? "{}")); (window as unknown as { __nums?: unknown }).__nums = nums; // &nums={"galerias/…#200":[{"n":1,"p":[x,y,z]}]}
@@ -16,6 +18,7 @@ function Teste() {
   const [adesivos, setAdesivos] = useState<Record<string, never[]>>({}); (window as unknown as { __adesivos?: unknown }).__adesivos = adesivos;
   const [mapas, setMapas] = useState<MapasPorSala>(JSON.parse(q.get("mapas") ?? "{}")); (window as unknown as { __mapas?: unknown }).__mapas = mapas;
   const [afixando, setAfixando] = useState(!!q.get("afixar")); (window as unknown as { __afixar?: (v: boolean) => void }).__afixar = setAfixando;
+  (window as unknown as { __mudar?: (k: number) => void }).__mudar = (k) => (k === 1 ? setNums((m) => ({ ...m, [`${gal}#300`]: [{ n: 1, p: [-1.4, 1.4, 4.9], texto: "mudou" }] })) : setTitulos((m) => ({ ...m, [`${gal}#300`]: "Título novo" }))); // testes: 1 = só um número; 2 = um título
   const [focar, setFocar] = useState<string | null>(null);
   // &galeria=empresarial-2: as obras dessa galeria (ex.: o quadro de Empresarial)
   const gal = `galerias/${q.get("galeria") ?? "constitucional-1"}`, lista = q.get("lista") ? q.get("lista")!.split(",") /* &lista=100,200: só estas obras */ : q.get("galeria") ? ["100"] : OBRAS;
@@ -24,7 +27,7 @@ function Teste() {
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
     mapas={mapas} onMapa={(s, id, m) => setMapas((x) => ({ ...x, [s]: [...(x[s] ?? []).filter((y) => y.id !== id), ...(m ? [m] : [])] }))}
     afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
-    onCelular={async (s) => { (window as unknown as { __sala?: unknown }).__sala = s; }}
+    celular={{ salas: async () => NO_DRIVE, mandar: async (s) => { NO_DRIVE.set(s.sala.id, s.sala); const w = window as unknown as { __salas?: unknown[] }; (w.__salas ??= []).push(s); } }}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
     onMoverNumero={(chave, n, p, i) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...(i ? { mais: (x as { mais?: [number, number, number][] }).mais?.map((q, j) => (j === i - 1 ? p : q)) } : { p }) } : x)) }))}

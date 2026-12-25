@@ -4,7 +4,7 @@ import "./estilo.css";
 import {
   active, cancel, createChannel, removeActive, Importance, isPermissionGranted, pending, requestPermission, Schedule, sendNotification,
 } from "@tauri-apps/plugin-notification";
-import { agendamentos, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
+import { agendamentos, AULA_DO_DIA, enxugar, ROTINA_PADRAO, type ItemRotina } from "./rotina";
 import * as sync from "./sync";
 import { ligarTelaGaleria, recomecar, telaGaleria } from "./galeria";
 import { impactFeedback } from "@tauri-apps/plugin-haptics";
@@ -25,7 +25,7 @@ const vibrar = (forca: "light" | "medium" | "heavy" = "light") => { impactFeedba
 /** O widget da tela inicial lê este arquivo: a rotina ativa (ele calcula o próximo) e a aula do dia. */
 function atualizarWidget() {
   const pc = sync.resumo();
-  const aula = pc?.aula ? `${pc.aula.materia} · Aula ${pc.aula.aula} · bloco ${Math.min(5, sync.blocosVistos(pc) + 1)} de 5` : "";
+  const aula = pc?.aula ? `${pc.aula.materia} · Aula ${pc.aula.aula}` : "";
   const itens = rotina.filter((r) => r.ativo).map((r) => ({ h: r.hora, t: partes(r.titulo).nome, d: r.dias }));
   // Sessões do Arthur para a faixa por cima dos outros apps (lidas pelo código Android)
   const sessoes = sessoesDoArthur(pc).map((x) => ({ ini: x.ini.getTime(), fim: x.fim.getTime() }));
@@ -37,12 +37,12 @@ const CANAL = "rotina";
 const DIAS = ["D", "S", "T", "Q", "Q", "S", "S"];
 const DIAS_LONGOS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
 
-// Quando a rotina padrão do Prumo muda, o celular pega a nova sozinho (sobe este número)
-const VERSAO_ROTINA = "5";
+// Quando os avisos do Prumo mudam, sobe este número: o celular se acerta sozinho, sem perder os horários do usuário
+const VERSAO_ROTINA = "6";
 function ler(): ItemRotina[] {
   if (localStorage.getItem("prumo.rotina.versao") !== VERSAO_ROTINA) {
     localStorage.setItem("prumo.rotina.versao", VERSAO_ROTINA);
-    localStorage.removeItem(CHAVE);
+    try { const v = JSON.parse(localStorage.getItem(CHAVE) ?? ""); if (Array.isArray(v)) localStorage.setItem(CHAVE, JSON.stringify(enxugar(v))); } catch { /* nunca mexeu: padrão */ }
     localStorage.removeItem("prumo.ativado"); // reagenda os avisos com a rotina nova
   }
   try { const v = JSON.parse(localStorage.getItem(CHAVE) ?? ""); if (Array.isArray(v)) return v; } catch { /* padrão */ }
@@ -52,7 +52,6 @@ let rotina = ler();
 let editando = false;
 let ligacao = false; // tela "Ligação com o PC"
 let menuAberto = false;
-let diaTodo = false;
 let cartoesAberto = false;
 let galeriaAberta = false;
 let telaAntes = "";
@@ -81,7 +80,7 @@ async function ativar(silencioso = false) {
     for (const a of lista) {
       const hhmm = `${String(a.hora).padStart(2, "0")}:${String(a.minuto).padStart(2, "0")}`;
       sendNotification({
-        id: a.id, channelId: CANAL, title: a.titulo, body: aulaTxt && /^Aula do G7/.test(a.titulo) ? aulaTxt : `Prumo · ${hhmm}`,
+        id: a.id, channelId: CANAL, title: a.titulo, body: aulaTxt && a.titulo === AULA_DO_DIA ? aulaTxt : `Prumo · ${hhmm}`,
         schedule: Schedule.interval(a.weekday ? { weekday: a.weekday, hour: a.hora, minute: a.minuto, second: 0 } : { hour: a.hora, minute: a.minuto, second: 0 }, true),
       });
     }
@@ -186,18 +185,15 @@ async function sincronizar(silencioso = true) {
   if (!editando && (document.activeElement === document.body || !silencioso)) desenhar();
 }
 const DATA_CURTA = (d: string) => { const [, m, dd] = d.split("-"); return `${dd}/${m}`; };
-/** Cartão da aula (com o botão "Bloco feito"); no topo, quando o próximo aviso é um bloco da aula. */
-function cartaoAula(pc: sync.ResumoPc, hora?: string) {
+/** Cartão da aula do dia, com o passo de agora (os mesmos dois do PC). */
+function cartaoAula(pc: sync.ResumoPc) {
   if (!pc.aula) return "";
-  const vistos = sync.blocosVistos(pc);
-  const fim = vistos >= 5;
-  return `
-    <div class="rotulo">${hora ? `<span class="pulso"></span>` : ""}Aula do G7 · ${esc(pc.aula.curso)}${hora ? ` · ${hora}` : ""}</div>
+  const n = sync.passosFeitos(pc), fim = n >= sync.PASSOS.length;
+  return `<section class="destaque">
+    <div class="rotulo">Aula do dia</div>
     <div class="tit-aula">${esc(pc.aula.materia)} · Aula ${pc.aula.aula}</div>
     <div class="sub-aula">${esc(pc.aula.titulo)}</div>
-    <div class="barras">${[0, 1, 2, 3, 4].map((k) => `<span class="${k < vistos ? "sim" : ""}"></span>`).join("")}</div>
-    <div class="linha-aula"><span>${fim ? "Aula concluída" : `Bloco ${vistos + 1} de 5`}</span>
-      ${!fim && pc.aula.id ? `<button id="bloco" class="bt-bloco">Bloco feito</button>` : ""}</div>`;
+    <div class="linha-aula"><span>${fim ? "Aula concluída" : sync.PASSOS[n]}</span>${!fim && pc.aula.id ? `<button id="bloco" class="bt-bloco">Feito</button>` : ""}</div></section>`;
 }
 const TURNOS = [["manha", "Manhã", "8h30"], ["almoco", "Almoço", "12h"], ["noite", "Depois do trabalho", "20h"]] as const;
 function casaHtml(pc: sync.ResumoPc) {
@@ -205,7 +201,7 @@ function casaHtml(pc: sync.ResumoPc) {
   if (!lista.length) return "";
   const n = new Date(), hoje = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
   const feitas = lista.filter((t) => t.feito).length;
-  return `<section class="periodo"><h2>Casa hoje · ${feitas}/${lista.length}</h2>${TURNOS.map(([id, nome, hora]) => {
+  return `<section class="periodo"><h2>Rotina · ${feitas}/${lista.length}</h2>${TURNOS.map(([id, nome, hora]) => {
     const itens = lista.filter((t) => t.turno === id);
     if (!itens.length) return "";
     const rot = `${nome} · ${hora}`;
@@ -216,46 +212,27 @@ function casaHtml(pc: sync.ResumoPc) {
   }).join("")}</section>`;
 }
 const textoRev = (r: { id: number; texto: string } | string) => (typeof r === "string" ? r : r.texto);
-function painelPc(aulaNoTopo: boolean) {
-  const pc = sync.resumo(), feitas = new Set(sync.feitas()), fila = sync.pendentes();
-  const tarefas = (pc?.tarefas ?? []).filter((t) => !feitas.has(t.id));
-  const caixa = `
-    <section class="periodo"><h2>Anotar rápido</h2>
-      <form id="anotar" class="anotar"><input id="texto" placeholder="O que veio à cabeça?" autocomplete="off"/><button>Anotar</button></form>
-      ${fila.length ? `<p class="fila">${fila.length} esperando o PC</p>` : ""}
-    </section>`;
-  if (!pc) return caixa;
+/** Tela de hoje: aula, revisões e rotina. Tarefas, compromissos e contas só aparecem quando existem. */
+function painelPc() {
+  const pc = sync.resumo(), feitas = new Set(sync.feitas());
+  if (!pc) return `<p class="vazio">${sync.linkValido(sync.link()) ? "Buscando o dia no PC…" : "Falta ligar com o PC: menu → Ligação com o PC."}</p>`;
+  const tarefas = pc.tarefas.filter((t) => !feitas.has(t.id)), compromissos = pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4), contas = (pc.contas ?? []).slice(0, 4);
   const revs = pc.revisoes.filter((r) => typeof r === "string" || !sync.revisaoFeita(r.id));
-  return `
-    ${pc.aula && !aulaNoTopo ? `<section class="cartao">${cartaoAula(pc)}</section>` : ""}
-    ${revs.length ? `<section class="periodo"><h2>Revisões de hoje · ${revs.length}</h2><ul>${revs.map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(textoRev(r))}</div>
-      ${typeof r === "string" ? "" : `<div class="rev-bts"><button class="rev ok" data-r="${r.id}" data-l="1">Lembrei</button><button class="rev" data-r="${r.id}" data-l="0">Esqueci</button></div>`}</div></li>`).join("")}</ul></section>` : ""}
+  const comData = (data: string, nome: string, extra: string) => `<li class="item"><div class="hora">${DATA_CURTA(data)}</div><div class="corpo"><div class="nome">${esc(nome)}</div>${extra ? `<div class="extra">${esc(extra)}</div>` : ""}</div></li>`;
+  const bloco = (titulo: string, linhas: string[]) => (linhas.length ? `<section class="periodo"><h2>${titulo}</h2><ul>${linhas.join("")}</ul></section>` : "");
+  return `${cartaoAula(pc)}
+    ${bloco(`Revisões · ${revs.length}`, revs.map((r) => `<li class="item"><div class="corpo"><div class="nome">${esc(textoRev(r))}</div>
+      ${typeof r === "string" ? "" : `<div class="rev-bts"><button class="rev ok" data-r="${r.id}" data-l="1">Lembrei</button><button class="rev" data-r="${r.id}" data-l="0">Esqueci</button></div>`}</div></li>`))}
     ${casaHtml(pc)}
-    ${tarefas.length ? `<section class="periodo"><h2>Tarefas</h2><ul>${tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`).join("")}</ul></section>` : ""}
-    ${pc.compromissos.length || pc.contas?.length ? `<section class="periodo"><h2>Próximos dias</h2><ul>
-      ${pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.data)}</div><div class="corpo"><div class="nome">${esc(c.titulo)}</div>${c.hora || c.local ? `<div class="extra">${[c.hora, c.local].filter(Boolean).map((x) => esc(x!)).join(" · ")}</div>` : ""}</div></li>`).join("")}
-      ${(pc.contas ?? []).slice(0, 4).map((c) => `<li class="item"><div class="hora">${DATA_CURTA(c.vencimento)}</div><div class="corpo"><div class="nome">Pagar: ${esc(c.nome)}</div>${c.valor ? `<div class="extra">${esc(c.valor)}</div>` : ""}</div></li>`).join("")}
-    </ul></section>` : ""}
-    ${caixa}`;
+    ${bloco("Tarefas", tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`))}
+    ${bloco("Compromissos", compromissos.map((c) => comData(c.data, c.titulo, [c.hora, c.local].filter(Boolean).join(" · "))))}
+    ${bloco("Contas", contas.map((c) => comData(c.vencimento, c.nome, c.valor ?? "")))}`;
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 const min = (h: string) => { const [a, b] = h.split(":").map(Number); return a * 60 + b; };
-const saudacao = (h: number) => (h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite");
-const PERIODOS = [
-  { nome: "Manhã", de: 0, ate: 12 * 60 },
-  { nome: "Tarde", de: 12 * 60, ate: 18 * 60 },
-  { nome: "Noite", de: 18 * 60, ate: 24 * 60 },
-];
 /** Título curto e o detalhe (entre parênteses ou depois do travessão), para a linha do tempo respirar. */
 const partes = (t: string) => { const m = t.match(/^(.*?)\s*(?:\((.*)\)|—\s*(.*))?$/); return { nome: m?.[1] || t, extra: m?.[2] ?? m?.[3] ?? "" }; };
-function falta(ate: Date, agora: Date) {
-  const m = Math.round((ate.getTime() - agora.getTime()) / 60000);
-  if (m < 60) return `em ${m} min`;
-  const h = Math.floor(m / 60), r = m % 60;
-  return h < 24 ? `em ${h}h${r ? String(r).padStart(2, "0") : ""}` : DIAS_LONGOS[ate.getDay()];
-}
-
 function telaPc() {
   return `
       <section class="intro"><h1>Ligação com o PC</h1></section>
@@ -286,10 +263,9 @@ function gaveta() {
     <nav class="gaveta">
       <div class="gav-topo">Prumo</div>
       ${item("hoje", "Hoje", '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>')}
-      ${item("anotar", "Anotar rápido", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>')}
-      ${item("cartoes", "Flashcards", '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>')}
+      ${sync.resumo()?.cartoes?.length ? item("cartoes", "Flashcards", '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>') : ""}
       ${item("galeria", "Galeria", '<path d="M3 21h18M5 21V10M19 21V10M9.7 21V10M14.3 21V10M3 10h18L12 3 3 10Z"/>')}
-      ${item("rotina", "Editar rotina e avisos", '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/>')}
+      ${item("rotina", "Avisos", '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/>')}
       ${item("pc", "Ligação com o PC", '<rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="18" y="8" width="4" height="10" rx="1"/>')}
       <div class="gav-tema"><div class="rot-tema">Visual</div><div class="temas">
         ${([["auto", "Dia e noite"], ["claro", "Claro"], ["escuro", "Escuro"]] as const).map(([id, nome]) => `<button data-tema="${id}" class="${temaEscolhido() === id ? "sim" : ""}">${nome}</button>`).join("")}
@@ -301,32 +277,19 @@ const redesenharGaleria = () => { if (galeriaAberta) desenhar(); };
 function desenhar() {
   const telaAgora = editando ? "rotina" : ligacao ? "pc" : cartoesAberto ? "cartoes" : galeriaAberta ? "galeria" : "hoje";
   telaMudou = telaAgora !== telaAntes; telaAntes = telaAgora;
-  const agora = new Date();
-  const agoraMin = agora.getHours() * 60 + agora.getMinutes();
-  const p = proximo(rotina, agora);
-  const ativado = !!localStorage.getItem("prumo.ativado");
-  const lista = rotina.map((r, i) => ({ r, i })).filter(({ r }) => editando || (r.ativo && r.dias.includes(agora.getDay())))
-    .sort((a, b) => min(a.r.hora) - min(b.r.hora));
-  const data = agora.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
   const pcAgora = sync.resumo();
-  const aulaNoTopo = !!(p && pcAgora?.aula && /^Aula do G7/.test(p.item.titulo) && sync.blocosVistos(pcAgora) < 5);
-  const passados = editando || diaTodo ? 0 : lista.filter(({ r }) => min(r.hora) < agoraMin).length;
-  const visiveis = editando || diaTodo ? lista : lista.filter(({ r }) => min(r.hora) >= agoraMin);
-
+  const data = new Date().toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+  const lista = rotina.map((r, i) => ({ r, i })).sort((a, b) => min(a.r.hora) - min(b.r.hora));
   const linha = ({ r, i }: { r: ItemRotina; i: number }) => {
-    const passou = !editando && min(r.hora) < agoraMin;
-    const eProx = !editando && p?.item === r && p.quando.toDateString() === agora.toDateString();
     const { nome, extra } = partes(r.titulo);
     return `
-      <li class="item ${passou ? "passou" : ""} ${eProx ? "prox" : ""} ${r.ativo ? "" : "desligado"}">
-        <div class="trilho"><span class="ponto"></span></div>
-        ${editando ? `<input class="hora-ed" type="time" value="${r.hora}" data-i="${i}" data-c="hora"/>` : `<div class="hora">${r.hora}</div>`}
+      <li class="item ${r.ativo ? "" : "desligado"}">
+        <input class="hora-ed" type="time" value="${r.hora}" data-i="${i}" data-c="hora"/>
         <div class="corpo">
-          <div class="nome">${esc(nome)}</div>
-          ${extra ? `<div class="extra">${esc(extra)}</div>` : ""}
-          ${editando ? `<div class="dias">${DIAS.map((d, k) => `<button class="dia ${r.dias.includes(k) ? "sim" : ""}" data-i="${i}" data-d="${k}" aria-label="${DIAS_LONGOS[k]}">${d}</button>`).join("")}</div>` : ""}
+          <div class="nome">${esc(nome)}</div>${extra ? `<div class="extra">${esc(extra)}</div>` : ""}
+          <div class="dias">${DIAS.map((d, k) => `<button class="dia ${r.dias.includes(k) ? "sim" : ""}" data-i="${i}" data-d="${k}" aria-label="${DIAS_LONGOS[k]}">${d}</button>`).join("")}</div>
         </div>
-        ${editando ? `<label class="chave"><input type="checkbox" data-i="${i}" data-c="ativo" ${r.ativo ? "checked" : ""}/><span></span></label>` : ""}
+        <label class="chave"><input type="checkbox" data-i="${i}" data-c="ativo" ${r.ativo ? "checked" : ""}/><span></span></label>
       </li>`;
   };
 
@@ -341,32 +304,15 @@ function desenhar() {
     </header>
 
     <main class="tela ${telaMudou ? "entrar" : ""}">
-    ${ligacao || cartoesAberto || galeriaAberta ? `${ligacao ? telaPc() : cartoesAberto ? telaCartoes() : telaGaleria(redesenharGaleria)}<div class="espaco"></div>` : editando ? `
-      <section class="intro"><h1>Sua rotina</h1></section>` : `
-      <section class="intro">
-        <div class="data">${esc(data)}</div>
-        <h1>${saudacao(agora.getHours())}.</h1>
+    ${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
+    ${ligacao ? telaPc() : cartoesAberto ? telaCartoes() : galeriaAberta ? telaGaleria(redesenharGaleria) : editando ? `
+      <section class="intro"><h1>Avisos</h1></section>
+      <section class="periodo"><ul>${lista.map(linha).join("")}</ul></section>
+      <button id="restaurar" class="restaurar">Voltar aos avisos padrão</button>` : `
+      <section class="intro"><h1 class="data-hoje">${esc(data)}</h1>
         ${sync.offline() && sync.ultimo() ? `<p class="offline">Sem internet · mostrando os dados de ${new Date(sync.ultimo()!).toLocaleString("pt-BR", { weekday: "short", hour: "2-digit", minute: "2-digit" })}</p>` : ""}
-      </section>
-      <section class="destaque">
-        ${aulaNoTopo ? `<div class="grande">${p!.item.hora}</div>${cartaoAula(pcAgora!, falta(p!.quando, agora))}` : `
-        <div class="rotulo"><span class="pulso"></span>${p ? `Próximo · ${falta(p.quando, agora)}` : "Nenhum aviso ligado"}</div>
-        ${p ? `<div class="grande">${p.item.hora}</div><div class="oque">${esc(partes(p.item.titulo).nome)}</div>` : ""}`}
-        ${ativado && !alterado ? "" : `<div class="estado">Ligando os avisos…</div>`}
-      </section>`}
-
-    ${ligacao || cartoesAberto || galeriaAberta ? "" : `${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
-    ${editando ? "" : painelPc(aulaNoTopo)}
-    ${editando ? "" : `<h2 class="secao">Rotina de hoje</h2>`}
-
-    ${PERIODOS.map((per) => {
-      const itens = visiveis.filter(({ r }) => min(r.hora) >= per.de && min(r.hora) < per.ate);
-      return itens.length ? `<section class="periodo"><h2>${per.nome}</h2><ul>${itens.map(linha).join("")}</ul></section>` : "";
-    }).join("")}
-    ${!editando && visiveis.length === 0 ? `<p class="vazio">${lista.length ? "O dia acabou. Bom descanso." : "Nada para hoje."}</p>` : ""}
-    ${!editando && (passados || diaTodo) ? `<button id="dia-todo" class="restaurar">${diaTodo ? "Esconder o que já passou" : `Ver o dia todo (${passados} já passaram)`}</button>` : ""}
-    ${editando ? `<button id="restaurar" class="restaurar">Voltar à rotina padrão do Prumo</button>` : ""}
-    <div class="espaco"></div>`}
+      </section>${painelPc()}`}
+    <div class="espaco"></div>
     </main>
     ${gaveta()}
 `;
@@ -385,14 +331,7 @@ function desenhar() {
       if (cartoesAberto) { cartaoI = 0; virado = false; respondidos.clear(); }
       vibrar();
       desenhar(); window.scrollTo({ top: 0 });
-      if (ir === "anotar") document.getElementById("texto")?.focus();
     };
-  });
-  document.getElementById("anotar")?.addEventListener("submit", (ev) => {
-    ev.preventDefault();
-    const el = document.getElementById("texto") as HTMLInputElement;
-    if (!el.value.trim()) return;
-    sync.anotar(el.value); vibrar(); aviso = { tipo: "ok", texto: "Anotado. Vai para a Caixa de entrada do PC." }; desenhar(); sincronizar();
   });
   document.querySelectorAll<HTMLButtonElement>("button[data-casa]").forEach((el) => {
     el.onclick = () => { sync.registrar({ tipo: "casa", chave: el.dataset.casa!, op: el.dataset.op as "fiz" | "desfiz" | "adiar" }); vibrar(el.dataset.op === "fiz" ? "medium" : "light"); desenhar(); sincronizar(); };
@@ -405,7 +344,6 @@ function desenhar() {
       vibrar(acertou ? "light" : "heavy"); desenhar(); sincronizar();
     };
   });
-  document.getElementById("dia-todo")?.addEventListener("click", () => { diaTodo = !diaTodo; desenhar(); });
   document.getElementById("bloco")?.addEventListener("click", () => {
     const id = sync.resumo()?.aula?.id;
     if (id) { sync.registrar({ tipo: "bloco", id }); vibrar("medium"); desenhar(); sincronizar(); }
@@ -421,7 +359,7 @@ function desenhar() {
     if (!sync.linkValido(v)) { aviso = { tipo: "erro", texto: "Link inválido: ele termina em /exec?k=sua-senha." }; return desenhar(); }
     sync.salvarLink(v); ligacao = false; sincronizar(false);
   });
-  document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Rotina padrão de volta." }; desenhar(); });
+  document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Avisos padrão de volta." }; desenhar(); });
   document.querySelectorAll<HTMLInputElement>("input[data-c]").forEach((el) => {
     el.onchange = () => {
       const r = rotina[Number(el.dataset.i)];
@@ -449,5 +387,5 @@ setInterval(() => sincronizar(), 30_000);
 setInterval(limparSessaoFixa, 60_000);
 limparSessaoFixa();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
-// Atualiza o "próximo" a cada minuto, sem atrapalhar quem está editando um horário
+// Vira o dia, o tema e a faixa da sessão sozinho, sem atrapalhar quem está editando um horário
 setInterval(() => { aplicarTema(); if (document.activeElement === document.body) desenhar(); }, 60_000);

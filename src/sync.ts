@@ -8,8 +8,6 @@ export interface ResumoPc {
   revisoes: { id: number; texto: string }[];
   /** Flashcards para treinar no celular (os mais errados e os nunca treinados primeiro). */
   cartoes: { id: number; frente: string; verso: string; aula: string }[];
-  /** Palácio da memória (20h45): galerias para percorrer hoje (as das aulas da revisão) e a que está em obra. */
-  palacio?: { percorrer: { nome: string; pavilhoes: string[]; emObra: boolean }[]; construir: string | null };
   /** Casa hoje: pendentes (com a data de quando venceu) e as já feitas hoje. */
   casa: { id: string; titulo: string; turno: "manha" | "almoco" | "noite"; desde: string; feito: boolean }[];
   /** Contas a vencer nos próximos 14 dias (para os avisos do celular). */

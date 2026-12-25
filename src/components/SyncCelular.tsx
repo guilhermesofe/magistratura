@@ -1,15 +1,16 @@
 import { useEffect, useState } from "react";
 import { lerPreferencia, salvarPreferencia } from "../db";
 import { linkValido } from "../sync";
-import { CHAVE_LINK, sincronizar, backupNoDrive } from "../syncDb";
+import { CHAVE_LINK, sincronizar, backupNoDrive, STATUS_GALERIA } from "../syncDb";
 
 /** Configurações: link da ponte do Google Drive e o botão de sincronizar com o celular (roda sozinho a cada 2 min). */
 export default function SyncCelular() {
   const [link, setLink] = useState("");
   const [msg, setMsg] = useState("");
   const [ocupado, setOcupado] = useState(false);
-  const [backup, setBackup] = useState("");
+  const [backup, setBackup] = useState(""), [galeria, setGaleria] = useState("");
   useEffect(() => {
+    lerPreferencia(STATUS_GALERIA).then((v) => setGaleria(v ?? "")).catch(() => {});
     lerPreferencia("backup.status").then((v) => setBackup(v ?? "")).catch(() => {});
     lerPreferencia(CHAVE_LINK).then((v) => setLink(v ?? "")).catch(() => {});
     lerPreferencia("sync.ultimo").then((v) => v && setMsg(`Última: ${new Date(v).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}`)).catch(() => {});
@@ -34,6 +35,7 @@ export default function SyncCelular() {
         {ocupado ? "Sincronizando…" : "Sincronizar agora"}
       </button>
       {msg && <p className="mt-1.5 text-[11.5px] text-ink-3">{msg}</p>}
+      {galeria && <p className="mt-1 text-[11.5px] text-ink-3">{galeria}</p>}
       {backup && <p className="mt-1 text-[11.5px] text-ink-3">{backup}</p>}
     </div>
   );

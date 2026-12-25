@@ -8,7 +8,7 @@ import { anotarEntrada, compromissosDe, concluirTarefa, contasAbertas, tarefasAb
 import { reais } from "./vida";
 import { tresDeHoje } from "./casa";
 import { adiarCasa, casaDoDia, marcarCasa } from "./casaDb";
-import type { SalaFotografada } from "./fotosDaSala";
+import type { SalaFotografada, SalaNoCelular } from "./fotosDaSala";
 import { linkValido, novidadesDoCelular, semNumeroDaAula, type Acao, type ArquivoSync, type ResumoPc } from "./sync";
 
 export const CHAVE_LINK = "sync.link";
@@ -41,20 +41,31 @@ async function resumo(recebidos: string[], feitasRecebidas: number[]): Promise<R
   };
 }
 
-/** Guarda no Drive as fotos 360° de uma sala (o celular mostra em Galeria). Duas por vez; o índice vai por último, com tudo já lá. */
-export async function mandarSala(s: SalaFotografada, andou: (feitas: number) => void): Promise<void> {
-  const link = (await lerPreferencia(CHAVE_LINK))?.trim();
-  if (!link || !linkValido(link)) throw new Error("Falta o link do Drive: Configurações → Celular.");
-  const k = new URL(link).searchParams.get("k");
+// ——— Galeria no celular (automática) ———
+const ligacao = async () => { const link = (await lerPreferencia(CHAVE_LINK))?.trim(); return link && linkValido(link) ? { link, k: new URL(link).searchParams.get("k") } : null; };
+export const STATUS_GALERIA = "galeria.celular.status";
+let noDrive: Promise<Map<string, SalaNoCelular> | null> | null = null;
+/** Salas que já estão no Drive (lido uma vez). Null: sem link, ou a ponte ainda é a antiga (o aviso fica em Configurações → Celular). */
+export function salasNoDrive(): Promise<Map<string, SalaNoCelular> | null> {
+  return (noDrive ??= (async () => {
+    const l = await ligacao(); if (!l) return null;
+    const r = JSON.parse(await invoke<string>("sync_drive", { url: `${l.link}&galeria=1`, corpo: null })) as { salas?: SalaNoCelular[]; erro?: string };
+    if (!r.salas) { await salvarPreferencia(STATUS_GALERIA, r.erro ?? "Galeria no celular: falta atualizar o script do Drive (uma vez só)."); return null; }
+    return new Map(r.salas.map((s) => [s.id, s]));
+  })().then((m) => { if (!m) noDrive = null; return m; }, (e) => { noDrive = null; throw e; }));
+}
+/** Guarda no Drive as fotos 360° de uma sala, duas por vez; o índice vai por último, com tudo já lá. Sem fotos: só os números mudaram. */
+export async function mandarSala(s: SalaFotografada): Promise<void> {
+  const l = await ligacao(); if (!l) return;
   const mandar = async (corpo: object) => {
-    const r = JSON.parse(await invoke<string>("sync_drive", { url: link, corpo: JSON.stringify({ k, ...corpo }) })) as { ok?: boolean; erro?: string };
-    if (r.erro === "parte inválida") throw new Error("Falta atualizar o script do Drive (uma vez só).");
-    if (!r.ok) throw new Error(r.erro ?? "O Drive não guardou a sala. Tente de novo.");
+    const r = JSON.parse(await invoke<string>("sync_drive", { url: l.link, corpo: JSON.stringify({ k: l.k, ...corpo }) })) as { ok?: boolean; erro?: string };
+    if (!r.ok) throw new Error(r.erro ?? "o Drive não guardou a sala");
   };
-  const fila = [...s.fotos]; let feitas = 0;
-  await mandar({ parte: "foto", ...fila.shift()! }); andou(++feitas); // a primeira sozinha: se o script for o antigo, avisa logo
-  await Promise.all([0, 1].map(async () => { for (let f = fila.shift(); f; f = fila.shift()) { await mandar({ parte: "foto", ...f }); andou(++feitas); } }));
+  const fila = [...s.fotos];
+  await Promise.all([0, 1].map(async () => { for (let f = fila.shift(); f; f = fila.shift()) await mandar({ parte: "foto", ...f }); }));
   await mandar({ parte: "sala", sala: s.sala });
+  (await salasNoDrive())?.set(s.sala.id, s.sala);
+  await salvarPreferencia(STATUS_GALERIA, `Galeria no celular: ${s.sala.titulo}, ${new Date().toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}`);
 }
 
 /** Uma rodada: lê o Drive, traz o que veio do celular e publica o resumo do PC. Devolve quantas coisas chegaram. */

@@ -14,3 +14,10 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 tauri-plugin-notification = "2"
 tauri-plugin-haptics = "2"
+
+# O APK é o de depuração (mesma assinatura de sempre), mas sem os símbolos: era isso que deixava o app enorme
+[profile.dev]
+debug = false
+strip = true
+opt-level = "s"
+incremental = false

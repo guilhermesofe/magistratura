@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { agendamentos, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
+import { agendamentos, enxugar, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
 
 describe("avisos do celular", () => {
   it("item de todo dia vira um aviso só; dias úteis viram 5 (weekday 2 a 6)", () => {
@@ -19,10 +19,17 @@ describe("avisos do celular", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("próximo aviso: domingo 18h05 → bloco 4 às 18h15; trabalho só em dia útil", () => {
+  it("próximo aviso: domingo 18h05 → revisões às 19h20; trabalho só em dia útil", () => {
     const dom = new Date(2026, 11, 6, 18, 5); // domingo
-    expect(proximo(ROTINA_PADRAO, dom)?.item.titulo).toMatch(/bloco 4/);
+    expect(proximo(ROTINA_PADRAO, dom)?.item.titulo).toBe("Revisões");
     const r: ItemRotina[] = [{ titulo: "Trabalho", hora: "12:00", dias: [1, 2, 3, 4, 5], ativo: true }];
     expect(proximo(r, dom)?.quando.getDay()).toBe(1);
+  });
+
+  it("enxugar tira o que saiu do Prumo e guarda o que o usuário mudou", () => {
+    const i = (titulo: string, hora: string, ativo = true): ItemRotina => ({ titulo, hora, dias: [1, 3], ativo });
+    expect(enxugar([i("Remédio (Venvanse e Atentah) e café", "07:10"), i("Aula do G7 — bloco 1 de 5 (30 min)", "09:15"), i("Aula do G7 — bloco 4 de 5", "18:15"), i("Prova escrita (30 min)", "10:55"),
+      i("Simulado do G7", "14:00"), i("Revisões: jogo do dia (10 min), ciclo e caderno de erros", "19:20", false)]))
+      .toEqual([i("Remédio (Venvanse e Atentah) e café", "07:10"), i("Aula do dia", "09:15"), i("Revisões", "19:20", false)]);
   });
 });

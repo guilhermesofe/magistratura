@@ -1,31 +1,28 @@
 /**
- * Rotina do Prumo para os avisos do celular (os mesmos horários da tela "Dia a dia" do Prumo no PC).
- * Na etapa 2 (sincronização pelo Google Drive) a rotina passa a vir do Prumo; até lá, fica aqui e é editável no app.
- * dias: 0 = domingo … 6 = sábado.
+ * Avisos do celular: só o que o Prumo usa hoje (aula, revisões e a rotina da casa) e os horários de vida.
+ * Editáveis no app (menu → Avisos). dias: 0 = domingo … 6 = sábado.
  */
 export interface ItemRotina { titulo: string; hora: string; dias: number[]; ativo: boolean }
 
 const TODOS = [0, 1, 2, 3, 4, 5, 6];
 const UTEIS = [1, 2, 3, 4, 5];
-/** Aula todo dia: Intensivo II de segunda a sexta, Complementares no fim de semana (domingo recupera o que atrasou). */
-const AULA = TODOS;
+export const AULA_DO_DIA = "Aula do dia";
 
 export const ROTINA_PADRAO: ItemRotina[] = [
   { titulo: "Remédio (Venvanse e Atentah) e café", hora: "08:30", dias: TODOS, ativo: true },
-  { titulo: "Aula do G7 — bloco 1 de 5 (30 min)", hora: "09:00", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 2 de 5", hora: "09:33", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 3 de 5", hora: "10:06", dias: AULA, ativo: true },
-  { titulo: "Anotar 3 ideias da aula (15 min)", hora: "10:40", dias: AULA, ativo: true },
-  { titulo: "Prova escrita (30 min)", hora: "10:55", dias: AULA, ativo: true },
+  { titulo: AULA_DO_DIA, hora: "09:00", dias: TODOS, ativo: true },
   { titulo: "Trabalho na Prefeitura (até 18h)", hora: "12:45", dias: UTEIS, ativo: true },
-  { titulo: "Simulado do G7", hora: "14:00", dias: [6], ativo: true },
-  { titulo: "Aula do G7 — bloco 4 de 5", hora: "18:15", dias: AULA, ativo: true },
-  { titulo: "Aula do G7 — bloco 5 de 5", hora: "18:48", dias: AULA, ativo: true },
-  { titulo: "Revisões: jogo do dia (10 min), ciclo e caderno de erros", hora: "19:20", dias: AULA, ativo: true },
-  { titulo: "Tarefas: Jimmy e casa (45 min)", hora: "20:00", dias: TODOS, ativo: true },
-  { titulo: "Rever as apostilas da revisão no Leitor (até 22h15)", hora: "20:45", dias: TODOS, ativo: true },
+  { titulo: "Revisões", hora: "19:20", dias: TODOS, ativo: true },
+  { titulo: "Rotina da casa", hora: "20:00", dias: TODOS, ativo: true },
   { titulo: "Desligar as telas", hora: "22:30", dias: TODOS, ativo: true },
 ];
+
+/** Rotina que já estava no celular → a de hoje: sai o que o Prumo não usa mais; os horários, dias e ligados que o usuário mudou ficam. */
+export function enxugar(antiga: ItemRotina[]): ItemRotina[] {
+  const troca = (t: string) => (/^Aula do G7 — bloco 1\b/.test(t) ? AULA_DO_DIA : /^Revisões: jogo do dia/.test(t) ? "Revisões" : /^Tarefas: Jimmy e casa/.test(t) ? "Rotina da casa" : t);
+  const saiu = /^(Aula do G7|Anotar 3 ideias|Prova escrita|Simulado do G7|Rever as apostilas da revisão|Palácio da memória)/;
+  return antiga.map((r) => ({ ...r, titulo: troca(r.titulo) })).filter((r) => !saiu.test(r.titulo));
+}
 
 export interface Agendamento { id: number; titulo: string; hora: number; minuto: number; weekday?: number }
 
@@ -45,7 +42,7 @@ export function agendamentos(rotina: ItemRotina[]): Agendamento[] {
   return out;
 }
 
-/** Próximo aviso a partir de agora (para mostrar "próximo: 18:00 Revisões do dia"). */
+/** Próximo aviso a partir de agora (para mostrar "próximo: 19:20 Revisões"). */
 export function proximo(rotina: ItemRotina[], agora: Date): { item: ItemRotina; quando: Date } | null {
   let melhor: { item: ItemRotina; quando: Date } | null = null;
   for (const r of rotina) {

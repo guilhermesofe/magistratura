@@ -378,3 +378,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Galeria no celular (25/12)
 - No celular a galeria é SÓ visualização e fica no Drive do usuário (sem baixar): criar e mudar continua no PC.
+- A ida para o celular é AUTOMÁTICA, sem botão: obra, sala ou matéria nova vai sozinha. Quem mudar o visual de uma sala ou o modelo de uma obra sobe `VERSAO_DAS_FOTOS` (`src/fotosDaSala.ts`).

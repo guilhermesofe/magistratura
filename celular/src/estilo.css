@@ -24,19 +24,20 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 button { font: inherit; color: inherit; cursor: pointer; }
-h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, serif; }
+h1, h2, .logo{ font-family: "Newsreader Variable", Georgia, serif; }
 
 /* Topo */
 .topo { display: flex; align-items: center; justify-content: space-between; padding: 14px 0 6px; }
 .marca { display: flex; align-items: center; gap: 10px; color: var(--latao); }
 .logo { color: var(--tinta); font-size: 19px; letter-spacing: .32em; text-transform: uppercase; line-height: 1; }
 .lema { margin-top: 4px; font-size: 9px; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; color: var(--latao); }
-.editar { border: 1px solid var(--linha); background: var(--superficie); border-radius: 999px; padding: 7px 16px; font-size: 13.5px; color: var(--tinta-2); }
 
 /* Abertura */
 .intro { padding: 22px 0 14px; }
 .intro .data { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-3); }
 .intro h1 { margin: 6px 0 0; font-size: 34px; font-weight: 400; letter-spacing: -.01em; }
+.intro .data-hoje::first-letter { text-transform: uppercase; }
+.intro .data-hoje { font-size: 28px; }
 .intro p { margin: 8px 0 0; color: var(--tinta-2); font-size: 14px; }
 
 /* Destaque: o próximo aviso */
@@ -50,13 +51,7 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
   border: 1.5px solid rgba(201, 164, 99, .22);
 }
 .rotulo { display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--latao-claro); }
-.pulso { width: 7px; height: 7px; border-radius: 50%; background: var(--latao-claro); box-shadow: 0 0 0 0 rgba(201, 164, 99, .6); animation: pulso 2.4s infinite; }
 @keyframes pulso { 70% { box-shadow: 0 0 0 9px rgba(201, 164, 99, 0); } 100% { box-shadow: 0 0 0 0 rgba(201, 164, 99, 0); } }
-.grande { margin-top: 10px; font-size: 56px; line-height: 1; font-weight: 300; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-.oque { margin-top: 6px; font-size: 22px; line-height: 1.2; }
-.estado { margin-top: 16px; display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; color: #b9b4a6; }
-.estado::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #7d7a70; }
-.estado.ligado { color: #cfe3d4; } .estado.ligado::before { background: #7fb38d; }
 
 /* Aviso rápido */
 .toast { margin: 14px 0 0; padding: 11px 14px; border-radius: 14px; font-size: 13.5px; background: var(--latao-fundo); color: var(--tinta); border: 1px solid var(--linha); }
@@ -68,17 +63,11 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
 .periodo ul { list-style: none; margin: 0; padding: 6px 0; background: var(--superficie); border: 1px solid var(--linha); border-radius: 20px; box-shadow: var(--sombra); overflow: hidden; }
 .item { position: relative; display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px 12px 10px; }
 .item + .item { border-top: 1px solid var(--linha); }
-.trilho { width: 14px; display: flex; justify-content: center; padding-top: 7px; }
 .ponto { width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--latao); background: var(--superficie); }
 .hora { width: 50px; flex: none; padding-top: 1px; font-size: 15px; font-weight: 600; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
 .corpo { flex: 1; min-width: 0; }
 .nome { font-size: 15.5px; line-height: 1.3; }
 .extra { margin-top: 2px; font-size: 13px; color: var(--tinta-3); }
-.item.passou { opacity: .45; }
-.item.passou .ponto { background: var(--latao); }
-.item.prox { background: linear-gradient(90deg, var(--latao-fundo), transparent 85%); }
-.item.prox .ponto { background: var(--latao); box-shadow: 0 0 0 4px rgba(168, 130, 63, .2); }
-.item.prox .hora, .item.prox .nome { color: var(--tinta); font-weight: 600; }
 .item.desligado { opacity: .5; }
 .item.desligado .ponto { border-color: var(--tinta-3); }
 
@@ -104,28 +93,14 @@ h1, h2, .logo, .grande, .oque { font-family: "Newsreader Variable", Georgia, ser
   background: linear-gradient(to top, var(--papel) 70%, transparent);
 }
 .barra button { border-radius: 16px; padding: 15px 18px; font-weight: 600; font-size: 15.5px; border: 1px solid var(--linha); }
-.barra .sec { background: var(--superficie); color: var(--tinta-2); }
-.barra .pri { flex: 1; background: var(--tinta); color: var(--papel); border-color: var(--tinta); box-shadow: 0 8px 20px rgba(27, 31, 41, .22); }
-[data-tema="escuro"] .barra .pri { background: var(--latao); border-color: var(--latao); color: #15120a; }
 button:active { transform: scale(.98); }
 [data-tema="escuro"] .destaque { border: 1px solid #2c3240; background: radial-gradient(120% 90% at 100% 0%, #2a3142 0%, #1d2230 60%, #191d28 100%); }
-
 /* Hoje no Prumo (vem do PC) */
-.secao { margin: 28px 0 -14px 2px; font: 600 13px/1 "Instrument Sans Variable", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta-3); }
 .cartao { margin-top: 16px; padding: 16px 18px; border-radius: 20px; background: var(--superficie); border: 1px solid var(--linha); box-shadow: var(--sombra); }
 .cartao .rot { font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--latao); }
-.cartao .tit { margin-top: 6px; font: 400 21px/1.2 "Newsreader Variable", Georgia, serif; }
-.cartao .sub { margin-top: 3px; font-size: 13.5px; color: var(--tinta-2); }
-.barras { display: flex; gap: 5px; margin-top: 12px; }
-.barras span { flex: 1; height: 6px; border-radius: 99px; background: var(--afundado); }
-.barras span.sim { background: var(--latao); }
 .marcar { flex: none; width: 24px; height: 24px; margin: 0 2px 0 6px; border-radius: 50%; border: 2px solid var(--latao); background: transparent; padding: 0; }
-.marcar:active { background: var(--latao); }
-.anotar { display: flex; gap: 8px; }
-.anotar input, .link { flex: 1; min-width: 0; font: inherit; color: var(--tinta); background: var(--superficie); border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px; outline: none; }
-.link { width: 100%; font-size: 13px; }
-.anotar input:focus, .link:focus { border-color: var(--latao); }
-.anotar button { border: 0; border-radius: 14px; padding: 0 16px; font-weight: 600; background: var(--latao); color: #fff; }
+.marcar:active { background: var(--latao); } .link { flex: 1; min-width: 0; font: inherit; color: var(--tinta); background: var(--superficie); border: 1px solid var(--linha); border-radius: 14px; padding: 12px 14px; outline: none; }
+.link { width: 100%; font-size: 13px; } .link:focus { border-color: var(--latao); }
 .fila { margin: 6px 0 0 4px; font-size: 12.5px; color: var(--tinta-3); }
 
 /* Menu de 3 barrinhas e gaveta lateral */
@@ -145,9 +120,6 @@ button:active { transform: scale(.98); }
 /* Aula (no topo ou em cartão) */
 .tit-aula { margin-top: 8px; font: 400 23px/1.2 "Newsreader Variable", Georgia, serif; }
 .sub-aula { margin-top: 4px; font-size: 13.5px; opacity: .75; }
-.destaque .grande + .rotulo { margin-top: 12px; }
-.destaque .barras span { background: rgba(255, 255, 255, .12); }
-.destaque .barras span.sim { background: var(--latao-claro); }
 .linha-aula { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; font-size: 13px; opacity: .9; }
 .bt-bloco { border: 0; border-radius: 12px; padding: 10px 16px; font-weight: 600; font-size: 14px; background: var(--latao); color: #fff; }
 .destaque .bt-bloco { background: var(--latao-claro); color: #15120a; }
@@ -195,8 +167,6 @@ button { transition: transform .12s ease, background .2s, opacity .2s; }
 .item.feita .nome { color: var(--tinta-3); text-decoration: line-through; text-decoration-color: var(--linha); }
 .atraso { color: var(--latao); font-weight: 600; }
 .nao-fiz { flex: none; align-self: center; border: 1px solid var(--linha); background: transparent; border-radius: 10px; padding: 5px 10px; font-size: 12px; color: var(--tinta-3); }
-.pavs { margin: 10px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.6; color: var(--tinta-2); }
-.construir { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--linha); font-size: 13px; color: var(--tinta-3); }
 .periodo > .cartao { margin-top: 0; }
 
 /* Escolha do tema (menu) */

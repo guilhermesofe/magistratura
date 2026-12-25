@@ -29,7 +29,7 @@ let salas: Sala[] | null = null, erro = "", buscando = false;
 export function telaGaleria(mudou: () => void): string {
   if (!salas && !buscando && !erro) { buscando = true; buscarSalas().catch((e) => { erro = e.message; }).finally(() => { buscando = false; mudou(); }); }
   const lista = salas?.length ? `<div class="gal-lista">${salas.map((s, i) => `<button class="gal-sala" data-sala="${i}"><span class="gal-mat">${esc(s.materia)}</span><span class="gal-nome">${esc(s.titulo)}</span><span class="gal-qt">${s.pontos.length - 1} obras</span></button>`).join("")}</div>`
-    : `<p class="vazio">${erro ? esc(erro) : salas ? "Nenhuma sala ainda. No PC, abra a galeria e toque no botão do celular." : "Buscando as salas…"}</p>`;
+    : `<p class="vazio">${erro ? esc(erro) : salas ? "Nenhuma sala ainda. Abra a galeria no PC: a sala vem sozinha." : "Buscando as salas…"}</p>`;
   return `<section class="intro"><h1>Galeria</h1></section>${lista}${erro ? `<button id="gal-denovo" class="restaurar">Tentar de novo</button>` : ""}`;
 }
 async function buscarSalas() { const r = await pegar<{ salas?: Sala[] }>("galeria=1"); if (!r.salas) throw new Error("Falta atualizar o script do Drive (uma vez só)."); salas = r.salas.sort((a, b) => a.materia.localeCompare(b.materia) || a.titulo.localeCompare(b.titulo, "pt", { numeric: true })); }
