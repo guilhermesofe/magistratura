@@ -33,9 +33,12 @@ function pintar(l: Legenda, w: number, h: number) {
 }
 
 let legendas: Promise<Record<string, Legenda>> | null = null, modelo: Promise<THREE.Object3D> | null = null;
+const lerLegendas = async () => { legendas ??= fetch("/galerias/legendas.json").then((r) => r.json()); return legendas.catch(() => { legendas = null; return {} as Record<string, Legenda>; }); };
+/** Nome da obra em português (o da legenda), ou null. */
+export const nomeDaObra = async (chave: string) => { const l = (await lerLegendas())[chave]; return l ? l.traducao || l.titulo : null; };
 /** O poste de uma obra ("galeria#obra"), com o pé na origem e a placa olhando para +z. Null: obra sem legenda em public/galerias/legendas.json. */
 export async function posteDaObra(chave: string): Promise<THREE.Group | null> {
-  legendas ??= fetch("/galerias/legendas.json").then((r) => r.json()); const l = (await legendas.catch(() => { legendas = null; return {} as Record<string, Legenda>; }))[chave]; if (!l) return null;
+  const l = (await lerLegendas())[chave]; if (!l) return null;
   modelo ??= new GLTFLoader().loadAsync("/galerias/salas/poste-placa.glb").then((g) => g.scene); modelo.catch(() => { modelo = null; });
   const [base] = await Promise.all([modelo, ...["400", "700", "italic 400", "italic 700"].map((p) => document.fonts.load(`${p} 40px "Newsreader Variable"`).catch(() => {}))]);
   const g = new THREE.Group(), dourado = ouro(); g.name = "poste";

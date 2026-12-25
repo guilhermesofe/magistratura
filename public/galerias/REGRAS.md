@@ -375,3 +375,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
   - `ferramentas/galeria/pedestais/vaso-concreto-hexagonal.glb`: vaso hexagonal de concreto com frisos verticais quebrados e hera (escaneado, 230 mil triângulos: emagrecer). Serve de canteiro (Sala 2 de Tributário) e o friso serve de referência para pedestal.
   - `ferramentas/galeria/ideias/sala-luz-rasante.glb`: sala baixa e larga, fileira de pilares curtos junto ao chão e o sol entrando rasante em faixas sobre o piso de madeira; teto em grelha. A luz vem pintada na textura: refazer em código.
   - "VR Room [Light Baked]" (o segundo, do mesmo autor abhayexe): pátio de paredes altas cor de ferrugem, fendas verticais finas com topo redondo, faixas de sol no chão, sol gravado na parede e banco curvo. Licença Sketchfab padrão: o arquivo NÃO está no repositório (é público); fica só a ideia.
+
+## Galeria no celular (25/12)
+- No celular a galeria é SÓ visualização e fica no Drive do usuário (sem baixar): criar e mudar continua no PC.

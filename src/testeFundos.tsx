@@ -24,6 +24,7 @@ function Teste() {
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
     mapas={mapas} onMapa={(s, id, m) => setMapas((x) => ({ ...x, [s]: [...(x[s] ?? []).filter((y) => y.id !== id), ...(m ? [m] : [])] }))}
     afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
+    onCelular={async (s) => { (window as unknown as { __sala?: unknown }).__sala = s; }}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}
     onMudarNumero={(chave, n, muda) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...muda } : x)) }))}
     onMoverNumero={(chave, n, p, i) => setNums((m) => ({ ...m, [chave]: (m[chave] ?? []).map((x) => (x.n === n ? { ...x, ...(i ? { mais: (x as { mais?: [number, number, number][] }).mais?.map((q, j) => (j === i - 1 ? p : q)) } : { p }) } : x)) }))}

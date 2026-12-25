@@ -6,7 +6,8 @@ const ORIGEM: &str = "https://script.google.com/macros/s/";
 /// Sem `corpo`: lê o arquivo de sincronização. Com `corpo` (JSON): grava a parte do PC e devolve o arquivo.
 #[tauri::command]
 pub async fn sync_drive(url: String, corpo: Option<String>) -> Result<String, String> {
-    enviar(url, corpo, 30).await
+    let segundos = if corpo.as_ref().is_some_and(|c| c.len() > 200_000) { 180 } else { 30 }; // fotos da galeria: envio maior
+    enviar(url, corpo, segundos).await
 }
 
 async fn enviar(url: String, corpo: Option<String>, segundos: u64) -> Result<String, String> {

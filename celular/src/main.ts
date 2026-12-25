@@ -6,6 +6,7 @@ import {
 } from "@tauri-apps/plugin-notification";
 import { agendamentos, proximo, ROTINA_PADRAO, type ItemRotina } from "./rotina";
 import * as sync from "./sync";
+import { ligarTelaGaleria, recomecar, telaGaleria } from "./galeria";
 import { impactFeedback } from "@tauri-apps/plugin-haptics";
 import { invoke } from "@tauri-apps/api/core";
 
@@ -53,6 +54,7 @@ let ligacao = false; // tela "Ligação com o PC"
 let menuAberto = false;
 let diaTodo = false;
 let cartoesAberto = false;
+let galeriaAberta = false;
 let telaAntes = "";
 let telaMudou = false;
 let cartaoI = 0, virado = false;
@@ -277,7 +279,7 @@ function telaCartoes() {
 
 function gaveta() {
   if (!menuAberto) return "";
-  const tela = editando ? "rotina" : ligacao ? "pc" : cartoesAberto ? "cartoes" : "hoje";
+  const tela = editando ? "rotina" : ligacao ? "pc" : cartoesAberto ? "cartoes" : galeriaAberta ? "galeria" : "hoje";
   const item = (id: string, rotulo: string, icone: string) =>
     `<button data-ir="${id}" class="gav-item ${tela === id ? "atual" : ""}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icone}</svg>${rotulo}</button>`;
   return `<div id="fundo" class="gav-fundo"></div>
@@ -286,6 +288,7 @@ function gaveta() {
       ${item("hoje", "Hoje", '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>')}
       ${item("anotar", "Anotar rápido", '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>')}
       ${item("cartoes", "Flashcards", '<rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/>')}
+      ${item("galeria", "Galeria", '<path d="M3 21h18M5 21V10M19 21V10M9.7 21V10M14.3 21V10M3 10h18L12 3 3 10Z"/>')}
       ${item("rotina", "Editar rotina e avisos", '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M5 3 2 6M22 6l-3-3"/>')}
       ${item("pc", "Ligação com o PC", '<rect x="2" y="4" width="14" height="10" rx="1.5"/><path d="M6 18h6M9 14v4"/><rect x="18" y="8" width="4" height="10" rx="1"/>')}
       <div class="gav-tema"><div class="rot-tema">Visual</div><div class="temas">
@@ -294,8 +297,9 @@ function gaveta() {
     </nav>`;
 }
 
+const redesenharGaleria = () => { if (galeriaAberta) desenhar(); };
 function desenhar() {
-  const telaAgora = editando ? "rotina" : ligacao ? "pc" : cartoesAberto ? "cartoes" : "hoje";
+  const telaAgora = editando ? "rotina" : ligacao ? "pc" : cartoesAberto ? "cartoes" : galeriaAberta ? "galeria" : "hoje";
   telaMudou = telaAgora !== telaAntes; telaAntes = telaAgora;
   const agora = new Date();
   const agoraMin = agora.getHours() * 60 + agora.getMinutes();
@@ -337,7 +341,7 @@ function desenhar() {
     </header>
 
     <main class="tela ${telaMudou ? "entrar" : ""}">
-    ${ligacao || cartoesAberto ? `${ligacao ? telaPc() : telaCartoes()}<div class="espaco"></div>` : editando ? `
+    ${ligacao || cartoesAberto || galeriaAberta ? `${ligacao ? telaPc() : cartoesAberto ? telaCartoes() : telaGaleria(redesenharGaleria)}<div class="espaco"></div>` : editando ? `
       <section class="intro"><h1>Sua rotina</h1></section>` : `
       <section class="intro">
         <div class="data">${esc(data)}</div>
@@ -351,7 +355,7 @@ function desenhar() {
         ${ativado && !alterado ? "" : `<div class="estado">Ligando os avisos…</div>`}
       </section>`}
 
-    ${ligacao || cartoesAberto ? "" : `${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
+    ${ligacao || cartoesAberto || galeriaAberta ? "" : `${aviso ? `<div class="toast ${aviso.tipo}">${esc(aviso.texto)}</div>` : ""}
     ${editando ? "" : painelPc(aulaNoTopo)}
     ${editando ? "" : `<h2 class="secao">Rotina de hoje</h2>`}
 
@@ -367,6 +371,7 @@ function desenhar() {
     ${gaveta()}
 `;
 
+  if (galeriaAberta) ligarTelaGaleria(redesenharGaleria);
   document.getElementById("menu")!.onclick = () => { menuAberto = true; vibrar("light"); desenhar(); };
   document.querySelectorAll<HTMLButtonElement>("button[data-tema]").forEach((el) => {
     el.onclick = () => { localStorage.setItem("prumo.tema", el.dataset.tema!); aplicarTema(); vibrar(); desenhar(); };
@@ -376,7 +381,7 @@ function desenhar() {
     el.onclick = () => {
       const ir = el.dataset.ir;
       if (editando && ir !== "rotina" && alterado) ativar(true); // saiu da edição: reagenda os avisos sozinho
-      editando = ir === "rotina"; ligacao = ir === "pc"; cartoesAberto = ir === "cartoes"; menuAberto = false; aviso = null;
+      editando = ir === "rotina"; ligacao = ir === "pc"; cartoesAberto = ir === "cartoes"; galeriaAberta = ir === "galeria"; if (galeriaAberta) recomecar(); menuAberto = false; aviso = null;
       if (cartoesAberto) { cartaoI = 0; virado = false; respondidos.clear(); }
       vibrar();
       desenhar(); window.scrollTo({ top: 0 });

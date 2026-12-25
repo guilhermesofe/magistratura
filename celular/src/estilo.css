@@ -210,3 +210,31 @@ html { transition: background .4s; }
 .faixa-sessao { position: sticky; top: 0; z-index: 50; margin: 0 0 12px; border-radius: 10px; padding: 12px 16px; font-weight: 700; font-size: 15px; text-align: center; }
 .faixa-sessao.agora { background: #b3261e; color: #fff; }
 .faixa-sessao.logo { background: #f4c542; color: #3a2a00; }
+
+/* Galeria (só visualização): fotos 360° da sala desenhadas em volta de quem olha */
+.gal-lista { display: grid; gap: 10px; }
+.gal-sala { display: grid; gap: 3px; text-align: left; padding: 16px; border-radius: 14px; border: 1px solid var(--linha); background: var(--superficie); color: var(--tinta); font: inherit; }
+.gal-mat { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--latao); }
+.gal-nome { font-family: "Newsreader Variable", serif; font-size: 20px; line-height: 1.2; }
+.gal-qt { font-size: 12.5px; color: var(--tinta-3); }
+.gal { position: fixed; inset: 0; z-index: 100; background: #15171b; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; color: #fff; }
+.gal-cena { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gal-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.gal-marcas { position: absolute; inset: 0; pointer-events: none; }
+.gal-marcas button { position: absolute; left: 0; top: 0; width: 0; height: 0; padding: 0; border: 0; background: none; color: #fff; font: inherit; pointer-events: none; }
+.gal-marcas button > * { pointer-events: auto; }
+.gal-num i { position: absolute; left: -15px; top: -15px; width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid #fff; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: 14px; box-shadow: 0 1px 5px rgba(0, 0, 0, .5); }
+.gal-num { z-index: 2; }
+.gal-num i::after, .gal-salto i::after { content: ""; position: absolute; inset: -9px; }
+.gal-salto i { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; border: 2.5px solid #fff; background: rgba(255, 255, 255, .28); box-shadow: 0 0 6px rgba(0, 0, 0, .55); }
+.gal-salto span { position: absolute; top: 16px; transform: translateX(-50%); width: max-content; max-width: 130px; padding: 2px 8px; border-radius: 9px; background: rgba(0, 0, 0, .55); font-size: 11.5px; line-height: 1.25; text-align: center; transition: opacity .15s; }
+.gal-topo { position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; gap: 12px; padding: calc(12px + env(safe-area-inset-top)) 16px 26px; background: linear-gradient(rgba(0, 0, 0, .6), transparent); }
+.gal-x { width: 42px; height: 42px; flex: none; border: 0; border-radius: 50%; background: rgba(0, 0, 0, .5); color: #fff; font-size: 17px; }
+.gal-tit { font-family: "Newsreader Variable", serif; font-size: 18px; line-height: 1.2; }
+.gal-espera { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 20px; border-radius: 12px; background: rgba(0, 0, 0, .65); font-size: 14px; text-align: center; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.gal-espera.sim { opacity: 1; pointer-events: auto; }
+.gal-espera button { margin-top: 10px; padding: 8px 14px; border: 1px solid #fff; border-radius: 9px; background: none; color: #fff; font: inherit; }
+.gal-texto { position: absolute; left: 12px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); display: flex; gap: 12px; max-height: 42vh; overflow: auto; touch-action: pan-y; padding: 16px; border-radius: 16px; background: #fffdf8; color: #1b1f29; font-size: 16px; line-height: 1.45; box-shadow: 0 8px 30px rgba(0, 0, 0, .4); transform: translateY(40px); opacity: 0; visibility: hidden; transition: transform .22s, opacity .22s, visibility .22s; }
+.gal-texto.sim { transform: none; opacity: 1; visibility: visible; }
+.gal-texto b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 14px; }
+.gal-texto mark { color: inherit; border-radius: 2px; } .m-amarelo { background: #fde68a; } .m-verde { background: #bbf7d0; } .m-rosa { background: #fbcfe8; } .m-azul { background: #bfdbfe; }

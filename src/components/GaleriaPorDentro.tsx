@@ -2,7 +2,7 @@
 // Visual da imagem de referência (sala cinza clara, spots no teto, piso claro com reflexo); anda-se nela em 1ª pessoa.
 // Regras (public/galerias/REGRAS.md): obras voltadas para a linha do meio; nas quinas, para o centro da sala;
 // peças planas rentes à parede; peças pequenas em vitrine; nada voando.
-import { tomDoNumero } from "../obrasApostila";
+import { limparTextoNumero, tomDoNumero } from "../obrasApostila";
 import { perguntar } from "../perguntar";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
@@ -13,15 +13,16 @@ import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.j
 import { bolinhas, carregar, ObraTelaCheia, pecasDaObra, type NumeroNaObra } from "./ObraEm3D";
 import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
+import { direcao, distancias, fotografarCubo, nomeDaSala, olharPara, type Dir, type PontoDaSala, type SalaFotografada } from "../fotosDaSala";
 import { Destaque } from "./Destaque";
 import { contornosDe, pintarDestaque } from "../contorno";
-import { Braces, MessageCircle, Network } from "lucide-react";
+import { Braces, MessageCircle, Smartphone, Network } from "lucide-react";
 import { adesivosDoMapa, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
 import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
-import { lugarDoPoste, posteDaObra } from "../posteDaObra";
+import { lugarDoPoste, nomeDaObra, posteDaObra } from "../posteDaObra";
 import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
@@ -101,7 +102,7 @@ const DIV_VAO = 4; // divisória no meio da sala: largura do vão central (só u
 const PILAR = 0.35, PILAR_DA_PAREDE = 2.2; // pilares finos (m) e distância deles até a parede
 
 /** A galeria da matéria por dentro: cada sala é uma apostila do curso, na ordem; uma porta (só um vão) no fim de cada sala leva à seguinte. */
-export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, onTirarPonto, onAfixarNoNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos, mapas, onMapa }: {
+export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfixar, onMudarNumero, onTirarNumero, onMoverNumero, onTirarPonto, onAfixarNoNumero, focar, onEntrarSala, titulos, onTitulo, adesivos, onAdesivos, mapas, onMapa, onCelular }: {
   salas: SalaDaGaleria[];
   /** entrou (andando) na sala de outra aula: a apostila ao lado troca junto */
   onEntrarSala?: (sala: SalaDaGaleria) => void;
@@ -119,6 +120,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   adesivos?: AdesivosPorObra; onAdesivos?: (chave: string, l: Adesivo[]) => void;
   /** mapas mentais nas paredes (por sala); null apaga */
   mapas?: MapasPorSala; onMapa?: (sala: string, id: string, mapa: MapaMental | null) => void;
+  /** guarda no Drive as fotos 360° da sala, para ver no celular */
+  onCelular?: (s: SalaFotografada, andou: (feitas: number) => void) => Promise<void>;
 }) {
   const caixa = useRef<HTMLDivElement>(null);
   // uma sala por formato, sem repetir: aulas além dos formatos existentes esperam novos modelos de sala
@@ -133,6 +136,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const parede3D = useRef<ParedeDoMapa | null>(null), mao = useRef<MaoDoMapa | null>(null); // escrever na parede: a galeria pinta, o editor cuida do texto
   useEffect(() => { porMapas.current(); }, [mapas, mapaAberto]);
   useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
+  const fotografar = useRef<((andou: (i: number, de: number) => void) => Promise<SalaFotografada>) | null>(null), [recado, setRecado] = useState<{ t: string; cobre?: boolean; fim?: boolean } | null>(null);
+  const mandarAoCelular = async () => {
+    if (!fotografar.current || !onCelular || (recado && !recado.fim)) return;
+    try {
+      setRecado({ t: "Fotografando a sala…", cobre: true });
+      const s = await fotografar.current((i, de) => setRecado({ t: `Fotografando a sala… ${i} de ${de}`, cobre: true }));
+      setRecado({ t: "Guardando no Drive…" });
+      await onCelular(s, (n) => setRecado({ t: `Guardando no Drive… ${n} de ${s.fotos.length}` }));
+      setRecado({ t: "Pronto: a sala está no celular.", fim: true });
+    } catch (e) { setRecado({ t: e instanceof Error ? e.message : String(e), fim: true }); }
+  };
+  useEffect(() => { if (!recado?.fim) return; const t = setTimeout(() => setRecado(null), 9000); return () => clearTimeout(t); }, [recado]);
   const pausada = useRef(false); pausada.current = !!aberta; // com a obra aberta em tela cheia, a galeria atrás não é redesenhada (mais leve)
   const [, setCarregando] = useState<Record<number, { t: number; f: number }>>({}); // sala → obras: total e já chegadas
   // a galeria só é refeita se as salas mudarem ou se outra aula for aberta por fora; ANDAR até outra sala troca a apostila, mas não refaz nada
@@ -960,6 +975,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
     const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true, espera = 0, acomodarMapas = () => {}; // mapas mentais desviam das obras
+    const frentes = new Map<string, { suporte: THREE.Group; lado: number; piso: number }>(); // obra → para que lado ela olha (fotos para o celular)
     const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, est }: Sala, i: number) { return new Promise<void>((chegou) => {
     let feitas = 0; const molduraUsadas: string[] = [];
@@ -1054,7 +1070,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             if (c.emissive) { c.emissive = c.map ? new THREE.Color(0xffffff) : c.color.clone() /* sem textura: brilha na própria cor (moldura escura continua escura) */; c.emissiveMap = c.map ?? null; c.emissiveIntensity = c.map ? brilho : brilho * 0.4; } if (mural && c.emissive) { c.emissive.copy(c.color); c.emissiveIntensity = c.map ? 0.8 : 0.6; c.color.multiplyScalar(0.18); c.transparent = true; ms.renderOrder = 1; /* desenhado depois do brilho pintado nos cantos da parede, que passaria por cima */ } /* luz por igual: a sanca não faz faixa na pintura */ return c; });
           ms.material = Array.isArray(ms.material) ? novos : novos[0]; });
         suporte.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; ms.userData.chave = `${o.galeria}#${o.obra}`; if (mural) ms.receiveShadow = false; /* a beirada do teto riscava os cantos */ } });
-        suporte.userData.rente = plana && !pequena; sala.add(suporte); alvos.push(suporte); acomodarMapas();
+        suporte.userData.rente = plana && !pequena; sala.add(suporte); alvos.push(suporte); acomodarMapas(); frentes.set(`${o.galeria}#${o.obra}`, { suporte, lado, piso: ehPropria(est) && !mural ? lugarProprio(est, idx).y : 0 });
         const cola = () => { r.shadowMap.needsUpdate = true; if (vivo) colarNaPeca(grupo, adesivosRef.current?.[`${o.galeria}#${o.obra}`] ?? [], `${o.galeria}#${o.obra}`); };
         colagens.current.set(`${o.galeria}#${o.obra}`, cola); cola();
         // poste dourado com a legenda (autor, título, data…), no chão, à ESQUERDA de quem olha a obra (se ali não couber, à direita)
@@ -1370,12 +1386,46 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     let mudouTamanho = false; const ro = new ResizeObserver(() => { mudouTamanho = true; }); ro.observe(el); ajustar();
     let quadro = 0, antes = performance.now(), naSala = ate, pedida = ate;
     const abrirSeguinte = () => { abrirSala(salas.length); fazerMapas(); preparar(naSala).catch((e) => console.error("sala", e)); };
+    const soDoLado = () => { if (fortaleza && salas.length > 1) { // o cânion da Sala 1 passa por onde está a Sala 2: cada um só aparece para quem está do seu lado (a Sala 2 já surge quando se chega à porta)
+        const k = salas.findIndex((x) => x.est === "fortaleza"), a = salas[k];
+        if (a) { tmp.set(pos.x, 0, pos.z); a.g.worldToLocal(tmp); const dentro = Math.abs(tmp.x) < a.L / 2 && tmp.z > -a.C && tmp.z < 0.5, longe = dentro && Math.hypot(tmp.x + a.L / 2, tmp.z - (a.pe ?? 0)) > 3.6;
+          a.g.children.forEach((o) => { if (o.name === "desfiladeiro") o.visible = dentro; }); salas.forEach((x, j) => { if (j !== k) x.g.visible = vista.salas.has(j) && !longe; }); } } };
+    // ——— fotos 360° da sala onde você está, para o celular: da entrada e da frente de cada obra ———
+    let fotografando = false;
+    fotografar.current = async (andou) => {
+      const i = naSala, sa = salas[i], info = lista.current[i]; if (!aberta1 || !sa || !info) throw new Error("Espere a sala terminar de abrir.");
+      await chegadas.get(i); const antesDe = { pos: pos.clone(), andar }, ordem = sa.ordem, V = () => new THREE.Vector3();
+      const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo);
+      type Onde = { chave?: string; nome: string; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number };
+      const ondes: Onde[] = [{ nome: "Entrada", olho: V(), yaw: 0, pitch: 0 }];
+      try {
+        const [ex, ez] = [0, 0.5, -0.5, 1, -1, 2, -2, 3, -3].flatMap((x) => [-1.4, -2.2, -3, -4.2, -5.5].map((z) => [x, z])).find(([x, z]) => { andar = sa.g.position.y; const p = sa.g.localToWorld(V().set(x, 0, z)); return pode(p.x, p.z); }) ?? [0, -1.4];
+        { andar = sa.g.position.y; const p = sa.g.localToWorld(V().set(ex, 0, ez)), q = sa.g.getWorldQuaternion(new THREE.Quaternion()); ondes[0].olho.set(p.x, OLHO + chao(p.x, p.z), p.z); ondes[0].yaw = +new THREE.Euler().setFromQuaternion(q, "YXZ").y.toFixed(4); }
+        for (const o of ordem) { const chave = `${o.galeria}#${o.obra}`, f = frentes.get(chave); if (!f || !grupos.has(chave)) continue;
+          const bb = meio(chave), c = bb.getCenter(V()), t = bb.getSize(V()), dir = V().set(-f.lado, 0, 0).transformDirection(f.suporte.matrixWorld).setY(0).normalize();
+          for (const [d, giro] of [0, 0.35, -0.35, 0.7, -0.7].flatMap((g) => distancias(Math.max(t.x, t.y, t.z)).map((d) => [d, g]))) {
+            const v = dir.clone().applyAxisAngle(V().set(0, 1, 0), giro), x = c.x + v.x * d, z = c.z + v.z * d; andar = sa.g.position.y + f.piso; sa.g.worldToLocal(tmp.set(x, 0, z)); if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue; // na mesma sala e em chão livre
+            const olho = V().set(x, OLHO + chao(x, z), z); ondes.push({ chave, nome: titulosRef.current?.[chave] || (await nomeDaObra(chave)) || o.texto.split("\n")[0], olho, ...olharPara(direcao(olho, c)), larg: +(2 * Math.atan(Math.hypot(t.x * v.z, t.z * v.x) / 2 / Math.max(0.6, d - Math.hypot(t.x * v.x, t.z * v.z) / 2))).toFixed(3) }); break; } }
+        const id = nomeDaSala(chaveDaSala(info)), fotos: SalaFotografada["fotos"] = [], pontos: PontoDaSala[] = [];
+        fotografando = true;
+        for (const [k, w] of ondes.entries()) { andou(k + 1, ondes.length); if (!vivo) throw new Error("A galeria foi fechada antes de terminar.");
+          pos.copy(w.olho); soDoLado(); const nome = `${id}-${k}`;
+          fotos.push({ nome, dados: await fotografarCubo(r, cena, w.olho, quadroSeguinte) });
+          const g = w.chave ? grupos.get(w.chave)!.grupo : null, obra = w.chave ? info.obras.find((o) => `${o.galeria}#${o.obra}` === w.chave) : undefined, para = (p: [number, number, number]) => direcao(w.olho, g!.localToWorld(V().set(...p)));
+          pontos.push({ nome: w.nome, foto: nome, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
+            saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) }])),
+            nums: (obra?.numeros ?? []).map((nn) => ({ n: nn.n, cor: tomDoNumero(obra!.cor, nn.n), texto: limparTextoNumero(nn.texto ?? ""),
+              d: [nn.p, ...(nn.mais ?? [])].map(para), contornos: contornosDe(nn).map((l) => l.map((p): Dir => para(p))) })) });
+        }
+        return { fotos, sala: { id, titulo: info.titulo, materia: "", em: new Date().toISOString(), pontos } };
+      } finally { fotografando = false; andar = antesDe.andar; pos.copy(antesDe.pos); r.setPixelRatio(Math.min(devicePixelRatio, 2)); ajustar(); }
+    };
     const pv = new THREE.Vector3();
     const passo = () => {
       quadro = requestAnimationFrame(passo);
       if (mudouTamanho) { mudouTamanho = false; ajustar(); }
       if (espiar) { const f = espiar; espiar = null; f(); }
-      if (pausada.current || !aberta1) { antes = performance.now(); return; }
+      if (pausada.current || !aberta1 || fotografando) { antes = performance.now(); return; }
       conta++;
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
       const f = (teclas.has("w") ? 1 : 0) - (teclas.has("s") ? 1 : 0);
@@ -1415,10 +1465,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
-      if (fortaleza && salas.length > 1) { // o cânion da Sala 1 passa por onde está a Sala 2: cada um só aparece para quem está do seu lado (a Sala 2 já surge quando se chega à porta)
-        const k = salas.findIndex((x) => x.est === "fortaleza"), a = salas[k];
-        if (a) { tmp.set(pos.x, 0, pos.z); a.g.worldToLocal(tmp); const dentro = Math.abs(tmp.x) < a.L / 2 && tmp.z > -a.C && tmp.z < 0.5, longe = dentro && Math.hypot(tmp.x + a.L / 2, tmp.z - (a.pe ?? 0)) > 3.6;
-          a.g.children.forEach((o) => { if (o.name === "desfiladeiro") o.visible = dentro; }); salas.forEach((x, j) => { if (j !== k) x.g.visible = vista.salas.has(j) && !longe; }); } }
+      soDoLado();
       r.render(cena, cam);
       r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : mao.current ? cursor : "";
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
@@ -1471,6 +1518,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           className="absolute left-[48px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Braces size={15} /></button>}
         {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaPlaca() })} aria-label="Balão" title="Pôr um balão solto na parede: placa com entalhe na borda"
           className="absolute left-[88px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} /></button>}
+        {onCelular && !mapaAberto && !marcando && <button onClick={mandarAoCelular} disabled={!!recado && !recado.fim} aria-label="Mandar para o celular" title="Mandar esta sala para o celular (fotos 360° no seu Drive)"
+          className="absolute left-[128px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Smartphone size={15} /></button>}
+        {recado?.cobre && <div className="absolute inset-0 z-30 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/60" role="status">{recado.t}</div>}
+        {recado && !recado.cobre && <div role="status" className="pointer-events-none absolute left-1/2 top-12 z-30 max-w-[80%] -translate-x-1/2 rounded bg-black/65 px-3 py-1.5 text-center text-[13px] text-white">{recado.t}</div>}
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
           className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}
