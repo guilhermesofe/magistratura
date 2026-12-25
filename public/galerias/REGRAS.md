@@ -389,3 +389,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - De perto, nada de foto esticada: água é água (com movimento), planta é planta em 3D e a pedra tem textura nítida. Cores do cânion: rio azul bem escuro, verde só no raso, terra vermelha.
 - `date_palm_and_vegetation.glb` (tamareiras e plantas tropicais, na raiz) está GUARDADO para outra galeria: o estilo é de oásis, não do cânion.
 - Plantas do cânion NATURAIS: em grupos soltos, com falhas, alturas e tons variados, verde pouco vivo; nunca uma faixa igual. São as do pacote de Mojave (na raiz; sobram iúca de Josué, cholla, pinheiro e bursage para outras salas). O capim estilizado da raiz está guardado para outra galeria.
+- (25/12) Tributário: 1 AULA POR SALA, 16 salas (Intensivo I = 1 a 8; Intensivo II = 9 a 16). Temas em `docs/gemini-tributario.md`. A paisagem das janelas das salas novas é sempre o cânion do rio.
