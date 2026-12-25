@@ -1,0 +1,115 @@
+"""TRIBUTÁRIO, a parte de fora (escada na rocha). Grava em public/galerias/salas/tributario/fora/:
+  escada.glb  um andar da escada do usuário (Scaffold Stairs, dchant design), que se repete para cima e para baixo; guarda-corpos feitos com os mesmos tubos
+  canion.glb  o cânion do rio do usuário (horseshoe_bend_near_grand_canyon.glb, da raiz), com as 100 fotos juntas numa só
+  aco.jpg, penhasco.jpg (+ -relevo.jpg) e penhasco-altura.png: aço da escada e a rocha de perto (Cliff Side, Poly Haven, CC0)
+uso: python3 -I scripts/escada-rocha.py ESCADA.glb PASTA_DO_CLIFF_SIDE      (numpy, pillow, scipy)
+Medidas do andar (metros): x corre pela rocha, y = 0 no piso, a rocha fica em z = 0 e o vazio em -z. As mesmas de src/escadaNaRocha.ts."""
+import io, json, struct, sys
+import numpy as np
+from PIL import Image
+from scipy.ndimage import gaussian_filter as borra
+OUT = "public/galerias/salas/tributario/fora/"; Image.MAX_IMAGE_PIXELS = None
+def abre(f):
+    b = open(f, "rb").read(); n = struct.unpack("<I", b[12:16])[0]; j = json.loads(b[20:20 + n]); return j, b[28 + n:]
+def acc(j, b, i):
+    a = j["accessors"][i]; v = j["bufferViews"][a["bufferView"]]; c = {"SCALAR": 1, "VEC2": 2, "VEC3": 3}[a["type"]]; t = {5126: "f4", 5125: "u4", 5123: "u2"}[a["componentType"]]
+    o = v.get("byteOffset", 0) + a.get("byteOffset", 0); s = v.get("byteStride", 0)
+    if s and s != c * np.dtype(t).itemsize: return np.lib.stride_tricks.as_strided(np.frombuffer(b, t, offset=o), (a["count"], c), (s, np.dtype(t).itemsize)).copy()
+    return np.frombuffer(b, t, a["count"] * c, o).reshape(-1, c)
+def foto(j, b, i): v = j["bufferViews"][j["images"][i]["bufferView"]]; o = v.get("byteOffset", 0); return Image.open(io.BytesIO(b[o:o + v["byteLength"]])).convert("RGB")
+def pecas(j, b):
+    """(nome, posição no mundo, normal, uv, índices, foto) de cada peça"""
+    def mat(q):
+        if "matrix" in q: return np.array(q["matrix"], float).reshape(4, 4).T
+        x, y, z, w = q.get("rotation", [0, 0, 0, 1]); R = np.array([[1 - 2 * (y * y + z * z), 2 * (x * y - z * w), 2 * (x * z + y * w)], [2 * (x * y + z * w), 1 - 2 * (x * x + z * z), 2 * (y * z - x * w)], [2 * (x * z - y * w), 2 * (y * z + x * w), 1 - 2 * (x * x + y * y)]])
+        M = np.eye(4); M[:3, :3] = R * np.array(q.get("scale", [1, 1, 1])); M[:3, 3] = q.get("translation", [0, 0, 0]); return M
+    def vai(i, M):
+        q = j["nodes"][i]; M = M @ mat(q)
+        if "mesh" in q:
+            for p in j["meshes"][q["mesh"]]["primitives"]:
+                A = p["attributes"]; m = j["materials"][p["material"]]["pbrMetallicRoughness"].get("baseColorTexture"); P = acc(j, b, A["POSITION"]) @ M[:3, :3].T + M[:3, 3]; N = np.linalg.inv(M[:3, :3])
+                yield q.get("name", ""), P, (acc(j, b, A["NORMAL"]) @ N if "NORMAL" in A else None), acc(j, b, A["TEXCOORD_0"]), acc(j, b, p["indices"]).ravel().astype("u4"), (j["textures"][m["index"]]["source"] if m else None)
+        for c in q.get("children", []): yield from vai(c, M)
+    for r in j["scenes"][0]["nodes"]: yield from vai(r, np.eye(4))
+def grava(nome, malhas, autor):
+    """malhas: {nome: (P, N ou None, UV, I)}"""
+    J = dict(asset=dict(version="2.0", extras=autor), scene=0, scenes=[dict(nodes=list(range(len(malhas))))], nodes=[], meshes=[], accessors=[], bufferViews=[], extensionsUsed=["KHR_mesh_quantization"], extensionsRequired=["KHR_mesh_quantization"]); B = b""
+    def bota(a, tipo, comp, alvo, norm=False, mm=False, passo=0):
+        nonlocal B; B += b"\0" * (-len(B) % 4); v = dict(buffer=0, byteOffset=len(B), byteLength=a.nbytes, target=alvo)
+        if passo: v["byteStride"] = passo
+        J["bufferViews"].append(v); B += a.tobytes(); q = dict(bufferView=len(J["bufferViews"]) - 1, componentType=comp, count=len(a), type=tipo)
+        if norm: q["normalized"] = True
+        if mm: q["min"] = a.min(0).tolist(); q["max"] = a.max(0).tolist()
+        J["accessors"].append(q); return len(J["accessors"]) - 1
+    for k, (P, N, U, I) in malhas.items():
+        at = dict(POSITION=bota(P.astype("f4"), "VEC3", 5126, 34962, mm=True))
+        if N is not None: n = np.zeros((len(N), 4), "i1"); n[:, :3] = np.round(N / np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-9) * 127); q = bota(n, "VEC4", 5120, 34962, True, passo=4); J["accessors"][q]["type"] = "VEC3"; at["NORMAL"] = q
+        at["TEXCOORD_0"] = bota(U.astype("f4"), "VEC2", 5126, 34962); i = bota(I.astype("u2" if len(P) < 65536 else "u4"), "SCALAR", 5123 if len(P) < 65536 else 5125, 34963)
+        J["accessors"][i]["type"] = "SCALAR"; J["meshes"].append(dict(name=k, primitives=[dict(attributes=at, indices=i)])); J["nodes"].append(dict(name=k, mesh=len(J["meshes"]) - 1)); print(nome, k, len(I) // 3, "triângulos")
+    B += b"\0" * (-len(B) % 4); J["buffers"] = [dict(byteLength=len(B))]; s = json.dumps(J, separators=(",", ":")).encode(); s += b" " * (-len(s) % 4)
+    open(OUT + nome, "wb").write(struct.pack("<III", 0x46546C67, 2, 28 + len(s) + len(B)) + struct.pack("<II", len(s), 0x4E4F534A) + s + struct.pack("<II", len(B), 0x004E4942) + B); print(nome, round((28 + len(s) + len(B)) / 1e6, 2), "MB")
+def junta(ls):
+    P, N, U, I, n = [], [], [], [], 0
+    for p, m, u, i in ls: P.append(p); N.append(m); U.append(u); I.append(i + n); n += len(p)
+    return np.concatenate(P), np.concatenate(N), np.concatenate(U), np.concatenate(I)
+
+# ———————————— ESCADA ————————————
+K, U0, ZR, Y0 = .42, 22, -532.9, -23.652; ANDAR = 11.462 * K
+met = lambda P: np.stack([(22 - (P[:, 0] + 1200.75)) * K, (P[:, 1] - Y0) * K, -(P[:, 2] - ZR) * K], 1)
+j, b = abre(sys.argv[1]); foto(j, b, 0).resize((1024, 1024), Image.LANCZOS).save(OUT + "aco.jpg", quality=84, optimize=True)
+c = np.asarray(foto(j, b, 0).convert("L").resize((1024, 1024), Image.LANCZOS)).astype("f4") / 255; h = borra(c, .8, mode="wrap"); g = lambda e: np.clip(.5 + (np.roll(h, 1, e) - np.roll(h, -1, e)) * 1.2, 0, 1)
+Image.fromarray((np.dstack([g(1), 1 - g(0), np.clip(.5 + (c.mean() - c) * .8, 0, 1)]) * 255).astype("u1")).save(OUT + "aco-relevo.jpg", quality=80)
+quer = {n: 0 for n in [*range(46, 57), *range(35, 46), 32, 33, 57, 61, 31, 60, 58, 59, 62, 63, 64, 34, 152]}; quer[151] = -(23.652 - 10.11) + 0  # 151: o corredor junto à rocha, trazido para a altura do piso
+lance, deck = [], []
+for nome, P, N, U, I, _ in pecas(j, b):
+    n = int(nome.split("_")[1])
+    if n not in quer: continue
+    P = met(P + [0, quer[n], 0]); N = N * [-1, 1, -1]; (deck if n in (151, 152) else lance).append((P, N, U, I))
+d = [q for q in deck if q[0][:, 0].max() > 8][0]; a, z = d[0][:, 0].min(), d[0][:, 0].max(); deck.append((d[0] + [z - a, 0, 0], d[1], d[2], d[3])); XF = 2 * z - a  # mais um vão de piso, até a porta de cima
+print("piso de cima: x", a, z, XF, "z", d[0][:, 2].min(), "topo y", d[0][:, 1].max())
+def tubo(a, c, r=.047, lados=9):
+    a, c = np.array(a, float), np.array(c, float); e = c - a; L = np.linalg.norm(e); e /= L; s = np.cross(e, [0, 1, 0] if abs(e[1]) < .9 else [1, 0, 0]); s /= np.linalg.norm(s); t = np.cross(e, s)
+    P, N, U = [], [], []
+    for i in range(lados + 1):
+        w = 2 * np.pi * i / lados; n = np.cos(w) * s + np.sin(w) * t
+        for q, l in ((a, 0), (c, L)): P.append(q + n * r); N.append(n); U.append((l / 2.4, i / lados * .1 + .37))
+    I = [k for i in range(lados) for k in (2 * i, 2 * i + 2, 2 * i + 1, 2 * i + 1, 2 * i + 2, 2 * i + 3)]; return np.array(P), np.array(N), np.array(U), np.array(I, "u4")
+X = lambda u: (U0 - u) * K; Zf, Zm, Zr = -(10.1 - .1) * K, -3.36 * K, -.1 * K; Z2 = -6.72 * K; Y = -.24  # frente, meio, junto à rocha, entre os dois lances; Y: a armação passa por baixo do piso
+px = [X(30.1), X(26.9), X(16.9), X(13.7), X(6.9), X(.1), X(-6.8), XF - .05]; T = []
+for i, x in enumerate(px):
+    for q in (Zf, Zm, Zr):
+        if q == Zm and i > 3 or q == Zr and i in (4, 6): continue
+        T.append(tubo((x, Y, q), (x, Y + ANDAR, q)))
+    T.append(tubo((x, Y, Zf), (x, Y, Zr)))
+for q in (Zf, Zm, Zr): T.append(tubo((px[0], Y, q), (px[-1], Y, q)))
+for x0, x1 in ((px[1], px[2]), (px[3], px[5]), (px[5], px[7])): T += [tubo((x0, Y, Zf - .05), (x1, Y + ANDAR, Zf - .05), .036), tubo((x1, Y, Zf + .05), (x0, Y + ANDAR, Zf + .05), .036)]  # os X da frente
+def guarda(a, c, n=None):
+    a, c = np.array(a, float), np.array(c, float); n = n or max(1, round(np.linalg.norm(c - a) / 1.3))
+    for h, r in ((1.06, .026), (.72, .013), (.4, .013), (.1, .013)): yield tubo(a + [0, h, 0], c + [0, h, 0], r, 8)
+    for i in range(n + 1): q = a + (c - a) * i / n; yield tubo(q - [0, .1, 0], q + [0, 1.06, 0], .021, 8)
+x0, x1, M, e = X(17), X(26.85), ANDAR / 2, .05  # os lances vão de x0 a x1; M: o patamar
+for a, c in (((x0, 0, Zf + e), (XF - e, 0, Zf + e)), ((XF - e, 0, Zf + e), (XF - e, 0, -.12)), ((X(30.1) + e, 0, Zm + e), (x0, 0, Zm + e)), ((X(30.1) + e, 0, Zm + e), (X(30.1) + e, 0, -.12)),
+             ((X(30.1) + e, M, Zf + e), (X(30.1) + e, M, Zm - e)), ((X(30.1) + e, M, Zf + e), (x1, M, Zf + e)), ((X(30.1) + e, M, Zm - e), (x1, M, Zm - e)),
+             ((x0, .1, Zf + e), (x1, M, Zf + e)), ((x0, .1, Z2 - .02), (x1, M, Z2 - .02)), ((x1, M + .1, Z2 + .02), (x0, ANDAR, Z2 + .02)), ((x1, M + .1, Zm - e), (x0, ANDAR, Zm - e))): T += guarda(a, c)
+grade = lambda q0, q1: junta([*guarda((x0 + .03, 0, q0), (x0 + .03, 0, q1), 1), *[tubo((x0 + .03, .1, q0 + (q1 - q0) * i / 9), (x0 + .03, 1.06, q0 + (q1 - q0) * i / 9), .009, 6) for i in range(1, 9)]])
+grava("escada.glb", {"andar": junta(lance + deck + T), "fecha-desce": grade(Zm - e, Z2 + e), "fecha-sobe": grade(Z2 - e, Zf + e)}, dict(j["asset"]["extras"], mudancas="um andar, com guarda-corpos e mais um vão de piso"))
+print("medidas", dict(ANDAR=ANDAR, x0=x0, x1=x1, fim=XF, patamar=X(30.1), Zf=Zf, Zm=Zm, Z2=Z2, postes=px))
+
+# ———————————— ROCHA DE PERTO ————————————
+F = sys.argv[2] + "/"; n = 2048; cor = Image.open(F + "foto0.png").convert("RGB").resize((n, n), Image.LANCZOS); alt = Image.open(F + "foto1.png").convert("L"); cor.save(OUT + "penhasco.jpg", quality=80, optimize=True, progressive=True)
+h = np.asarray(alt.resize((n, n), Image.LANCZOS)).astype("f4") / 255; fino = h - borra(h, 24, mode="wrap") + (np.asarray(cor.convert("L")).astype("f4") / 255) * .05
+gx, gy = (np.roll(fino, 1, 1) - np.roll(fino, -1, 1)) * 7, (np.roll(fino, -1, 0) - np.roll(fino, 1, 0)) * 7
+Image.fromarray((np.dstack([np.clip(.5 + .5 * np.tanh(gx), 0, 1), np.clip(.5 + .5 * np.tanh(gy), 0, 1), np.clip(.5 + (h.mean() - h) * .4, 0, 1)]) * 255).astype("u1")).save(OUT + "penhasco-relevo.jpg", quality=80, optimize=True)
+Image.fromarray((borra(np.asarray(alt.resize((256, 256), Image.LANCZOS)).astype("f4"), 1, mode="wrap")).astype("u1")).save(OUT + "penhasco-altura.png", optimize=True)
+
+# ———————————— CÂNION ————————————
+j, b = abre("horseshoe_bend_near_grand_canyon.glb"); L = 4096; tela = Image.new("RGB", (L, L)); lug = {}; x = y = alto = 0
+for i in sorted(range(len(j["images"])), key=lambda i: tuple(-v for v in foto(j, b, i).size[::-1])):
+    im = foto(j, b, i); w, a = im.size
+    if x + w > L: x, y, alto = 0, y + alto, 0
+    tela.paste(im, (x, y)); lug[i] = (x, y, w, a); x += w; alto = max(alto, a)
+usado = y + alto; print("foto do cânion", L, usado); L2 = 1 << int(np.ceil(np.log2(usado))); tela.crop((0, 0, L, L2)).save(OUT + "canion.jpg", quality=86, optimize=True, progressive=True)
+ls = []
+for _, P, N, U, I, f in pecas(j, b):
+    X0, Y0_, w, a = lug[f]; assert U.min() > -.01 and U.max() < 1.01, (U.min(), U.max()); uv = np.stack([(X0 + .5 + np.clip(U[:, 0], 0, 1) * (w - 1)) / L, (Y0_ + .5 + np.clip(U[:, 1], 0, 1) * (a - 1)) / L2], 1); ls.append((P, np.zeros_like(P), uv, I))
+P, _, U, I = junta(ls); grava("canion.glb", {"canion": (P, None, U, I)}, j["asset"]["extras"])

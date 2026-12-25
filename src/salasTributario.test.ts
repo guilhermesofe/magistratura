@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import * as THREE from "three";
-import { construirTributario, corredorTributario, FORTALEZA, LUGARES_TRIBUTARIO, pisoTributario, rampaDaEscada, saidaTributario, salaTributario } from "./salasTributario";
+import { construirTributario, FORTALEZA, LUGARES_TRIBUTARIO, pisoTributario, rampaDaEscada, saidaTributario, salaTributario } from "./salasTributario";
 import { construirNascente, lugaresNascente, NASCENTE, pisoNascente, PORTA_NASCENTE } from "./salaNascente";
 import { temGaleria } from "./components/GaleriaPorDentro";
 
@@ -34,7 +34,6 @@ describe("Tributário · Sala 1, A Fortaleza das Limitações", () => {
     const mats = new Proxy({ paraSala: { value: new THREE.Matrix4() } }, { get: (o, k) => (k === "paraSala" ? o.paraSala : new THREE.MeshBasicMaterial({ name: String(k) })) }) as never, g = new THREE.Group();
     await construirTributario(g, mats, { primeira: true, ultima: true }); let tri = 0, pecas = 0; g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; } });
     expect(pecas).toBeLessThan(20); expect(tri).toBeLessThan(40_000); expect(g.getObjectByName("mezanino-provisorio")).toBeTruthy();
-    const c = new THREE.Group(); corredorTributario(c, 6, 2.4, mats); expect(c.children.length).toBeGreaterThan(2);
   });
 });
 

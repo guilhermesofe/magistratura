@@ -380,8 +380,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - No celular a galeria é SÓ visualização e fica no Drive do usuário (sem baixar): criar e mudar continua no PC.
 - A ida para o celular é AUTOMÁTICA, sem botão: obra, sala ou matéria nova vai sozinha. Quem mudar o visual de uma sala ou o modelo de uma obra sobe `VERSAO_DAS_FOTOS` (`src/fotosDaSala.ts`).
 
-## Tributário: os andares na rocha (25/12, decidido pelo usuário; ainda não construído)
-- Cada sala de Tributário fica em UM ANDAR, escavada para dentro da rocha de um cenário grande e único. Vai só subindo: 5 andares até o Intensivo II, depois os outros.
-- A escada para a sala seguinte é externa, encostada na rocha. O usuário vai mandar o modelo; os lances se repetem e se juntam.
-- A parte de fora (cânion, rocha, escada) SÓ APARECE quando se sai para a escada; de dentro da sala ela não é desenhada.
-- Cenário proposto (aguarda o sim do usuário): `horseshoe_bend_near_grand_canyon.glb`.
+## Tributário: os andares na rocha (25/12, decidido pelo usuário; Sala 1 → Sala 2 pronta)
+- Cada sala de Tributário ATRAVESSA A ROCHA e é um andar: entra-se por um lado, sai-se do outro, sobe-se a escada encostada no paredão e entra-se na sala de cima. Vai só subindo; serão MUITOS andares (5 até o Intensivo II, depois os outros).
+- A escada é a que o usuário mandou (Scaffold Stairs, `scaffold_stairs_steel_construction.glb`): um lance só, que se repete. O cenário é um só: o cânion do rio (`horseshoe_bend_near_grand_canyon.glb`).
+- A parte de fora SÓ APARECE quando se sai para a escada: portas de correr de corten abrem sozinhas quando se chega perto. Lá fora, as salas não são desenhadas.
+- Sala nova de Tributário: basta entrar em SALAS_TRIBUTARIO, na ordem; a escada até ela nasce sozinha (`src/escadaNaRocha.ts`). Conferir: a porta de saída fica na parede da esquerda e sobram 12,6 m entre as duas portas (há teste).
+- A escada de madeira (`claudia_-_house_a_-_steel_balustrade_-_v2.glb`, na raiz) está GUARDADA para a galeria de outra matéria. Não apagar.

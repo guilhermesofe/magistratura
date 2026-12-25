@@ -10,7 +10,7 @@ export interface SalaNoCelular { id: string; titulo: string; materia: string; em
 export interface SalaFotografada { sala: SalaNoCelular; /** nome → os 6 lados, em JSON */ fotos: { nome: string; dados: string }[] }
 
 /** Mudou o visual de alguma sala (luz, piso, forma) ou o modelo de uma obra? Suba este número: as salas são fotografadas de novo ao serem visitadas. */
-export const VERSAO_DAS_FOTOS = 1;
+export const VERSAO_DAS_FOTOS = 2;
 /** Resumo curto de um conteúdo, para saber se mudou. */
 export const marcaDe = (x: unknown) => { let a = 5381, b = 52711; for (const c of JSON.stringify(x) ?? "") { const k = c.charCodeAt(0); a = (a * 33) ^ k; b = (b * 31 + k) | 0; } return `${(a >>> 0).toString(36)}${(b >>> 0).toString(36)}`; };
 /** O que mandar: tudo, só os números (as fotos continuam valendo) ou nada. */
