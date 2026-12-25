@@ -44,9 +44,15 @@ float solAqui(vec3 p) {
 vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   float dentro = max(p.z + ${f(D - 0.05)}, 0.0), aberto = exp(-dentro / 0.75);
   vec3 ceu = vec3(0.56, 0.68, 0.88) * (0.42 + 0.38 * n.y - 0.16 * n.z), volta = vec3(0.86, 0.55, 0.38) * (0.30 - 0.16 * n.y - 0.14 * n.z);
-  vec3 total = (ceu + volta) * aberto + vec3(1.0, 0.82, 0.58) * 2.9 * max(dot(n, vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)})), 0.0) * step(0.0, dot(g, vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)})) + 0.1) * solAqui(p) * step(p.z, ${f(-D + 0.7)});
+  vec3 total = (ceu + volta) * aberto + vec3(1.0, 0.82, 0.58) * 2.9 * max(dot(n, vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)})), 0.0) * step(0.0, dot(g, vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)})) + 0.1) * solAqui(p + g * 0.05) * step(p.z, ${f(-D + 0.7)});
   if (p.z > ${f(-D - 0.06)}) { float y = mod(p.y + 0.4, ${f(ANDAR)}) - 0.4; total += vec3(1.0, 0.70, 0.42) * (0.18 + 0.75 / (0.5 + max(y, 0.0))) * smoothstep(-0.1, 0.5, dentro); }
   return total * 3.14159;
+}
+vec3 reflexoDeFora(vec3 p, vec3 n, vec3 g, vec3 v) { // o que o metal espelha: céu em cima, paredão no horizonte, terra embaixo, a rocha atrás e o sol
+  vec3 r = reflect(v, n), s = vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)}); float a = dot(r, s);
+  vec3 c = mix(vec3(0.20, 0.115, 0.08), vec3(0.36, 0.23, 0.18), smoothstep(-0.7, 0.05, r.y)); c = mix(c, mix(vec3(0.86, 0.80, 0.70), vec3(0.40, 0.54, 0.74), smoothstep(0.2, 0.9, r.y)), smoothstep(0.02, 0.30, r.y));
+  c = mix(c, vec3(0.20, 0.12, 0.09), smoothstep(-0.1, 0.5, r.z) * smoothstep(1.0, 0.6, r.y));
+  return c * exp(-max(p.z + ${f(D - 0.05)}, 0.0) / 0.75) * 0.9 + vec3(1.0, 0.86, 0.66) * (1.6 * pow(max(a, 0.0), 14.0) + 5.0 * pow(max(a, 0.0), 90.0)) * solAqui(p + g * 0.05);
 }`;
 export interface SolDeFora { mapa: { value: THREE.Texture | null }; matriz: { value: THREE.Matrix4 } }
 export const solDeFora = (): SolDeFora => ({ mapa: { value: null }, matriz: { value: new THREE.Matrix4() } });
@@ -89,14 +95,14 @@ vec2 onda(vec2 q, vec2 v) { return texture2D(ondas, q + tempo * v).xy - 0.5; }
 void main() {
   vec3 v = normalize(p - olho); float longe = length(p - olho);
   vec2 o = onda(p.xz / 13.0, vec2(0.018, 0.026)) + 0.8 * onda(p.zx / 5.1, vec2(-0.035, 0.022)) + 0.6 * onda(p.xz / 1.9, vec2(0.05, -0.06)) * exp(-longe / 60.0), lento = onda(p.xz / 71.0, vec2(0.003, 0.005));
-  vec3 n = normalize(vec3(o * 0.30 / (1.0 + longe * 0.004) + lento * 0.1, 1.0).xzy), r = reflect(v, n); r.y = abs(r.y) + 0.01;
+  vec3 n = normalize(vec3(o * 0.30 / (1.0 + longe * 0.0022) + lento * 0.1, 1.0).xzy), r = reflect(v, n); r.y = abs(r.y) + 0.01;
   float F = 0.03 + 0.97 * pow(1.0 - clamp(dot(-v, n), 0.0, 1.0), 4.0), ceuVe = smoothstep(0.10, 0.34, r.y + lento.x * 0.2); // baixo: o paredão refletido; alto: o céu
-  vec3 paredao = mix(vec3(0.10, 0.055, 0.045), vec3(0.22, 0.11, 0.08), smoothstep(0.0, 0.25, r.y)), refl = mix(paredao, noCeu(r) * vec3(0.42, 0.50, 0.62), ceuVe);
-  float funda = smoothstep(1.0, 17.0, margem + lento.y * 12.0); vec3 agua = mix(vec3(0.075, 0.095, 0.022), vec3(0.008, 0.021, 0.034), funda) * (1.0 + 1.6 * (o.x + o.y) * 0.5);
+  vec3 paredao = mix(vec3(0.040, 0.042, 0.052), vec3(0.15, 0.095, 0.085), smoothstep(0.0, 0.25, r.y)), refl = mix(paredao, noCeu(r) * vec3(0.42, 0.50, 0.62), ceuVe);
+  float funda = smoothstep(0.0, 1.0, (margem + lento.y * 9.0) / (5.0 + 7.0 * smoothstep(-0.2, 0.3, lento.x))); vec3 agua = mix(vec3(0.050, 0.060, 0.024), vec3(0.008, 0.021, 0.034), funda) * (1.0 + 1.6 * (o.x + o.y) * 0.5);
   float brilho = pow(max(dot(r, normalize(vec3(${f(SOL.x)}, ${f(SOL.y)}, ${f(SOL.z)}))), 0.0), 260.0);
   vec3 c = mix(agua, refl, F) + vec3(1.0, 0.85, 0.6) * brilho * 1.4; float raso = smoothstep(0.0, 5.0, margem + o.x * 2.0);
   c += vec3(0.42, 0.38, 0.32) * smoothstep(0.55, 0.9, 1.0 - abs(margem - 0.7 - o.x * 1.6)) * 0.35; // fio claro onde a água toca a margem
-  gl_FragColor = vec4(bruma(c, length(p)), mix(0.55, 0.985, raso));
+  gl_FragColor = vec4(mix(c, bruma(c, length(p)), 0.45), mix(0.55, 0.985, raso));
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
 }` });
@@ -105,14 +111,7 @@ void main() {
 /** Moita: folhas recortadas; escura embaixo, clara em cima, cada uma no seu tom. */
 export function pintarMoita(m: THREE.MeshBasicMaterial) {
   m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <begin_vertex>", "#include <begin_vertex>\nalto = position.y; tom = fract(sin(dot(instanceMatrix[3].xz, vec2(12.98, 78.23))) * 4375.85);");
-    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\ndiffuseColor.rgb *= (0.4 + 0.75 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.0, 0.92, 0.95), vec3(0.72, 0.80, 0.85), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))), diffuseColor.rgb, 0.62);"); }; m.customProgramCacheKey = () => "tributario-moita"; return m;
-}
-/** Cinco cartões cruzados: três em pé e dois deitados, para a moita parecer cheia também vista de cima. */
-function formaDaMoita() {
-  const P: number[] = [], U: number[] = [], I: number[] = [], v = new THREE.Vector3(), e = new THREE.Euler();
-  for (const [giro, deita, sobe] of [[0, 0, 0], [1.05, 0, 0], [2.1, 0, 0], [0.5, -1.15, 0.42], [2.2, -1.2, 0.55]]) { const b = P.length / 3; e.set(deita, giro, 0, "YXZ");
-    for (const [a, h] of [[-0.6, 0], [0.6, 0], [0.6, 1], [-0.6, 1]]) { v.set(a, deita ? h - 0.5 : h, 0).applyEuler(e); P.push(v.x, v.y + sobe - (deita ? 0 : 0.06), v.z); U.push(a / 1.2 + 0.5, h); } I.push(b, b + 1, b + 2, b, b + 2, b + 3); }
-  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(U, 2)); g.setIndex(I); return g;
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\nvec2 tx = vMapUv * 2048.0; float mip = max(0.0, 0.5 * log2(max(dot(dFdx(tx), dFdx(tx)), dot(dFdy(tx), dFdy(tx))))); diffuseColor.a *= 1.0 + mip * 0.55; /* de longe a folha fina não some */\ndiffuseColor.rgb *= (0.55 + 1.25 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.12, 0.96, 0.86), vec3(0.74, 0.80, 0.72), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))) * mix(vec3(1.12, 1.0, 0.72), vec3(0.95, 1.0, 0.85), fract(tom * 7.0)), diffuseColor.rgb, 0.45 + 0.35 * fract(tom * 13.0));"); }; m.customProgramCacheKey = () => "tributario-planta"; return m;
 }
 const portas = (): [number, number][] => { const l: [number, number][] = []; for (let k = -ABAIXO; k <= ACIMA; k++) l.push([0, k], [PORTA_DE_CIMA, k]); return l; };
 /** Batentes de concreto em todos os andares; os dois túneis abertos; portas fechadas nos outros andares. */
@@ -152,7 +151,7 @@ const lerAltura = async () => { const im = await new THREE.ImageLoader().loadAsy
 /** Monta a parte de fora no grupo g (na porta de saída da sala de baixo). nivel: o andar da sala de baixo (0 = a primeira). Devolve quem prepara a sombra do sol, uma vez só. */
 export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number): Promise<(r: THREE.WebGLRenderer) => void> {
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
-  const [esc, can, rio, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), lerAltura()]);
+  const [esc, can, rio, plantas, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), traz("plantas.glb"), lerAltura()]);
   const p = new Pedreiro(); vaos(p); p.montar(g, mats as unknown as Record<string, unknown>);
   const n = ABAIXO + ACIMA + 1, torre = new THREE.InstancedMesh(esc.andar, mats.aco, n), m = new THREE.Matrix4(); torre.name = "escada"; torre.frustumCulled = false;
   for (let i = 0; i < n; i++) torre.setMatrixAt(i, m.makeTranslation(0, (i - ABAIXO) * ANDAR, -D)); g.add(torre);
@@ -160,9 +159,12 @@ export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel
   const r = new THREE.Mesh(rocha(altura), mats.penhasco); r.name = "penhasco"; g.add(r);
   const c = new THREE.Mesh(can.canion, mats.canion), { p: s, rumo, k } = SITIO; c.name = "canion"; c.scale.setScalar(k); c.rotation.y = rumo + Math.PI / 2; c.position.set(-s[0] * k, -s[1] * k - nivel * ANDAR, -s[2] * k).applyAxisAngle(new THREE.Vector3(0, 1, 0), c.rotation.y); c.frustumCulled = false; g.add(c);
   const tras = c.clone(); tras.name = "canion-tapa"; tras.position.y -= 0.12; tras.position.x += 0.1; c.renderOrder = 2; tras.renderOrder = 3; g.add(tras); /* por último: o que a escada e a rocha tapam nem é pintado */ // a mesma malha um dedo atrás: tapa as frestas entre os pedaços do escaneamento
-  const agua = new THREE.Mesh(rio.agua, mats.rio), l = rio.plantas.getAttribute("position"), lu = rio.plantas.getAttribute("uv"), moitas = new THREE.InstancedMesh(formaDaMoita(), mats.moita, l.count), o = new THREE.Object3D();
+  const agua = new THREE.Mesh(rio.agua, mats.rio), o = new THREE.Object3D(), cor = new THREE.Color();
   c.updateMatrix(); agua.name = "rio"; agua.matrixAutoUpdate = false; agua.matrix.copy(c.matrix); agua.frustumCulled = false; g.add(agua);
-  for (let i = 0; i < l.count; i++) { o.position.fromBufferAttribute(l, i).applyMatrix4(c.matrix); o.rotation.y = lu.getY(i) * 6.28; const e = lu.getX(i); o.scale.set(e * 1.25, e * (0.75 + 0.4 * lu.getY(i)), e * 1.25); o.updateMatrix(); moitas.setMatrixAt(i, o.matrix); } moitas.name = "moitas"; moitas.frustumCulled = false; g.add(moitas);
+  for (const nome of Object.keys(plantas)) { if (nome.startsWith("em-")) continue; // cada espécie, perto (1) e longe (2), é desenhada de uma vez só
+    const l = plantas["em-" + nome].getAttribute("position"), lu = plantas["em-" + nome].getAttribute("uv"), moitas = new THREE.InstancedMesh(plantas[nome], mats.moita, l.count);
+    for (let i = 0; i < l.count; i++) { const luz = Math.floor(lu.getX(i) / 10), h = lu.getX(i) - luz * 10, v = lu.getY(i); o.position.fromBufferAttribute(l, i).applyMatrix4(c.matrix); o.position.y -= 0.04; o.rotation.y = v * 6.28; o.scale.set(h * (0.9 + 0.35 * v), h, h * (0.9 + 0.35 * v)); o.updateMatrix(); moitas.setMatrixAt(i, o.matrix); moitas.setColorAt(i, cor.setScalar(Math.min(1, 0.12 + luz * 0.1))); }
+    moitas.name = "plantas"; moitas.frustumCulled = false; g.add(moitas); }
   const ceu = new THREE.Mesh(new THREE.SphereGeometry(760, 48, 24), mats.ceuAberto); ceu.name = "ceu-de-fora"; ceu.frustumCulled = false; g.add(ceu);
   return (rr) => { // sombra da escada na rocha e nela mesma: um desenho só, visto do sol (nada se mexe ali)
     const alvo = new THREE.WebGLRenderTarget(1024 * 2, 1024 * 2, { depthTexture: new THREE.DepthTexture(2048, 2048, THREE.UnsignedIntType) }), R = 13, cam = new THREE.OrthographicCamera(-R, R, R, -R, 1, 61), meio = new THREE.Vector3(5.2, ANDAR / 2, -D - 2), so = new THREE.Scene();

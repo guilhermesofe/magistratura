@@ -388,3 +388,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A escada de madeira (`claudia_-_house_a_-_steel_balustrade_-_v2.glb`, na raiz) está GUARDADA para a galeria de outra matéria. Não apagar.
 - De perto, nada de foto esticada: água é água (com movimento), planta é planta em 3D e a pedra tem textura nítida. Cores do cânion: rio azul bem escuro, verde só no raso, terra vermelha.
 - `date_palm_and_vegetation.glb` (tamareiras e plantas tropicais, na raiz) está GUARDADO para outra galeria: o estilo é de oásis, não do cânion.
+- Plantas do cânion NATURAIS: em grupos soltos, com falhas, alturas e tons variados, verde pouco vivo; nunca uma faixa igual. São as do pacote de Mojave (na raiz; sobram iúca de Josué, cholla, pinheiro e bursage para outras salas). O capim estilizado da raiz está guardado para outra galeria.

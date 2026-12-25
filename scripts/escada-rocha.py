@@ -56,9 +56,12 @@ def junta(ls):
 # ———————————— ESCADA ————————————
 K, U0, ZR, Y0 = .42, 22, -532.9, -23.652; ANDAR = 11.462 * K
 met = lambda P: np.stack([(22 - (P[:, 0] + 1200.75)) * K, (P[:, 1] - Y0) * K, -(P[:, 2] - ZR) * K], 1)
-j, b = abre(sys.argv[1]); foto(j, b, 0).resize((1024, 1024), Image.LANCZOS).save(OUT + "aco.jpg", quality=84, optimize=True)
-c = np.asarray(foto(j, b, 0).convert("L").resize((1024, 1024), Image.LANCZOS)).astype("f4") / 255; h = borra(c, .8, mode="wrap"); g = lambda e: np.clip(.5 + (np.roll(h, 1, e) - np.roll(h, -1, e)) * 1.2, 0, 1)
-Image.fromarray((np.dstack([g(1), 1 - g(0), np.clip(.5 + (c.mean() - c) * .8, 0, 1)]) * 255).astype("u1")).save(OUT + "aco-relevo.jpg", quality=80)
+j, b = abre(sys.argv[1]); c = np.asarray(foto(j, b, 0).convert("L").resize((1024, 1024), Image.LANCZOS)).astype("f4") / 255; c = c / borra(c, 45, mode="nearest"); c = 1 + (c - c.mean()) * .55  # só o escovado: a foto traz uma mancha de luz no meio, que repetida virava faixas
+r_ = np.linspace(0, 1, 1024); r_ = np.clip(np.minimum(r_, 1 - r_) * 8, 0, 1); emenda = lambda a, e: (lambda f: a * f + np.roll(a, 512, e) * (1 - f))(r_[None, :] if e == 1 else r_[:, None]); c = emenda(emenda(c, 1), 0)
+gn = np.random.default_rng(3); zinco = sum(borra(gn.normal(size=(1024, 1024)).astype("f4"), e, mode="wrap") * e for e in (9, 34)); c = c * (1 + .045 * zinco / zinco.std())  # leve mancha de zinco, como em estrutura galvanizada
+cor_ = np.clip(.5 * c, 0, 1) ** (1 / 2.2); Image.fromarray((np.dstack([cor_ * .995, cor_, cor_ * 1.01]).clip(0, 1) * 255).astype("u1")).save(OUT + "aco.jpg", quality=86, optimize=True)
+h = borra(c, .8, mode="wrap"); g = lambda e: np.clip(.5 + (np.roll(h, 1, e) - np.roll(h, -1, e)) * .8, 0, 1)
+Image.fromarray((np.dstack([g(1), 1 - g(0), np.clip(.5 + (c - c.mean()) * 1.4, 0, 1)]) * 255).astype("u1")).save(OUT + "aco-relevo.jpg", quality=80)
 quer = {n: 0 for n in [*range(46, 57), *range(35, 46), 32, 33, 57, 61, 31, 60, 58, 59, 62, 63, 64, 34, 152]}; quer[151] = -(23.652 - 10.11) + 0  # 151: o corredor junto à rocha, trazido para a altura do piso
 lance, deck = [], []
 for nome, P, N, U, I, _ in pecas(j, b):
@@ -137,10 +140,37 @@ im = np.asarray(tela.crop((0, 0, L, L2))).astype("f4"); T = P[I.reshape(-1, 3)];
 perto = np.hypot(T[:, :, 0].mean(1) + 5, T[:, :, 2].mean(1) + 86) < 48; n = rng.poisson(np.where(perto, ar * 70, 0)); t = np.repeat(np.arange(len(T)), n); w = rng.random((len(t), 2)); w = np.where(w.sum(1, keepdims=True) > 1, 1 - w, w); w = np.c_[1 - w.sum(1), w]
 pp = (T[t] * w[..., None]).sum(1); uv = (U[I.reshape(-1, 3)][t] * w[..., None]).sum(1); suave = np.dstack([uniform_filter(im[..., e], 5) for e in range(3)]); cc = suave[(uv[:, 1] * L2).astype(int) % L2, (uv[:, 0] * L).astype(int) % L]
 ia, ib = ((pp[:, 2] + 185) / q).round().astype(int).clip(0, m.shape[0] - 1), ((pp[:, 0] + 36) / q).round().astype(int).clip(0, m.shape[1] - 1)
-verde = (cc[:, 1] > cc[:, 0] * .965) & (cc[:, 1] > cc[:, 2] * 1.1) & ~m[ia, ib] & (pp[:, 1] < -13) & (np.abs(X_[t, 1]) / np.maximum(ar[t] * 2, 1e-9) > .45); pp = pp[verde]; pp = pp[rng.permutation(len(pp))[:2600]]; print("plantas", len(pp), "de", verde.sum())
-tam = (.7 + 1.5 * rng.random(len(pp)) ** 2.2); grava("rio.glb", {"agua": agua, "plantas": (pp, None, np.c_[tam, rng.random(len(pp))], np.arange(len(pp) // 3 * 3))}, j["asset"]["extras"])
-# a moita: muitos ramos da árvore da Sala 2, juntos numa figura só
-aj, ab = abre("public/galerias/salas/tributario/arvore.glb"); v = aj["bufferViews"][aj["images"][0]["bufferView"]]; o = v.get("byteOffset", 0); ramo = Image.open(io.BytesIO(ab[o:o + v["byteLength"]])).convert("RGBA"); moita = Image.new("RGBA", (512, 512))
-for i in range(210):
-    y = i / 210; ang = rng.normal(0, 48); r = int(120 - 34 * y); x = 256 + np.sin(np.radians(ang)) * rng.random() ** .6 * 200; yy = 470 - np.cos(np.radians(ang)) * rng.random() ** .5 * 380; g = ramo.resize((r, r), Image.LANCZOS).rotate(-ang + rng.normal(0, 25), Image.BICUBIC, True); a = np.asarray(g).astype("f4"); a[..., :3] *= (.35 + .75 * y) * np.array([1.02, .95, .72]); g = Image.fromarray(a.clip(0, 255).astype("u1")); moita.alpha_composite(g, (int(np.clip(x - g.width / 2, 0, 511 - g.width)), int(np.clip(yy - g.height / 2, 0, 511 - g.height))))
-a = np.asarray(moita).astype("f4"); cheio = a[..., 3:] / 255; cor = np.dstack([borra(a[..., e] * cheio[..., 0], 6) / (borra(cheio[..., 0], 6) + .02) for e in range(3)]); a[..., :3] = a[..., :3] * cheio + cor * (1 - cheio); Image.fromarray(a.clip(0, 255).astype("u1")).save(OUT + "moita.webp", quality=82)
+verde = (cc[:, 1] > cc[:, 0] * .965) & (cc[:, 1] > cc[:, 2] * 1.1) & ~m[ia, ib] & (pp[:, 1] < -13) & (np.abs(X_[t, 1]) / np.maximum(ar[t] * 2, 1e-9) > .45); pp = pp[verde]; falha = np.sin(pp[:, 0] * 3.1 + 1.7 * np.sin(pp[:, 2] * 2.2)) + np.sin(pp[:, 2] * 3.7 + 1.3 * np.sin(pp[:, 0] * 4.3)) + rng.normal(0, .55, len(pp)) > -.35; pp = pp[falha]; pp = pp[rng.permutation(len(pp))[:1900]]; print("plantas", len(pp), "de", verde.sum())
+grava("rio.glb", {"agua": agua}, j["asset"]["extras"])
+# as plantas do deserto que o usuário mandou (pacote de Mojave): na margem e, secas, na encosta. Perto da escada vai a versão caprichada (1); longe, a leve (2)
+g_ = .25 + np.pi / 2; ex, ez = 5, -4; esc_ = np.array([-5, -13.6, -86]) + np.array([ex * np.cos(g_) - ez * np.sin(g_), 2, ex * np.sin(g_) + ez * np.cos(g_)]) / 4; metros = lambda p: np.linalg.norm(p - esc_, axis=1) * 4; paraZ = lambda p: -(p[:, 0] + 5) * 4 * np.sin(g_) + (p[:, 2] + 86) * 4 * np.cos(g_)
+md = metros(T.mean(1)); n = rng.poisson(np.where(md < 75, ar * 16 * .16, 0)); t = np.repeat(np.arange(len(T)), n); w = rng.random((len(t), 2)); w = np.where(w.sum(1, keepdims=True) > 1, 1 - w, w); w = np.c_[1 - w.sum(1), w]; sec = (T[t] * w[..., None]).sum(1); uv = (U[I.reshape(-1, 3)][t] * w[..., None]).sum(1); largo_ = uniform_filter(im.mean(2), 25); claro = largo_[(uv[:, 1] * L2).astype(int) % L2, (uv[:, 0] * L).astype(int) % L]; ia, ib = ((sec[:, 2] + 185) / q).round().astype(int).clip(0, m.shape[0] - 1), ((sec[:, 0] + 36) / q).round().astype(int).clip(0, m.shape[1] - 1)
+mancha = np.sin(sec[:, 0] * 1.9 + 2 * np.sin(sec[:, 2] * 1.3)) + np.sin(sec[:, 2] * 2.3 + sec[:, 0]) > -.2  # em manchas, não espalhado por igual
+fica = (np.abs(X_[t, 1]) / np.maximum(ar[t] * 2, 1e-9) > .6) & ~m[ia, ib] & (paraZ(sec) < -6) & mancha; sec, claro = sec[fica], claro[fica]; o_ = rng.permutation(len(sec))[:1100]; sec, claro = sec[o_], claro[o_]
+QUAIS = {"creosoto": ([(30, 31), (32,)], 0), "salvia": ([(6, 7), (9,)], 1), "zimbro": ([(104, 105), (107,)], 2), "capim": ([(38,), (39,)], 3)}  # malhas do pacote e lugar na folha de fotos
+pj, pb = abre(sys.argv[3]); folha = Image.new("RGBA", (2048, 2048)); saida = {}
+for k, img in enumerate((11, 5, 32, 0)):
+    v = pj["bufferViews"][pj["images"][img]["bufferView"]]; o = v.get("byteOffset", 0); a = np.asarray(Image.open(io.BytesIO(pb[o:o + v["byteLength"]])).convert("RGBA").resize((1024, 1024), Image.LANCZOS)).astype("f4"); ch = a[..., 3] / 255
+    cor = np.dstack([borra(a[..., e] * ch, 5) / (borra(ch, 5) + .02) for e in range(3)]); a[..., :3] = a[..., :3] * ch[..., None] + cor * (1 - ch[..., None]); a[1000:, 1000:] = (74, 58, 46, 255); folha.paste(Image.fromarray(a.clip(0, 255).astype("u1")), (k % 2 * 1024, k // 2 * 1024))  # canto = casca do tronco
+folha.save(OUT + "plantas.webp", quality=80, alpha_quality=80, method=6)
+def le(i, c):
+    q_ = pj["accessors"][i]; v = pj["bufferViews"][q_["bufferView"]]; return np.frombuffer(pb, {5126: "<f4", 5125: "<u4", 5123: "<u2"}[q_["componentType"]], q_["count"] * c, v.get("byteOffset", 0) + q_.get("byteOffset", 0)).reshape(-1, c)
+for nome, (lods, k) in QUAIS.items():
+    for l_, ms in enumerate(lods):
+        PP, UU, II, b0 = [], [], [], 0
+        for mi in ms:
+            pr = pj["meshes"][mi]["primitives"][0]; p_ = le(pr["attributes"]["POSITION"], 3); u_ = le(pr["attributes"]["TEXCOORD_0"], 2); casca = "bark" in pj["meshes"][mi]["name"]
+            u_ = np.full_like(u_, 1012 / 1024) if casca else u_; UU.append((np.array([k % 2, k // 2]) + np.clip(u_, .001, .999)) / 2); PP.append(p_); II.append(le(pr["indices"], 1).ravel().astype("i8") + b0); b0 += len(p_)
+        p_ = np.concatenate(PP); h = p_[:, 1].max(); saida[f"{nome}-{l_ + 1}"] = (p_ / h, None, np.concatenate(UU), np.concatenate(II))
+def planta(pts, mistura, alt, luz):  # sorteia a espécie e a altura (m); a luz do chão ali (1..9) vai junto da altura: planta na sombra fica na sombra
+    qual = rng.choice(list(QUAIS), len(pts), p=mistura); dist = metros(pts); grupo = .5 + .25 * np.sin(pts[:, 0] * 2.7 + 2 * np.sin(pts[:, 2] * 1.9)) + .25 * np.sin(pts[:, 2] * 4.1 + 1.5 * np.sin(pts[:, 0] * 3.3))  # altura parecida entre vizinhas: formam grupos
+    for nome in QUAIS:
+        a0, a1 = alt[nome]
+        for l_ in (1, 2):
+            e = (qual == nome) & ((dist < dict(creosoto=36, salvia=62, zimbro=30, capim=50)[nome]) == (l_ == 1)); lug_.setdefault(f"{nome}-{l_}", []).append(np.c_[pts[e], np.round(np.clip(luz[e] / 16, 1, 9)) * 10 + a0 + (a1 - a0) * (.6 * grupo[e] ** 1.6 + .4 * rng.random(e.sum()) ** 1.8), rng.random(e.sum())])
+lug_ = {}; planta(pp, [.42, .2, .2, .18], dict(creosoto=(1.0, 3.4), salvia=(.7, 1.7), zimbro=(1.2, 4.4), capim=(.5, 1.1)), np.full(len(pp), 150.)); planta(sec, [.12, .4, 0, .48], dict(creosoto=(.7, 1.6), salvia=(.5, 1.2), zimbro=(1, 1), capim=(.4, .85)), claro)
+for k, v in lug_.items():
+    v = np.concatenate(v); print(k, len(v), "pés")
+    if len(v): saida["em-" + k] = (v[:, :3], None, v[:, 3:], np.zeros(3, "i8"))
+    else: del saida[k]
+grava("plantas.glb", saida, dict(title="Mojave desert plants (Joshua tree, shrubs, grass)"))
