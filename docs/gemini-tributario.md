@@ -29,17 +29,22 @@ Sala de 28 m com dois blocos frente a frente: à esquerda, paredes de ardósia v
 Ideia: o tempo passando, até a luz se apagar.
 Sala de 32 m, mais baixa (5 m) e larga. No lado direito, uma fileira de 10 pilares curtos e grossos de concreto junto ao chão. O sol entra rasante entre eles e desenha faixas compridas no piso de calcário, como na prancha 5. As faixas são fortes na entrada e vão ficando mais fracas até o fundo. O piso desce em três patamares muito baixos, marcados por filetes de latão. Teto em grelha de vigas de concreto. Parede da esquerda contínua, de concreto de fôrma, com painéis de aço corten entre os trechos de quadro. No fundo, uma parede de ardósia com uma única fenda vertical de luz.
 
-## SALA 5: Reforma Tributária (aula única)
+## SALA 5: Fim e proteção do crédito (Intensivo II, aulas 7 e 8: prescrição, exclusão, garantias e privilégios)
+
+Ideia: o cofre. O que passou ficou do lado de fora; o que o Estado protege fica guardado no meio.
+Sala de 26 m por 16 m e 8 m de altura. No centro, uma sala dentro da sala: um cofre aberto, feito de quatro paredes grossas de ardósia verde-escura, com 3 m de altura, que não chegam ao teto. Uma passagem larga, com batente de latão, deixa entrar nele. Dentro, um pedestal quadrado de concreto com frisos e tampo de latão, vazio, sob um facho de sol que desce de uma abertura quadrada no teto. Em volta do cofre, um corredor largo de calcário, para dar a volta inteira. As paredes de fora são de concreto de fôrma, com um trecho de travertino claro em cada lado para os quadros. Um filete de latão no piso contorna o cofre todo. Teto de concreto com uma fenda de céu junto às quatro paredes de fora. Ao fundo, uma janela baixa e comprida para a paisagem A.
+
+## SALA 6: Reforma Tributária (aula única)
 
 Ideia: muitos viram um. Vários caminhos chegam a um só espaço.
 Sala redonda, de 18 m de diâmetro e 10 m de altura, de concreto de fôrma. Cinco vigas grandes saem das paredes e se encontram num único anel de latão no centro do teto, aberto para o céu. O sol desce pelo anel e faz um círculo de luz no piso. No piso de calcário, cinco filetes de latão saem das paredes e se juntam no centro, num pedestal redondo e baixo de concreto com frisos. As paredes são divididas em cinco trechos largos, separados por painéis finos de aço corten. Entre dois trechos, uma janela alta para a paisagem B.
 
-## SALA 6: Direito Financeiro, receita, despesa e dívida (aulas 1 a 4)
+## SALA 7: Direito Financeiro, receita, despesa e dívida (aulas 1 a 4)
 
 Ideia: o estaleiro do dinheiro público, onde tudo entra, é pesado e sai.
 Galpão de 34 m com telhado de grandes arcos de madeira escura, repetidos, e claraboias compridas entre eles, como um antigo galpão naval (a madeira é o único material fora da prancha 2). Paredes baixas de concreto de fôrma até 4 m; acima delas, só os arcos. Piso de calcário com um canal seco e raso no centro, de concreto escovado, cruzado por duas passagens planas. De um lado, contrafortes de ardósia; do outro, painéis de aço corten. Ao fundo, uma parede inteira de vidro com montantes finos de bronze para a paisagem A.
 
-## SALA 7: Orçamento e responsabilidade fiscal (aulas 5 e 6)
+## SALA 8: Orçamento e responsabilidade fiscal (aulas 5 a 7)
 
 Ideia: equilíbrio e limite. Uma massa enorme que parece flutuar, medida com exatidão.
 Sala quase quadrada, de 20 m por 18 m e 9 m de altura. No centro do teto, um grande cubo de concreto de fôrma suspenso, que não toca as paredes: uma fenda de céu corre em volta dele pelos quatro lados e lava as paredes de luz. Embaixo do cubo, um pedestal quadrado de concreto com frisos, do mesmo tamanho, e um banco baixo de bronze de cada lado. Piso de calcário em malha perfeita de filetes de latão, a cada 3 m. Paredes de travertino claro, com rodapé de sombra. Em duas paredes opostas, uma janela alta e estreita exatamente no meio, para a paisagem B.
