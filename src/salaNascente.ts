@@ -40,7 +40,8 @@ export const lugaresNascente: { x: number; z: number; nx: number; nz: number; y:
 
 /* ============ LUZ ============ */
 /** O céu da galeria virado para a nuvem dourada ficar no alto da janela, com azul em volta. */
-export const GIRA_CEU = "{ float gc = 2.05; o.xz = mat2(cos(gc), sin(gc), -sin(gc), cos(gc)) * o.xz; }";
+export const giraCeu = (a: number) => `{ float gc = ${a.toFixed(3)}; o.xz = mat2(cos(gc), sin(gc), -sin(gc), cos(gc)) * o.xz; }`;
+export const GIRA_CEU = giraCeu(2.05);
 const f = (n: number) => n.toFixed(3);
 /** O sol na parede inclinada: as faixas em diagonal da imagem (s = distância da entrada, h = altura). */
 const SOL = `

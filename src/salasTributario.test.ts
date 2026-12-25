@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import * as THREE from "three";
-import { construirTributario, FORTALEZA, LUGARES_TRIBUTARIO, pisoTributario, rampaDaEscada, saidaTributario, salaTributario } from "./salasTributario";
+import { construirTributario, FORTALEZA, LUGARES_TRIBUTARIO, materiaisTributario, MEDIDAS_TRIBUTARIO, NOVAS, pisoTributario, rampaDaEscada, saidaTributario, SALAS_TRIBUTARIO, salaTributario, type SalaTributario, TITULO_TRIBUTARIO } from "./salasTributario";
 import { construirNascente, lugaresNascente, NASCENTE, pisoNascente, PORTA_NASCENTE } from "./salaNascente";
+import { ANDAR, PORTA_DE_CIMA } from "./escadaNaRocha";
 import { temGaleria } from "./components/GaleriaPorDentro";
 
 const passeia = (de: [number, number, number], ate: (x: number, z: number, y: number) => boolean, passo = 0.08) => { // anda em passos pequenos, como no teclado
@@ -13,7 +14,7 @@ const passeia = (de: [number, number, number], ate: (x: number, z: number, y: nu
 const ENTRADA: [number, number, number] = [0.6, -0.6, 0];
 describe("Tributário · Sala 1, A Fortaleza das Limitações", () => {
   it("abre nas aulas de poder de tributar e limitações do Intensivo I", () => {
-    expect([1, 2, 3, 4, 5, 6, 7, 8].filter((a) => salaTributario("Intensivo I", a))).toEqual([1, 2, 3, 4, 5, 6, 7, 8]); expect([1, 2, 3, 4, 5, 6, 7, 8].filter((a) => salaTributario("Intensivo I", a) === "nascente")).toEqual([2, 3]);
+    expect([1, 2, 3, 4, 5, 6, 7, 8].filter((a) => salaTributario("Intensivo I", a))).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
     expect(salaTributario("Intensivo II", 1)).toBeUndefined(); expect(temGaleria("Direito Tributário", "Intensivo I", 5)).toBe(true); expect(temGaleria("Direito Tributário", "Direito Financeiro", 5)).toBe(false);
   });
   it("da entrada se chega ao fundo, à escada, à passarela inteira e ao patamar", () => {
@@ -53,5 +54,29 @@ describe("Tributário · Sala 2, A Nascente dos Tributos", () => {
     const mats = new Proxy({}, { get: (_o, k) => new THREE.MeshBasicMaterial({ name: String(k) }) }) as never, g = new THREE.Group(); await construirNascente(g, mats, { primeira: false, ultima: true }, () => {});
     let tri = 0, pecas = 0; g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; } });
     expect(pecas).toBeLessThan(24); expect(tri).toBeLessThan(20_000); const b = new THREE.Box3().setFromObject(g.getObjectByName("agua")!); expect(b.max.y).toBeLessThan(0); expect(b.max.x).toBeCloseTo(0.8);
+  });
+});
+
+describe("Tributário · salas do molde (3 em diante)", () => {
+  const nomes = Object.keys(NOVAS) as (keyof typeof NOVAS)[], mats = () => new Proxy({ paraSala: { value: new THREE.Matrix4() } }, { get: (o, k) => (k === "paraSala" ? o.paraSala : new THREE.MeshBasicMaterial({ name: String(k) })) }) as never;
+  const alcance = (e: SalaTributario) => { const n = NOVAS[e as keyof typeof NOVAS], p = 0.1, visto = new Map<string, number>(), fila: [number, number, number][] = [[0, -0.6, 0]]; // tudo onde se chega andando
+    while (fila.length) { const [x, z, y] = fila.pop()!, k = `${Math.round(x / p)},${Math.round(z / p)}`; if (visto.has(k)) continue; visto.set(k, y); for (const [a, b] of [[p, 0], [-p, 0], [0, p], [0, -p]]) { const h = n.piso(x + a, z + b); if (h !== null) { expect(Math.abs(h - y), `${e} degrau em ${x},${z}`).toBeLessThan(0.3); fila.push([x + a, z + b, h]); } } }
+    return (x: number, z: number, r = 0.2) => { for (const [k, y] of visto) { const [a, b] = k.split(",").map((v) => Number(v) * p); if (Math.hypot(a - x, b - z) <= r) return y; } return null; }; };
+  it("uma aula por sala, na ordem do Intensivo I", () => { expect([1, 2, 3, 4, 5, 6, 7, 8].map((a) => salaTributario("Intensivo I", a))).toEqual(SALAS_TRIBUTARIO); expect(new Set(Object.values(TITULO_TRIBUTARIO)).size).toBe(SALAS_TRIBUTARIO.length); });
+  it.each(nomes)("%s: chega-se à porta de saída e à frente de cada obra; ninguém atravessa as paredes", (e) => {
+    const n = NOVAS[e], em = alcance(e); expect(em(-n.L / 2 - 0.05, n.saida.z)).toBe(n.saida.y); expect(em(n.L / 2 + 0.3, -5, 0.3)).toBeNull(); expect(em(0, 0.4)).toBeNull(); expect(em(0, -n.C - 0.3)).toBeNull();
+    for (const l of n.lugares) expect(em(l.x + l.nx * 1.15, l.z + l.nz * 1.15, 0.25), `${e} ${JSON.stringify(l)}`).toBeCloseTo(l.y, 1);
+    expect(new Set(n.lugares.map((l) => [l.x, l.z].join())).size).toBe(n.lugares.length); expect(n.lugares.length).toBeGreaterThanOrEqual(8);
+  });
+  it.each(nomes)("%s: é leve e usa só materiais que existem", async (e) => {
+    const g = new THREE.Group(); await construirTributario(g, mats(), { primeira: false, ultima: false }, e); const ctx = new Proxy({}, { get: () => () => ({ addColorStop() {} }), set: () => true }); (globalThis as Record<string, unknown>).document = { createElement: () => ({ getContext: () => ctx }), createElementNS: () => ({ addEventListener() {}, removeEventListener() {} }) }; const reais = materiaisTributario(e) as Record<string, unknown>; delete (globalThis as Record<string, unknown>).document; let tri = 0, pecas = 0;
+    g.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; expect(reais[(m.material as THREE.Material).name], (m.material as THREE.Material).name).toBeInstanceOf(THREE.Material); });
+    expect(pecas).toBeLessThan(28); expect(tri).toBeLessThan(12_000); expect(g.getObjectByName("porta-saida")!.position.y).toBe(NOVAS[e].saida.y);
+  });
+  it("os andares não se atravessam: salas da mesma altura não ocupam o mesmo lugar", () => {
+    const caixas: { b: THREE.Box3; e: string }[] = []; let m = new THREE.Matrix4();
+    SALAS_TRIBUTARIO.forEach((e, i) => { const { L, C } = MEDIDAS_TRIBUTARIO[e], alto = e === "portico" || e === "nascente" ? 10 : e === "fortaleza" ? 12 : 8.8;
+      if (i) { const a = SALAS_TRIBUTARIO[i - 1], s = saidaTributario(a); m = m.clone().multiply(new THREE.Matrix4().makeTranslation(-MEDIDAS_TRIBUTARIO[a].L / 2 - 0.1, s.y, s.z)).multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2)).multiply(new THREE.Matrix4().makeTranslation(PORTA_DE_CIMA, ANDAR, 0)).multiply(new THREE.Matrix4().makeRotationY(Math.PI)); }
+      const b = new THREE.Box3(new THREE.Vector3(-L / 2, 0, -C), new THREE.Vector3(L / 2, alto, 0)).applyMatrix4(m).expandByScalar(-0.01); for (const o of caixas) expect(b.intersectsBox(o.b), `${e} x ${o.e}`).toBe(false); caixas.push({ b, e }); });
   });
 });
