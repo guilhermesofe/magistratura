@@ -379,3 +379,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Galeria no celular (25/12)
 - No celular a galeria é SÓ visualização e fica no Drive do usuário (sem baixar): criar e mudar continua no PC.
 - A ida para o celular é AUTOMÁTICA, sem botão: obra, sala ou matéria nova vai sozinha. Quem mudar o visual de uma sala ou o modelo de uma obra sobe `VERSAO_DAS_FOTOS` (`src/fotosDaSala.ts`).
+
+## Tributário: os andares na rocha (25/12, decidido pelo usuário; ainda não construído)
+- Cada sala de Tributário fica em UM ANDAR, escavada para dentro da rocha de um cenário grande e único. Vai só subindo: 5 andares até o Intensivo II, depois os outros.
+- A escada para a sala seguinte é externa, encostada na rocha. O usuário vai mandar o modelo; os lances se repetem e se juntam.
+- A parte de fora (cânion, rocha, escada) SÓ APARECE quando se sai para a escada; de dentro da sala ela não é desenhada.
+- Cenário proposto (aguarda o sim do usuário): `horseshoe_bend_near_grand_canyon.glb`.
