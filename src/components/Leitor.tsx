@@ -16,7 +16,7 @@ import { SALAS_ADMINISTRATIVO, salaAdministrativo, salaNaGaleria, NOME_DA_SALA, 
 import type { ItemFila } from "../db";
 import { nomeConstitucional } from "../nomesDasSalas";
 import { salaCivil, SALAS_CIVIL, TITULO_CIVIL } from "../salasCivil";
-import { rotuloDaAula } from "../rotuloDaAula";
+import { rotuloDaAula, salasAntes } from "../rotuloDaAula";
 import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTributario";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import { mandarSala, salasNoDrive } from "../syncDb";
@@ -207,7 +207,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
   const [materia, setMateria] = useState<string | null>(null);
   const [aulaAtual, setAulaAtual] = useState<number | null>(null); // número da aula (a sala de Empresarial depende dele)
   const [curso, setCurso] = useState<string | null>(null); // a galeria ao lado só aparece nas disciplinas que têm a sua
-  const [salasCurso, setSalasCurso] = useState<{ id?: number; ids?: number[]; chave?: string; titulo: string; arvore?: string; estilo?: EstiloSala; obras: ObraNoCorredor[] }[] | null>(null); // null: ainda não leu
+  const [salasCurso, setSalasCurso] = useState<{ id?: number; ids?: number[]; chave?: string; numero?: number; titulo: string; tema?: string; aula?: string; arvore?: string; estilo?: EstiloSala; obras: ObraNoCorredor[] }[] | null>(null); // null: ainda não leu
   const [obras3d, setObras3d] = useState<Record<string, { galeria: string; obra: string }>>({});
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({}), [fiosLidos, setFiosLidos] = useState(false), [notasLidas, setNotasLidas] = useState(false);
@@ -333,7 +333,9 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
         const porNumero = new Map<string, (typeof todas)[number]>();
         for (const a of todas) { const n = chaveAula(a); if (!porNumero.has(n) || a.id === item.id) porNumero.set(n, a); }
         const aulas = [...porNumero.values()].sort((a, b) => (a.curso ?? "").trim().toLowerCase().localeCompare((b.curso ?? "").trim().toLowerCase()) || (a.aula ?? 0) - (b.aula ?? 0));
-        const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: (/constitucional/i.test(a.materia) && nomeConstitucional(a.curso, a.aula)) || a.titulo, tema: a.titulo, aula: rotuloDaAula([a]),
+        // a contagem segue de um Intensivo para o outro: a 1ª sala do II vem depois da última do I (pedido do usuário)
+        const antes = empresarial ? 0 : salasAntes(await aulasDaMateria(item.id).catch(() => []), item.curso);
+        const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, numero: antes + k + 1, titulo: (/constitucional/i.test(a.materia) && nomeConstitucional(a.curso, a.aula)) || a.titulo, tema: a.titulo, aula: rotuloDaAula([a]),
           arvore: /constitucional/i.test(a.materia) ? ARVORES_CONSTITUCIONAL[k] : undefined, // uma árvore diferente no meio de cada sala
           estilo: /empresarial/i.test(a.materia) ? salaEmpresarial(a.curso, a.aula) : undefined, // Empresarial: a sala de cada aula, na ordem do curso
           obras: (await obrasDaAula(a).catch(() => [])).map((o, i) => {
@@ -477,8 +479,8 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     if (!fiosLidos) return;
     let salas: PropsDaGaleria["salas"];
     if (doc && salasCurso && notasLidas) salas = salasCurso.length
-      ? salasCurso.map((x) => { const atual = x.ids ? x.ids.includes(arquivo.item_id ?? -1) : x.id === arquivo.item_id; return { id: atual ? arquivo.item_id ?? x.id : x.id, chave: x.chave, titulo: x.titulo, obras: atual && !x.ids && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
-      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : /direito civil/i.test(materia ?? "") ? salaCivil(curso, aulaAtual) : undefined }];
+      ? salasCurso.map((x) => { const atual = x.ids ? x.ids.includes(arquivo.item_id ?? -1) : x.id === arquivo.item_id; return { id: atual ? arquivo.item_id ?? x.id : x.id, chave: x.chave, numero: x.numero, titulo: x.titulo, tema: x.tema, aula: x.aula, obras: atual && !x.ids && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
+      : [{ id: arquivo.item_id ?? undefined, titulo, aula: rotuloDaAula([{ curso, aula: aulaAtual }]), obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : /direito civil/i.test(materia ?? "") ? salaCivil(curso, aulaAtual) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,

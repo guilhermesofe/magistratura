@@ -81,7 +81,7 @@ type Escada = { frente: boolean; fundo: boolean } | null;
 const retangulo = (L: number, C: number): [number, number][] => { const p: [number, number][] = [], n = Math.ceil(L), m = Math.ceil(C);
   for (let k = 0; k < n; k++) p.push([-L / 2 + (L * k) / n, 0]); for (let k = 0; k < m; k++) p.push([L / 2, (-C * k) / m]);
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
-export interface SalaDaGaleria { id?: number; titulo: string; /** o assunto, embaixo do nome */ tema?: string; /** curso e número da aula ("Intensivo II · Aula 1") */ aula?: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string; /** nome fixo da sala (os mapas mentais dela ficam guardados por ele) */ chave?: string }
+export interface SalaDaGaleria { id?: number; /** número da sala no letreiro (sem ele, a posição na galeria) */ numero?: number; titulo: string; /** o assunto, embaixo do nome */ tema?: string; /** curso e número da aula ("Intensivo II · Aula 1") */ aula?: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string; /** nome fixo da sala (os mapas mentais dela ficam guardados por ele) */ chave?: string }
 /** A sala vai além da sua largura (o vão da escada da Sala 1 de Civil)? */
 const dentroDaLargura = (est: EstiloSala, L: number, x: number, folga: number) => { const a = ehCivil(est) ? CIVIS[est].ate : undefined; return x > (a?.[0] ?? -L / 2) - folga && x < (a?.[1] ?? L / 2) + folga; };
 const chaveDaSala = (sa: SalaDaGaleria) => sa.chave ?? `sala:${sa.id ?? sa.titulo}`;
@@ -1504,7 +1504,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           naSala = aqui; preparar(aqui).catch((e) => console.error("sala", e));
         }
       }
-      if (naSala !== nomeada && lista.current[naSala]) { nomeada = naSala; const s = lista.current[naSala]; setNome({ n: naSala + 1, titulo: s.titulo, tema: s.tema, aula: s.aula }); }
+      if (naSala !== nomeada && lista.current[naSala]) { nomeada = naSala; const s = lista.current[naSala]; const semAula = (t: string) => (s.aula && t.replace(/^aula\s*\d+\s*·\s*/i, "")) || t; /* o número da aula já está na linha de ouro */ setNome({ n: s.numero ?? naSala + 1, titulo: semAula(s.titulo), tema: s.tema && semAula(s.tema), aula: s.aula }); }
       if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       abrirPortas(dt); soDoLado();

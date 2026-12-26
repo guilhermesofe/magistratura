@@ -12,3 +12,7 @@ export function rotuloDaAula(aulas: { curso?: string | null; aula?: number | nul
     return [nome, t && `${ns.size > 1 ? "Aulas" : "Aula"} ${t}`].filter(Boolean).join(" · ");
   }).filter(Boolean).join("  |  ");
 }
+
+/** Quantas salas vêm antes das deste curso: no Intensivo II, uma por aula do Intensivo I (o número da sala não volta ao 1). */
+export const salasAntes = (todas: { curso?: string | null; aula?: number | null }[], curso?: string | null) =>
+  (curso ?? "").trim().toLowerCase() !== "intensivo ii" ? 0 : new Set(todas.filter((a) => (a.curso ?? "").trim().toLowerCase() === "intensivo i" && a.aula != null).map((a) => a.aula)).size;
