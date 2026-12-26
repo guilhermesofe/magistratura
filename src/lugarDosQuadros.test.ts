@@ -19,3 +19,14 @@ it("obra aberta com quatro números (foto do usuário): dois quadros de cada lad
   const r = arruma([{ x: 649, y: 226, larg: 400, alt: 165 }, { x: 980, y: 520, larg: 400, alt: 95 }, { x: 844, y: 449, larg: 290, alt: 60 }, { x: 952, y: 577, larg: 320, alt: 66 }], 1860, 932);
   expect(r.map((q) => q.lado)).toEqual(["e", "d", "e", "d"]); semSobrepor(r);
 });
+/** Repete a conta como a tela faz, quadro a quadro, sem nada se mexer: o lado não pode mudar depois da 1ª vez. */
+const parado = (n: { x: number; larg: number }[], w: number) => { let antes: ("e" | "d" | undefined)[] = n.map(() => undefined); const vistos: string[] = [];
+  for (let k = 0; k < 8; k++) { const l = ladosDosQuadros(n.map((q, i) => ({ ...q, y: 0, antes: antes[i] })), w); vistos.push(JSON.stringify(l)); antes = l.map((x) => x.lado); } return new Set(vistos.slice(1)).size; };
+it("número perto do meio não fica piscando de um lado para o outro (foto do usuário: A Condição Humana, nº 3)", () => {
+  expect(parado([{ x: 608, larg: 360 }, { x: 324, larg: 360 }, { x: 384, larg: 360 }], 727)).toBe(1); expect(parado([{ x: 384, larg: 380 }], 727)).toBe(1);
+  let s = 7; const a = (m: number) => { s = (s * 16807) % 2147483647; return s % m; };
+  for (let k = 0; k < 20000; k++) { const w = 400 + a(900), n = Array.from({ length: 1 + a(7) }, () => ({ x: a(w), larg: 120 + a(280) })); expect(parado(n, w), JSON.stringify({ w, n })).toBe(1); }
+});
+it("quadro aberto não troca de lado enquanto couber, mesmo andando", () => {
+  const q = (x: number) => ladosDosQuadros([{ x, y: 0, larg: 360, antes: "e", preso: true }, { x: 900, y: 0, larg: 300 }, { x: 40, y: 0, larg: 300 }], 1000)[0].lado; expect(q(420)).toBe("e"); expect(q(300)).toBe("e"); expect(q(60)).toBe("d");
+});
