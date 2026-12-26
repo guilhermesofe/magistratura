@@ -27,7 +27,7 @@ import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
-import { carregarPeixes, lagoDe, porPeixes, type Especie, type Lago } from "../peixes";
+import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
@@ -342,16 +342,16 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const fontes = new Map<THREE.Object3D, { x: number; z: number }[]>(); let moldeFonte: Promise<THREE.Object3D> | null = null;
     const montarFontes = async (g: THREE.Object3D) => { const l = fontes.get(g); if (!l) return; moldeFonte ??= new GLTFLoader().loadAsync("/galerias/salas/civica/fonte-tres-tacas.glb").then((x) => x.scene);
       try { const m = await moldeFonte; if (vivo) porFontes(g, l, m); } catch { moldeFonte = null; } };
-    const lagos = new Map<THREE.Object3D, { ls: Lago[]; noite: boolean; semente: number }>(); let peixes: Promise<Especie[]> | null = null;
-    const montarPeixes = async (g: THREE.Object3D) => { const l = lagos.get(g); if (!l) return; peixes ??= carregarPeixes();
-      try { const e = await peixes; if (vivo) l.ls.forEach((x, k) => porPeixes(g, x, e, civ!.agua.tempo, l.noite, l.semente + k * 13)); } catch (x) { peixes = null; console.error("peixes", x); } };
+    const lagos = new Map<THREE.Object3D, { ls: Lago[]; noite: boolean; semente: number }>();
+    const montarPeixes = async (g: THREE.Object3D) => { const l = lagos.get(g); if (!l) return;
+      try { const e = await carregarPeixes(l.ls.flatMap((x) => x.quem ?? [])); if (vivo) l.ls.forEach((x, k) => porPeixes(g, x, e, civ!.agua.tempo, l.noite, l.semente + k * 13)); } catch (x) { console.error("peixes", x); } };
     /** O traço de cada sala na altura do olhar (e os formatos novos). Tudo dentro da sala, sem tocar a porta. */
     const detalhes = (g: THREE.Group, est: EstiloSala, L: number, C: number, pe: number | null,
       bx: (w: number, h: number, d: number, x: number, y: number, z: number, m: THREE.Material) => THREE.Mesh) => {
       const H = ALT + SANCA_ALT, bl: [number, number, number, number][] = []; blocos.set(g, bl);
       const cols = civ ? colunasDaSala(est, C) : []; if (cols.length) { colunas.set(g, cols); for (const [x, z] of cols) bl.push([x, z, RAIO_COLUNA * ALT, RAIO_COLUNA * ALT]); }
       if (civ && FIGURAS[est]) { figuras.set(g, { est, C }); if (est !== "nichos") bl.push([0, -C + 0.35, 0.78, 0.35]); }
-      if (civ) { const as = aguasDaSala(est, L, C), ag = est === "noturna" ? civ.aguaNoite : civ.agua; bl.push(...blocosDaAgua(as)); const tr = as.flatMap((a) => (a.t === "taca" && a.tres ? [a] : [])); if (tr.length) fontes.set(g, tr); const ls = as.map((a) => lagoDe(est, a)); lagos.set(g, { ls: ls.filter((l) => l !== null), noite: est === "noturna", semente: ESTILOS.indexOf(est) * 31 + 7 }); for (const [k, a] of as.entries()) montarAgua(g, a, ag, a.t === "taca" ? civ.liso : est === "noturna" ? civ.noite : est === "cubo" || est === "divisoria" || est === "plintos" ? civ.arenito : civ.parede, civ.latao, !!ls[k]); } // água
+      if (civ) { const as = aguasDaSala(est, L, C), ag = est === "noturna" ? civ.aguaNoite : civ.agua; bl.push(...blocosDaAgua(as)); const tr = as.flatMap((a) => (a.t === "taca" && a.tres ? [a] : [])); if (tr.length) fontes.set(g, tr); const ls = as.map((a, k) => { const l = lagoDe(est, a); return l && { ...l, quem: moradores(est, ESTILOS.indexOf(est), k, l.n) }; }); lagos.set(g, { ls: ls.filter((l) => l !== null), noite: est === "noturna", semente: ESTILOS.indexOf(est) * 31 + 7 }); for (const [k, a] of as.entries()) montarAgua(g, a, ag, a.t === "taca" ? civ.liso : est === "noturna" ? civ.noite : est === "cubo" || est === "divisoria" || est === "plintos" ? civ.arenito : civ.parede, civ.latao, !!ls[k]); } // água
       const naPorta = (lado: number, z: number, folga = 0.4) => lado < 0 && pe !== null && Math.abs(z - pe) < PORTA_L / 2 + folga;
       const fita = (w: number, h: number, d: number, x: number, y: number, z: number) => { const f = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), fitaLuz); f.position.set(x, y, z); g.add(f); };
       const obrasZ: number[] = []; const VAO = MEDIDAS[est].VAO; for (let z = -2 - VAO / 2; z > -C + 1.5; z -= VAO) obrasZ.push(z);

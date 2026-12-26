@@ -5,8 +5,17 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { BORDA, NIVEL, TRES_TACAS, type Agua } from "./agua";
 
+/** quadros da animação, voltas por batida de nado e tamanho perto da koi */
+const ESPECIES = { koi: [60, 0.17, 1], carpa: [40, 0.55, 1], tilapia: [40, 0.55, 0.75], demasoni: [40, 0.55, 0.62], tropical: [60, 0.2, 0.72], palhaco: [40, 0.5, 0.6], "cirurgiao-azul": [40, 0.45, 0.7], idolo: [40, 0.35, 0.68], "cirurgiao-amarelo": [40, 0.7, 0.62] } as const;
+export type Nome = keyof typeof ESPECIES;
+const VISITAS: Nome[] = ["palhaco", "demasoni", "tropical", "cirurgiao-azul", "tilapia", "cirurgiao-amarelo", "idolo"], DO_MAR: Nome[] = ["palhaco", "cirurgiao-azul", "cirurgiao-amarelo", "idolo"];
+/** Quem mora em cada tanque: kois e duas outras espécies, que mudam de sala para sala. Na sala do mar, só peixes do mar. */
+export function moradores(est: string, sala: number, tanque: number, n: number): Nome[] {
+  if (est === "oceano") return Array.from({ length: n }, (_, i) => DO_MAR[(i + tanque) % 4]);
+  const a = VISITAS[(sala + tanque) % 7], b = VISITAS[(sala + tanque + 3) % 7], jeito: Nome[] = ["koi", a, b, "koi", a, "koi", "carpa", b, "koi"]; return Array.from({ length: n }, (_, i) => jeito[i % 9]);
+}
 /** Onde os peixes nadam, medido do centro da água: retângulo (a, b) ou círculo (r), menos as pedras do meio. */
-export type Lago = { x: number; y: number; z: number; a: number; b: number; r?: number; /** x, z, meia-largura, meia-profundidade */ pedras: [number, number, number, number][]; /** comprimento do peixe */ tam: number; n: number; raso: boolean };
+export type Lago = { x: number; y: number; z: number; a: number; b: number; r?: number; /** x, z, meia-largura, meia-profundidade */ pedras: [number, number, number, number][]; /** comprimento do peixe */ tam: number; n: number; raso: boolean; quem?: Nome[] };
 export type Peixe = { x: number; z: number; rumo: number; v: number; tam: number; fundo: number; /** ritmo próprio */ s: number; nado: number; curva: number; /** segundos que faltam da arrancada */ corre: number; /** o acaso de cada um */ k: number };
 
 export const espelhoRaso = (h: number) => h < 0.15;
@@ -22,10 +31,10 @@ export const folga = (l: Lago, x: number, z: number) => { let d = l.r ? l.r - Ma
 
 export function cardume(l: Lago, semente: number): Peixe[] {
   let k = (semente % 2147483646) + 1; const ac = () => (k = (k * 16807) % 2147483647) / 2147483647, ps: Peixe[] = []; for (let i = 0; i < 5; i++) ac();
-  for (let i = 0; i < l.n; i++) { const tam = l.tam * (0.75 + 0.45 * ac()); let x = 0, z = 0, melhor = -9; // o lugar mais livre de uma dúzia de sorteios
+  for (let i = 0; i < l.n; i++) { const nome = l.quem?.[i] ?? "koi", tam = l.tam * (0.8 + 0.35 * ac()) * Math.max(ESPECIES[nome][2], l.tam < 0.22 ? 0.85 : 0); let x = 0, z = 0, melhor = -9; // o lugar mais livre de uma dúzia de sorteios
     for (let t = 0; t < 24; t++) { const u = (2 * ac() - 1) * l.a, w = (2 * ac() - 1) * l.b, f = Math.min(folga(l, u, w) - tam / 2, ...ps.map((p) => Math.hypot(p.x - u, p.z - w) - tam)); if (f > melhor) { melhor = f; x = u; z = w; } }
     let rumo = 0; melhor = -9; for (let t = 0; t < 8; t++) { const g = ac() * 6.2832, f = Math.min(folga(l, x + Math.cos(g) * tam, z + Math.sin(g) * tam), folga(l, x - Math.cos(g) * tam * 0.5, z - Math.sin(g) * tam * 0.5)); if (f > melhor) { melhor = f; rumo = g; } }
-    ps.push({ x, z, rumo, v: 0.1, tam, fundo: 0.05 + 0.14 * ((i + ac()) / l.n), s: ac() * 100, nado: ac() * 10, curva: 0, corre: 0, k: 1 + Math.floor(ac() * 2147483000) }); }
+    ps.push({ x, z, rumo, v: 0.1, tam, fundo: Math.max(tam * (nome === "idolo" ? 0.45 : 0.32), 0.05 + 0.12 * ((i + ac()) / l.n)), s: ac() * 100, nado: ac() * 10, curva: 0, corre: 0, k: 1 + Math.floor(ac() * 2147483000) }); }
   return ps;
 }
 /** Vão entre dois corpos (negativo = encostados) e para que lado p deve se afastar. O corpo é uma linha de 0,8 comprimento com 0,13 de meia-largura. */
@@ -68,23 +77,25 @@ void main(){ vU = uv; float f = jeito.x * ${(quadros * ritmo).toFixed(2)}, a = f
   float g = jeito.y * p.x * 0.22; p.z += g * p.x; // o corpo acompanha a curva
   vec4 P = modelMatrix * instanceMatrix * vec4(p, 1.0); vN = normalize(mat3(modelMatrix) * mat3(instanceMatrix) * normal);
   float y0 = modelMatrix[3].y, fundo = max(y0 - P.y, 0.0), y = y0 - 0.008 - fundo * 0.045; vF = vec2(fundo, jeito.z);
-  vec3 Q = P.xyz + (cameraPosition - P.xyz) * clamp((y - P.y) / max(cameraPosition.y - P.y, 0.05), 0.0, 1.0); vA = (transpose(mat3(modelMatrix)) * (Q - modelMatrix[3].xyz)).xz; gl_Position = projectionMatrix * viewMatrix * vec4(Q, 1.0); }`,
+  vec3 Q = P.xyz + (cameraPosition - P.xyz) * clamp((y - P.y) / max(cameraPosition.y - P.y, 0.05), -1.0, 1.0); vA = (transpose(mat3(modelMatrix)) * (Q - modelMatrix[3].xyz)).xz; gl_Position = projectionMatrix * viewMatrix * vec4(Q, 1.0); }`,
     fragmentShader: `uniform sampler2D foto; varying vec2 vU; varying vec3 vN; varying vec2 vF, vA; uniform vec4 agua;
 void main(){ vec2 m = abs(vA); if (agua.z > 0.0 ? length(vA) > agua.z : m.x > agua.x || m.y > agua.y) discard; if (agua.z == 0.0 && max(m.x, m.y) < agua.w) discard; // só dentro da água
-  vec3 c = texture2D(foto, vU).rgb, n = normalize(vN) * (gl_FrontFacing ? 1.0 : -1.0); float l = dot(c, vec3(0.3, 0.55, 0.15));
+  vec4 q = texture2D(foto, vU); if (q.a < 0.4) discard; vec3 c = q.rgb, n = normalize(vN) * (gl_FrontFacing ? 1.0 : -1.0); float l = dot(c, vec3(0.3, 0.55, 0.15));
   c = vF.y < 0.5 ? c : vF.y < 1.5 ? mix(vec3(l), c, 0.25) * vec3(1.15, 0.72, 0.30) * 1.25 : mix(c, vec3(l) * vec3(1.25, 0.42, 0.12) * 1.3, 0.75); // como veio, dourado, alaranjado
-  c *= (0.62 + 0.55 * max(n.y, 0.0)) * ${noite ? "0.42" : "1.15"}; c = mix(c, vec3(0.035, 0.085, 0.17), 1.0 - exp(-vF.x * 2.6)); // mais fundo, mais azul
+  c *= (0.62 + 0.55 * max(n.y, 0.0)) * ${noite ? "0.42" : "1.15"}; c = mix(c, vec3(0.035, 0.085, 0.17), 1.0 - exp(-vF.x * 1.9)); // mais fundo, mais azul
   gl_FragColor = vec4(c, 1.0);${FIM}` }) };
 };
-export const carregarPeixes = () => Promise.all([uma("koi", 60, 0.17), uma("carpa", 40, 0.55)]);
+const prontas = new Map<Nome, Promise<Especie>>();
+/** Baixa só as espécies pedidas, uma vez cada. */
+export async function carregarPeixes(nomes: Nome[]) { const m = new Map<Nome, Especie>(); await Promise.all([...new Set(nomes)].map(async (n) => { if (!prontas.has(n)) prontas.set(n, uma(n, ESPECIES[n][0], ESPECIES[n][1])); try { m.set(n, await prontas.get(n)!); } catch (e) { prontas.delete(n); throw e; } })); return m; }
 
 /** Põe o cardume na água. relogio: o mesmo da água. */
-export function porPeixes(sala: THREE.Object3D, l: Lago, especies: Especie[], relogio: { value: number }, noite: boolean, semente: number) {
-  const ps = cardume(l, semente), carpas = l.n >= 5 ? Math.floor(l.n / 4) : 0, g = new THREE.Group(); g.position.set(l.x, l.y, l.z); g.name = "peixes";
+export function porPeixes(sala: THREE.Object3D, l: Lago, especies: Map<Nome, Especie>, relogio: { value: number }, noite: boolean, semente: number) {
+  const ps = cardume(l, semente), quem = l.quem ?? ps.map((): Nome => "koi"), g = new THREE.Group(); g.position.set(l.x, l.y, l.z); g.name = "peixes";
   let antes = -1; const eixo = new THREE.Vector3(0, 1, 0), giro = new THREE.Quaternion(), lugar = new THREE.Vector3(), esc = new THREE.Vector3(), M = new THREE.Matrix4();
-  const partes = [ps.slice(carpas), ps.slice(0, carpas)].flatMap((quem, e) => { if (!quem.length) return []; const geo = new THREE.InstancedBufferGeometry(); geo.index = especies[e].geo.index; for (const k of ["position", "normal", "uv"]) geo.setAttribute(k, especies[e].geo.getAttribute(k));
-    const jeito = new THREE.InstancedBufferAttribute(new Float32Array(quem.length * 3), 3); jeito.setUsage(THREE.DynamicDrawUsage); geo.setAttribute("jeito", jeito); quem.forEach((_, k) => jeito.setZ(k, e ? 0 : [0, 0, 1, 0, 2][(k + semente) % 5]));
-    const m = new THREE.InstancedMesh(geo, especies[e].mat(l, noite), quem.length); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.boundingSphere = new THREE.Sphere(new THREE.Vector3(), Math.hypot(l.a, l.b) + 0.3); m.raycast = () => {}; g.add(m); return [{ m, quem, jeito }]; });
+  const partes = [...new Set(quem)].map((nome) => { const deles = ps.filter((_, k) => quem[k] === nome), e = especies.get(nome)!; const geo = new THREE.InstancedBufferGeometry(); geo.index = e.geo.index; for (const k of ["position", "normal", "uv"]) geo.setAttribute(k, e.geo.getAttribute(k));
+    const jeito = new THREE.InstancedBufferAttribute(new Float32Array(deles.length * 3), 3); jeito.setUsage(THREE.DynamicDrawUsage); geo.setAttribute("jeito", jeito); deles.forEach((_, k) => jeito.setZ(k, nome !== "koi" ? 0 : [0, 0, 1, 0, 2][(k + semente) % 5]));
+    const m = new THREE.InstancedMesh(geo, e.mat(l, noite), deles.length); m.instanceMatrix.setUsage(THREE.DynamicDrawUsage); m.boundingSphere = new THREE.Sphere(new THREE.Vector3(), Math.hypot(l.a, l.b) + 0.3); m.raycast = () => {}; g.add(m); return { m, quem: deles, jeito }; });
   const por = () => { for (const { m, quem, jeito } of partes) { quem.forEach((p, k) => { m.setMatrixAt(k, M.compose(lugar.set(p.x, -p.fundo, p.z), giro.setFromAxisAngle(eixo, -p.rumo), esc.setScalar(p.tam))); jeito.setXY(k, p.nado, p.curva); }); m.instanceMatrix.needsUpdate = jeito.needsUpdate = true; } };
   const passo = () => { const t = relogio.value; if (t === antes) return; const dt = antes < 0 || t < antes ? 0 : Math.min(0.05, t - antes); antes = t; nadar(l, ps, t, dt); por(); };
   for (let k = 0; k < 60; k++) nadar(l, ps, k / 20, 0.05); por(); for (const { m } of partes) m.onBeforeRender = passo; // só quem está à vista faz conta
