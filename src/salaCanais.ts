@@ -7,9 +7,9 @@ import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, teto, tre
 const X = 6, C = 30, TETO = 6, CEU = 7.3, FUNDO = 6.9; // FUNDO: até onde o nicho entra na parede
 const CZ = [-7.6, -14.8, -22], NL = 1; // meio e meia-largura de cada nicho (e da abertura do teto)
 const NICHOS: [number, number, string][] = [[-1, CZ[0], "corten"], [1, CZ[0], "contraforte"], [1, CZ[1], "contraforte"], [1, CZ[2], "contraforte"], [-1, CZ[2], "tabuas"]]; // três de ardósia à direita, um de corten à esquerda e a última abertura
-const A0 = 3.9, C0 = 1.15, C1 = 1.8, CT = 0.33, INI = -1.2, AGUA = -0.09, FD = -0.24; // abertura do teto; canaleta: de C0 a C1; meia-largura das que vão aos nichos
+const A0 = 3.9, C0 = 1.15, C1 = 1.8, CT = 0.42, INI = -1.2, AGUA = -0.09, FD = -0.24; // abertura do teto; canaleta: de C0 a C1; meia-largura das que vão aos nichos
 const PORTA = { z: -26, y: 0 };
-const PEDESTAIS: Expositor[] = [{ x: 3.55, z: -4.3, w: 1.5, d: 2.1, h: 0.46 }, { x: -3.45, z: -11.4, w: 1.5, d: 2, h: 0.46 }, { x: 3.55, z: -18.4, w: 1.4, d: 1.7, h: 0.46 }];
+const PEDESTAIS: Expositor[] = [{ x: 3.75, z: -5.2, w: 1.5, d: 1.8, h: 0.46 }, { x: -3.45, z: -11.4, w: 1.5, d: 2, h: 0.46 }, { x: 3.55, z: -18.4, w: 1.4, d: 1.7, h: 0.46 }];
 const caixa4 = (s: number, z: number) => `vec4(${f(s > 0 ? A0 : -FUNDO)}, ${f(s > 0 ? FUNDO : -A0)}, ${f(z - NL)}, ${f(z + NL)})`;
 
 const CEUS = `
@@ -20,7 +20,7 @@ const LUZ = `${LUZ_COMUM}${CEUS}
 vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   float piso = smoothstep(0.6, 0.9, g.y), ax = abs(p.x), ceu = 0.0;
   ${NICHOS.map(([s, z]) => `ceu += mancha(p, n, ${caixa4(s, z)}, ${f(TETO + 0.3)});`).join("\n  ")}
-  vec3 total = vec3(0.98, 0.98, 0.96) * ceu * 1.9 + vec3(1.0, 0.93, 0.84) * (0.23 + 0.07 * clamp(-n.y, 0.0, 1.0) + 0.06 * clamp(n.z, 0.0, 1.0));
+  vec3 total = vec3(0.98, 0.98, 0.96) * ceu * 1.9 + vec3(1.0, 0.93, 0.84) * (0.20 + 0.07 * clamp(-n.y, 0.0, 1.0) + 0.06 * clamp(n.z, 0.0, 1.0));
   total += vec3(1.0, 0.98, 0.94) * 0.95 * smoothstep(${f(TETO - 0.05)}, ${f(TETO + 0.5)}, p.y) * step(${f(A0 - 0.05)}, ax); // o poço de cada abertura
   total += vec3(1.0, 0.86, 0.66) * 1.45 * solDosFuros(p) * step(p.y, ${f(TETO)}) * clamp(dot(n, S) * 1.6, 0.0, 1.3) * step(0.05, dot(g, S));
   float nicho = 0.0; ${NICHOS.map(([s, z]) => `nicho = max(nicho, step(0.0, p.x * ${f(s)}) * borda(${f(NL)} - abs(p.z - ${f(z)}), 0.03));`).join(" ")}
@@ -28,6 +28,8 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   total += fitaAmbar(max(${f(X - 0.04)} - ax, 0.0), max(p.y, 0.0), n, -n.x * sign(p.x)) * naFita * 1.35;
   total *= 1.0 - 0.3 * (1.0 - piso) * (1.0 - naFita) * exp(-max(p.y, 0.0) / 0.45);
   ${PEDESTAIS.map((e) => `total *= 1.0 - 0.55 * piso * exp(-length(max(abs(p.xz - vec2(${f(e.x)}, ${f(e.z)})) - vec2(${f(e.w / 2)}, ${f(e.d / 2)}), 0.0)) / 0.22);`).join("\n  ")}
+  { float m = max(borda(0.62 - abs(p.x + 0.25), 0.12) * borda(0.75 - abs(p.z + 4.1 + 0.3 * p.x), 0.1), borda(0.6 - abs(p.x), 0.12) * borda(0.8 - abs(p.z + 13.2 + 0.3 * p.x), 0.1)); total += vec3(1.0, 0.86, 0.66) * 0.75 * m * piso * step(p.y, 0.1); } // o sol pousado no passeio
+  if (p.y < -0.004) total *= 0.32; // as paredes fundas das canaletas
   return total * 3.14159;
 }`;
 /** Fio de água claro sobre seixos: o fundo aparece por refração e o reflexo é conta (teto, aberturas e paredes). */
@@ -67,6 +69,7 @@ function pisos(p: Pedreiro) {
     borda(...q(C0 - L, C0), INI + L, fim - L); fio(...q(C0 - 0.24, C0 - 0.21), INI + 0.2, fim - 0.2); borda(...q(C0, C1), INI + L, INI); borda(...q(C0, C1), fim, fim - L); fio(...q(C0 - 0.24, C1 + 0.24), INI + 0.23, INI + 0.2); // do lado do passeio a borda corre inteira
     let z = INI + L; for (const c of meus) { borda(...q(C1, C1 + L), z, c + CT); fio(...q(C1 + 0.21, C1 + 0.24), z + 0.1, c + CT + 0.21); borda(...q(C1 + L, FUNDO), c + CT + L, c + CT); fio(...q(C1 + 0.21, FUNDO), c + CT + 0.24, c + CT + 0.21); borda(...q(C1 + (c === CZ[2] ? 0 : L), FUNDO), c - CT, c - CT - L); fio(...q(C1 + 0.21, FUNDO), c - CT - 0.21, c - CT - 0.24); z = c - CT; } }
 }
+function pontes(p: Pedreiro) { for (const [s, c] of NICHOS) for (const k of [-1, 1]) if (c + k > CZ[2] - 0.5) p.caixa("escovado", Math.min(s * (C0 - 0.09), s * (C1 + 0.09)), Math.max(s * (C0 - 0.09), s * (C1 + 0.09)), -0.05, 0.026, c + k * (CT + 0.32) - 0.24, c + k * (CT + 0.32) + 0.24); } // lajes que cruzam a canaleta antes e depois de cada nicho
 function paredes(p: Pedreiro) {
   for (const s of [-1, 1]) { const meus = NICHOS.filter(([t]) => t === s); let a = 0;
     for (const [i, nicho] of [...meus, null].entries()) { const b = nicho ? nicho[1] + NL : -C, porta = s < 0 && !nicho, fundo = porta ? 0.12 : FUNDO - X;
@@ -96,7 +99,7 @@ export const CANAIS: SalaNova = {
     { x: -X + 0.13, z: -3.4, nx: 1 }, { x: X - 0.13, z: -3.4, nx: -1 }, { x: -3.7, z: 0, nx: 0 }, { x: 3.7, z: 0, nx: 0 },
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.x - (l.nx ? Math.sign(l.x) * 3 : 0), TETO, l.z + (l.nx ? 0 : l.z ? 3 : -3)] as V3, forca: 50, alcance: 10 })),
   construir(g, mats, op, expositores) {
-    const p = new Pedreiro(); pisos(p); paredes(p); forro(p); paredeDaEntrada(p, "tabuas", -FUNDO, FUNDO, CEU, !op.primeira); vaoDaPorta(p, X, 0, PORTA.z, op.ultima); expositores(p, PEDESTAIS); p.montar(g, mats);
+    const p = new Pedreiro(); pisos(p); pontes(p); paredes(p); forro(p); paredeDaEntrada(p, "tabuas", -FUNDO, FUNDO, CEU, !op.primeira); vaoDaPorta(p, X, 0, PORTA.z, op.ultima); expositores(p, PEDESTAIS); p.montar(g, mats);
     const pos: number[] = []; for (const [x0, x1, z0, z1] of CANALETAS) pos.push(x0, AGUA, z0, x1, AGUA, z0, x1, AGUA, z1, x0, AGUA, z0, x1, AGUA, z1, x0, AGUA, z1);
     const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); geo.computeVertexNormals(); const lamina = new THREE.Mesh(geo, mats.agua as THREE.Material); lamina.name = "agua"; g.add(lamina);
   },

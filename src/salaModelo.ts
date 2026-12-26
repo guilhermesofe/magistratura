@@ -34,7 +34,7 @@ export const LUZ_COMUM = `
 float borda(float a, float s) { return smoothstep(-s, s, a); }
 float tiraDeCeu(vec3 p, vec3 n, vec2 c, float larga) { vec2 v = c - p.xy; float r = max(length(v), 0.3); v /= r; return larga * clamp(dot(n.xy, v) * 0.9 + 0.1, 0.0, 1.0) * clamp(v.y, 0.05, 1.0) / (r + 0.5 * larga); }
 float mancha(vec3 p, vec3 n, vec4 a, float y) { vec3 c = vec3(clamp(p.x, a.x, a.y), y, clamp(p.z, a.z, a.w)), v = mix(vec3((a.x + a.y) * 0.5, y, (a.z + a.w) * 0.5), c, 0.5) - p; float r2 = dot(v, v), area = (a.y - a.x) * (a.w - a.z); v /= sqrt(max(r2, 0.01)); return area * clamp(dot(n, v) * 0.9 + 0.1, 0.0, 1.0) * clamp(v.y, 0.03, 1.0) / (3.14159 * r2 + area); }
-vec3 fitaAmbar(float longe, float alto, vec3 n, float praFora) { float r = length(vec2(longe, alto)); vec2 v = vec2(-longe, -alto) / max(r, 0.01); return vec3(1.0, 0.70, 0.40) * (0.30 + 0.8 * clamp(praFora * v.x + n.y * v.y, 0.0, 1.0)) * 0.62 / (0.22 + r + 1.1 * r * r); }
+vec3 fitaAmbar(float longe, float alto, vec3 n, float praFora) { float r = length(vec2(longe, alto)); vec2 v = vec2(-longe, -alto) / max(r, 0.01); return vec3(1.0, 0.63, 0.31) * 1.25 * (0.30 + 0.8 * clamp(praFora * v.x + n.y * v.y, 0.0, 1.0)) * 0.62 / (0.22 + r + 1.1 * r * r); }
 `;
 /** GLSL: quanto uma caixa (meio, meia-medida) tapa o sol para quem está em p. */
 export const SOMBRA_DE_CAIXA = `

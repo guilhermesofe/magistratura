@@ -392,3 +392,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (25/12) Tributário: 1 AULA POR SALA, 16 salas (Intensivo I = 1 a 8; Intensivo II = 9 a 16). Temas em `docs/gemini-tributario.md`. A paisagem das janelas das salas novas é sempre o cânion do rio.
 - (25/12) As Salas 3 a 8 seguem as imagens do Gemini aprovadas pelo usuário (`docs/imagens-tributario/`). Antes de mexer numa delas, comparar com a imagem. Salas novas: molde em `src/salaModelo.ts`.
 - Vista das janelas de Tributário: `salas/tributario/horizonte.jpg`, o mesmo cânion da escada. Travertino com veios deitados, relevo suave.
+- (26/12) Sala feita por imagem: usar as pedras tiradas da PRÓPRIA imagem (`scripts/pedras-gemini.py`) e comparar lado a lado, detalhe por detalhe, antes de publicar.
+- (26/12) Toda sala tem nome próprio, no estilo "O Pórtico dos Princípios". Matéria nova: dar nome a cada sala (`src/nomesDasSalas.ts`), sem repetir.

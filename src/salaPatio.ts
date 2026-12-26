@@ -18,14 +18,15 @@ float vigas(float z, float s) { float l = 1.0; ${VIGAS.map((z) => `l *= 1.0 - bo
 vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   float alto = max(p.y - chaoDaqui(p.z), 0.0), piso = smoothstep(0.6, 0.9, g.y), dir = step(${f(LONG.x0 + 0.05)}, p.x);
   float ceu = tiraDeCeu(p, n, vec2(5.4, 7.7), 3.2) * mix(1.0, 0.72 + 0.28 * vigas(p.z, 0.5), smoothstep(3.0, 6.5, p.y));
-  vec3 total = vec3(1.0, 0.97, 0.92) * ceu * 1.05 + vec3(1.0, 0.92, 0.82) * (0.21 + 0.09 * clamp(-n.y, 0.0, 1.0) + 0.07 * clamp(n.z, 0.0, 1.0));
+  vec3 total = vec3(1.0, 0.97, 0.92) * ceu * 1.05 + vec3(1.0, 0.92, 0.82) * (0.17 + 0.09 * clamp(-n.y, 0.0, 1.0) + 0.07 * clamp(n.z, 0.0, 1.0));
   total += vec3(1.0, 0.95, 0.88) * 0.75 * smoothstep(6.6, 7.8, p.y) * dir; // o poço da claraboia
   vec3 S = normalize(vec3(-0.36, 0.72, -0.56)), q = p + S * ((6.65 - p.y) / S.y), a = p + S * (max(8.4 - p.y, 0.0) / S.y); // o sol rasante na parede da direita, cortado pelas vigas
   float sol = dir * step(p.y, 7.0) * borda(q.x - ${f(LONG.x1)}, 0.08) * borda(a.x - ${f(LONG.x1)}, 0.25) * vigas(q.z, 0.05) * borda(a.z + ${f(C)}, 0.1) * step(0.35, dot(g, S));
   sol = max(sol, dir * step(7.0, p.y) * step(0.3, dot(g, S)));
   total += vec3(1.0, 0.85, 0.65) * sol * clamp(dot(n, S) * 1.5, 0.0, 1.3) * 1.25;
   float banho = borda(p.x + 2.9, 0.8) * borda(0.2 - p.x, 0.8) * vigas(p.z - 1.2, 0.55); // o claro que a parede devolve ao piso, entre as vigas
-  total += vec3(1.0, 0.89, 0.72) * piso * banho * 0.55;
+  total += vec3(1.0, 0.85, 0.62) * piso * banho * 1.0;
+  total *= 1.0 - 0.3 * step(6.98, p.y) * step(g.y, -0.5) * (1.0 - dir); total += vec3(1.0, 0.96, 0.90) * 0.16 * step(0.5, g.z) * step(6.2, p.y) * step(p.y, 7.0) * step(p.z, -1.0); // a laje escurece entre as vigas e a face delas pega o claro
   float naFita = max(borda(-8.65 - p.z, 0.08) * borda(p.z + 15.35, 0.08), borda(-16.45 - p.z, 0.08) * borda(p.z + 21.75, 0.08)) * step(3.0, p.x);
   total += fitaAmbar(max(6.72 - p.x, 0.0), alto, n, -n.x) * naFita * 1.25;
   total *= 1.0 - 0.34 * (1.0 - piso) * (1.0 - naFita) * exp(-alto / 0.45) - 0.4 * piso * (1.0 - naFita) * exp(-max(${f(X)} - abs(p.x), 0.0) / 0.45);
@@ -67,7 +68,7 @@ function balcao(p: Pedreiro) { // concreto da forma com tampo grosso de latão; 
   corpo("sombra", 0.09, 0, 0.08, false); corpo("concreto", 0, 0.07, h - 0.06, false); corpo("sombra", 0.03, h - 0.06, h - 0.045, false); corpo("latao", -0.02, h - 0.045, h, true);
 }
 export const PATIO: SalaNova = {
-  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: -0.85, travertino: [2.17, 1.3, 0],
+  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 1.26, travertino: [2.17, 1.3, 0],
   piso(x, z, m = 0.42) {
     if (noVao(x, z, X, PORTA.z, m)) return PORTA.y;
     if (z > -m || z < -C + m || Math.abs(x) > X - m || (Math.abs(x) > X - PILAR.sai - m && PILARES.some((q) => Math.abs(z - q) < PILAR.l / 2 + m))) return null;

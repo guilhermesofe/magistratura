@@ -76,7 +76,7 @@ type Escada = { frente: boolean; fundo: boolean } | null;
 const retangulo = (L: number, C: number): [number, number][] => { const p: [number, number][] = [], n = Math.ceil(L), m = Math.ceil(C);
   for (let k = 0; k < n; k++) p.push([-L / 2 + (L * k) / n, 0]); for (let k = 0; k < m; k++) p.push([L / 2, (-C * k) / m]);
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
-export interface SalaDaGaleria { id?: number; titulo: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string; /** nome fixo da sala (os mapas mentais dela ficam guardados por ele) */ chave?: string }
+export interface SalaDaGaleria { id?: number; titulo: string; /** o assunto, embaixo do nome */ tema?: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string; /** nome fixo da sala (os mapas mentais dela ficam guardados por ele) */ chave?: string }
 const chaveDaSala = (sa: SalaDaGaleria) => sa.chave ?? `sala:${sa.id ?? sa.titulo}`;
 /** Disciplinas com galeria ao lado da apostila. Cada disciplina tem a sua, personalizada, quando o usuário mandar:
  *  Tributário (Sala 1, a fortaleza, e Sala 2, a nascente: salasTributario.ts), Administrativo (8 salas de nogueira, uma por TEMA: salasNogueira.ts), Constitucional (todas as aulas) e Empresarial (Intensivo I e II, uma sala por aula, na ordem). As outras ficam sem galeria. */
@@ -148,6 +148,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const chaves = `${feita.current.vez}~` + salasIn.map((sa) => [...new Set(sa.obras.map((o) => `${o.galeria}#${o.obra}`))].sort().join("|")).join("||");
   const barra0 = useRef<HTMLDivElement>(null), barra1 = useRef<HTMLDivElement>(null); // barras de carregamento: ao abrir a galeria e ao passar de sala
   const [dica, setDica] = useState(true); useEffect(() => { const t = setTimeout(() => setDica(false), 12000); return () => clearTimeout(t); }, []); // a ajuda some sozinha
+  const [nome, setNome] = useState<{ n: number; titulo: string; tema?: string } | null>(null); // o nome da sala aparece ao entrar e some sozinho
   const [abrindo, setAbrindo] = useState(true); // até a primeira sala estar preparada
   // números presos nas obras: cada um com o seu quadro ao lado (posição atualizada a cada quadro do desenho)
   const numeros = [...new Map(lista.current.flatMap((sa) => sa.obras.flatMap((o) => bolinhas(o.numeros).map((nn) => {
@@ -1192,6 +1193,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       await (t.image as HTMLImageElement | null)?.decode?.().catch(() => {});
     };
     const olhada = new THREE.PerspectiveCamera(100, 1, 0.05, 200), alvoReflexo = new THREE.WebGLRenderTarget(8, 8, { type: THREE.HalfFloatType });
+    let nomeada = -1;
     let espiar: (() => void) | null = null; // um pedaço do preparo, feito dentro do quadro (o desenho normal vem por cima)
     let vez: Promise<void> = Promise.resolve(); // um por quadro, em fila: duas escadas podem pedir a vez juntas
     const noQuadro = (f: () => void) => { const p = vez.then(() => new Promise<void>((ok) => { espiar = () => { try { f(); } finally { ok(); } }; })); vez = p; return p; };
@@ -1485,6 +1487,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           naSala = aqui; preparar(aqui).catch((e) => console.error("sala", e));
         }
       }
+      if (naSala !== nomeada && lista.current[naSala]) { nomeada = naSala; const s = lista.current[naSala]; setNome({ n: naSala + 1, titulo: s.titulo, tema: s.tema }); }
       if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       abrirPortas(dt); soDoLado();
@@ -1530,6 +1533,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         <div className={`pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[#b9bbbd] text-[13px] text-black/50 transition-opacity duration-500 ${abrindo ? "opacity-100" : "opacity-0"}`}>
           <div ref={barra0} className="grid w-56 gap-2 text-center"><span>Abrindo a galeria… <span data-pct /></span><div className="h-1 overflow-hidden rounded-full bg-black/15"><div data-cheio className="h-full w-0 rounded-full bg-[#b08d57] transition-[width] duration-200" /></div></div>
         </div>
+        {!abrindo && nome && <div key={nome.n} className="nome-da-sala pointer-events-none absolute left-1/2 top-14 z-10 max-w-[90%] -translate-x-1/2 rounded-md bg-black/55 px-5 py-2.5 text-center text-white">
+          <div className="font-serif text-[19px] leading-tight">Sala {nome.n} · {nome.titulo}</div>{nome.tema && nome.tema !== nome.titulo && <div className="mt-0.5 text-[12.5px] text-white/75">{nome.tema}</div>}</div>}
         <div ref={barra1} className="pointer-events-none absolute bottom-16 left-1/2 z-10 grid w-64 -translate-x-1/2 gap-2 rounded-md bg-black/60 px-4 py-3 text-center text-[13px] text-white opacity-0 transition-opacity duration-300"><span>Abrindo a próxima sala… <span data-pct /></span><div className="h-1.5 overflow-hidden rounded-full bg-white/25"><div data-cheio className="h-full w-0 rounded-full bg-[#d9b45f] transition-[width] duration-200" /></div></div>
         <div hidden={!!mapaAberto} className={`pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90 transition-opacity duration-700 ${dica || marcando || afixar ? "" : "opacity-0"}`}>
           {marcando ? aviso || `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : marcando !== "novo" && ehPlaca(marcando.raiz) ? "o balão" : "o mapa mental"} vai ficar · Esc cancela` : afixar ? "Clique no ponto da obra onde o número fica, ou num número que já existe" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}

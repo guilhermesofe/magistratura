@@ -7,7 +7,7 @@ import { chaoPlano, janela, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, t
 const X = 9, C = 28, TETO = 7.7, DOBRA = 7.25, CEU = 8.8;
 const LAM = { passo: 2.94, m: 1.2 }, LAMINAS = [-2.5, -1.5, -0.5, 0.5, 1.5, 2.5].map((k) => k * LAM.passo), TIRANTES = [-5.5, -11, -16.5, -22];
 const PIL = [-6.6, -14.5, -22.4], PW = 0.95, PS = 0.28; // pilares de ardósia
-const PORTA = { z: -24.3, y: 0 }, JAN = { x: 6.1, y0: 0.95, y1: 3.35 };
+const PORTA = { z: -24.3, y: 0 }, JAN = { x: 7.7, y0: 0.95, y1: 3.75 };
 const DEG = { x: [4.95, 6.15, 7.35], h: 0.42, z0: -6.2, z1: -26.9 };
 const PEDESTAIS: Expositor[] = [{ x: -3.3, z: -5.8, w: 1.9, d: 2.1, h: 0.5 }, { x: 3.35, z: -10.6, w: 1.6, d: 1.8, h: 0.5 }];
 /** Os trechos do canal: de (x, z) até (x, z), meia-largura. Um, dois, quatro. */
@@ -22,11 +22,11 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   float ax = abs(p.x), piso = smoothstep(0.6, 0.9, g.y), ceu = 0.0, dir = step(0.0, p.x);
   float base = p.x > ${f(DEG.x[0] - 0.02)} && p.z < ${f(DEG.z0 + 0.02)} && p.z > ${f(DEG.z1)} ? (p.x > ${f(DEG.x[2] - 0.02)} ? ${f(3 * DEG.h)} : p.x > ${f(DEG.x[1] - 0.02)} ? ${f(2 * DEG.h)} : ${f(DEG.h)}) : 0.0;
   for (int i = -3; i <= 3; i++) ceu += tiraDeCeu(p, n, vec2(float(i) * ${f(LAM.passo)}, ${f(TETO + 0.6)}), 0.75);
-  vec3 total = vec3(0.98, 0.98, 0.95) * ceu * 1.15 + vec3(1.0, 0.93, 0.84) * (0.23 + 0.08 * clamp(-n.y, 0.0, 1.0) + 0.05 * clamp(n.z, 0.0, 1.0));
+  vec3 total = vec3(0.98, 0.98, 0.95) * ceu * 1.15 + vec3(1.0, 0.93, 0.84) * (0.17 + 0.08 * clamp(-n.y, 0.0, 1.0) + 0.05 * clamp(n.z, 0.0, 1.0));
   if (p.y > ${f(DOBRA)} && ax < ${f(X - 0.03)}) total += vec3(1.0, 0.97, 0.92) * 0.8 * smoothstep(${f(TETO - 0.05)}, ${f(TETO + 0.5)}, p.y) * step(abs(g.y), 0.4);
   total += vec3(1.0, 0.97, 0.92) * 0.55 * smoothstep(5.4, 8.2, p.y) * step(${f(X - 0.35)}, ax); // a fenda junto das paredes
   float s = mix(0.05, 0.42, piso), sol = fendas(p, s) * step(p.y, ${f(DOBRA + 0.3)}) * step(0.02, dot(g, S));
-  total += vec3(1.0, 0.87, 0.67) * (piso > 0.5 ? 0.75 : 1.2) * sol * clamp(dot(n, S) * 1.5, 0.0, 1.2);
+  total += vec3(1.0, 0.85, 0.62) * (piso > 0.5 ? 1.05 : 1.3) * sol * clamp(dot(n, S) * 1.5, 0.0, 1.2);
   total += vec3(1.0, 0.86, 0.64) * 0.45 * (1.0 - piso) * step(p.x, -8.0) * borda(p.y - 3.4, 0.7) * borda(5.6 - p.y, 0.7); // o sol raso na faixa de travertino
   vec3 v = vec3(clamp(p.x, ${f(-JAN.x)}, ${f(JAN.x)}), clamp(p.y, 1.2, 3.2), ${f(-C)}) - p; float d = length(v); total += vec3(1.0, 0.90, 0.76) * 0.9 * exp(-d / 5.0) * clamp(dot(n, v / max(d, 0.01)) + 0.15, 0.0, 1.0);
   float alto = max(p.y - base, 0.0), naFita = step(6.3, ax) * step(p.z, -0.05) * (1.0 - step(p.x, 0.0) * borda(0.98 - abs(p.z - ${f(PORTA.z)}), 0.05)); ${PIL.map((z) => `naFita *= borda(abs(p.z - ${f(z)}) - ${f(PW / 2)}, 0.04);`).join(" ")}
@@ -57,7 +57,7 @@ void main() {
       vec2 o1 = texture2D(ondas, a.xz / 2.6 + corre, 1.5).xy - 0.5, o2 = texture2D(ondas, a.zx / 1.2 + corre.yx * 1.3, 1.5).xy - 0.5; vec3 n = normalize(vec3((o1 + 0.6 * o2) * 0.17 / (1.0 + longe * 0.12), 1.0).xzy), r = reflect(v, n); r.y = abs(r.y) + 0.002;
       float F = 0.04 + 0.96 * pow(1.0 - clamp(dot(-v, n), 0.0, 1.0), 4.0); vec3 b = refract(v, normalize(mix(cima, n, 0.4)), 0.75); vec2 q = a.xz + b.xz * (0.16 / max(-b.y, 0.25));
       vec3 fundo = pow(texture2D(seixo, q / 0.95).rgb * 2.0, vec3(1.25)) * vec3(0.17, 0.18, 0.15) * (0.35 + luz) * smoothstep(0.10, -0.12, rio(q));
-      vec3 t = a + r * ((${f(TETO)} - a.y) / max(r.y, 1e-3)), espelho; float k = abs(mod(t.x + ${f(LAM.passo / 2)}, ${f(LAM.passo)}) - ${f(LAM.passo / 2)}); espelho = mix(vec3(0.10, 0.09, 0.075), vec3(0.95, 0.96, 0.95), smoothstep(${f(LAM.passo / 2 - LAM.m + 0.12)}, ${f(LAM.passo / 2 - LAM.m - 0.05)}, k));
+      vec3 t = a + r * ((${f(TETO)} - a.y) / max(r.y, 1e-3)), espelho; float k = abs(mod(t.x + ${f(LAM.passo / 2)}, ${f(LAM.passo)}) - ${f(LAM.passo / 2)}); espelho = mix(vec3(0.10, 0.09, 0.075), vec3(0.62, 0.63, 0.62), smoothstep(${f(LAM.passo / 2 - LAM.m + 0.12)}, ${f(LAM.passo / 2 - LAM.m - 0.05)}, k));
       if (r.z < -1e-3) { vec3 w = a + r * ((${f(-C)} - a.z) / r.z); if (w.y < ${f(TETO)}) espelho = abs(w.x) < ${f(JAN.x)} && w.y > ${f(JAN.y0)} && w.y < ${f(JAN.y1)} ? mix(vec3(0.30, 0.21, 0.17), vec3(0.72, 0.70, 0.66), smoothstep(2.2, 3.3, w.y)) : vec3(0.17, 0.155, 0.135); }
       cor = mix(fundo, espelho, F); } }
   gl_FragColor = vec4(cor, 1.0);
@@ -68,7 +68,7 @@ void main() {
 }
 const naArquibancada = (x: number, z: number) => { const t = (a: number, b: number, v: number) => Math.min(1, Math.max(0, (v - a) / (b - a))), [a, b, c] = DEG.x; return DEG.h * (t(a - 0.35, a + 0.1, x) + t(b - 0.35, b + 0.1, x) + t(c - 0.35, c + 0.1, x)) * t(-DEG.z0 - 1, -DEG.z0 + 0.5, -z) * t(DEG.z1 - 0.7, DEG.z1 + 0.4, z); };
 export const VOZES: SalaNova = {
-  L: 2 * X, C, saida: PORTA, luz: LUZ, agua, gira: -0.9, travertino: [2.4, 1.3, 0], janela: { olha: 0.3, meio: 2.05, abre: [0.1, 0.17] },
+  L: 2 * X, C, saida: PORTA, luz: LUZ, agua, gira: -1.26, travertino: [2.4, 1.3, 0], janela: { olha: 0.3, meio: 2.3, abre: [0.1, 0.17] },
   piso(x, z, m = 0.42) { // o canal é raso: passa-se por cima
     if (noVao(x, z, X, PORTA.z, m)) return 0;
     if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || (Math.abs(x) > X - PS - m && PIL.some((q) => Math.abs(z - q) < PW / 2 + m))) return null; return naArquibancada(x, z);

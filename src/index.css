@@ -148,3 +148,7 @@ body {
 ::-webkit-scrollbar-track { background: var(--sunken); }
 ::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--ink-3) 55%, transparent); border-radius: 8px; border: 3px solid var(--sunken); }
 ::-webkit-scrollbar-thumb:hover { background: var(--brass); }
+
+/* o nome da sala aparece ao entrar na galeria e some sozinho */
+@keyframes nome-da-sala { 0% { opacity: 0 } 10%, 78% { opacity: 1 } 100% { opacity: 0 } }
+.nome-da-sala { opacity: 0; animation: nome-da-sala 6s ease both }
