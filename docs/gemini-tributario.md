@@ -66,10 +66,10 @@ Cultura livre, e um rio que se divide entre muitos. Sala em forma de leque, estr
 
 === INTENSIVO II ===
 
-SALA 9 · O Nascimento do Vínculo (Intensivo II, aula 1: legislação e obrigação tributária)
+SALA 9 · A Fenda da Incidência (Intensivo II, aula 1: legislação e obrigação tributária)
 A lei em cima, o fato embaixo; quando se encontram, nasce o dever. Sala de 26 m por 15 m e 9 m de altura. Do teto desce um bloco enorme de concreto de fôrma; do piso sobe um bloco igual, de ardósia. Entre os dois sobra uma fresta de meio metro, por onde passa um risco forte de sol. Duas paredes compridas, uma de concreto e outra de travertino, ficam frente a frente. No piso, dois filetes de latão saem delas e se unem embaixo da fresta.
 
-SALA 10 · A Ponte dos Obrigados (Intensivo II, aula 2: sujeito passivo, solidariedade, domicílio e devedor contumaz)
+SALA 10 · A Ponte da Solidariedade (Intensivo II, aula 2: sujeito passivo, solidariedade, domicílio e devedor contumaz)
 De um lado quem cobra, do outro quem deve. Sala de 28 m por 16 m e 8 m de altura, com dois blocos frente a frente: à esquerda, paredes de ardósia; à direita, de travertino. Entre eles, um vão raso, com três degraus largos de calcário. Uma ponte larga e baixa de aço corten liga os dois lados. A ponte se apoia em três pilares curtos, juntos, que dividem o mesmo peso (a solidariedade). Uma viga enorme de concreto atravessa por cima. No canto do fundo, um nicho escuro de corten, separado do resto (o devedor contumaz).
 
 SALA 11 · A Sala dos Substitutos (Intensivo II, aula 3: responsabilidade, substituição tributária e lançamento)

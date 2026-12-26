@@ -15,20 +15,23 @@ import { PORTICO } from "./salaPortico";
 import { ESPERA } from "./salaEspera";
 import { RECINTO } from "./salaRecinto";
 import { VOZES } from "./salaVozes";
+import { FENDA } from "./salaFenda";
+import { PONTE_S10 } from "./salaPonte";
 
 // Sala 2 · A Nascente dos Tributos: planta, luz e água em salaNascente.ts. Da Sala 3 em diante, cada sala segue o molde de salaModelo.ts.
-type SalaDoMolde = "patio" | "canais" | "portico" | "espera" | "recinto" | "vozes";
+type SalaDoMolde = "patio" | "canais" | "portico" | "espera" | "recinto" | "vozes" | "incidencia" | "solidariedade";
 export type SalaTributario = "fortaleza" | "nascente" | SalaDoMolde;
 /** As salas novas: basta entrar aqui, no título, nas aulas e na ordem. */
-export const NOVAS: Record<SalaDoMolde, SalaNova> = { patio: PATIO, canais: CANAIS, portico: PORTICO, espera: ESPERA, recinto: RECINTO, vozes: VOZES };
+export const NOVAS: Record<SalaDoMolde, SalaNova> = { patio: PATIO, canais: CANAIS, portico: PORTICO, espera: ESPERA, recinto: RECINTO, vozes: VOZES, incidencia: FENDA, solidariedade: PONTE_S10 };
 const nova = (s: string): SalaNova | undefined => (NOVAS as Record<string, SalaNova>)[s];
-export const SALAS_TRIBUTARIO: SalaTributario[] = ["fortaleza", "nascente", "patio", "canais", "portico", "espera", "recinto", "vozes"];
+export const SALAS_TRIBUTARIO: SalaTributario[] = ["fortaleza", "nascente", "patio", "canais", "portico", "espera", "recinto", "vozes", "incidencia", "solidariedade"];
 export const ehTributario = (e: string): e is SalaTributario => (SALAS_TRIBUTARIO as string[]).includes(e);
-export const TITULO_TRIBUTARIO: Record<SalaTributario, string> = { fortaleza: "A Fortaleza das Limitações", nascente: "A Nascente dos Tributos", patio: "O Pátio da Contrapartida", canais: "Os Canais do Destino", portico: "O Pórtico dos Princípios", espera: "A Galeria da Espera", recinto: "O Recinto Intocável", vozes: "A Casa das Vozes" };
-/** Aulas do Intensivo I de cada sala (1 aula por sala, na ordem). */
-const AULAS: Record<SalaTributario, number[]> = { fortaleza: [1], nascente: [2], patio: [3], canais: [4], portico: [5], espera: [6], recinto: [7], vozes: [8] };
-export const salaTributario = (curso: string | null | undefined, aula: number | null | undefined): SalaTributario | undefined =>
-  (curso ?? "").trim().toLowerCase() === "intensivo i" ? SALAS_TRIBUTARIO.find((s) => AULAS[s].includes(aula ?? 0)) : undefined;
+export const TITULO_TRIBUTARIO: Record<SalaTributario, string> = { fortaleza: "A Fortaleza das Limitações", nascente: "A Nascente dos Tributos", patio: "O Pátio da Contrapartida", canais: "Os Canais do Destino", portico: "O Pórtico dos Princípios", espera: "A Galeria da Espera", recinto: "O Recinto Intocável", vozes: "A Casa das Vozes", incidencia: "A Fenda da Incidência", solidariedade: "A Ponte da Solidariedade" };
+/** 1 aula por sala, na ordem: Intensivo I nas Salas 1 a 8; Intensivo II da Sala 9 em diante. */
+const COMECA: Record<string, number> = { "intensivo i": 0, "intensivo ii": 8 };
+export const salaTributario = (curso: string | null | undefined, aula: number | null | undefined): SalaTributario | undefined => {
+  const c = (curso ?? "").trim().toLowerCase(), de = COMECA[c]; return de === undefined || !aula || aula < 1 || (c === "intensivo i" && aula > 8) ? undefined : SALAS_TRIBUTARIO[de + aula - 1];
+};
 
 /* ============ MEDIDAS (metros) ============ */
 const CF = 4.6, BAIA = 1.9, PASSO = CF + BAIA, N = 5; // contraforte, painel de corten, e quantos contrafortes por lado
@@ -120,7 +123,7 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   total += vec3(1.0, 0.66, 0.36) * dentro * (clamp(dot(n, f / max(r, 0.01)), 0.0, 1.0) + 0.3) * 1.7 / (0.25 + r + 0.75 * r * r) * smoothstep(5.5, 1.0, r);
   return total * 3.14159;
 }`;
-const LUZES: Record<SalaTributario | "fora", string> = { fortaleza: LUZ, nascente: LUZ_NASCENTE, fora: LUZ_FORA, patio: PATIO.luz, canais: CANAIS.luz, portico: PORTICO.luz, espera: ESPERA.luz, recinto: RECINTO.luz, vozes: VOZES.luz };
+const LUZES: Record<SalaTributario | "fora", string> = { fortaleza: LUZ, nascente: LUZ_NASCENTE, fora: LUZ_FORA, patio: PATIO.luz, canais: CANAIS.luz, portico: PORTICO.luz, espera: ESPERA.luz, recinto: RECINTO.luz, vozes: VOZES.luz, incidencia: FENDA.luz, solidariedade: PONTE_S10.luz };
 interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number; /** a foto já traz as juntas: corre inteira pela parede, medida na sala, virada ao acaso em cada módulo */ inteira?: boolean; /** começo da foto na peça (0 a 1): para a emenda da forma não cair no meio dela */ canto?: [number, number]; fiada?: boolean; furos?: [number, number]; /** marcas das tábuas da forma por cima da foto: altura de cada tábua (m) */ tabua?: number; /** foto que é uma faixa: largura e altura (m); corre deitada pela peça */ faixa?: [number, number]; /** a rocha de fora: sem repetição à vista e com os vãos das portas */ rocha?: boolean; reflete?: boolean; /** estica a foto deitada (m por m): os veios compridos do travertino saem da própria foto do usuário */ veio?: [number, number] }
 /** banco: as fotos já pedidas (a mesma foto serve às duas salas e ao corredor, sem subir de novo para a placa de vídeo). */
 export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza", banco = new Map<string, THREE.Texture>()) {
@@ -170,7 +173,7 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
     rio: aguaDoRio(paraSala, foto("/galerias/salas/civica/ondas.jpg", false), foto(`${T}ceu.jpg`, true), ""), moita: pintarMoita(new THREE.MeshBasicMaterial({ map: foto(`${FORA}plantas.webp`, true), alphaTest: 0.35, side: THREE.DoubleSide, fog: false })),
     ardosia: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 1.72, 0] }), ardosiaAlta: mineral(`${T}ardosia.jpg`, 0x454c49, { ...ardosia, placa: [CF / 2, 3.2, 0] }),
     corten: mineral(`${T}corten.jpg`, 0x777a78, { rough: 0.65, metal: 0.3, placa: nv ? [60, 2.3, 0] : n2 ? [1.3, 2.9, 0] : [BAIA / 2, 2.6, 0], lado: 2.4, brilho: 0.7 }),
-    travertino: nv ? mineral(`${T}g-travertino.jpg`, 0xc3b29b, { rough: 0.85, placa: nv.travertino ?? [2.25, 1.25, 0], relevo: 0.5, lado: 5 }) : mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: n2 ? [2.4, 1.25, 0] : [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
+    travertino: nv ? mineral(`${T}g-travertino.jpg`, 0xc3b29b, { rough: 0.85, placa: nv.travertino ?? [2.25, 1.25, 0], relevo: 0.5, lado: 5, fiada: nv.veioCorrido }) : mineral(`${T}travertino.jpg`, 0xcfc6b4, { rough: 0.85, placa: n2 ? [2.4, 1.25, 0] : [CF / 2, 1.25, 0], lado: 2.2 }, 0.55),
     calcario: nv ? mineral(`${T}g-calcario.jpg`, 0x9d9182, { rough: 0.95, relevo: 0.8, placa: [2.4, 1.2, 1], lado: 5 }) : mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }),
     pilar: mineral(`${T}g-pilar.jpg`, 0x515a5b, { rough: 0.85, placa: largo2, lado: 5, relevo: 1 }),
     concreto: nv ? mineral(`${T}g-concreto.jpg`, 0xa0988e, painelNv) : mineral(`${T}forma.jpg`, 0x918b83, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }), viga: nv ? mineral(`${T}g-concreto.jpg`, 0x9a9085, painelNv) : mineral(`${T}forma.jpg`, 0x827c74, { rough: 0.9, lado: (2 * FUNDO_BAIA) / 5, inteira: true }),
@@ -181,7 +184,9 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
     contraforte: nv ? mineral(`${T}g-pilar.jpg`, 0x515a5b, { rough: 0.85, placa: [1.3, 2.05, 0], lado: 5, relevo: 1 }) : mineral(`${T}ardosia.jpg`, 0x636966, { ...ardosia, placa: [1.3, 2.05, 0], relevo: 1.3 }), painel: mineral(`${T}liso.jpg`, 0xa39d94, { rough: 0.9, placa: [2.1, 2.9, 0], lado: 1.6, relevo: 0.12 }),
     escovado: nv ? mineral(`${T}g-calcario.jpg`, 0xa9a39b, { rough: 0.6, placa: [60, 3, 0], lado: 5, relevo: 0.2 }) : mineral(`${T}escovado.jpg`, 0x8f877d, { rough: 0.8, placa: [2.6, 2.6, 0], lado: 2.6, relevo: 0.35 }), seixo: mineral(`${T}seixo.jpg`, 0x857e74, { rough: 0.9, lado: 0.9 }), frisoAlto: mineral(`${T}friso.jpg`, 0xc2baac, { rough: 0.92, faixa: [5.2, 0.6] }),
     coluna: mineral(`${T}g-concreto.jpg`, 0xa19a90, { ...painelNv, placa: largo2, furos: [0.62, 0.6] }),
+    xisto: mineral(`${T}g-pilar.jpg`, 0x4a514f, { rough: 0.85, placa: [2.1, 1.95, 0], lado: 5, relevo: 1.1 }), // ardósia de veios soltos das Salas 9 e 10
     muralha: mineral(`${T}g-ardosia.jpg`, 0x515c5e, { rough: 0.85, placa: [2.1, 1.85, 0], lado: 6.4, relevo: 0.9 }), concretoLiso: mineral(`${T}liso.jpg`, 0xaaa39a, { rough: 0.9, placa: largo2, lado: 1.6, relevo: 0.15 }), blocos: mineral(`${T}g-calcario.jpg`, 0x9f9486, { rough: 0.95, relevo: 0.8, placa: [2.3, 1.3, 0], lado: 5 }),
+    claro: new THREE.MeshBasicMaterial({ color: 0xffe2ae }), raio: nv?.raio ? nv.raio(paraSala) : new THREE.MeshBasicMaterial(),
     vista: nv?.janela !== undefined ? vistaDoCanion(paraSala, foto(`${T}horizonte.jpg`, true), nv.janela) : new THREE.MeshBasicMaterial(),
     vale: valeDaNascente(foto(`${T}vale.jpg`, true)), agua: nv?.agua ? nv.agua(paraSala, foto(`${T}seixo.jpg`, true), foto(`${T}ceu.jpg`, true), foto("/galerias/salas/civica/ondas.jpg", false)) : n2 ? aguaDaNascente(paraSala, foto(`${T}seixo.jpg`, true), foto(`${T}ceu.jpg`, true), foto("/galerias/salas/civica/ondas.jpg", false)) : new THREE.MeshBasicMaterial(),
     ceu: ceuDasFendas(`${T}ceu.jpg`), fita: new THREE.MeshBasicMaterial({ color: 0xffc98a }), sombra: new THREE.MeshBasicMaterial({ color: 0x060606 }),

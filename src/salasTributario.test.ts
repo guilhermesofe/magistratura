@@ -2,8 +2,10 @@ import { describe, expect, it } from "vitest";
 import * as THREE from "three";
 import { construirTributario, FORTALEZA, LUGARES_TRIBUTARIO, materiaisTributario, MEDIDAS_TRIBUTARIO, NOVAS, pisoTributario, rampaDaEscada, saidaTributario, SALAS_TRIBUTARIO, salaTributario, type SalaTributario, TITULO_TRIBUTARIO } from "./salasTributario";
 import { construirNascente, lugaresNascente, NASCENTE, pisoNascente, PORTA_NASCENTE } from "./salaNascente";
+import { FORMAS } from "./salasForma";
+import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
 import { ANDAR, PORTA_DE_CIMA } from "./escadaNaRocha";
-import { temGaleria } from "./components/GaleriaPorDentro";
+import { ESTILOS, temGaleria } from "./components/GaleriaPorDentro";
 
 const passeia = (de: [number, number, number], ate: (x: number, z: number, y: number) => boolean, passo = 0.08) => { // anda em passos pequenos, como no teclado
   const visto = new Set<string>(), fila = [de];
@@ -15,7 +17,7 @@ const ENTRADA: [number, number, number] = [0.6, -0.6, 0];
 describe("Tributário · Sala 1, A Fortaleza das Limitações", () => {
   it("abre nas aulas de poder de tributar e limitações do Intensivo I", () => {
     expect([1, 2, 3, 4, 5, 6, 7, 8].filter((a) => salaTributario("Intensivo I", a))).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
-    expect(salaTributario("Intensivo II", 1)).toBeUndefined(); expect(temGaleria("Direito Tributário", "Intensivo I", 5)).toBe(true); expect(temGaleria("Direito Tributário", "Direito Financeiro", 5)).toBe(false);
+    expect(salaTributario("Intensivo II", 1)).toBe("incidencia"); expect(salaTributario("Intensivo II", 2)).toBe("solidariedade"); expect(salaTributario("Intensivo II", 3)).toBeUndefined(); expect(salaTributario("Intensivo I", 9)).toBeUndefined(); expect(temGaleria("Direito Tributário", "Intensivo I", 5)).toBe(true); expect(temGaleria("Direito Tributário", "Direito Financeiro", 5)).toBe(false);
   });
   it("da entrada se chega ao fundo, à escada, à passarela inteira e ao patamar", () => {
     expect(passeia(ENTRADA, (_x, z) => z < -FORTALEZA.C + 0.6)).toBe(true); expect(passeia(ENTRADA, (x, z, y) => y > 4.7 && x < -5.5 && z > -1)).toBe(true);
@@ -62,7 +64,8 @@ describe("Tributário · salas do molde (3 em diante)", () => {
   const alcance = (e: SalaTributario) => { const n = NOVAS[e as keyof typeof NOVAS], p = 0.1, visto = new Map<string, number>(), fila: [number, number, number][] = [[0, -0.6, 0]]; // tudo onde se chega andando
     while (fila.length) { const [x, z, y] = fila.pop()!, k = `${Math.round(x / p)},${Math.round(z / p)}`; if (visto.has(k)) continue; visto.set(k, y); for (const [a, b] of [[p, 0], [-p, 0], [0, p], [0, -p]]) { const h = n.piso(x + a, z + b); if (h !== null) { expect(Math.abs(h - y), `${e} degrau em ${x},${z}`).toBeLessThan(0.3); fila.push([x + a, z + b, h]); } } }
     return (x: number, z: number, r = 0.2) => { for (const [k, y] of visto) { const [a, b] = k.split(",").map((v) => Number(v) * p); if (Math.hypot(a - x, b - z) <= r) return y; } return null; }; };
-  it("uma aula por sala, na ordem do Intensivo I", () => { expect([1, 2, 3, 4, 5, 6, 7, 8].map((a) => salaTributario("Intensivo I", a))).toEqual(SALAS_TRIBUTARIO); expect(new Set(Object.values(TITULO_TRIBUTARIO)).size).toBe(SALAS_TRIBUTARIO.length); });
+  it("nenhum apelido repete o de uma sala de outra matéria (as medidas se misturariam)", () => { const outras = [...ESTILOS, ...FORMAS, ...SALAS_ADMINISTRATIVO] as string[]; expect(SALAS_TRIBUTARIO.filter((e) => outras.includes(e))).toEqual([]); });
+  it("uma aula por sala, na ordem do Intensivo I", () => { expect([1, 2, 3, 4, 5, 6, 7, 8].map((a) => salaTributario("Intensivo I", a))).toEqual(SALAS_TRIBUTARIO.slice(0, 8)); expect(new Set(Object.values(TITULO_TRIBUTARIO)).size).toBe(SALAS_TRIBUTARIO.length); });
   it.each(nomes)("%s: chega-se à porta de saída e à frente de cada obra; ninguém atravessa as paredes", (e) => {
     const n = NOVAS[e], em = alcance(e); expect(em(-n.L / 2 - 0.05, n.saida.z)).toBe(n.saida.y); expect(em(n.L / 2 + 0.3, -5, 0.3)).toBeNull(); expect(em(0, 0.4)).toBeNull(); expect(em(0, -n.C - 0.3)).toBeNull();
     for (const l of n.lugares) expect(em(l.x + l.nx * 1.15, l.z + l.nz * 1.15, 0.25), `${e} ${JSON.stringify(l)}`).toBeCloseTo(l.y, 1);
@@ -75,7 +78,7 @@ describe("Tributário · salas do molde (3 em diante)", () => {
   });
   it("os andares não se atravessam: salas da mesma altura não ocupam o mesmo lugar", () => {
     const caixas: { b: THREE.Box3; e: string }[] = []; let m = new THREE.Matrix4();
-    SALAS_TRIBUTARIO.forEach((e, i) => { const { L, C } = MEDIDAS_TRIBUTARIO[e], alto = e === "portico" || e === "nascente" ? 10 : e === "fortaleza" ? 12 : 8.8;
+    SALAS_TRIBUTARIO.forEach((e, i) => { const { L, C } = MEDIDAS_TRIBUTARIO[e], alto = e === "portico" || e === "nascente" ? 10 : e === "fortaleza" ? 12 : e === "incidencia" || e === "solidariedade" ? 9.5 : 8.8;
       if (i) { const a = SALAS_TRIBUTARIO[i - 1], s = saidaTributario(a); m = m.clone().multiply(new THREE.Matrix4().makeTranslation(-MEDIDAS_TRIBUTARIO[a].L / 2 - 0.1, s.y, s.z)).multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2)).multiply(new THREE.Matrix4().makeTranslation(PORTA_DE_CIMA, ANDAR, 0)).multiply(new THREE.Matrix4().makeRotationY(Math.PI)); }
       const b = new THREE.Box3(new THREE.Vector3(-L / 2, 0, -C), new THREE.Vector3(L / 2, alto, 0)).applyMatrix4(m).expandByScalar(-0.01); for (const o of caixas) expect(b.intersectsBox(o.b), `${e} x ${o.e}`).toBe(false); caixas.push({ b, e }); });
   });

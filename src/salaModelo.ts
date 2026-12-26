@@ -17,10 +17,14 @@ export interface SalaNova {
   gira?: number;
   /** pedras de travertino: largura, altura e mata-junta */
   travertino?: V3;
+  /** os veios do travertino seguem de uma pedra para a outra (paredes mais uniformes) */
+  veioCorrido?: boolean;
   /** tem janela para o cânion: para que lado ela olha (rad), a altura do meio dela (m) e quanto a vista se abre por metro de vidro */
   janela?: { olha: number; meio: number; abre: [number, number] };
   /** água da sala (canaletas, espelhos): material feito com as fotos do usuário */
   agua?(paraSala: { value: THREE.Matrix4 }, seixo: THREE.Texture, ceu: THREE.Texture, ondas: THREE.Texture): THREE.ShaderMaterial;
+  /** feixe de luz no ar */
+  raio?(paraSala: { value: THREE.Matrix4 }): THREE.ShaderMaterial;
   construir(g: THREE.Group, mats: Pecas, op: { primeira: boolean; ultima: boolean }, expositores: (p: Pedreiro, l: Expositor[]) => void): void;
 }
 export const VAO = { L: 1.9, H: 3.05 }, ENTRADA = 1.2; // porta de saída; meia-largura da entrada

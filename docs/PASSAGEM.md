@@ -1,5 +1,12 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **26/12, Tributário, INTENSIVO II COMEÇOU (Salas 9 e 10):** `src/salaFenda.ts` (Sala 9 · A Fenda da Incidência, Intensivo II aula 1) e `src/salaPonte.ts` (Sala 10 · A Ponte da Solidariedade, aula 2), pelas imagens do Gemini do usuário (`docs/imagens-tributario/sala-9.jpg`, `sala-10.jpg`). Faltam as Salas 11 a 16.
+  - Os nomes são os que vieram com as imagens (trocam os de `docs/gemini-tributario.md`).
+  - `salaTributario` já entende o Intensivo II: Sala = 8 + aula. Sala nova: basta criar o arquivo e pôr em `NOVAS`, `SALAS_TRIBUTARIO`, `TITULO_TRIBUTARIO` e `LUZES`.
+  - CUIDADO: o apelido interno da sala não pode repetir o de outra matéria ("fenda" já é de Constitucional; as medidas se misturam e a tela escurece). Há teste.
+  - Novo no molde: `raio` (feixe de luz no ar) e `veioCorrido` (travertino com veios seguidos). Material `xisto` = a pedra `g-pilar.jpg` em placas.
+  - Sala 10: a porta de saída fica a 3,6 m do fundo; a Sala 11 pode ter até 17 m de largura.
+
 - **25/12, Tributário, INTENSIVO I COMPLETO (Salas 1 a 8, 1 aula por sala):** Salas 3 a 8 construídas pelas imagens do Gemini do usuário (`docs/imagens-tributario/sala-3..8.jpg`). Faltam as Salas 9 a 16 (Intensivo II): esperar as imagens; pedido em `docs/gemini-tributario.md`.
   - Molde das salas novas: `src/salaModelo.ts` (tipo `SalaNova`, entrada, porta de saída, janela, luz comum). Uma sala = um arquivo: `salaPatio`, `salaCanais`, `salaPortico`, `salaEspera`, `salaRecinto`, `salaVozes`. Para uma sala nova: criar o arquivo e pôr em `NOVAS`, `SALAS_TRIBUTARIO`, `TITULO_TRIBUTARIO`, `AULAS` e `LUZES` (salasTributario.ts). O Intensivo II ainda precisa entrar em `salaTributario` (aula 1 = Sala 9).
   - (26/12) Pedras das Salas 3 a 8 tiradas das próprias imagens do Gemini (`g-*.jpg`, `scripts/pedras-gemini.py`): concreto de tábuas, travertino, ardósia da parede e do pilar, calcário. Só valem nas salas de `NOVAS`; Salas 1 e 2 ficam como estavam. Diferenças que sobram: a imagem é vista mais de trás (aqui se entra pela porta) e a porta é menor (encaixa na escada de fora).

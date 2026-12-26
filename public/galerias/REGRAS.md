@@ -391,6 +391,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Plantas do cânion NATURAIS: em grupos soltos, com falhas, alturas e tons variados, verde pouco vivo; nunca uma faixa igual. São as do pacote de Mojave (na raiz; sobram iúca de Josué, cholla, pinheiro e bursage para outras salas). O capim estilizado da raiz está guardado para outra galeria.
 - (25/12) Tributário: 1 AULA POR SALA, 16 salas (Intensivo I = 1 a 8; Intensivo II = 9 a 16). Temas em `docs/gemini-tributario.md`. A paisagem das janelas das salas novas é sempre o cânion do rio.
 - (25/12) As Salas 3 a 8 seguem as imagens do Gemini aprovadas pelo usuário (`docs/imagens-tributario/`). Antes de mexer numa delas, comparar com a imagem. Salas novas: molde em `src/salaModelo.ts`.
+- (26/12) Salas 9 e 10 seguem as imagens do Gemini do usuário. O que não pode mudar: Sala 9 = bloco de concreto sobre bloco de ardósia, com a fenda por onde o sol do rasgo atravessa; Sala 10 = dois platôs, nave rebaixada, ponte de corten sobre três pilares juntos, uma viga só e o nicho escuro no fundo.
 - Vista das janelas de Tributário: `salas/tributario/horizonte.jpg`, o mesmo cânion da escada. Travertino com veios deitados, relevo suave.
 - (26/12) Sala feita por imagem: usar as pedras tiradas da PRÓPRIA imagem (`scripts/pedras-gemini.py`) e comparar lado a lado, detalhe por detalhe, antes de publicar.
 - (26/12) Toda sala tem nome próprio, no estilo "O Pórtico dos Princípios". Matéria nova: dar nome a cada sala (`src/nomesDasSalas.ts`), sem repetir.
