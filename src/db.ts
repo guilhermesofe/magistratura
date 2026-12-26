@@ -1254,8 +1254,11 @@ export async function proximaAulaNova(curso: string, exceto = 0): Promise<Proxim
  * Aula de hoje: se uma aula do mesmo curso do dia foi lida e ainda faltam as questões, ela continua.
  * Complementar parada espera o fim de semana; Intensivo II parado espera o próximo dia útil.
  * Só depois vem a próxima aula nova do curso do dia.
+ * Antes de tudo: a aula que o usuário ESCOLHEU hoje, de qualquer curso (no sábado também), continua até ser concluída.
  */
 export async function aulaDoDia(curso: string | null | undefined): Promise<ProximaAula | null> {
+  const escolhida = Number(await lerPreferencia(`aula.escolhida.${dataLocal()}`)) || 0;
+  if (escolhida) { const a = (await listarAulas()).find((x) => x.id === escolhida && !x.vista); if (a) return a; }
   const comecada = await (await db()).select<ProximaAula[]>(
     `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo FROM preferencias p
       JOIN itens i ON i.id = CAST(substr(p.chave, 19) AS INTEGER) JOIN materias m ON m.id = i.materia_id
@@ -1266,15 +1269,15 @@ export async function aulaDoDia(curso: string | null | undefined): Promise<Proxi
   return curso ? proximaAulaNova(curso) : null;
 }
 
-/** Todas as aulas (Intensivo II e complementares), para abrir qualquer uma fora da ordem do dia. */
+/** Todas as aulas (Intensivo II, Intensivo I e complementares), em qualquer dia, para abrir qualquer uma fora da ordem do dia. */
 export async function listarAulas(): Promise<(ProximaAula & { vista: number; questoes: number })[]> {
   return (await db()).select(
     `SELECT i.id, m.nome AS materia, i.materia_id, i.curso, i.aula, i.titulo,
        (i.data_zero IS NOT NULL OR COALESCE(s.status, '') = 'revisao') AS vista,
        (SELECT COUNT(*) FROM questao_itens qi WHERE qi.item_id = i.id) AS questoes
      FROM itens i JOIN materias m ON m.id = i.materia_id LEFT JOIN sm2_estado s ON s.item_id = i.id
-     WHERE i.aula IS NOT NULL AND i.curso IS NOT NULL AND i.curso <> 'Intensivo I'
-     ORDER BY i.curso = 'Intensivo II' DESC, m.nome, i.curso, i.aula`);
+     WHERE i.aula IS NOT NULL AND i.curso IS NOT NULL
+     ORDER BY i.curso = 'Intensivo II' DESC, i.curso = 'Intensivo I' DESC, m.nome, i.curso, i.aula`);
 }
 
 /** Lê um pacote JSON; pacotes antigos ("verlex-…") valem como "prumo-…". */

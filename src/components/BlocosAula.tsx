@@ -25,7 +25,8 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
   const [buscaAula, setBuscaAula] = useState("");
   const abrirLista = () => listarAulas().then((l) => { setBuscaAula(""); setAulas(l); }).catch((e) => onErro(String(e)));
   const [jaVista, setJaVista] = useState(false);
-  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setInicio(null); setFeitos(0); setProxima(a); };
+  const escolher = (a: ProximaAula & { vista?: number }) => { setJaVista(!!a.vista); setAulas(null); setApostila(null); setPdfs(null); setInicio(null); setFeitos(0); setProxima(a);
+    if (!a.vista) salvarPreferencia(`aula.escolhida.${dataLocal()}`, String(a.id)).catch((e) => onErro(String(e))); }; // a escolhida fica o dia todo, seja de que curso for
 
   // Passo da aula: guardado na aula (continua no outro dia) e no dia (o "Agora" sabe se terminou)
   const chaveDia = `aula.leitura.${dataLocal()}`;
@@ -52,7 +53,7 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
   const [seguintes, setSeguintes] = useState<ProximaAula[]>([]);
   useEffect(() => {
     setSeguintes([]); if (feitos < BLOCOS || !proxima) return; let vivo = true;
-    Promise.all([proximaAulaNova(proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares", proxima.id), listarAulas()]).then(([ordem, todas]) => {
+    Promise.all([proximaAulaNova(grupoDaAula(proxima.curso) === "Complementares" ? "Complementares" : "Intensivo II", proxima.id), listarAulas()]).then(([ordem, todas]) => {
       const mesma = todas.filter((a) => !a.vista && a.materia_id === proxima.materia_id && a.curso === proxima.curso && a.aula > proxima.aula).sort((a, b) => a.aula - b.aula)[0];
       if (vivo) setSeguintes([ordem, mesma].filter((a, i, l): a is ProximaAula => !!a && l.findIndex((x) => x?.id === a.id) === i));
     }).catch((e) => onErro(String(e)));
@@ -94,7 +95,7 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
       <div className="flex flex-wrap items-center gap-3">
         {feitos === 0 ? <BookOpen size={26} className="shrink-0 text-brass" /> : <ListChecks size={26} className="shrink-0 text-brass" />}
         <div className="min-w-0 flex-1">
-          <div className="eyebrow">{jaVista ? "Aula já vista" : "Aula nova"} · {proxima ? (proxima.curso === "Intensivo II" ? "Intensivo II" : "Complementares") : curso}</div>
+          <div className="eyebrow">{jaVista ? "Aula já vista" : "Aula nova"} · {proxima ? grupoDaAula(proxima.curso) : curso}</div>
           <h2 className="mt-1 font-display text-[22px]">
             {terminou ? "Aula completa" : feitos === 0 ? "Leia a apostila" : "Questões da apostila lida"}
           </h2>
@@ -172,19 +173,27 @@ export default function BlocosAula({ onErro, onCompleta, onOutra }: { onErro: (e
 
 const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
+const GRUPOS = ["Intensivo II", "Intensivo I", "Complementares"] as const;
+export const grupoDaAula = (curso: string | null): (typeof GRUPOS)[number] => (curso === "Intensivo II" || curso === "Intensivo I" ? curso : "Complementares");
+
+/** Todas as aulas, em qualquer dia: um botão para cada grupo; a busca procura em todos. */
 function ListaAulas({ aulas, busca, setBusca, escolher }: {
   aulas: (ProximaAula & { vista: number; questoes: number })[]; busca: string; setBusca: (s: string) => void; escolher: (a: ProximaAula) => void;
 }) {
+  const [grupo, setGrupo] = useState<(typeof GRUPOS)[number]>("Intensivo II");
   const t = semAcento(busca.trim());
-  const lista = aulas.filter((a) => !t || t.split(/\s+/).every((w) => semAcento(`${a.materia} ${a.curso} aula ${a.aula} ${a.titulo}`).includes(w)));
+  const lista = aulas.filter((a) => (!t && grupoDaAula(a.curso) === grupo) || (t !== "" && t.split(/\s+/).every((w) => semAcento(`${a.materia} ${a.curso} aula ${a.aula} ${a.titulo}`).includes(w))));
   return (
     <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-surface px-4 py-2 text-[13px]">
       <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Matéria, curso ou número da aula"
         className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
+      {!t && <div className="mb-2 flex gap-2">
+        {GRUPOS.map((g) => <button key={g} onClick={() => setGrupo(g)} className={`rounded-md border px-3 py-1.5 ${g === grupo ? "border-brass font-semibold text-ink" : "border-line text-ink-3 hover:text-ink"}`}>{g}</button>)}
+      </div>}
       {lista.slice(0, 300).map((a) => (
         <button key={a.id} onClick={() => escolher(a)} className="flex w-full items-center gap-2 rounded px-2 py-1 text-left hover:bg-sunken">
           <span className={`h-2 w-2 shrink-0 rounded-full ${a.vista ? "bg-brass" : "bg-sunken"}`} title={a.vista ? "vista" : "pendente"} />
-          <span className="flex-1">{a.materia} · {a.curso === "Intensivo II" ? "Intensivo II" : a.curso} · Aula {a.aula}{a.titulo && !/^aula\s*\d+$/i.test(a.titulo.trim()) ? ` · ${a.titulo}` : ""}</span>
+          <span className="flex-1">{a.materia} · {a.curso} · Aula {a.aula}{a.titulo && !/^aula\s*\d+$/i.test(a.titulo.trim()) ? ` · ${a.titulo}` : ""}</span>
           {a.questoes > 0 && <span className="text-[11.5px] text-ink-3">{a.questoes} questões</span>}
         </button>
       ))}
