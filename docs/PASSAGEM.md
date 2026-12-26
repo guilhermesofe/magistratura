@@ -68,6 +68,7 @@
 
 - **Coisas sumiam sem perguntar (23/12):** o `tauri-plugin-dialog` troca `window.confirm` por uma versão assíncrona, e o app não dá permissão para ela aparecer: todo `if (confirm(…))` valia "sim". Agora é `src/perguntar.ts` (`perguntar`, `avisar`); `perguntar.test.ts` impede a volta. Clique em número não tira mais.
 
+- **Galáxias (26/12):** enviadas pelo usuário, guardadas em `ferramentas/galeria/galaxias/` (LEIA-ME lá). Ainda sem uso; falta autor e licença do céu estrelado.
 - **Esferas dos conceitos (26/12):** `src/esferas.ts` + `public/galerias/esferas.json`. Primeiras cinco em volta de A Condição Humana (Sala 9): art. 100 (escudo), 103, II (ampulheta), 108 (escada, 4 itens), 111 (lupa), 112 (balança). Regras em REGRAS.md. Ainda não recebem números da apostila.
 - **Contorno com formas (26/12):** Livre, Redondo e Retângulo (o usuário tirou o Quadrado; `formaPuxada` em `contorno.ts`; quina = ponto repetido, guarda-se igual ao livre). Lembra a última forma. Na obra em tela cheia a pintura agora usa `telaClara`, como na galeria (a luz quente tingia).
 - **Quadro do número piscando de lado (26/12):** a folga de 30 px estava com o sinal trocado na conta do meio (`lugarDosQuadros.ts`). Quadro aberto agora fica no lado em que está enquanto couber.
