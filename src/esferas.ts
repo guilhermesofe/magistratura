@@ -1,11 +1,11 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma.
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro.
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "balanca", "lupa", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
 let lista: Promise<Record<string, Esfera[]>> | null = null;
@@ -43,13 +43,6 @@ function balanca() {
     for (let k = 0; k < 3; k++) { const a = (k * 2 * Math.PI) / 3 + 0.5, b = new THREE.Vector3(x + 0.165 * Math.cos(a), baixo, 0.165 * Math.sin(a)), t = new THREE.Vector3(x, alto, 0), f = peca(fio, o), dir = t.clone().sub(b); f.scale.y = dir.length(); f.position.copy(b).add(t).multiplyScalar(0.5); f.quaternion.setFromUnitVectors(y, dir.normalize()); g.add(f); }
   }
   return g;
-}
-function lupa() {
-  const g = new THREE.Group(), o = ouro(), quadro = (r: number, c: number) => { const s = new THREE.Shape(); s.moveTo(-r + c, -r).lineTo(r - c, -r).quadraticCurveTo(r, -r, r, -r + c).lineTo(r, r - c).quadraticCurveTo(r, r, r - c, r).lineTo(-r + c, r).quadraticCurveTo(-r, r, -r, r - c).lineTo(-r, -r + c).quadraticCurveTo(-r, -r, -r + c, -r); return s; };
-  const aro = quadro(0.31, 0.08); aro.holes.push(quadro(0.255, 0.05)); const ga = new THREE.ExtrudeGeometry(aro, { depth: 0.06, bevelEnabled: true, bevelSize: 0.014, bevelThickness: 0.014, bevelSegments: 4, curveSegments: 14 }); ga.translate(0, 0.2, -0.03);
-  const lente = new THREE.SphereGeometry(1, 32, 20); lente.scale(0.262, 0.262, 0.035); lente.translate(0, 0.2, 0);
-  const cabo = giro([[0, -0.62], [0.045, -0.61], [0.058, -0.58], [0.058, -0.28], [0.05, -0.26], [0.05, -0.245], [0.03, -0.235], [0.03, -0.17], [0.045, -0.155], [0.045, -0.12], [0, -0.11]], 28);
-  g.add(peca(ga, o), peca(cabo, o), peca(lente, vidro(0xf4faff, 0.1, 0.5), 1)); g.rotation.set(-0.12, 0.3, -0.62); return g;
 }
 function escada() {
   const g = new THREE.Group(), m = vidro(0xffe3ae, 0.2, 0.5, { emissive: 0xffcf80, emissiveIntensity: 0.4, envMapIntensity: 3 }), s = new THREE.Shape(), N = 5, L = 0.98, H = 0.86; s.moveTo(-L / 2, -H / 2);
@@ -144,6 +137,56 @@ async function alma() {
   return { g, anda };
 }
 
+let lidos: Promise<[GLTF, GLTF, THREE.Texture]> | null = null, folhas: THREE.CanvasTexture | null = null;
+/** As duas páginas abertas do livro (metade esquerda e metade direita): a LINDB, que é a lei de como interpretar as leis. */
+const paginas = () => {
+  if (folhas) return folhas; const c = document.createElement("canvas"), W = 1024, H = 1440, x = c.getContext("2d")!, serifa = `Georgia, "Times New Roman", serif`; c.width = W * 2; c.height = H;
+  x.fillStyle = "#f3e8cf"; x.fillRect(0, 0, W * 2, H);
+  for (const lado of [0, 1]) { const b = x.createLinearGradient(W, 0, lado ? W * 2 : 0, 0); b.addColorStop(0, "rgba(92,62,28,0.50)"); b.addColorStop(0.1, "rgba(120,86,44,0.12)"); b.addColorStop(0.3, "rgba(120,86,44,0)"); b.addColorStop(0.93, "rgba(120,86,44,0)"); b.addColorStop(1, "rgba(120,86,44,0.25)"); x.fillStyle = b; x.fillRect(lado * W, 0, W, H); }
+  const pagina = (px: number, titulo: string, artigos: [string, string][], pe: string) => {
+    const e = px + 130, L = W - 250; x.strokeStyle = "#9a7434"; x.lineWidth = 3; x.strokeRect(px + 84, 74, W - 158, H - 148); x.lineWidth = 1.2; x.strokeRect(px + 94, 84, W - 178, H - 168);
+    x.textAlign = "center"; x.fillStyle = "#7c2418"; x.font = `700 50px ${serifa}`; x.fillText(titulo, e + L / 2, 160); x.fillStyle = "#9a7434"; x.fillRect(e + L / 2 - 130, 188, 260, 2.5); x.textAlign = "left"; let y = 300;
+    for (const [art, texto] of artigos) { x.fillStyle = "#7c2418"; x.font = `700 62px ${serifa}`; x.fillText(art, e, y); let linha = "", rec = x.measureText(art + " ").width; x.fillStyle = "#241a10"; x.font = `62px ${serifa}`;
+      for (const p of texto.split(" ")) { if (x.measureText(linha + p).width > L - rec) { x.fillText(linha.trim(), e + rec, y); linha = ""; rec = 0; y += 86; } linha += p + " "; } x.fillText(linha.trim(), e + rec, y); y += 150; }
+    x.textAlign = "center"; x.fillStyle = "#6b5330"; x.font = `italic 32px ${serifa}`; x.fillText(pe, e + L / 2, H - 112); };
+  pagina(0, "COMO SE LÊ A LEI", [["Art. 3º", "Ninguém se escusa de cumprir a lei, alegando que não a conhece."], ["Art. 4º", "Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito."]], "Decreto-Lei nº 4.657/1942 — LINDB");
+  pagina(W, "DA INTERPRETAÇÃO", [["Art. 5º", "Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum."], ["Art. 6º", "A Lei em vigor terá efeito imediato e geral, respeitados o ato jurídico perfeito, o direito adquirido e a coisa julgada."]], "Decreto-Lei nº 4.657/1942 — LINDB");
+  folhas = new THREE.CanvasTexture(c); folhas.colorSpace = THREE.SRGBColorSpace; folhas.anisotropy = 8; return folhas;
+};
+const LEITURA = 46; // segundos: o livro abre, a lupa lê as duas páginas linha por linha, o livro fecha
+/** Interpretação: a lupa flutuando sobre o livro aberto (modelos do usuário, por scripts/lupa-e-livro.py). A lente aumenta de verdade o texto que está embaixo dela. */
+async function interpretacao() {
+  lidos ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/livro.glb"), new GLTFLoader().loadAsync("/galerias/salas/lupa.glb"), new THREE.TextureLoader().loadAsync("/galerias/placas/couro.webp")]); lidos.catch(() => { lidos = null; });
+  const [livro, vidroDele, couro] = await lidos, g = new THREE.Group(), mesa = new THREE.Group(), copia = clone(livro.scene), foto = paginas(), o = ouro(); couro.colorSpace = THREE.SRGBColorSpace; couro.wrapS = couro.wrapT = THREE.RepeatWrapping;
+  const papel = new THREE.MeshStandardMaterial({ map: foto, roughness: 0.85, side: THREE.DoubleSide }), capa = new THREE.MeshStandardMaterial({ map: couro, color: 0xa85a30, roughness: 0.5, side: THREE.DoubleSide });
+  papel.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <map_fragment>", `diffuseColor *= texture2D(map, vec2(gl_FrontFacing ? 0.5 - 0.5 * vMapUv.x : 0.5 + 0.5 * vMapUv.x, vMapUv.y));`); }; // frente da folha = página da esquerda; verso = da direita
+  const filete = new THREE.BoxGeometry(1, 1, 1);
+  const pecas: THREE.Mesh[] = []; copia.traverse((x) => { if ((x as THREE.Mesh).isMesh) pecas.push(x as THREE.Mesh); });
+  for (const m of pecas) { const folha = m.parent!.name.startsWith("paper"), P = m.geometry.attributes.position, uv = new Float32Array(P.count * 2); m.geometry = m.geometry.clone();
+    for (let i = 0; i < P.count; i++) { uv[i * 2] = folha ? P.getX(i) / 2 : P.getX(i) * 0.7; uv[i * 2 + 1] = folha ? (1 - P.getY(i)) / 2 : P.getZ(i); } m.geometry.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); m.material = folha ? papel : capa; m.frustumCulled = false;
+    if (m.parent!.name.startsWith("cover")) { const s = m.parent!.name.startsWith("cover-r") ? 1 : -1; for (const [x, z, a, b] of [[1.02, 0.86, 1.72, 0.025], [1.02, -0.86, 1.72, 0.025], [0.16, 0, 0.035, 1.745], [1.88, 0, 0.035, 1.745]]) { const f = peca(filete, o); f.position.set(s * x, -2, z); f.scale.set(a, 0.5, b); m.parent!.add(f); } } }
+  const mix = new THREE.AnimationMixer(copia), D = livro.animations[0].duration; mix.clipAction(livro.animations[0]).play();
+  const K = 0.24; copia.scale.multiplyScalar(K); mesa.add(copia); mesa.rotation.x = 0.82; mesa.position.set(0, -0.17, 0); g.add(mesa);
+  const lupa = new THREE.Group(); lupa.add(clone(vidroDele.scene)); lupa.scale.setScalar(K * 0.8); mesa.add(lupa);
+  const u = { foto: { value: foto }, volta: { value: new THREE.Matrix4() }, centro: { value: new THREE.Vector3() }, aberto: { value: 0 } };
+  const lente = peca(new THREE.CircleGeometry(0.965, 48), new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: false, side: THREE.DoubleSide, vertexShader: `uniform mat4 volta; varying vec3 p, c; varying vec2 d; void main() { d = position.xy; vec4 w = modelMatrix * vec4(position, 1.0); p = (volta * w).xyz; c = (volta * vec4(cameraPosition, 1.0)).xyz; gl_Position = projectionMatrix * viewMatrix * w; }`,
+    fragmentShader: `uniform sampler2D foto; uniform vec3 centro; uniform float aberto; varying vec3 p, c; varying vec2 d;
+    vec2 cai(vec3 q) { vec3 r = q - c; return (c + r * ((0.19 - c.y) / r.y)).xz; } // onde a vista bate na página
+    void main() { vec2 m = cai(centro), h = m + (cai(p) - m) * mix(0.50, 0.66, dot(d, d)); // o meio aumenta o dobro; a beirada, menos
+      vec2 k = vec2(0.5 + h.x / 4.82, 0.5 - h.y / 3.2); float dentro = step(0.0, k.x) * step(k.x, 1.0) * step(0.0, k.y) * step(k.y, 1.0); vec3 t = texture2D(foto, clamp(k, 0.0, 1.0)).rgb;
+      gl_FragColor = vec4(t * (1.0 - 0.25 * pow(length(d), 6.0)), dentro * aberto);
+      #include <tonemapping_fragment>
+      #include <colorspace_fragment>
+    }` }), 1); lente.rotation.x = -Math.PI / 2; lente.onBeforeRender = () => { u.volta.value.copy(mesa.matrixWorld).multiply(escala).invert(); lente.getWorldPosition(u.centro.value).applyMatrix4(u.volta.value); };
+  const escala = new THREE.Matrix4().makeScale(K, K, K), cristal = new THREE.SphereGeometry(0.965, 40, 20); cristal.scale(1, 0.12, 1); lupa.add(lente, peca(cristal, vidro(0xf4faff, 0.03, 0.4), 2));
+  const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); }, linhas = [-0.9, -0.3, 0.3];
+  const anda = (t: number) => { const f = (t % LEITURA) / LEITURA, ab = passa(0, 0.15, f) * (1 - passa(0.86, 1, f)), le = passa(0.13, 0.2, f) * (1 - passa(0.8, 0.87, f)); mix.setTime(D * 0.47 * ab); u.aberto.value = le;
+    const q = Math.min(5.999, Math.max(0, ((f - 0.18) / 0.63) * 6)), n = Math.floor(q), r = q - n, anda1 = passa(0, 0.8, r), volta = passa(0.8, 1, r), de = (k: number) => (k < 3 ? -1.75 : 0.65), prox = Math.min(5, n + 1); // seis linhas: três em cada página
+    const x = (de(n) + 1.1 * anda1) * (1 - volta) + (n < 5 ? de(prox) : de(5) + 1.1) * volta, z = linhas[n % 3] * (1 - volta) + linhas[prox % 3] * volta;
+    mesa.position.x = -0.26 * (1 - passa(0, 0.45, ab)); lupa.position.set(x * le + 0.55 * (1 - le), 1.05 + 1.5 * (1 - le) + 0.05 * Math.sin(t * 0.7), z * le - 0.9 * (1 - le)).multiplyScalar(K); lupa.rotation.set(0.12 + 0.3 * (1 - le), -2.5, 0.03 * Math.sin(t * 0.5)); };
+  return { g, anda };
+}
+
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
   const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
@@ -161,8 +204,8 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : null;
-  if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, lupa, escada, escudo }[e.simbolo as "lupa"]();
+  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : null;
+  if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0), peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3));
   const anel = peca(new THREE.TorusGeometry(R * 1.24, Math.max(0.007, R * 0.022), 12, 120), ouro()); anel.rotation.order = "YXZ"; corpo.add(anel);
