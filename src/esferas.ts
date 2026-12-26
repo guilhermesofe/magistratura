@@ -1,12 +1,12 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam.
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói.
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -140,7 +140,7 @@ async function alma() {
   return { g, anda };
 }
 
-let lidos: Promise<[GLTF, GLTF, THREE.Texture]> | null = null, folhas: THREE.CanvasTexture | null = null;
+let lidos: Promise<[GLTF, GLTF]> | null = null, folhas: THREE.CanvasTexture | null = null;
 /** As duas páginas abertas do livro (metade esquerda e metade direita): a LINDB, que é a lei de como interpretar as leis. */
 const paginas = () => {
   if (folhas) return folhas; const c = document.createElement("canvas"), W = 1024, H = 1440, x = c.getContext("2d")!, serifa = `Georgia, "Times New Roman", serif`; c.width = W * 2; c.height = H;
@@ -159,18 +159,18 @@ const paginas = () => {
 const LEITURA = 46; // segundos: o livro abre, a lupa lê as duas páginas linha por linha, o livro fecha
 /** Interpretação: a lupa flutuando sobre o livro aberto (modelos do usuário, por scripts/lupa-e-livro.py). A lente aumenta de verdade o texto que está embaixo dela. */
 async function interpretacao() {
-  lidos ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/livro.glb"), new GLTFLoader().loadAsync("/galerias/salas/lupa.glb"), new THREE.TextureLoader().loadAsync("/galerias/placas/couro.webp")]); lidos.catch(() => { lidos = null; });
-  const [livro, vidroDele, couro] = await lidos, g = new THREE.Group(), mesa = new THREE.Group(), copia = clone(livro.scene), foto = paginas(), o = ouro(); couro.colorSpace = THREE.SRGBColorSpace; couro.wrapS = couro.wrapT = THREE.RepeatWrapping;
-  const papel = new THREE.MeshStandardMaterial({ map: foto, roughness: 0.85, side: THREE.DoubleSide }), capa = new THREE.MeshStandardMaterial({ map: couro, color: 0xa85a30, roughness: 0.5, side: THREE.DoubleSide });
+  lidos ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/livro.glb"), new GLTFLoader().loadAsync("/galerias/salas/lupa.glb")]); lidos.catch(() => { lidos = null; });
+  const [livro, vidroDele] = await lidos, g = new THREE.Group(), mesa = new THREE.Group(), copia = clone(livro.scene), foto = paginas(), o = ouro();
+  const papel = new THREE.MeshStandardMaterial({ map: foto, roughness: 0.85, side: THREE.DoubleSide }), capa = ouro(); capa.side = THREE.DoubleSide;
   papel.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <map_fragment>", `diffuseColor *= texture2D(map, vec2(gl_FrontFacing ? 0.5 - 0.5 * vMapUv.x : 0.5 + 0.5 * vMapUv.x, vMapUv.y));`).replace("#include <emissivemap_fragment>", "totalEmissiveRadiance += diffuseColor.rgb * 0.5;"); }; // luz própria: lê-se em qualquer sala; frente da folha = página da esquerda; verso = da direita
-  papel.customProgramCacheKey = () => "papel-do-livro"; capa.customProgramCacheKey = () => "capa-do-livro"; capa.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", "totalEmissiveRadiance += diffuseColor.rgb * 0.35;"); }; const filete = new THREE.BoxGeometry(1, 1, 1);
+  papel.customProgramCacheKey = () => "papel-do-livro"; const filete = new THREE.BoxGeometry(1, 1, 1);
   const pecas: THREE.Mesh[] = []; copia.traverse((x) => { if ((x as THREE.Mesh).isMesh) pecas.push(x as THREE.Mesh); });
   for (const m of pecas) { const folha = m.parent!.name.startsWith("paper"), P = m.geometry.attributes.position, uv = new Float32Array(P.count * 2); m.geometry = m.geometry.clone();
     for (let i = 0; i < P.count; i++) { uv[i * 2] = folha ? P.getX(i) / 2 : P.getX(i) * 0.7; uv[i * 2 + 1] = folha ? (1 - P.getY(i)) / 2 : P.getZ(i); } m.geometry.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); m.material = folha ? papel : capa; m.frustumCulled = false;
     if (m.parent!.name.startsWith("cover")) { const s = m.parent!.name.startsWith("cover-r") ? 1 : -1; for (const [x, z, a, b] of [[1.02, 0.86, 1.72, 0.025], [1.02, -0.86, 1.72, 0.025], [0.16, 0, 0.035, 1.745], [1.88, 0, 0.035, 1.745]]) { const f = peca(filete, o); f.position.set(s * x, -2, z); f.scale.set(a, 0.5, b); m.parent!.add(f); } } }
   const mix = new THREE.AnimationMixer(copia), D = livro.animations[0].duration; mix.clipAction(livro.animations[0]).play();
   const K = 0.24; copia.scale.multiplyScalar(K); mesa.add(copia); mesa.rotation.x = 0.82; mesa.position.set(0, -0.17, 0); g.add(mesa);
-  const lupa = new THREE.Group(); const corpoLupa = clone(vidroDele.scene); lupa.add(corpoLupa); corpoLupa.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; const a = (m.material as THREE.MeshStandardMaterial).clone(); a.envMap = reflexo(); a.envMapIntensity = 2.2; a.emissive.set(0xffffff); a.emissiveMap = a.map; a.emissiveIntensity = 0.45; m.material = a; }); lupa.scale.setScalar(K * 0.8); mesa.add(lupa);
+  const lupa = new THREE.Group(); const corpoLupa = clone(vidroDele.scene); lupa.add(corpoLupa); corpoLupa.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; m.material = o; }); lupa.scale.setScalar(K * 0.8); mesa.add(lupa);
   const u = { foto: { value: foto }, volta: { value: new THREE.Matrix4() }, centro: { value: new THREE.Vector3() }, aberto: { value: 0 } };
   const lente = peca(new THREE.CircleGeometry(0.965, 48), new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: false, side: THREE.DoubleSide, vertexShader: `uniform mat4 volta; varying vec3 p, c; varying vec2 d; void main() { d = position.xy; vec4 w = modelMatrix * vec4(position, 1.0); p = (volta * w).xyz; c = (volta * vec4(cameraPosition, 1.0)).xyz; gl_Position = projectionMatrix * viewMatrix * w; }`,
     fragmentShader: `uniform sampler2D foto; uniform vec3 centro; uniform float aberto; varying vec3 p, c; varying vec2 d;
@@ -206,6 +206,24 @@ async function materia() {
   return { g, anda };
 }
 
+let vasoDele: Promise<GLTF> | null = null;
+const REFAZ = 30; // segundos: os cacos soltos se encaixam um a um, o vaso inteiro gira, e se desfaz
+/** Sentido formal: o vaso que se reconstrói, a matéria ganhando FORMA (modelo do usuário, por scripts/vaso.py). As emendas brilham quando fecham. */
+async function vaso() {
+  vasoDele ??= new GLTFLoader().loadAsync("/galerias/salas/vaso.glb"); vasoDele.catch(() => { vasoDele = null; });
+  const { scene } = await vasoDele, copia = scene.clone(true), g = new THREE.Group(), K = 1.32, o = ouro(); o.side = THREE.DoubleSide;
+  const cacos = copia.children.filter((c) => c.name.startsWith("caco")).map((c, i, l) => { const emenda = ouro(); emenda.side = THREE.DoubleSide; emenda.emissive.set(0xffc25a);
+    c.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; m.material = m.name.startsWith("quebra") ? emenda : o; });
+    const fora = c.position.clone().normalize(), a = i * 2.4; if (Math.abs(fora.x) + Math.abs(fora.z) < 0.5) fora.set(Math.cos(a), fora.y, Math.sin(a)).normalize();
+    return { c, emenda, casa: c.position.clone(), longe: c.position.clone().multiplyScalar(0.6).addScaledVector(fora, 0.24), giro: new THREE.Vector3(Math.sin(a) * 1.3, Math.cos(a) * 1.6, Math.sin(a * 1.7) * 1.1), vez: i / l.length }; });
+  copia.scale.setScalar(K); g.add(copia);
+  const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+  const anda = (t: number) => { const f = (t % REFAZ) / REFAZ; copia.rotation.set(0.12, t * 0.25, 0);
+    cacos.forEach(({ c, emenda, casa, longe, giro, vez }, i) => { const chega = 0.04 + vez * 0.34, sai = 0.8 + vez * 0.08, j = passa(chega, chega + 0.14, f) * (1 - passa(sai, sai + 0.11, f)), s = 1 - j;
+      c.position.lerpVectors(longe, casa, j); c.position.y += s * 0.02 * Math.sin(t * 0.9 + i * 2); c.rotation.set(giro.x * s, giro.y * s, giro.z * s); emenda.emissiveIntensity = 0.12 + 1.1 * passa(0.75, 1, j) * (1 - passa(0.5, 0.62, f)) + 0.5 * s; }); };
+  return { g, anda };
+}
+
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
   const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
@@ -233,7 +251,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : e.simbolo === "materia" ? materia : null;
+  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : e.simbolo === "materia" ? materia : e.simbolo === "vaso" ? vaso : null;
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);
