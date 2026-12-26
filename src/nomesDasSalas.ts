@@ -1,8 +1,8 @@
-// O nome próprio de cada sala da galeria, no estilo das de Tributário (pedido do usuário, 26/12). Constitucional: uma sala por aula, na ordem de cada curso.
+// O nome próprio de cada sala (pedidos do usuário, 26/12). REGRA: o nome junta o que SE VÊ na sala com a matéria da aula. Constitucional: uma sala por aula, na ordem de cada curso (ESTILOS, em GaleriaPorDentro).
 const CONSTITUCIONAL: Record<string, string[]> = {
-  "intensivo i": ["O Berço da Constituição", "A Escada das Gerações", "O Cofre das Cláusulas Pétreas", "A Linhagem das Cartas", "O Fio das Interpretações", "A Lente dos Princípios", "O Cume da Supremacia",
-    "As Balanças do Controle", "O Portal dos Legitimados", "O Relógio da Liminar", "O Círculo do Plenário", "O Espelho dos Estados", "A Voz da Omissão", "A Raiz dos Direitos"],
-  "intensivo ii": ["A Morada da Vida e da Igualdade", "O Véu da Privacidade", "O Asilo Inviolável", "Os Muros da Propriedade", "O Selo da Coisa Julgada", "A Praça do Povo", "O Chão do Mínimo Existencial",
-    "A Fronteira da Nacionalidade", "A Porta das Inelegibilidades", "O Mosaico da Federação", "A Casa das Leis", "A Forja das Leis", "O Gabinete da Urgência", "A Torre da Justiça", "Os Guardiões da Democracia"],
+  "intensivo i": ["A Árvore da Constituição", "A Luz das Gerações", "A Fonte do Poder Constituinte", "Os Pilares das Constituições", "Os Leões da Interpretação", "A Janela dos Princípios", "O Cristal da Supremacia",
+    "A Claraboia do Controle", "As Vigas dos Legitimados", "O Óculo da Liminar", "O Teto do Plenário", "Os Pedestais dos Estados", "Os Nichos da Omissão", "Os Véus dos Direitos"],
+  "intensivo ii": ["A Árvore da Vida", "A Fresta da Privacidade", "A Fonte das Liberdades", "Os Pilares da Propriedade", "Os Leões da Coisa Julgada", "A Janela do Povo", "O Horizonte da Nação",
+    "A Claraboia da Cidadania", "As Vigas da Elegibilidade", "O Círculo da Federação", "O Teto do Congresso", "Os Pedestais da Lei", "Os Nichos da Urgência", "As Lâminas da Justiça", "Os Arcos da Democracia"],
 };
 export const nomeConstitucional = (curso: string | null | undefined, aula: number | null | undefined): string | undefined => CONSTITUCIONAL[(curso ?? "").trim().toLowerCase()]?.[(aula ?? 0) - 1];

@@ -7,9 +7,9 @@ export type SalaNogueira = "mezanino" | "colunata" | "cupula" | "nichosluz" | "j
 /** Na ordem da tabela do usuário: Sala 02, 03, 04, 05, 06, 07, 08 e 09. */
 export const SALAS_ADMINISTRATIVO: SalaNogueira[] = ["mezanino", "colunata", "cupula", "nichosluz", "jardim", "plenario", "arquivo", "crepusculo"];
 export const ehNogueira = (e: string): e is SalaNogueira => (SALAS_ADMINISTRATIVO as string[]).includes(e);
-/** O nome próprio de cada sala; o tema vem embaixo. */
-export const NOME_DA_SALA: Record<SalaNogueira, string> = { mezanino: "O Mirante dos Poderes", colunata: "A Colunata da Administração", cupula: "A Cúpula dos Princípios", nichosluz: "Os Nichos dos Atos",
-  jardim: "O Jardim dos Bens Públicos", plenario: "O Plenário do Controle", arquivo: "O Arquivo dos Contratos", crepusculo: "O Crepúsculo do Dano" };
+/** O nome próprio de cada sala; o tema vem embaixo. O nome diz o que se vê: mezanino, arcos, cúpula, nichos, jardim nas janelas, dois patamares, o grande bloco fechado de madeira (cofre) e o entardecer. */
+export const NOME_DA_SALA: Record<SalaNogueira, string> = { mezanino: "O Mirante dos Poderes", colunata: "As Arcadas da Administração", cupula: "A Cúpula dos Princípios", nichosluz: "Os Nichos dos Atos",
+  jardim: "O Jardim dos Bens Públicos", plenario: "Os Patamares do Controle", arquivo: "O Cofre dos Contratos", crepusculo: "O Crepúsculo do Dano" };
 export const TITULO_DA_SALA: Record<SalaNogueira, string> = { mezanino: "Teoria geral, fontes e poderes", colunata: "Organização administrativa", cupula: "Regime jurídico e princípios", nichosluz: "Atos administrativos",
   jardim: "Bens públicos e intervenção na propriedade", plenario: "Processo e controle da Administração", arquivo: "Licitações e contratos", crepusculo: "Responsabilidade civil do Estado" };
 

@@ -394,3 +394,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Vista das janelas de Tributário: `salas/tributario/horizonte.jpg`, o mesmo cânion da escada. Travertino com veios deitados, relevo suave.
 - (26/12) Sala feita por imagem: usar as pedras tiradas da PRÓPRIA imagem (`scripts/pedras-gemini.py`) e comparar lado a lado, detalhe por detalhe, antes de publicar.
 - (26/12) Toda sala tem nome próprio, no estilo "O Pórtico dos Princípios". Matéria nova: dar nome a cada sala (`src/nomesDasSalas.ts`), sem repetir.
+- (26/12, usuário) CADA SALA TEM ALGO QUE CONDIZ COM O SEU NOME: o nome junta o que se vê na sala com a matéria da aula. Mudou a sala, conferir o nome; deu nome novo, a sala precisa mostrar. Teste em `src/nomesDasSalas.test.ts`.
