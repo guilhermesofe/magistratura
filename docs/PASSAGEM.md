@@ -68,6 +68,7 @@
 
 - **Coisas sumiam sem perguntar (23/12):** o `tauri-plugin-dialog` troca `window.confirm` por uma versão assíncrona, e o app não dá permissão para ela aparecer: todo `if (confirm(…))` valia "sim". Agora é `src/perguntar.ts` (`perguntar`, `avisar`); `perguntar.test.ts` impede a volta. Clique em número não tira mais.
 
+- **Esferas de vidro para conceitos (26/12):** só guardadas (`public/modelos/esferas`, regra em REGRAS.md). Falta montar: esfera flutuando perto da obra, com o conceito dentro.
 - **Contorno com formas (26/12):** Livre, Redondo e Retângulo (o usuário tirou o Quadrado; `formaPuxada` em `contorno.ts`; quina = ponto repetido, guarda-se igual ao livre). Lembra a última forma. Na obra em tela cheia a pintura agora usa `telaClara`, como na galeria (a luz quente tingia).
 - **Quadro do número piscando de lado (26/12):** a folga de 30 px estava com o sinal trocado na conta do meio (`lugarDosQuadros.ts`). Quadro aberto agora fica no lado em que está enquanto couber.
 - **"O Prumo não conseguiu abrir" sem mensagem (26/12):** era lentidão. O Tailwind lia o repositório inteiro a cada abertura; agora só `src/` (`source("./")` em `index.css`; classe do Tailwind fora de `src/` não funciona mais). O aviso de erro só sai aos 2 min; aos 25 s diz "ainda está carregando".

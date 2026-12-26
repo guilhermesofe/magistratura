@@ -413,3 +413,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - QUADRO SEM MOLDURA (só quando o usuário pedir): "tela galeria": tecido esticado no chassi, laterais limpas, a pintura dobrando na lateral, solto da parede com sombra. `scripts/quadro-glb.py … --sem-moldura`; a peça `beirada` no .glb diz ao app para não pôr moldura.
 - TRIBUTÁRIO, INTENSIVO II, AULA 1: a PRIMEIRA obra é "A Condição Humana" (Magritte), sem moldura (`tributario-2#100`). As próximas entram depois dela em `obras-apostila.json`.
 - NÚMERO DA SALA: a contagem não volta ao 1 ao trocar de Intensivo. O II continua de onde o I parou (Constitucional: I = 1 a 14, II = 15 em diante), em todas as galerias (`salasAntes`).
+
+## Esferas dos conceitos (26/12, ideia do usuário; ainda não montada)
+- Certos conceitos não ganham obra própria: ficam DENTRO de uma esfera de vidro, FLUTUANDO perto da obra a que se ligam.
+- Esferas guardadas em `public/modelos/esferas` (LEIA-ME diz qual usar: `Sphere_004`).
+- Falta o usuário dizer quais conceitos, o que vai dentro de cada um e perto de qual obra.

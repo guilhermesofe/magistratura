@@ -27,3 +27,5 @@ public/galerias/salas/portal-*.glb filter=lfs diff=lfs merge=lfs -text
 public/galerias/salas/fundacao-*.glb filter=lfs diff=lfs merge=lfs -text
 public/galerias/salas/arvore-*.glb filter=lfs diff=lfs merge=lfs -text
 public/modelos/fontes/*.glb filter=lfs diff=lfs merge=lfs -text
+public/modelos/esferas/** filter=lfs diff=lfs merge=lfs -text
+public/modelos/esferas/*.md !filter !diff !merge text
