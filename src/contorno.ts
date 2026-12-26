@@ -15,6 +15,15 @@ export function resumirTraco(pts: P2[], max = 48): P2[] {
 /** Traço grande o bastante para ser um contorno (e não um clique). */
 export const tracoValido = (pts: P2[]) => { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]); return pts.length > 4 && Math.max(...xs) - Math.min(...xs) > 10 && Math.max(...ys) - Math.min(...ys) > 10; };
 
+export type Forma = "livre" | "redondo" | "quadrado" | "retangulo";
+/** Forma pronta puxada de um canto (a) até o outro (b). Cada quina vai DUAS vezes: na curva suave de caminhoFechado, ponto repetido vira canto vivo
+ *  (assim se guarda igual ao contorno livre, e o celular desenha sem mudar nada). */
+export function formaPuxada(f: Exclude<Forma, "livre">, a: P2, b: P2): P2[] {
+  let dx = b[0] - a[0], dy = b[1] - a[1];
+  if (f !== "retangulo") { const l = Math.max(Math.abs(dx), Math.abs(dy)); dx = dx < 0 ? -l : l; dy = dy < 0 ? -l : l; }
+  if (f === "redondo") return Array.from({ length: 32 }, (_, i): P2 => { const t = (i * Math.PI) / 16; return [a[0] + (dx / 2) * (1 + Math.cos(t)), a[1] + (dy / 2) * (1 + Math.sin(t))]; });
+  return ([[0, 0], [1, 0], [1, 1], [0, 1]] as const).flatMap(([x, y]): P2[] => { const q: P2 = [a[0] + dx * x, a[1] + dy * y]; return [q, [...q]]; });
+}
 /** Curva fechada e suave pelos pontos. */
 export function caminhoFechado(p: P2[]): string {
   const m = (a: P2, b: P2) => `${((a[0] + b[0]) / 2).toFixed(1)} ${((a[1] + b[1]) / 2).toFixed(1)}`;

@@ -8,12 +8,12 @@ import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { Maximize2, Minimize2 } from "lucide-react";
-import { montarCavalete, vestirQuadro } from "../molduras";
+import { Circle, Lasso, RectangleHorizontal, Square, Maximize2, Minimize2 } from "lucide-react";
+import { telaClara, montarCavalete, vestirQuadro } from "../molduras";
 import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
 import { Destaque } from "./Destaque";
-import { contornosDe, guardarContornos, pintarDestaque, prenderNaObra, resumirTraco, tracoValido, type P2, type P3 } from "../contorno";
+import { caminhoFechado, contornosDe, formaPuxada, guardarContornos, pintarDestaque, prenderNaObra, resumirTraco, tracoValido, type Forma, type P2, type P3 } from "../contorno";
 import { AdesivosNaObra, type CenaAdesivos } from "./AdesivosNaObra";
 import { colarNaPeca, lugarDoAdesivo, type Adesivo } from "../adesivos";
 import { CampoTitulo } from "./TituloDaObra";
@@ -90,6 +90,8 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
       // QUADRO: moldura escolhida pela pintura e, em pé no chão, um CAVALETE (o topo do quadro encosta na trava de cima)
       const q = await vestirQuadro(grupo).catch(() => null);
       if (!vivo) return;
+      // a pintura com a cor da própria imagem, como na galeria: a luz quente do holofote deixava o céu azul creme
+      if (q) grupo.traverse((m) => { const ms = m as THREE.Mesh, mapa = ms.isMesh && /tela$/.test(ms.name) ? (ms.material as THREE.MeshStandardMaterial).map : null; if (mapa?.image) ms.material = telaClara(mapa); });
       let giro = giro0;
       const base = new THREE.Group(); cena.add(base);
       if (q) {
@@ -217,25 +219,35 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
   );
 }
 
-/** Desenhar o contorno: arrasta-se uma vez em volta da parte e solta. Só risca a linha na tela (leve); a conta é feita ao soltar. */
+const FORMAS = [["livre", "Livre", Lasso], ["redondo", "Redondo", Circle], ["quadrado", "Quadrado", Square], ["retangulo", "Retângulo", RectangleHorizontal]] as const;
+/** Desenhar o contorno: livre (arrasta-se uma vez em volta da parte) ou uma forma pronta (puxa-se de um canto ao outro). Só risca a linha na tela (leve); a conta é feita ao soltar. */
 function Tracar({ n, cor, onFim }: { n: number; cor: string; onFim: (pts: P2[] | null) => void }) {
-  const pts = useRef<P2[]>([]), linha = useRef<SVGPolylineElement>(null), fim = useRef(onFim); fim.current = onFim;
+  const pts = useRef<P2[]>([]), linha = useRef<SVGPolylineElement>(null), curva = useRef<SVGPathElement>(null), canto = useRef<P2 | null>(null), fim = useRef(onFim); fim.current = onFim;
+  const [forma, setForma] = useState<Forma>(() => FORMAS.find(([f]) => f === localStorage.getItem("obra.forma"))?.[0] ?? "livre"); // lembra a última usada
   useEffect(() => { // Esc cancela só o contorno (não fecha a obra nem a apostila)
     const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); fim.current(null); } };
     window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true);
   }, []);
+  const limpa = () => { pts.current = []; canto.current = null; linha.current?.points.clear(); curva.current?.setAttribute("d", ""); };
   const junta = (e: React.PointerEvent<HTMLDivElement>) => {
     const b = e.currentTarget.getBoundingClientRect(), p: P2 = [e.clientX - b.left, e.clientY - b.top], u = pts.current[pts.current.length - 1];
+    if (forma !== "livre") { canto.current ??= p; pts.current = formaPuxada(forma, canto.current, p); curva.current?.setAttribute("d", caminhoFechado(pts.current)); return; }
     if (u && Math.hypot(p[0] - u[0], p[1] - u[1]) < 3) return;
     pts.current.push(p); const s = linha.current; if (s?.ownerSVGElement) { const q = s.ownerSVGElement.createSVGPoint(); q.x = p[0]; q.y = p[1]; s.points.appendItem(q); }
   };
   return (
     <div data-tracar className="absolute inset-0 z-30 cursor-crosshair touch-none select-none"
-      onPointerDown={(e) => { e.stopPropagation(); e.preventDefault(); e.currentTarget.setPointerCapture(e.pointerId); pts.current = []; linha.current?.points.clear(); junta(e); }}
+      onPointerDown={(e) => { e.stopPropagation(); if (e.button) return; e.preventDefault(); e.currentTarget.setPointerCapture(e.pointerId); limpa(); junta(e); }}
       onPointerMove={(e) => { if (pts.current.length) junta(e); }} onPointerCancel={() => onFim(null)}
-      onPointerUp={() => { const p = pts.current; if (tracoValido(p)) onFim(resumirTraco(p)); else { pts.current = []; linha.current?.points.clear(); } }}>
-      <svg className="absolute inset-0 h-full w-full"><polyline ref={linha} fill="rgba(255,255,255,0.12)" stroke={cor} strokeWidth={2.5} strokeLinejoin="round" strokeLinecap="round" /></svg>
-      <div className="absolute left-1/2 top-4 -translate-x-1/2 rounded bg-black/70 px-3 py-1.5 text-[13px] text-white">Arraste em volta da parte que o nº {n} explica e solte · Esc cancela</div>
+      onPointerUp={() => { const p = pts.current; if (!p.length) return; if (tracoValido(p)) onFim(resumirTraco(p)); else limpa(); }}>
+      <svg className="absolute inset-0 h-full w-full" fill="rgba(255,255,255,0.12)" stroke={cor} strokeWidth={2.5} strokeLinejoin="round" strokeLinecap="round"><polyline ref={linha} /><path ref={curva} /></svg>
+      <div className="absolute left-1/2 top-4 flex -translate-x-1/2 flex-col items-center gap-2 rounded-lg bg-black/75 px-3 py-2 text-[13px] text-white">
+        <div className="flex gap-1" onPointerDown={(e) => e.stopPropagation()} onPointerUp={(e) => e.stopPropagation()}>
+          {FORMAS.map(([f, nome, Icone]) => <button key={f} aria-pressed={forma === f} onClick={() => { limpa(); setForma(f); localStorage.setItem("obra.forma", f); }}
+            className={`flex cursor-pointer items-center gap-1.5 rounded px-2.5 py-1 ${forma === f ? "bg-[#fffbf3] text-[#2b2520]" : "text-white/85 hover:bg-white/15 hover:text-white"}`}><Icone size={14} />{nome}</button>)}
+        </div>
+        <span className="whitespace-nowrap">{forma === "livre" ? `Arraste em volta da parte que o nº ${n} explica e solte` : `Puxe de um canto ao outro da parte que o nº ${n} explica e solte`} · Esc cancela</span>
+      </div>
     </div>
   );
 }
