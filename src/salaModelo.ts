@@ -23,6 +23,8 @@ export interface SalaNova {
   janela?: { olha: number; meio: number; abre: [number, number] };
   /** água da sala (canaletas, espelhos): material feito com as fotos do usuário */
   agua?(paraSala: { value: THREE.Matrix4 }, seixo: THREE.Texture, ceu: THREE.Texture, ondas: THREE.Texture): THREE.ShaderMaterial;
+  /** placas da ardósia de veios soltos: largura e altura */
+  xisto?: [number, number];
   /** feixe de luz no ar */
   raio?(paraSala: { value: THREE.Matrix4 }): THREE.ShaderMaterial;
   construir(g: THREE.Group, mats: Pecas, op: { primeira: boolean; ultima: boolean }, expositores: (p: Pedreiro, l: Expositor[]) => void): void;

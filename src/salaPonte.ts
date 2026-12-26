@@ -4,46 +4,50 @@ import { Pedreiro, type V3 } from "./pedreiro";
 import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, SOMBRA_DE_CAIXA, teto, trecho, vaoDaPorta, type Expositor, type SalaNova } from "./salaModelo";
 
 const X = 8, C = 28, TETO = 8, CEU = 9.4, CLAR = { x: 2.3, z0: -1.1 }; // claraboia: meia-largura e onde começa (vai até o fundo)
-const NAVE = { x: 2.9, z: -1.9, t: 0.46, h: 0.15, n: 4 }, FUNDO = -NAVE.h * NAVE.n; // beira do platô, começo, piso de cada degrau, espelho e quantos
-const PONTE = { x: 3.2, z0: -7.4, z1: -10.2, y: 0.15, e: 0.27 }, PILARES = [-0.62, 0, 0.62];
-const VIGA = { y: 5.8, z0: -11.8, z1: -13.9 };
-const ALC = { z0: -13, z1: -14.5, x: 8.9 }, XR = 7.6; // o recuo de luz na parede de travertino; dali para o fundo a parede avança
+const NAVE = { x: 2.8, z: -1.9, t: 0.44, h: 0.15, n: 4 }, FUNDO = -NAVE.h * NAVE.n; // beira do platô, começo, piso de cada degrau, espelho e quantos
+const PONTE = { x: 2.95, z0: -10, z1: -12.9, y: 0.15, e: 0.27 }, PILARES = [-0.55, 0, 0.55];
+const VIGA = { y: 5.8, z0: -13.6, z1: -15.6 };
+const ALC = { z0: -14, z1: -15.6, x: 8.9 }, XR = 7.6; // o recuo de luz na parede de travertino; dali para o fundo a parede avança
 const NICHO = { x0: 3.7, x1: 7.0, h: 3.9, fundo: 1.5 };
 const PORTA = { z: -24.4, y: 0 };
-const PEDESTAIS: Expositor[] = [...[-1, 1].map((s) => ({ x: s * 5.15, z: -4.7, w: 1.4, d: 2.6, h: 0.46 })), ...[-1, 1].map((s) => ({ x: s * 4.6, z: -20.6, w: 1.6, d: 1.2, h: 0.42 }))];
+const PEDESTAIS: Expositor[] = [...[-1, 1].map((s) => ({ x: s * 4.0, z: -6.5, w: 1.25, d: 2.1, h: 0.46 })), ...[-1, 1].map((s) => ({ x: s * 4.4, z: -20.8, w: 1.6, d: 1.2, h: 0.42 }))];
 
 const caixa = (x: number, y0: number, y1: number, z0: number, z1: number) => `vec3(0.0, ${f((y0 + y1) / 2)}, ${f((z0 + z1) / 2)}), vec3(${f(x)}, ${f((y1 - y0) / 2)}, ${f(Math.abs(z0 - z1) / 2)})`;
 const LUZ = `${LUZ_COMUM}${SOMBRA_DE_CAIXA}
 const vec3 S = vec3(0.700, 0.520, 0.490);
 vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
-  float ax = abs(p.x), piso = smoothstep(0.6, 0.9, g.y), base = ax < ${f(NAVE.x)} && p.z < ${f(NAVE.z)} ? ${f(FUNDO)} : 0.0;
-  float ceu = tiraDeCeu(p, n, vec2(clamp(p.x, -1.4, 1.4), ${f(TETO + 0.6)}), 4.4) * mix(1.0, 0.72, smoothstep(-0.6, -2.5, p.z) * 0.0 + borda(p.y - ${f(VIGA.y)}, 0.3));
-  ceu *= 1.0 - 0.45 * piso * borda(1.6 - abs(p.z - ${f((VIGA.z0 + VIGA.z1) / 2)}), 1.2); // embaixo da viga
-  vec3 total = vec3(1.0, 0.98, 0.95) * ceu * 0.95 + vec3(1.0, 0.96, 0.90) * (0.25 + 0.10 * clamp(-n.y, 0.0, 1.0) + 0.06 * clamp(n.z, 0.0, 1.0));
-  total += vec3(1.0, 0.98, 0.94) * 0.85 * smoothstep(${f(TETO - 0.03)}, ${f(TETO + 0.5)}, p.y) * step(ax, ${f(CLAR.x + 0.05)});
-  if (p.z < ${f(-C + 0.05)} && g.z > 0.5) total += vec3(1.0, 0.98, 0.94) * 0.55 * smoothstep(3.5, ${f(TETO)}, p.y) * borda(3.2 - ax, 1.2); // a luz lava o alto da parede do fundo
-  vec3 q = p + S * ((${f(TETO)} - p.y) / S.y), a = p + S * (max(${f(CEU)} - p.y, 0.0) / S.y); float s = 0.03 + 0.012 * max(${f(TETO)} - p.y, 0.0);
-  float sol = borda(${f(CLAR.x)} - abs(q.x), s) * borda(${f(CLAR.z0)} - q.z, s) * borda(${f(CLAR.x + 0.55)} - a.x, s) * step(0.02, dot(g, S));
-  if (p.y < 0.02 && p.z > ${f(-C + 0.03)}) { float u = p.z * 0.80 + p.x * 0.60, w = abs(p.x + 0.3); sol = borda(2.0 - abs(mod(-u, 6.6) - 2.9), 0.10) * borda(3.7 - w, 0.12) * borda(-p.z - 0.6, 0.3) * mix(0.45, 1.0, piso); } // no piso: manchas em diagonal, como na imagem
-  sol *= (1.0 - tapa(p, S, ${caixa(X, VIGA.y, TETO + 0.3, VIGA.z0, VIGA.z1)})) * (1.0 - tapa(p, S, ${caixa(PONTE.x, PONTE.y - PONTE.e, PONTE.y - 0.02, PONTE.z0, PONTE.z1)}));
-  total += vec3(1.0, 0.88, 0.70) * 1.5 * sol * clamp(dot(n, S) * 1.5, 0.0, 1.2);
-  float noRecuo = step(6.0, p.x) * borda(${f((ALC.z0 - ALC.z1) / 2)} - abs(p.z - ${f((ALC.z0 + ALC.z1) / 2)}), 0.03) * step(${f(XR + 0.02)}, p.x); // o recuo da direita: sol da tarde, em diagonal
-  total += vec3(1.0, 0.86, 0.62) * noRecuo * (0.25 + 1.15 * borda(3.6 - p.y + (p.x - ${f(X)}) * 2.6, 0.10)) * (1.0 - 0.4 * piso);
-  if (p.z < ${f(-C - 0.02)}) total = vec3(1.0, 0.86, 0.68) * (0.10 + 0.55 * exp(-(${f(NICHO.h)} - p.y) / 1.1) + 0.25 * piso) * mix(1.0, 0.5, smoothstep(${f(-C)}, ${f(-C - NICHO.fundo)}, p.z)); // o nicho, separado e quase no escuro
+  float ax = abs(p.x), piso = smoothstep(0.6, 0.9, g.y), forro = smoothstep(0.6, 0.9, -g.y), base = ax < ${f(NAVE.x)} && p.z < ${f(NAVE.z)} ? ${f(FUNDO)} : 0.0, fundo = step(p.z, ${f(-C + 0.05)}) * step(0.5, g.z);
+  float naViga = step(${f(VIGA.y - 0.02)}, p.y) * step(p.z, ${f(VIGA.z0 + 0.03)}) * step(${f(VIGA.z1 - 0.03)}, p.z) * step(ax, ${f(X - 0.05)});
+  float ceu = tiraDeCeu(p, n, vec2(clamp(p.x, -1.4, 1.4), ${f(TETO + 0.6)}), 4.4) * (1.0 - 0.55 * piso * borda(1.6 - abs(p.z - ${f((VIGA.z0 + VIGA.z1) / 2)}), 1.2));
+  vec3 total = vec3(1.0, 0.97, 0.92) * ceu * mix(0.72, 0.34, piso) + vec3(1.0, 0.98, 1.0) * 0.31;
+  total *= mix(vec3(1.0), vec3(0.98, 0.90, 0.78), forro); // o forro fica escuro e quente
+  if (g.x > 0.5 && p.x < ${f(-X + 0.2)}) total *= 1.08; // o claro do travertino volta para a ardósia
+  if (fundo > 0.5) { total *= vec3(0.60, 0.55, 0.49); float t = borda(${f(CLAR.x + 0.9)} - abs(p.x - 0.35 * (p.y - 7.0)), 1.6); total += vec3(0.98, 0.99, 1.0) * t * (0.20 + 1.05 * smoothstep(1.0, ${f(TETO)}, p.y)); } // a claraboia lava o meio da parede do fundo
+  if (naViga > 0.5) total *= vec3(0.92, 0.86, 0.80);
+  total += vec3(1.0, 0.98, 0.94) * 1.1 * smoothstep(${f(TETO - 0.03)}, ${f(TETO + 0.5)}, p.y) * step(ax, ${f(CLAR.x + 0.05)});
+  vec3 q = p + S * ((${f(TETO)} - p.y) / S.y), a = p + S * (max(${f(CEU)} - p.y, 0.0) / S.y); float s = 0.05 + 0.022 * max(${f(TETO)} - p.y, 0.0);
+  float sol = borda(${f(CLAR.x)} - abs(q.x), s) * borda(-3.0 - q.z, s) * borda(${f(CLAR.x + 0.55)} - a.x, s) * step(0.02, dot(g, S)) * (1.0 - tapa(p, S, ${caixa(X, VIGA.y, TETO + 0.3, VIGA.z0, VIGA.z1)}));
+  if (p.y < 0.2 && p.z > ${f(-C + 0.03)}) { // no piso: uma faixa de sol em diagonal, da esquerda para a direita, como na imagem (e outra, fraca, depois da ponte)
+    float u = p.z - 0.62 * p.x, w = borda(p.x + 4.4, 0.35) * borda(3.1 - p.x, 0.25); sol = (borda(0.98 - abs(u + 7.0), 0.12) + 0.7 * borda(1.5 - abs(u + 19.0), 0.15)) * w * mix(0.35, 1.0, piso) * step(p.y, ${f(PONTE.y - 0.05)});
+    sol += 0.75 * piso * borda(0.62 - abs(p.z + 14.7 + (p.x - 8.0) * 0.12), 0.12) * smoothstep(4.0, 7.6, p.x); }
+  total += vec3(1.0, 0.88, 0.72) * sol * clamp(dot(n, S) * 1.5, 0.0, 1.2) * (g.x > 0.5 ? 0.98 : fundo > 0.5 ? 1.15 : 1.75);
+  float noRecuo = step(6.0, p.x) * borda(${f((ALC.z0 - ALC.z1) / 2)} - abs(p.z - ${f((ALC.z0 + ALC.z1) / 2)}), 0.03) * step(${f(XR + 0.02)}, p.x) * step(0.05, p.y); // o recuo da direita: sol da tarde, em diagonal
+  total += vec3(1.0, 0.86, 0.62) * noRecuo * (0.12 + 1.45 * borda(2.9 - p.y + (p.x - ${f(X)}) * 1.9 + (p.z - ${f(ALC.z0)}) * -0.9, 0.12));
+  if (p.z < ${f(-C - 0.02)}) total = vec3(1.0, 0.86, 0.68) * (0.12 + 0.75 * exp(-(${f(NICHO.h)} - p.y) / 1.1) + 0.25 * piso) * mix(1.0, 0.6, smoothstep(${f(-C)}, ${f(-C - NICHO.fundo)}, p.z)); // o nicho, separado e quase no escuro
   float parede = p.x > 0.0 && p.z < ${f(ALC.z1)} ? ${f(XR)} : ${f(X)}, naFita = smoothstep(${f(X - 3.4)}, ${f(X - 0.9)}, ax) * step(p.z, -0.05) * step(${f(-C)}, p.z) * (1.0 - step(p.x, 0.0) * borda(0.98 - abs(p.z - ${f(PORTA.z)}), 0.05)) * (1.0 - noRecuo);
-  total += fitaAmbar(max(parede - 0.04 - ax, 0.0), max(p.y, 0.0), n, -n.x * sign(p.x)) * naFita * 1.4;
+  total += fitaAmbar(max(parede - 0.04 - ax, 0.0), max(p.y, 0.0), n, -n.x * sign(p.x)) * naFita * (p.x < 0.0 ? 1.5 : 0.75) * (1.0 - 0.3 * piso) * (1.0 - fundo);
   total *= 1.0 - 0.3 * (1.0 - piso) * (1.0 - naFita) * exp(-max(p.y - base, 0.0) / 0.35);
-  if (base < 0.0 && piso > 0.5 && p.y < 0.05) { float beira = min(${f(NAVE.x)} - ax, ${f(NAVE.z)} - p.z), k = clamp(floor(beira / ${f(NAVE.t)}), 0.0, ${f(NAVE.n - 1)}); total *= 1.0 - 0.34 * exp(-max(beira - k * ${f(NAVE.t)}, 0.0) / 0.14); } // sombra no canto de cada degrau
+  if (base < 0.0 && piso > 0.5 && p.y < 0.05) { float beira = min(${f(NAVE.x)} - ax, ${f(NAVE.z)} - p.z), k = clamp(floor(beira / ${f(NAVE.t)}), 0.0, ${f(NAVE.n - 1)}); total *= 1.0 - 0.3 * exp(-max(beira - k * ${f(NAVE.t)}, 0.0) / 0.14); } // sombra no canto de cada degrau
   vec2 b = abs(vec2(p.x, p.z - ${f((PONTE.z0 + PONTE.z1) / 2)})) - vec2(${f(PONTE.x)}, ${f((PONTE.z0 - PONTE.z1) / 2)}); // embaixo da ponte
-  if (p.y < ${f(PONTE.y - 0.05)}) total *= 1.0 - 0.75 * borda(-max(b.x, b.y), 0.3) * (1.0 - step(abs(g.y), 0.5) * step(${f(PONTE.y - PONTE.e)}, p.y));
-  if (piso > 0.5 && abs(p.y) < 0.1) { ${PEDESTAIS.map((e) => `total *= 1.0 - 0.55 * exp(-length(max(abs(p.xz - vec2(${f(e.x)}, ${f(e.z)})) - vec2(${f(e.w / 2)}, ${f(e.d / 2)}), 0.0)) / 0.22);`).join(" ")} }
-  if (abs(g.y) < 0.4 && p.y > 0.03 && p.y < 0.44 && ax < 6.0 && ax > 3.5 && p.z < -0.5 && p.z > ${f(-C + 0.5)}) total *= 0.62; // os lados dos pedestais
+  if (p.y < ${f(PONTE.y - 0.05)}) total *= 1.0 - 0.75 * borda(-max(b.x, b.y), 0.3) * (1.0 - step(abs(g.y), 0.5) * step(${f(PONTE.y - PONTE.e)}, p.y)); else if (max(b.x, b.y) < 0.02 && p.y < 0.3) total = total * 2.6 + 0.35; // o corten da ponte pega a claraboia
+  if (piso > 0.5 && abs(p.y) < 0.1) { ${PEDESTAIS.map((e) => `total *= 1.0 - 0.6 * exp(-length(max(abs(p.xz - vec2(${f(e.x)}, ${f(e.z)})) - vec2(${f(e.w / 2)}, ${f(e.d / 2)}), 0.0)) / 0.2);`).join(" ")} }
+  if (p.y > 0.2 && p.y < 0.5 && ax < 6.0 && ax > 3.2 && p.z < -0.5 && p.z > ${f(-C + 0.5)}) total *= abs(g.y) < 0.4 ? 0.75 : 0.62; // os pedestais
   return total * 3.14159;
 }`;
 /** Os degraus são uma rampa lisa para quem anda. */
 const desce = (x: number, z: number) => { const b = Math.min(NAVE.x - Math.abs(x), NAVE.z - z); return FUNDO * Math.min(1, Math.max(0, (b + 0.12) / (NAVE.t * (NAVE.n - 1) + 0.24))) || 0; };
 export const PONTE_S10: SalaNova = {
-  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 0.4, veioCorrido: true, travertino: [2.9, 2.05, 0],
+  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 4.93, xisto: [1.55, 2.67], veioCorrido: true, travertino: [2.9, 2.05, 0],
   piso(x, z, m = 0.42) {
     if (noVao(x, z, X, PORTA.z, m)) return 0;
     if (z > -m || z < -C + m || x < -X + m || x > (z < ALC.z1 + m ? XR : X) - m || PEDESTAIS.some((e) => perto(x, z, e))) return null;
@@ -52,7 +56,7 @@ export const PONTE_S10: SalaNova = {
     return desce(x, z);
   },
   lugares: [
-    { x: -X, z: -4.7, nx: 1, y: 0 }, { x: X, z: -4.7, nx: -1, y: 0 }, { x: -X, z: -10, nx: 1, y: 0 }, { x: X, z: -10, nx: -1, y: 0 }, { x: 0, z: -C, nx: 0, y: FUNDO }, { x: -X, z: -15.4, nx: 1, y: 0 }, { x: XR, z: -17.6, nx: -1, y: 0 }, { x: -X, z: -20.4, nx: 1, y: 0 }, { x: XR, z: -23.2, nx: -1, y: 0 },
+    { x: -X, z: -6, nx: 1, y: 0 }, { x: X, z: -6, nx: -1, y: 0 }, { x: -X, z: -11, nx: 1, y: 0 }, { x: X, z: -11.2, nx: -1, y: 0 }, { x: 0, z: -C, nx: 0, y: FUNDO }, { x: -X, z: -16.2, nx: 1, y: 0 }, { x: XR, z: -18.4, nx: -1, y: 0 }, { x: -X, z: -21, nx: 1, y: 0 }, { x: XR, z: -23.8, nx: -1, y: 0 },
     { x: -5.4, z: -C, nx: 0, y: 0 }, { x: -4.6, z: 0, nx: 0, y: 0 }, { x: 4.6, z: 0, nx: 0, y: 0 },
   ].map((l) => ({ ...l, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.nx ? Math.sign(l.x) * 4.6 : l.x, l.nx && l.z < VIGA.z0 + 1.4 && l.z > VIGA.z1 - 1.8 ? VIGA.y : TETO, l.nx ? l.z : l.z ? l.z + 2.8 : -2.8] as V3, forca: 80, alcance: 13 })),
   construir(g, mats, op, expositores) {
