@@ -68,7 +68,7 @@ export function materiaisDaAgua(noite: boolean) {
   const tempo = { value: 0 }, com = <T extends THREE.Material>(m: T, tx: Record<string, THREE.Texture>) => Object.assign(m, tx); // as fotos penduradas no material são baixadas com as outras da sala
   /** peixes: a água deixa ver o que nada logo abaixo; sem peixe por cima do fundo, a cor é exatamente a mesma. raso: ondas baixas (espelhos e taças). */
   const superficie = (gotas: THREE.Vector3[], peixes = false, raso = false) => com(new THREE.ShaderMaterial({
-    defines: peixes ? { PEIXES: "" } : {}, ...(peixes ? { transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor } : {}),
+    defines: peixes ? { PEIXES: "", BRILHO: "0.3" } : { BRILHO: "1.0" }, ...(peixes ? { transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor } : {}),
     uniforms: { t: tempo, viva: { value: viva }, ondas: { value: ondas }, gotas: { value: Array.from({ length: 12 }, (_, i) => gotas[i] ?? new THREE.Vector3(0, 0, 0)) }, noite: { value: noite ? 1 : 0 } },
     vertexShader: ANIMACAO + "varying vec3 vW; varying vec2 vL; void main(){ vL = position.xz; vec4 w = modelMatrix * vec4(position, 1.0); w.y += aguaViva(w.xz / 1.7).z * " + (raso ? "0.006" : "0.03") + " + " + (peixes && !raso ? "0.022" : "0.0") + "; vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }",
     fragmentShader: ANIMACAO + `uniform float noite; uniform sampler2D ondas; uniform vec3 gotas[12]; varying vec3 vW; varying vec2 vL;
@@ -80,9 +80,9 @@ void main(){
   vec3 N = normalize(vec3(-n.x, 1.0, -n.y)), V = normalize(cameraPosition - vW);
   float rede = exp(-abs(a.z + b.z - 1.0 + viva1.z * 0.25) * 11.0), crista = clamp(viva1.z * 0.5 + (a.z + b.z - 1.0) * 1.2, 0.0, 1.0);
   vec3 cor = mix(MAR_FUNDO, MAR_CRISTA, crista) + rede * vec3(0.012, 0.035, 0.055); // o azul do mar da sala 20, em todas as salas
-  vec3 R = reflect(-V, N); float F = 0.04 + 0.96 * pow(1.0 - max(dot(N, V), 0.0), 5.0); F = clamp(F * 0.8 + (smoothstep(0.012, 0.0, abs(a.x + b.y - 1.0 + viva1.x * 0.35) - 0.03) * 0.16 + smoothstep(0.30, 0.42, n.x + n.y) * 0.25) * (0.35 + 0.65 * crista), 0.0, 0.75); // riscos claros nas dobras das ondas
+  vec3 R = reflect(-V, N); float F = 0.04 + 0.96 * pow(1.0 - max(dot(N, V), 0.0), 5.0); F = clamp(F * 0.8 + (smoothstep(0.012, 0.0, abs(a.x + b.y - 1.0 + viva1.x * 0.35) - 0.03) * 0.16 + smoothstep(0.30, 0.42, n.x + n.y) * 0.25) * (0.35 + 0.65 * crista) * BRILHO, 0.0, 0.75); // riscos claros nas dobras das ondas
   vec3 sala = mix(mix(vec3(0.74, 0.72, 0.80), vec3(0.42, 0.56, 0.84), smoothstep(0.05, 0.6, R.y)), mix(vec3(0.05, 0.03, 0.02), vec3(0.05, 0.09, 0.22), smoothstep(0.1, 0.6, R.y)), noite);
-  float brilho = pow(max(dot(R, normalize(vec3(0.35, 0.8, -0.45))), 0.0), 160.0) + pow(max(dot(R, normalize(vec3(-0.5, 0.55, -0.6))), 0.0), 220.0);
+  float brilho = pow(max(dot(R, normalize(vec3(0.35, 0.8, -0.45))), 0.0), 160.0) + pow(max(dot(R, normalize(vec3(-0.5, 0.55, -0.6))), 0.0), 220.0); brilho *= BRILHO;
   gl_FragColor = vec4(mix(cor, sala, F) + brilho * vec3(1.0, 0.93, 0.8) * 0.9, 1.0);
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
@@ -119,7 +119,28 @@ void main(){ float M = length(vD), Q = M + vG.x + 1.0; vec2 q = (gl_PointCoord -
   float a = (1.0 - smoothstep(vG.x - 0.5, vG.x + 0.6, d)) * vG.y; if (a < 0.01) discard;
   float luz = smoothstep(0.1, -0.7, (q.x + q.y) / (vG.x + 0.01) * 0.6); vec3 c = mix(vec3(0.56, 0.62, 0.67), vec3(1.0), clamp(luz + step(0.45, vG.z) * 0.6, 0.0, 1.0)); // umas pegam a luz, outras só se adivinham
   gl_FragColor = vec4(c * mix(1.0, 0.8, noite), a * 0.62);${FIM}` });
-  const fundo = new THREE.ShaderMaterial({ vertexShader: "void main(){ gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }", fragmentShader: "void main(){ gl_FragColor = vec4(0.035, 0.085, 0.17, 1.0);" + FIM }); // o azul debaixo dos peixes: MAR_FUNDO
+  // FUNDO DE PEDRAS ROLADAS (26/12, modelo do usuário): visto através da água, na profundidade em que estaria: o olhar entorta ao entrar na água e segue até as pedras ou até a parede do tanque; quanto mais fundo, mais azul (MAR_FUNDO)
+  const pedras = new THREE.Texture(); pedras.userData.url = "/galerias/salas/civica/fundo-pedras.webp"; pedras.wrapS = pedras.wrapT = THREE.RepeatWrapping; pedras.colorSpace = THREE.SRGBColorSpace; pedras.anisotropy = 8;
+  /** a, b: meia-largura e meia-profundidade da água; redondo: a é o raio; fundura em metros; liso: sem pedras (a sala do mar) */
+  const fundo = (a: number, b: number, redondo: boolean, fundura: number, liso = false) => com(new THREE.ShaderMaterial({ defines: { ...(redondo ? { REDONDO: "" } : {}), ...(liso ? { LISO: "" } : {}) }, uniforms: { t: tempo, pedras: { value: pedras }, ondas: { value: ondas }, viva: { value: viva }, meia: { value: new THREE.Vector3(a, b, fundura) }, noite: { value: noite ? 1 : 0 } },
+    vertexShader: "varying vec3 vP, vC, vW; void main(){ vP = position; vC = (inverse(modelMatrix) * vec4(cameraPosition, 1.0)).xyz; vec4 w = modelMatrix * vec4(position, 1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }",
+    fragmentShader: ANIMACAO + `uniform sampler2D pedras, ondas; uniform vec3 meia; uniform float noite; varying vec3 vP, vC, vW;
+void main(){ vec3 cor = MAR_FUNDO;
+#ifndef LISO
+  vec2 o = aguaViva(vW.xz / 1.7).xy * 0.10 + (texture2D(ondas, vW.xz * 0.36 + t * vec2(0.020, 0.013)).xy - 0.5) * 0.10; // a onda balança o que se vê
+  vec3 d = refract(normalize(vP - vC), normalize(vec3(-o.x, 1.0, -o.y)), 0.752); float s = meia.z / max(-d.y, 0.2), chao = s;
+#ifdef REDONDO
+  float A = dot(d.xz, d.xz) + 1e-6, B = dot(vP.xz, d.xz), K = dot(vP.xz, vP.xz) - meia.x * meia.x; s = min(s, max(0.0, (-B + sqrt(max(B * B - A * K, 0.0))) / A));
+#else
+  vec2 q = (sign(d.xz) * meia.xy - vP.xz) / (d.xz + sign(d.xz) * 1e-5); s = min(s, max(0.0, min(q.x, q.y)));
+#endif
+  vec2 p = vW.xz + d.xz * chao; vec3 pd = texture2D(pedras, p / 1.5).rgb; float parede = smoothstep(0.0, 0.03, chao - s);
+  float r1 = texture2D(ondas, p * 0.9 + t * vec2(0.05, 0.03)).b, r2 = texture2D(ondas, p.yx * 1.1 - t * vec2(0.04, 0.05)).b; // a rede de luz que dança no fundo
+  pd *= 0.85 + 1.5 * exp(-abs(r1 + r2 - 1.0) * 14.0);
+  pd = mix(pd, vec3(0.42, 0.37, 0.29) * (1.0 - 0.5 * clamp(-d.y * s / meia.z, 0.0, 1.0)), parede); // a parede de pedra clara do tanque
+  cor = mix(pd * vec3(0.62, 0.86, 1.0) * mix(1.0, 0.6, noite), MAR_FUNDO, 1.0 - exp(-s * 1.5));
+#endif
+  gl_FragColor = vec4(cor, 1.0);` + FIM }), { pedras, ondas, viva });
   return { tempo, superficie, fundo, queda, quedaFina, gotas };
 }
 /** MAR da sala 20: em cima, o céu da foto 360°; do horizonte para baixo, mar de verdade, com as ondas do modelo "Water Export"
@@ -169,10 +190,10 @@ export function bica(p: THREE.Vector3, ate: THREE.Vector3, m: MateriaisDaAgua, r
   g.add(fio(p, v, T, r, 0.028, m.queda), respingos([{ p, v, T, n: 30, abre: 0.05 }, { p: ate, v: new THREE.Vector3(0, 1.3, 0), T: 0.265, n: 60, abre: 0.5, anel: 0.025 }, { p: ate, v: new THREE.Vector3(0, 0.7, 0), T: 0.143, n: 50, abre: 0.6, anel: 0.03 }], m.gotas)); g.traverse((o) => { o.raycast = () => {}; }); return g;
 }
 /** Monta a água no lugar. pedra: bordas e taças; filete: o friso de latão. */
-export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pedra: THREE.Material, filete: THREE.Material, /** a água de baixo tem peixes */ peixes = false) {
+export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pedra: THREE.Material, filete: THREE.Material, /** a água de baixo tem peixes */ peixes = false, /** sala do mar: fundo só azul */ mar = false) {
   const g = new THREE.Group(); g.position.set(a.x, a.t === "tanque" ? a.y ?? 0 : 0, a.z); const voos: Voo[] = [];
   const caixa = (w: number, h: number, d: number, x: number, y: number, z: number, mt = pedra) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mt); b.position.set(x, y, z); b.receiveShadow = true; g.add(b); };
-  const embaixo = (s: THREE.Mesh, forma: THREE.BufferGeometry) => { s.renderOrder = -1; const f = new THREE.Mesh(forma, m.fundo); f.position.y = s.position.y - 0.024; g.add(f); };
+  const embaixo = (s: THREE.Mesh, forma: THREE.BufferGeometry, mt: THREE.Material) => { s.renderOrder = -1; const f = new THREE.Mesh(forma, mt); f.position.y = s.position.y - 0.024; g.add(f); };
   const jorrar = (j: Jato, y: number) => { const p = new THREE.Vector3(j.x, y, j.z), vy = Math.sqrt(2 * G * j.alto);
     if (j.ate) { const T = (2 * vy) / G, v = new THREE.Vector3((j.ate[0] - j.x) / T, vy, (j.ate[1] - j.z) / T); g.add(fio(p, v, T, 0.011, 0.02, m.queda)); voos.push({ p, v, T, n: 45, abre: 0.06 }, { p: new THREE.Vector3(j.ate[0], y, j.ate[1]), v: new THREE.Vector3(0, 0.9, 0), T: 1.8 / G, n: 28, abre: 0.4, anel: 0.02 }); }
     else { g.add(fio(p, new THREE.Vector3(0, vy, 0), vy / G, 0.012, 0.005, m.queda)); voos.push({ p, v: new THREE.Vector3(0, vy, 0), T: (2 * vy) / G, n: Math.round(140 + 160 * j.alto), abre: 0.2 }); } };
@@ -184,10 +205,10 @@ export function montarAgua(sala: THREE.Object3D, a: Agua, m: MateriaisDaAgua, pe
     const plano = new THREE.PlaneGeometry(w - 2 * B, d - 2 * B, Math.ceil(w * 7), Math.ceil(d * 7)).rotateX(-Math.PI / 2);
     if (a.vao) { const q = plano.getAttribute("position"), ix = plano.getIndex()!, r = a.vao / 2, dentro = (k: number) => Math.abs(q.getX(k)) < r && Math.abs(q.getZ(k)) < r, l: number[] = [];
       for (let k = 0; k < ix.count; k += 3) { const t = [ix.getX(k), ix.getX(k + 1), ix.getX(k + 2)]; if (!t.every(dentro)) l.push(...t); } plano.setIndex(l); }
-    const s = new THREE.Mesh(plano, m.superficie(cai, peixes, h < 0.15)); s.position.y = y; g.add(s); if (peixes) embaixo(s, plano); js.forEach((j) => jorrar(j, y));
+    const s = new THREE.Mesh(plano, m.superficie(cai, peixes, h < 0.15)); s.position.y = y; g.add(s); if (peixes) embaixo(s, plano, m.fundo(w / 2 - B, d / 2 - B, false, h < 0.15 ? 0.22 : 0.4, mar)); js.forEach((j) => jorrar(j, y));
   } else {
     const R = a.R, torno = (p: [number, number][]) => { const t = new THREE.Mesh(new THREE.LatheGeometry(p.map(([r, y]) => new THREE.Vector2(r, y)), 64), pedra); t.castShadow = t.receiveShadow = true; g.add(t); };
-    const disco = (r: number, y: number, gs: THREE.Vector3[]) => { const bacia = peixes && !temBacia; temBacia = true; const s = new THREE.Mesh(new THREE.RingGeometry(0, r, 64, 8).rotateX(-Math.PI / 2), m.superficie(gs, bacia, bacia)); s.position.y = y; g.add(s); if (bacia) embaixo(s, s.geometry); }; let temBacia = false; // a primeira é a de baixo
+    const disco = (r: number, y: number, gs: THREE.Vector3[]) => { const bacia = peixes && !temBacia; temBacia = true; const s = new THREE.Mesh(new THREE.RingGeometry(0, r, 64, 8).rotateX(-Math.PI / 2), m.superficie(gs, bacia, bacia)); s.position.y = y; g.add(s); if (bacia) embaixo(s, s.geometry, m.fundo(r, r, true, 0.3)); }; let temBacia = false; // a primeira é a de baixo
     const veu = (r: number, y0: number, y1: number, beira: [number, number][] = []) => { const p = [...beira.map(([x, y]) => new THREE.Vector2(x, y)), ...Array.from({ length: 13 }, (_, k) => { const u = k / 12; return new THREE.Vector2(r + 0.1 * Math.sqrt(u) * Math.min(1, y0 - y1), y0 - (y0 - y1) * u); })], l = new THREE.LatheGeometry(p, 64), u = l.getAttribute("uv"); for (let k = 0; k < u.count; k++) u.setXY(k, Math.round(u.getX(k) * r * 6.283 * 1.7) === 0 && u.getX(k) < 1e-6 ? 0 : u.getX(k) * Math.round(r * 6.283), ((y) => (y <= y0 + 1e-4 && u.getY(k) * (p.length - 1) >= beira.length - 0.01 ? Math.sqrt((2 * Math.max(0, y0 - y)) / G) : (u.getY(k) * (p.length - 1) - beira.length) * 0.05))(l.getAttribute("position").getY(k))); g.add(new THREE.Mesh(l, a.tres ? m.quedaFina : m.queda));
       const T = Math.sqrt((2 * (y0 - y1)) / G), n = Math.round(r * 260), pe = r + 0.1 * Math.min(1, y0 - y1), c = new THREE.Vector3(0, y1, 0);
       voos.push({ p: c, v: new THREE.Vector3(0, 1.1, 0), T: 2.2 / G, n, abre: 0.4, anel: pe }, { p: c, v: new THREE.Vector3(0, 0.6, 0), T: 1.2 / G, n, abre: 0.35, anel: pe }, { p: new THREE.Vector3(0, y0, 0), v: new THREE.Vector3(), T, n: Math.round(n / 2), abre: 0.12, anel: r + 0.04 }); }; // coroa miúda, espuma rente e gotas soltas do véu

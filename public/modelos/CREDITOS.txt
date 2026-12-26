@@ -76,3 +76,5 @@ Créditos dos modelos 3D
 - Planos (existência, validade, eficácia): ideia de "Ball Bouncing Down Stairs (Animation)", sheamkennedy (https://sketchfab.com/sheamkennedy), https://sketchfab.com/3d-models/ball-bouncing-down-stairs-animation-858dbf1d8d9e44a48479b6371256a3c2 — CC-BY 4.0; escada e movimento são do app.
 - `galerias/salas/motor.glb`: "Engine Work Animation - Low Poly", Jarro95 (https://sketchfab.com/3d-models/engine-work-animation-low-poly-dc5934218e38417bbaaba78408f31841) — Sketchfab, CC-BY 4.0, enviado pelo usuário; os materiais são trocados no app.
 - `galerias/salas/ampulheta.glb` (original em `modelos/esferas/ampulheta-original.glb`): "Sands of Time", Antonio Gloria (https://sketchfab.com/3d-models/sands-of-time-0a227353cd804df2b5414107d9e36d18) — Sketchfab, CC-BY 4.0, enviado pelo usuário; adaptada por `scripts/ampulheta.py`.
+
+Fundo de pedras das águas (Direito Constitucional) — "Puddled Wet Rocks - PBR Seamless", de -Arthur- (https://sketchfab.com/.arthur), CC-BY 4.0. https://sketchfab.com/3d-models/puddled-wet-rocks-pbr-seamless-407f5e39952c4d1484a886d575c2b9ca — adaptado: reduzido, com o relevo aplicado na cor.

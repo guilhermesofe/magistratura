@@ -256,11 +256,11 @@ function armilar() {
 
 type Animado = { g: THREE.Group; anda: (t: number) => void };
 const suave = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
-const FUNIL = 24; // segundos: enche, transborda, a esfera grande se forma no bico, cai, e recomeça
+const FUNIL = 24; // segundos: enche até a borda, a esfera grande se forma no bico, cai, e recomeça
 let funilDele: Promise<GLTF> | null = null;
 /** A queda e os quiques da "Ball fall animation" do usuário, em segundos: [começa, termina, altura]; os quiques, pela metade. */
 const QUIQUES = [[0.42, 1.64, 0.41], [1.64, 2.5, 0.23], [2.5, 3, 0.07]];
-/** Sentido estrito: esferas minúsculas enchem o funil até transbordar, e dele sai UMA só, enorme, que cai (ideia, funil e queda do usuário). Todas as bolinhas numa malha só: leve. */
+/** Sentido estrito: esferas minúsculas enchem o funil só até a borda (nunca transborda), e dele sai UMA só, enorme, que cai (ideia, funil e queda do usuário). Todas as bolinhas numa malha só: leve. */
 async function funil(): Promise<Animado> {
   funilDele ??= new GLTFLoader().loadAsync("/galerias/salas/funil.glb"); funilDele.catch(() => { funilDele = null; }); const { scene } = await funilDele;
   const g = new THREE.Group(), o = ouro(), BOCA = 0.42, ALTO = 0.55, BICO = 0.06, FIM = 0.07, PONTA = -0.1, r = 0.021, w = new THREE.Matrix4(), v = new THREE.Vector3(); o.side = THREE.DoubleSide;
@@ -270,20 +270,17 @@ async function funil(): Promise<Animado> {
   forma.computeVertexNormals(); const ix = [...forma.index!.array], de = (cano: boolean) => { const q = forma.clone(), l: number[] = []; for (let i = 0; i < ix.length; i += 3) if ((Math.max(p.getY(ix[i]), p.getY(ix[i + 1]), p.getY(ix[i + 2])) < FIM + 0.012) === cano) l.push(ix[i], ix[i + 1], ix[i + 2]); q.setIndex(l); return q; };
   const aro = (R: number, y: number, f: number) => peca(new THREE.TorusGeometry(R, f, 12, 96).rotateX(Math.PI / 2).translate(0, y, 0), o);
   g.add(peca(de(false), vidro(0xffe9c4, 0.13, 0.9, { side: THREE.DoubleSide, emissive: 0xffd99a, emissiveIntensity: 0.25 }), 2), peca(de(true), o), aro(BOCA, ALTO, 0.014), aro(BOCA * 0.6, FIM + (ALTO - FIM) * 0.5, 0.006), aro(BICO + 0.006, FIM + 0.01, 0.012));
-  // as bolinhas empilhadas dentro do cone, com um monte em cima
+  // as bolinhas empilhadas dentro do cone, até a borda e nada para fora
   const casas: THREE.Vector3[] = [], d = r * 2.15, sorte = (i: number) => (Math.sin(i * 127.1) * 43758.5453) % 1;
   for (let k = 0, n = 0; k < 40; k++) for (let j = -16; j <= 16; j++) for (let i = -16; i <= 16; i++) { const x = (i + (j & 1) / 2 + (k % 2) * 0.5) * d + sorte(++n) * 0.015, z = (j * 0.866 + (k % 2) * 0.29) * d + sorte(n + 0.5) * 0.015, y = FIM + 0.03 + k * d * 0.816 + sorte(n + 0.7) * 0.016, R = Math.hypot(x, z);
-    const parede = BICO + ((y - FIM) / (ALTO - FIM)) * (BOCA - BICO) - r * 1.25, teto = ALTO + 0.13 * (1 - (R / BOCA) ** 2) - r; if (y < teto && R < Math.min(parede, BOCA - r * 0.6)) casas.push(new THREE.Vector3(x, y, z)); }
-  const N = casas.length, FORA = 260, bolas = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(r, 2), ouro({ roughness: 0.22 }), N + FORA); bolas.frustumCulled = false; g.add(bolas);
+    const parede = BICO + ((y - FIM) / (ALTO - FIM)) * (BOCA - BICO) - r * 1.25, teto = ALTO + 0.02 * (1 - (R / BOCA) ** 2) - r; if (y < teto && R < Math.min(parede, BOCA - r * 0.6)) casas.push(new THREE.Vector3(x, y, z)); }
+  const N = casas.length, bolas = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(r, 2), ouro({ roughness: 0.22 }), N); bolas.frustumCulled = false; g.add(bolas);
   const ordem = casas.map((c, i) => ({ c, q: c.y + 0.25 * Math.hypot(c.x, c.z) ** 2 + 0.02 * sorte(i + 3) })).sort((a, b) => a.q - b.q), some = w.clone().makeScale(0, 0, 0);
   const grande = peca(new THREE.SphereGeometry(1, 56, 36), ouro({ roughness: 0.16 })), GR = 0.235, CHAO = -0.64, NASCE = PONTA + 0.03; g.add(grande);
   const anda = (t: number) => { const f = (t % FUNIL) / FUNIL, desce = suave(0.6, 0.77, f), s = 1 - 0.86 * desce;
-    ordem.forEach(({ c }, i) => { const chega = 0.02 + 0.32 * (i / N), k = (f - chega + 0.03) / 0.03; if (k <= 0 || desce >= 1) return bolas.setMatrixAt(i, some);
-      const q = Math.min(1, k), z = f > 0.36 && f < 0.62 ? 0.0025 * Math.sin(t * 7 + i * 1.7) : 0; v.set(c.x * (0.12 + 0.88 * q * q), 0.8 + (c.y - 0.8) * q * q + z, c.z * (0.12 + 0.88 * q * q)); if (s < 1) v.set(v.x * s, FIM + (v.y - FIM) * s, v.z * s);
+    ordem.forEach(({ c }, i) => { const chega = 0.02 + 0.5 * (i / N), k = (f - chega + 0.03) / 0.03; if (k <= 0 || desce >= 1) return bolas.setMatrixAt(i, some);
+      const q = Math.min(1, k), z = f > 0.53 && f < 0.62 ? 0.0025 * Math.sin(t * 7 + i * 1.7) : 0; v.set(c.x * (0.12 + 0.88 * q * q), 0.8 + (c.y - 0.8) * q * q + z, c.z * (0.12 + 0.88 * q * q)); if (s < 1) v.set(v.x * s, FIM + (v.y - FIM) * s, v.z * s);
       const e = Math.min(1, k * 4) * Math.sqrt(s) * (1 - suave(0.9, 1, desce)); bolas.setMatrixAt(i, w.makeScale(e, e, e).setPosition(v)); });
-    for (let i = 0; i < FORA; i++) { const nasce = 0.3 + 0.3 * (i / FORA), k = (f - nasce) / 0.13, a = i * 2.39996; if (k <= 0 || k >= 1) { bolas.setMatrixAt(N + i, some); continue; } // caem no monte, rolam até a borda e transbordam
-      const cai = Math.min(1, k / 0.22), rola = Math.min(1, Math.max(0, (k - 0.22) / 0.33)), sai = Math.max(0, (k - 0.55) / 0.45), R = rola * (BOCA + 0.02) + sai * 0.13; v.set(Math.cos(a) * R + 0.02 * sorte(i) * (1 - cai), sai ? ALTO + r * 1.2 + 0.05 * sai - 1.05 * sai * sai : 0.8 - (0.8 - ALTO - 0.13 - r) * cai * cai - 0.13 * rola * rola, Math.sin(a) * R);
-      const e = Math.min(1, k * 12) * (1 - suave(0.72, 1, sai)); bolas.setMatrixAt(N + i, w.makeScale(e, e, e).setPosition(v)); }
     bolas.instanceMatrix.needsUpdate = true;
     // a única: cresce no bico, solta-se, cai, quica de leve e descansa até a próxima começar a nascer
     const nova = f > 0.46, cresce = nova ? suave(0.46, 0.76, f) : 1 - suave(0.38, 0.45, f), R = Math.max(0.0001, GR * cresce), q = Math.max(0, (f - 0.775) * FUNIL), quica = QUIQUES.find(([a, b]) => q >= a && q < b), pendura = NASCE - R * 0.92;
@@ -313,12 +310,12 @@ function plano(n: 0 | 1 | 2): Animado {
   return { g, anda };
 }
 
-/** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
+/** Etiqueta: papel de vidro areia, fio de ouro, letras claras. O que vem entre parênteses no fim, como "(lato sensu)", desce para uma segunda linha, em itálico. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
-  const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
-  const w = Math.ceil(x.measureText(t).width + px * 1.1), h = Math.round(px * 1.75); c.width = w + 8; c.height = h + 8; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
+  const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const [, nome, latim] = /^(.*?\S)\s*(\([^()]+\))\s*$/.exec(texto) ?? ["", texto, ""], t = nome.toUpperCase(), fina = `italic 500 ${px * 0.8}px "Newsreader Variable", Georgia, serif`; x.font = fina; const larga = latim ? x.measureText(latim).width : 0; x.font = fonte;
+  const w = Math.ceil(Math.max(x.measureText(t).width, larga) + px * 1.1), h = Math.round(px * (latim ? 2.6 : 1.75)); c.width = w + 8; c.height = h + 8; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
   x.beginPath(); x.roundRect(4, 4, w, h, 18); const f = x.createLinearGradient(0, 0, 0, h); f.addColorStop(0, "rgba(120,98,66,0.80)"); f.addColorStop(1, "rgba(84,66,42,0.80)"); x.fillStyle = f; x.fill(); x.lineWidth = 4; x.strokeStyle = "#f2d9a0"; x.stroke();
-  x.fillStyle = "#fffaf0"; x.fillText(t, c.width / 2, c.height / 2 + px * 0.05);
+  x.fillStyle = "#fffaf0"; x.fillText(t, c.width / 2, c.height / 2 + px * (latim ? -0.4 : 0.05)); if (latim) { x.font = fina; x.fillStyle = "#f6dfae"; x.fillText(latim, c.width / 2, c.height / 2 + px * 0.6); }
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const k = alt / px, m = peca(new THREE.PlaneGeometry(c.width * k, c.height * k), new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false }), 5);
   return { m, larg: c.width * k, alt: c.height * k };
 }

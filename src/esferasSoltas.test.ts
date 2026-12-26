@@ -15,3 +15,7 @@ it("a que veio com a obra: arrastada fica onde foi posta; tirada não volta", ()
   expect(esferasDaSala([daObra], [minha])).toEqual([daObra, minha]);
 });
 it("cada categoria tem símbolo e figura", () => { for (const c of CATEGORIAS) { expect(SIMBOLOS).toContain(c.s); expect(existsSync(`public/galerias/esferas/${c.s}.webp`), c.s).toBe(true); } });
+it("a esfera posta com o nome antigo mostra o novo; nome escrito pelo usuário não muda", () => {
+  const e = (id: string, t: string) => ({ id, s: "funil" as const, t, p: [0, 1, 0] as [number, number, number], r: 0.3 });
+  expect(esferasDaSala([], [e("a", "Sentido lato"), e("b", "Sentido estrito"), e("c", "Meu nome")]).map((q) => q.t)).toEqual(["Sentido amplo (lato sensu)", "Sentido estrito (stricto sensu)", "Meu nome"]);
+});

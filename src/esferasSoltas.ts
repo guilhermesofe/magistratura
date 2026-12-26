@@ -5,14 +5,16 @@ export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; iten
 /** Guardadas pelo nome fixo da sala, como os mapas mentais. */
 export type EsferasPorSala = Record<string, EsferaSolta[]>;
 /** As categorias do botão. Categoria nova: entra aqui (com a figura em public/galerias/esferas/<simbolo>.webp). */
-export const CATEGORIAS: { s: Esfera["simbolo"]; nome: string }[] = [{ s: "ampulheta", nome: "Prazo" }, { s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }, { s: "interpretacao", nome: "Interpretação" }, { s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }, { s: "armilar", nome: "Sentido lato" }, { s: "funil", nome: "Sentido estrito" }, { s: "existencia", nome: "Plano da existência" }, { s: "validade", nome: "Plano da validade" }, { s: "eficacia", nome: "Plano da eficácia" }];
+export const CATEGORIAS: { s: Esfera["simbolo"]; nome: string }[] = [{ s: "ampulheta", nome: "Prazo" }, { s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }, { s: "interpretacao", nome: "Interpretação" }, { s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }, { s: "armilar", nome: "Sentido amplo (lato sensu)" }, { s: "funil", nome: "Sentido estrito (stricto sensu)" }, { s: "existencia", nome: "Plano da existência" }, { s: "validade", nome: "Plano da validade" }, { s: "eficacia", nome: "Plano da eficácia" }];
+/** Nomes que mudaram: a esfera posta antes, com o nome que veio do botão, passa a mostrar o novo. */
+const NOVO_NOME: Record<string, string> = { "Sentido lato": "Sentido amplo (lato sensu)", "Sentido estrito": "Sentido estrito (stricto sensu)" };
 export const RAIOS = [0.16, 0.22, 0.3, 0.36, 0.44, 0.54, 0.66, 0.8, 1];
 /** Nome da esfera entre as obras: é por ele que os números e as setas se prendem nela. */
 export const chaveDaEsfera = (id: string) => `esfera#${id}`;
 /** As da obra, com o que o usuário mudou nelas, e as dele. */
 export function esferasDaSala(daObra: EsferaSolta[], minhas: EsferaSolta[] = []): EsferaSolta[] {
   const m = new Map(minhas.map((e) => [e.id, e])), l = daObra.map((e) => m.get(e.id) ?? e), ja = new Set(l.map((e) => e.id));
-  return [...l, ...minhas.filter((e) => !ja.has(e.id) && !daObraId(e.id))].filter((e) => !e.x);
+  return [...l, ...minhas.filter((e) => !ja.has(e.id) && !daObraId(e.id))].filter((e) => !e.x).map((e) => (NOVO_NOME[e.t] ? { ...e, t: NOVO_NOME[e.t] } : e));
 }
 const daObraId = (id: string) => id.includes("#"); // "galeria#obra/0": a obra dela ainda não chegou (ou saiu da sala)
 /** Troca (ou põe) uma esfera; null tira. A que veio com a obra fica marcada como tirada, senão voltaria. */
