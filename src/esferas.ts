@@ -1,12 +1,12 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro.
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam.
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -190,6 +190,22 @@ async function interpretacao() {
   return { g, anda };
 }
 
+let bolinhasDele: Promise<[number, number, number, number][]> | null = null;
+const JUNTA = 32; // segundos: a matéria solta se junta, forma o corpo, gira e se solta
+/** Sentido material: 128 bolinhas de matéria que se juntam num corpo (lugar e tamanho de cada uma: "Quantum leap", do usuário, em salas/materia.json). Desenhadas em dois grupos, ouro e cristal: leve. */
+async function materia() {
+  bolinhasDele ??= fetch("/galerias/salas/materia.json").then((r) => r.json()); bolinhasDele.catch(() => { bolinhasDele = null; });
+  const lugares = await bolinhasDele, g = new THREE.Group(), w = new THREE.Matrix4(), v = new THREE.Vector3(), longe = new THREE.Vector3(), eixo = new THREE.Vector3(0, 1, 0);
+  const bolas = lugares.map(([x, y, z, r], i) => { const a = i * 2.39996, h = 1 - (2 * i + 1) / lugares.length, q = Math.sqrt(1 - h * h), R = 0.5 + 0.2 * ((i * 0.618) % 1); // solta: espalhada por igual na esfera de vidro
+    return { p: new THREE.Vector3(x, y, z), r, solta: new THREE.Vector3(Math.cos(a) * q * R, h * R, Math.sin(a) * q * R), atraso: ((i * 0.7549) % 1) * 0.14, giro: 0.5 + ((i * 0.5698) % 1) * 0.6 }; });
+  const cristal = vidro(0xffe9c4, 0.2, 0.9, { emissive: 0xffd99a, emissiveIntensity: 0.4 }), forma = new THREE.SphereGeometry(1, 24, 16), grupos = [false, true].map((c) => { const l = bolas.filter((_, i) => (i % 2 === 1) === c), m = new THREE.InstancedMesh(forma, c ? cristal : ouro(), l.length); m.renderOrder = c ? 1 : 0; m.frustumCulled = false; g.add(m); return { l, m }; });
+  const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+  const anda = (t: number) => { const f = (t % JUNTA) / JUNTA; g.rotation.y = t * 0.22;
+    for (const { l, m } of grupos) { l.forEach((b, i) => { const j = passa(b.atraso, 0.24 + b.atraso, f) * (1 - passa(0.78 + b.atraso * 0.5, 0.92 + b.atraso * 0.5, f)); longe.copy(b.solta).applyAxisAngle(eixo, t * 0.12 * b.giro + (1 - j) * 0.4); longe.y += 0.02 * Math.sin(t * 0.9 * b.giro + i);
+      v.copy(b.p).multiplyScalar(1 + 0.025 * Math.sin(t * 0.8)).applyAxisAngle(eixo, (1 - j) * 1.6).lerp(longe, 1 - j); const r = b.r * (0.42 + 0.58 * j); m.setMatrixAt(i, w.makeScale(r, r, r).setPosition(v)); }); m.instanceMatrix.needsUpdate = true; } };
+  return { g, anda };
+}
+
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
   const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
@@ -217,7 +233,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : null;
+  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : e.simbolo === "materia" ? materia : null;
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);
