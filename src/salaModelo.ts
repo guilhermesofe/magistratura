@@ -3,13 +3,15 @@
 import * as THREE from "three";
 import type { Pedreiro, V3 } from "./pedreiro";
 
-export interface LugarNovo { x: number; z: number; nx: number; nz: number; y: number; deita: number; luz: V3; forca: number; alcance: number }
+export interface LugarNovo { x: number; z: number; nx: number; nz: number; y: number; deita: number; luz: V3; forca: number; alcance: number; /** altura do chão de quem olha, se a obra está mais alta (nicho) */ chao?: number }
 export interface Expositor { x: number; z: number; w: number; d: number; h: number; /** altura do piso embaixo dele */ y?: number }
 export type Pecas = Record<string, unknown>;
 export interface SalaNova {
-  L: number; C: number; saida: { y: number; z: number };
-  /** Altura do piso; null: ali não se pisa. m = folga do corpo. */
-  piso(x: number, z: number, m?: number): number | null;
+  L: number; C: number; /** porta de saída: na parede da esquerda (x = -L/2) ou onde x e rumo (rad) mandarem */ saida: { y: number; z: number; x?: number; rumo?: number };
+  /** até onde vai a sala, se passar de L (vão da escada): x0, x1 */
+  ate?: [number, number];
+  /** Altura do piso; null: ali não se pisa. m = folga do corpo; y = altura de quem anda (salas de dois níveis). */
+  piso(x: number, z: number, m?: number, y?: number): number | null;
   lugares: LugarNovo[];
   /** GLSL com `vec3 luzDaSala(vec3 p, vec3 n, vec3 g)`. */
   luz: string;

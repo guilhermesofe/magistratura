@@ -17,15 +17,20 @@ import { RECINTO } from "./salaRecinto";
 import { VOZES } from "./salaVozes";
 import { FENDA } from "./salaFenda";
 import { PONTE_S10 } from "./salaPonte";
+import { CIVIS, ehCivil, type SalaCivil } from "./salasCivil";
+import { aguaClara, ceuDaManha, folhaDeCobre, LUZ_PASSAGEM } from "./salaCivilComum";
 
 // Sala 2 · A Nascente dos Tributos: planta, luz e água em salaNascente.ts. Da Sala 3 em diante, cada sala segue o molde de salaModelo.ts.
 type SalaDoMolde = "patio" | "canais" | "portico" | "espera" | "recinto" | "vozes" | "incidencia" | "solidariedade";
 export type SalaTributario = "fortaleza" | "nascente" | SalaDoMolde;
+/** Todas as salas "minerais": a luz vem nos próprios materiais. Tributário e Civil usam o mesmo motor. */
+export type SalaMineral = SalaTributario | SalaCivil;
 /** As salas novas: basta entrar aqui, no título, nas aulas e na ordem. */
 export const NOVAS: Record<SalaDoMolde, SalaNova> = { patio: PATIO, canais: CANAIS, portico: PORTICO, espera: ESPERA, recinto: RECINTO, vozes: VOZES, incidencia: FENDA, solidariedade: PONTE_S10 };
-const nova = (s: string): SalaNova | undefined => (NOVAS as Record<string, SalaNova>)[s];
+const nova = (s: string): SalaNova | undefined => (NOVAS as Record<string, SalaNova>)[s] ?? (CIVIS as Record<string, SalaNova>)[s];
 export const SALAS_TRIBUTARIO: SalaTributario[] = ["fortaleza", "nascente", "patio", "canais", "portico", "espera", "recinto", "vozes", "incidencia", "solidariedade"];
-export const ehTributario = (e: string): e is SalaTributario => (SALAS_TRIBUTARIO as string[]).includes(e);
+/** É sala mineral (Tributário ou Civil)? */
+export const ehTributario = (e: string): e is SalaMineral => (SALAS_TRIBUTARIO as string[]).includes(e) || ehCivil(e);
 export const TITULO_TRIBUTARIO: Record<SalaTributario, string> = { fortaleza: "A Fortaleza das Limitações", nascente: "A Nascente dos Tributos", patio: "O Pátio da Contrapartida", canais: "Os Canais do Destino", portico: "O Pórtico dos Princípios", espera: "A Galeria da Espera", recinto: "O Recinto Intocável", vozes: "A Casa das Vozes", incidencia: "A Fenda da Incidência", solidariedade: "A Ponte da Solidariedade" };
 /** 1 aula por sala, na ordem: Intensivo I nas Salas 1 a 8; Intensivo II da Sala 9 em diante. */
 const COMECA: Record<string, number> = { "intensivo i": 0, "intensivo ii": 8 };
@@ -42,9 +47,9 @@ const LEN = Math.atan((FACE - PE) / TAL); // inclinação do talude
 const FORRO = 4.2, VIGA = 10.3; // meia-largura do forro de caixotões e a face de baixo das vigas
 const MEZ = { y: 4.8, x: -4.75, z1: -19.4, x1: -1.2 }; // passarela: altura, beira, fim e a ponta do patamar
 const ESC = { x: -3.25, W: 2.2, z0: -8.2, z1: -17.2, lance: 3.9, n: 12 }; // escada reta: meio, largura, pé, topo, lance e degraus por lance (patamar no meio)
-export const MEDIDAS_TRIBUTARIO: Record<SalaTributario, { L: number; C: number }> = { fortaleza: { L, C }, nascente: NASCENTE, ...NOVAS };
+export const MEDIDAS_TRIBUTARIO: Record<SalaMineral, { L: number; C: number }> = { fortaleza: { L, C }, nascente: NASCENTE, ...NOVAS, ...CIVIS };
 /** Porta de saída. Fortaleza: no último painel de corten da esquerda. Nascente: no vão fundo da parede inclinada. */
-export const saidaTributario = (sala: SalaTributario = "fortaleza") => (nova(sala) ? nova(sala)!.saida : sala === "nascente" ? { z: PORTA_NASCENTE, y: 0 } : { z: -(3 * PASSO + CF + BAIA / 2), y: 0 });
+export const saidaTributario = (sala: SalaMineral = "fortaleza"): { y: number; z: number; x?: number; rumo?: number } => (nova(sala) ? nova(sala)!.saida : sala === "nascente" ? { z: PORTA_NASCENTE, y: 0 } : { z: -(3 * PASSO + CF + BAIA / 2), y: 0 });
 export const PORTA_TRIB = { L: BAIA, H: 3.05 };
 const EXPOSITORES: Expositor[] = [{ x: 2.7, z: -7, w: 2.3, d: 1.5, h: 0.46 }, { x: 2.3, z: -14.6, w: 1.9, d: 1.3, h: 0.46 }, { x: -0.6, z: -23.4, w: 1.9, d: 1.2, h: 0.46 }];
 const BANCO = { x: 0.2, z: -18.6, w: 0.5, d: 1.8, h: 0.45 };
@@ -59,8 +64,8 @@ export const MEZANINO_GLB = { url: "", position: [0, 0, 0] as V3, rotation: [0, 
 /** Altura da rampa lisa que cobre os degraus (o corpo não trava nas quinas). */
 export const rampaDaEscada = (z: number) => { const d = ESC.z0 - z, t = ESC.lance, meio = MEZ.y / 2, pat = ESC.z0 - ESC.z1 - 2 * t; return d <= 0 ? 0 : d < t ? (meio * d) / t : d < t + pat ? meio : Math.min(MEZ.y, meio + (meio * (d - t - pat)) / t); };
 /** Altura do piso em (x, z) para quem está na altura y; null: ali não se pisa (parede, guarda-corpo, vazio). m = folga do corpo. */
-export function pisoTributario(x: number, z: number, y: number, m = 0.42, sala: SalaTributario = "fortaleza"): number | null {
-  if (nova(sala)) return nova(sala)!.piso(x, z, m);
+export function pisoTributario(x: number, z: number, y: number, m = 0.42, sala: SalaMineral = "fortaleza"): number | null {
+  if (nova(sala)) return nova(sala)!.piso(x, z, m, y);
   if (sala === "nascente") return pisoNascente(x, z, m);
   if (z > -m || z < -C + m) return null;
   const naEscada = Math.abs(x - ESC.x) < ESC.W / 2 - 0.3 && z <= ESC.z0 && z > ESC.z1, r = rampaDaEscada(z), g = 0.34;
@@ -83,7 +88,7 @@ export const LUGARES_TRIBUTARIO: LugarTributario[] = ([[-1, 0, 0], [1, 0, 0], [1
   const z = -(k * PASSO + CF / 2), sob = s < 0 && !alto && z > MEZ.z1;
   return { x: s * (alto ? FACE : PE), z, nx: -s, nz: 0, y: alto ? MEZ.y : 0, deita: alto ? 0 : LEN, luz: [s * (sob ? 5.1 : FORRO), sob ? 4.38 : VIGA, z], forca: sob ? 16 : alto ? 120 : 230, alcance: sob ? 8 : 18 };
 });
-export const lugarTributario = (i: number, sala: SalaTributario = "fortaleza") => { const l = nova(sala)?.lugares ?? (sala === "nascente" ? lugaresNascente : LUGARES_TRIBUTARIO); return l[i % l.length]; };
+export const lugarTributario = (i: number, sala: SalaMineral = "fortaleza") => { const l: (LugarTributario & { chao?: number })[] = nova(sala)?.lugares ?? (sala === "nascente" ? lugaresNascente : LUGARES_TRIBUTARIO); return l[i % l.length]; };
 
 /* ============ MATERIAIS ============ */
 const fotoNova = (url: string, cor: boolean) => { const t = new THREE.Texture(); t.userData.url = url; if (cor) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = cor ? 4 : 1; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
@@ -123,13 +128,18 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   total += vec3(1.0, 0.66, 0.36) * dentro * (clamp(dot(n, f / max(r, 0.01)), 0.0, 1.0) + 0.3) * 1.7 / (0.25 + r + 0.75 * r * r) * smoothstep(5.5, 1.0, r);
   return total * 3.14159;
 }`;
-const LUZES: Record<SalaTributario | "fora", string> = { fortaleza: LUZ, nascente: LUZ_NASCENTE, fora: LUZ_FORA, patio: PATIO.luz, canais: CANAIS.luz, portico: PORTICO.luz, espera: ESPERA.luz, recinto: RECINTO.luz, vozes: VOZES.luz, incidencia: FENDA.luz, solidariedade: PONTE_S10.luz };
-interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number; /** a foto já traz as juntas: corre inteira pela parede, medida na sala, virada ao acaso em cada módulo */ inteira?: boolean; /** começo da foto na peça (0 a 1): para a emenda da forma não cair no meio dela */ canto?: [number, number]; fiada?: boolean; furos?: [number, number]; /** marcas das tábuas da forma por cima da foto: altura de cada tábua (m) */ tabua?: number; /** foto que é uma faixa: largura e altura (m); corre deitada pela peça */ faixa?: [number, number]; /** a rocha de fora: sem repetição à vista e com os vãos das portas */ rocha?: boolean; reflete?: boolean; /** estica a foto deitada (m por m): os veios compridos do travertino saem da própria foto do usuário */ veio?: [number, number] }
+const LUZES: Record<SalaMineral | "fora" | "passagem", string> = { nascimento: CIVIS.nascimento.luz, capacidade: CIVIS.capacidade.luz, passagem: LUZ_PASSAGEM, fortaleza: LUZ, nascente: LUZ_NASCENTE, fora: LUZ_FORA, patio: PATIO.luz, canais: CANAIS.luz, portico: PORTICO.luz, espera: ESPERA.luz, recinto: RECINTO.luz, vozes: VOZES.luz, incidencia: FENDA.luz, solidariedade: PONTE_S10.luz };
+interface OpMineral { rough: number; metal?: number; /** placa: largura, altura (m) e mata-junta */ placa?: V3; relevo?: number; /** metros que a foto cobre */ lado?: number; brilho?: number; /** a foto já traz as juntas: corre inteira pela parede, medida na sala, virada ao acaso em cada módulo */ inteira?: boolean; /** começo da foto na peça (0 a 1): para a emenda da forma não cair no meio dela */ canto?: [number, number]; fiada?: boolean; furos?: [number, number]; /** marcas das tábuas da forma por cima da foto: altura de cada tábua (m) */ tabua?: number; /** foto que é uma faixa: largura e altura (m); corre deitada pela peça */ faixa?: [number, number]; /** a rocha de fora: sem repetição à vista e com os vãos das portas */ rocha?: boolean; reflete?: boolean; /** pedras quase do mesmo tom entre si (0 a 1: quanto variam) */ varia?: number; /** estica a foto deitada (m por m): os veios compridos do travertino saem da própria foto do usuário */ veio?: [number, number] }
 /** banco: as fotos já pedidas (a mesma foto serve às duas salas e ao corredor, sem subir de novo para a placa de vídeo). */
-export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza", banco = new Map<string, THREE.Texture>()) {
+/** O que o cobre e o bronze das salas de Civil refletem: claraboias em cima, pedra clara em volta, piso claro. */
+let reflexoCivil: THREE.CanvasTexture | null = null;
+const casaClara = () => { if (reflexoCivil) return reflexoCivil; const c = document.createElement("canvas"); c.width = 256; c.height = 128; const x = c.getContext("2d")!, g = x.createLinearGradient(0, 0, 0, 128);
+  for (const [k, cor] of [[0, "#e6dccd"], [0.3, "#a8968a"], [0.45, "#c2b6a8"], [0.55, "#94867a"], [0.75, "#c2b7a8"], [1, "#b3a898"]] as const) g.addColorStop(k, cor); x.fillStyle = g; x.fillRect(0, 0, 256, 128); x.filter = "blur(4px)"; x.fillStyle = "#fffdf6"; for (const k of [10, 96, 180]) x.fillRect(k, 4, 46, 24); x.fillStyle = "#eef2ea"; x.fillRect(214, 38, 34, 30);
+  reflexoCivil = new THREE.CanvasTexture(c); reflexoCivil.mapping = THREE.EquirectangularReflectionMapping; reflexoCivil.colorSpace = THREE.SRGBColorSpace; return reflexoCivil; };
+export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "fortaleza", banco = new Map<string, THREE.Texture>()) {
   const foto = (url: string, cor: boolean, k = 1) => { const c = `${url}|${k}`; if (!banco.has(c)) banco.set(c, largo(fotoNova(url, cor), k)); return banco.get(c)!; }, n2 = sala === "nascente", nv = nova(sala), sol = solDeFora();
   const paraSala = { value: new THREE.Matrix4() };
-  const mineral = (url: string, hex: number, { rough, metal = 0, placa = [60, 60, 0], relevo = 1, lado = 3, brilho = 0.5, inteira = false, faixa, tabua, rocha, reflete, veio, canto, fiada, furos }: OpMineral, claro = 0.5) => {
+  const mineral = (url: string, hex: number, { rough, metal = 0, placa = [60, 60, 0], relevo = 1, lado = 3, brilho = 0.5, inteira = false, faixa, tabua, rocha, reflete, veio, canto, fiada, furos, varia }: OpMineral, claro = 0.5) => {
     const rel = foto(url.replace(".jpg", "-relevo.jpg"), false), cor = new THREE.Color(hex).multiplyScalar(1 / claro); // a foto tem média 0,5: a cor pedida é a que se vê
     const m = new THREE.MeshStandardMaterial({ color: cor, map: foto(url, true), roughness: rough, metalness: metal, ...(metal ? { envMap: cofre(), envMapIntensity: brilho } : {}) });
     m.onBeforeCompile = (s) => {
@@ -140,7 +150,7 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
         .replace("#include <map_fragment>", `${rocha ? FUROS : ""} vec2 gx = fwidth(vMed); float px = max(gx.x, gx.y);
           vec2 pl = vMed / placa.xy; pl.x += 0.5 * placa.z * mod(floor(pl.y), 2.0); vec2 id = floor(pl), de = (fract(pl) - 0.5) * placa.xy, falta = placa.xy * 0.5 - abs(de);
           vec4 sorte = fract(fract(sin(dot(id, vec2(127.1, 311.7))) * 43758.5453) * vec4(1.0, 57.31, 113.7, 239.1));
-          vec2 uvp = vMed / ${lado.toFixed(2)} + ${canto ? `vec2(${canto[0].toFixed(3)}, ${canto[1].toFixed(3)})` : fiada ? "vec2(sorte.x, 0.0)" : "sorte.xy"}; ${fiada ? "sorte.w = 0.4 + 0.2 * sorte.w;" : ""}
+          vec2 uvp = vMed / ${lado.toFixed(2)} + ${canto ? `vec2(${canto[0].toFixed(3)}, ${canto[1].toFixed(3)})` : fiada ? "vec2(sorte.x, 0.0)" : "sorte.xy"}; ${fiada ? "sorte.w = 0.4 + 0.2 * sorte.w;" : varia !== undefined ? `sorte.w = 0.5 + ${varia.toFixed(2)} * (sorte.w - 0.5);` : ""}
           ${veio ? `uvp = vMed / vec2(${veio[0].toFixed(2)}, ${veio[1].toFixed(2)}) + sorte.xy; uvp.y += 0.05 * sin(vMed.x * 0.55 + sorte.x * 9.0) + 0.02 * sin(vMed.x * 2.1 + sorte.y * 9.0); sorte.w = 0.3 + 0.4 * sorte.w;` : ""}
           ${faixa ? `uvp = vec2(vMed.x / ${faixa[0].toFixed(2)}, clamp(vMed.y / ${faixa[1].toFixed(2)}, 0.004, 0.996)); sorte.w = 0.5;` : ""}
           ${inteira ? `vec3 an = abs(vNs); uvp = (an.y > 0.7 ? vPs.xz : an.x > 0.7 ? vPs.zy : vPs.xy + vec2(${FUNDO_BAIA.toFixed(2)}, 0.0)) / ${lado.toFixed(2)}; sorte = fract(sin(dot(floor(uvp), vec2(127.1, 311.7))) * vec4(43758.5453, 1.0, 1.0, 2357.77)); float vira = sorte.x < 0.5 ? -1.0 : 1.0; uvp.x *= vira; sorte.w = 0.25 + 0.5 * sorte.w;` : "float vira = 1.0;"}
@@ -157,7 +167,7 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
         .replace("#include <normal_fragment_maps>", "normal = normalize((viewMatrix * vec4(Np, 0.0)).xyz);")
         .replace("#include <lights_fragment_end>", `irradiance = luzDaSala(vPs, Nps, Ns);\n${reflete ? "radiance = reflexoDeFora(vPs, normalize(mix(Ns, Nps, 0.5)), Ns, normalize(vPs - (paraSala * vec4(cameraPosition, 1.0)).xyz));" : ""}\n#include <lights_fragment_end>`);
     };
-    m.customProgramCacheKey = () => `tributario${sala}${lado}${inteira}${faixa}${tabua}${rocha}${reflete}${veio}${canto}${fiada}${furos}`; return Object.assign(m, { relevo: rel });
+    m.customProgramCacheKey = () => `tributario${sala}${lado}${inteira}${faixa}${tabua}${rocha}${reflete}${veio}${canto}${fiada}${furos}${varia}`; return Object.assign(m, { relevo: rel });
   };
   /** Céu nas fendas do teto: um disco visto pela direção do olhar, como se estivesse muito longe (scripts/ceu-tributario.py). */
   const ceuDasFendas = (url: string) => { const m = new THREE.MeshBasicMaterial({ map: foto(url, true), fog: false, ...(sala === "fora" ? { side: THREE.BackSide, depthWrite: false } : {}) }); m.onBeforeCompile = (s) => { s.uniforms.paraSala = paraSala;
@@ -165,6 +175,18 @@ export function materiaisTributario(sala: SalaTributario | "fora" = "fortaleza",
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 olhar;").replace("#include <map_fragment>", `vec3 o = normalize(olhar); ${n2 ? GIRA_CEU : nv?.gira ? giraCeu(nv.gira) : ""} vec2 uc = 0.5 + 0.5 * vec2(o.x, -o.z) / max(length(o.xz), 1e-4) * min(acos(clamp(o.y, 0.0, 1.0)) / ${nv ? "2.05" : "1.4661"}, 0.995); diffuseColor.rgb *= ${nv ? "mix(pow(texture2D(map, uc).rgb, vec3(0.85)) * 1.12, vec3(0.90, 0.92, 0.93), 0.08)" : "texture2D(map, uc).rgb"}; ${sala === "fora" ? "diffuseColor.rgb = mix(vec3(0.74, 0.72, 0.64), diffuseColor.rgb, smoothstep(0.05, 0.34, o.y));" : ""}`); }; m.customProgramCacheKey = () => `tributario-ceu${sala}`; return m; };
   const T = "/galerias/salas/tributario/", ardosia: OpMineral = { rough: 0.9, lado: 2.6 }; // as pedras são as do usuário (scripts/pedra-tributario.py): a cor da foto manda, aqui só se acerta o claro
   const FORA = `${T}fora/`, largo2: V3 = [400, 400, 0], painelNv: OpMineral = { rough: 0.92, placa: [2.4, 400, 0], lado: 5, fiada: true, furos: [1.2, 0.9], relevo: 0.8 }; // salas 3 em diante: pedras tiradas das imagens aprovadas (scripts/pedras-gemini.py)
+  if (sala === "passagem" || ehCivil(sala)) { // DIREITO CIVIL (salaCivilComum.ts): pedras e madeira feitas das fotos do usuário (scripts/materiais-civil.py)
+    const V = "/galerias/salas/civil/", bloco: V3 = [2.0, 1.05, 0.5], cor = (k: number) => new THREE.MeshBasicMaterial({ color: k });
+    const vivo = (r: number, g: number, b: number) => { const m = new THREE.MeshBasicMaterial(); m.color.setRGB(r, g, b); return m; }, metal = (color: number, roughness: number, forca: number) => ouro({ color, metalness: 0.95, roughness, envMap: casaClara(), envMapIntensity: forca }, { mapa: foto(`${T}corten.jpg`, true, 0.13), media: 0.22 });
+    return { paraSala, sol, piso: mineral(`${V}arenito.jpg`, 0xe3cbb0, { rough: 0.8, varia: 0.45, placa: [2.3, 0.92, 0.37], lado: 3.6, relevo: 0.8 }), bloco: mineral(`${V}arenito.jpg`, 0xe0c3a5, { rough: 0.8, varia: 0.3, placa: [400, 400, 0], lado: 3, relevo: 0.8 }),
+      terracota: mineral(`${V}terracota.jpg`, 0xcda389, { rough: 0.88, varia: 0.4, placa: bloco, lado: 4, relevo: 0.9 }), terracotaLisa: mineral(`${V}terracota.jpg`, 0xcda389, { rough: 0.85, varia: 0.2, placa: [400, 400, 0], lado: 4, relevo: 0.6 }),
+      marfim: mineral(`${V}calcario.jpg`, 0xe6ceb0, { rough: 0.86, varia: 0.35, placa: bloco, lado: 4, relevo: 0.8 }), marfimLiso: mineral(`${V}calcario.jpg`, 0xf0e2cb, { rough: 0.8, placa: [400, 400, 0], lado: 4.4, relevo: 0.5 }), forroLiso: mineral(`${V}calcario.jpg`, 0xe0ccb0, { rough: 0.9, placa: [400, 400, 0], lado: 5, relevo: 0.2 }),
+      cedro: mineral(`${V}cedro.jpg`, 0xbb8763, { rough: 0.66, varia: 0.6, placa: [0.13, 400, 0], lado: 1.7, relevo: 0.6 }), cedroD: mineral(`${V}cedro-d.jpg`, 0xc39270, { rough: 0.62, varia: 0.5, placa: [400, 0.36, 0], lado: 1.7, relevo: 0.6 }),
+      cobre: metal(0xb58874, 0.38, 1.15), cobreLiso: metal(0xac7f6a, 0.42, 1.1), bronzeC: metal(0x40372f, 0.5, 0.8), corten: cor(0x6a4030), latao: cor(0x40362c),
+      vidro: new THREE.MeshBasicMaterial({ color: 0xf4ecdd, transparent: true, opacity: 0.085, depthWrite: false, side: THREE.DoubleSide }), noite: cor(0x4a4034), muroRefletido: cor(0xd8c8ae), sombraC: cor(0x1c1510), dia: vivo(3.2, 3.05, 2.8), claroC: vivo(3, 2.7, 2.1), ambar: vivo(2.6, 1.75, 0.95), ceuC: ceuDaManha(),
+      planta: new THREE.MeshBasicMaterial({ map: foto(`${V}jardim.webp`, true), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false }), pedraDoJardim: new THREE.MeshBasicMaterial({ map: foto(`${T}liso.jpg`, true), vertexColors: true, fog: false }), musgo: new THREE.MeshBasicMaterial({ map: foto(`${V}musgo.jpg`, true), vertexColors: true, fog: false }),
+      agua: aguaClara(paraSala, foto(`${T}seixo.jpg`, true), foto("/galerias/salas/civica/ondas.jpg", false)) } as never; // as mesmas funções servem às duas matérias
+  }
   return { paraSala, sol,
     // a parte de fora (escadaNaRocha.ts): a rocha de perto, o aço da escada do usuário, os batentes e o cânion
     penhasco: Object.assign(mineral(`${FORA}penhasco.jpg`, 0xffffff, { rough: 0.95, placa: largo2, lado: 7, relevo: 1.1, rocha: true }), { color: new THREE.Color(1.75, 1.85, 2.9) }) /* a foto é ocre: o rosado do cânion */, aco: mineral(`${FORA}aco.jpg`, 0x8b9094, { rough: 0.42, metal: 0.8, placa: largo2, lado: 0.8, relevo: 0.25, brilho: 1, reflete: true }),
@@ -283,9 +305,13 @@ export async function encaixarMezanino(g: THREE.Object3D, mats: MateriaisTributa
 }
 
 /** Monta a sala no grupo g (que já está no seu lugar na cena). */
-export async function construirTributario(g: THREE.Group, mats: MateriaisTributario, op: { primeira: boolean; ultima: boolean }, sala: SalaTributario = "fortaleza") {
+export async function construirTributario(g: THREE.Group, mats: MateriaisTributario, op: { primeira: boolean; ultima: boolean }, sala: SalaMineral = "fortaleza") {
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
   // as portas de correr para a escada da rocha: a de saída (para o andar de cima) e a de entrada (de quem chega de baixo)
+  if (ehCivil(sala)) { const s = saidaTributario(sala);
+    if (!op.ultima) { const f = folhaDeCobre("porta-saida", mats); f.rotation.y = s.rumo!; f.position.set(s.x!, s.y, s.z); f.translateZ(-0.26); f.userData.dono = f.position.clone(); g.add(f); }
+    if (!op.primeira) { const f = folhaDeCobre("porta-entrada", mats); f.position.set(0, 0, 0.36); f.userData.dono = f.position.clone(); g.add(f); }
+    return CIVIS[sala].construir(g, mats, op, expositores); }
   if (!op.ultima) { const f = folhaDeCorrer("porta-saida", PORTA_TRIB.L, mats), { z, y } = saidaTributario(sala); f.rotation.y = Math.PI / 2; f.position.set(-MEDIDAS_TRIBUTARIO[sala].L / 2 - 0.15, y, z); f.userData.dono = f.position.clone(); g.add(f); }
   if (!op.primeira) { const f = folhaDeCorrer("porta-entrada", 2.4, mats); f.position.set(0, 0, 0.36); f.userData.dono = f.position.clone(); g.add(f); }
   if (nova(sala)) return nova(sala)!.construir(g, mats, op, expositores);

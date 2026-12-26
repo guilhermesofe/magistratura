@@ -15,6 +15,7 @@ import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from ".
 import { SALAS_ADMINISTRATIVO, salaAdministrativo, NOME_DA_SALA, TITULO_DA_SALA } from "../salasNogueira";
 import type { ItemFila } from "../db";
 import { nomeConstitucional } from "../nomesDasSalas";
+import { salaCivil, SALAS_CIVIL, TITULO_CIVIL } from "../salasCivil";
 import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTributario";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import { mandarSala, salasNoDrive } from "../syncDb";
@@ -324,6 +325,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       }).catch(() => { if (vivo) setSalasCurso([]); });
       if (item && /direito administrativo/i.test(item.materia)) porTema(SALAS_ADMINISTRATIVO, (a) => salaAdministrativo(a.curso, a.titulo), (e) => NOME_DA_SALA[e as keyof typeof NOME_DA_SALA], "adm", (e) => TITULO_DA_SALA[e as keyof typeof TITULO_DA_SALA]);
       else if (item && /direito tribut/i.test(item.materia)) porTema(SALAS_TRIBUTARIO.filter(() => !!salaTributario(item.curso, item.aula)), (a) => salaTributario(a.curso, a.aula), (e) => TITULO_TRIBUTARIO[e as keyof typeof TITULO_TRIBUTARIO], "trib");
+      else if (item && /direito civil/i.test(item.materia) && salaCivil(item.curso, item.aula)) porTema(SALAS_CIVIL, (a) => salaCivil(a.curso, a.aula), (e) => TITULO_CIVIL[e as keyof typeof TITULO_CIVIL], "civil");
       else if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
         // uma sala por NÚMERO de aula de cada curso (se a aula estiver repetida no banco, vale a desta apostila ou a primeira)
         const chaveAula = (a: (typeof todas)[number]) => `${(a.curso ?? "").trim().toLowerCase()}#${a.aula ?? -1}`;
@@ -475,7 +477,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     let salas: PropsDaGaleria["salas"];
     if (doc && salasCurso && notasLidas) salas = salasCurso.length
       ? salasCurso.map((x) => { const atual = x.ids ? x.ids.includes(arquivo.item_id ?? -1) : x.id === arquivo.item_id; return { id: atual ? arquivo.item_id ?? x.id : x.id, chave: x.chave, titulo: x.titulo, obras: atual && !x.ids && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
-      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : undefined }];
+      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : /direito civil/i.test(materia ?? "") ? salaCivil(curso, aulaAtual) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,

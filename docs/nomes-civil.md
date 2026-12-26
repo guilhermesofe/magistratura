@@ -1,11 +1,11 @@
 # Direito Civil: nomes propostos para as salas (pedido do usuário, 26/12)
-Uma sala por aula. O nome junta o que SE VÊ na sala com o tema (regra de `public/galerias/REGRAS.md`): ao construir a sala, fazer a peça da coluna "o que se vê". Ainda NÃO aplicados no Prumo: valem quando as salas existirem.
+Uma sala por aula. O nome junta o que SE VÊ na sala com o tema (regra de `public/galerias/REGRAS.md`): ao construir a sala, fazer a peça da coluna "o que se vê". As marcadas (FEITA) já estão no Prumo; as outras valem quando as salas existirem.
 
 ## Intensivo I
 | Aula | Nome | O que se vê | Tema |
 |---|---|---|---|
-| 1 | O Berço da Personalidade | concha de pedra com luz dentro | pessoa natural |
-| 2 | Os Degraus da Capacidade | degraus largos que sobem com a luz | incapacidades e emancipação |
+| 1 | O Pátio da Nascente (FEITA) | pátio com água e jardim atrás do vidro | pessoa natural |
+| 2 | Os Degraus da Capacidade (FEITA) | degraus largos que sobem com a luz | incapacidades e emancipação |
 | 3 | A Porta da Emancipação | porta monumental aberta | emancipação legal, domicílio |
 | 4 | O Espelho da Personalidade | espelho d'água ou de bronze | direitos da personalidade, nome |
 | 5 | A Máscara da Pessoa Jurídica | grande máscara clássica erguida | pessoa jurídica e desconsideração |
