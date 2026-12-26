@@ -1,12 +1,17 @@
 // DIREITO ADMINISTRATIVO: as 8 salas de nogueira dos renders do usuário (22/12), na ordem da tabela dele (Sala 02 a Sala 09).
 // Eixo da sala: entra em z = 0 e segue para -z; saída na parede esquerda, no fundo. Vão de parede = 2,8 m entre pilastras.
 import * as THREE from "three";
+import { Jardineiro, sorteio } from "./jardimCivil";
 import { caixinha, Marcenaria, paredeCurva, paredeReta, pisoEm, redonda, tetoEm, type Luz, type Mapa, type NomeMaterial, type V3 } from "./malhaDeMadeira";
 
 export type SalaNogueira = "mezanino" | "colunata" | "cupula" | "nichosluz" | "jardim" | "plenario" | "arquivo" | "crepusculo";
 /** Na ordem da tabela do usuário: Sala 02, 03, 04, 05, 06, 07, 08 e 09. */
 export const SALAS_ADMINISTRATIVO: SalaNogueira[] = ["mezanino", "colunata", "cupula", "nichosluz", "jardim", "plenario", "arquivo", "crepusculo"];
 export const ehNogueira = (e: string): e is SalaNogueira => (SALAS_ADMINISTRATIVO as string[]).includes(e);
+/** Defesa do Patrimônio Público é um curso à parte: tem a sua sala (os Patamares do Controle) e não entra no caminho dos Intensivos. */
+export const ehDefesa = (curso: string | null | undefined) => /patrim[oô]nio p[uú]blico/i.test(curso ?? "");
+/** A sala da aula `a` na galeria aberta pela aula `aberta`: aula do outro grupo não entra (e sala sem aula sai do caminho). */
+export const salaNaGaleria = (a: { curso: string | null; titulo: string }, aberta: { curso: string | null }) => (ehDefesa(a.curso) === ehDefesa(aberta.curso) ? salaAdministrativo(a.curso, a.titulo) : undefined);
 /** O nome próprio de cada sala; o tema vem embaixo. O nome diz o que se vê: mezanino, arcos, cúpula, nichos, jardim nas janelas, dois patamares, o grande bloco fechado de madeira (cofre) e o entardecer. */
 export const NOME_DA_SALA: Record<SalaNogueira, string> = { mezanino: "O Mirante dos Poderes", colunata: "As Arcadas da Administração", cupula: "A Cúpula dos Princípios", nichosluz: "Os Nichos dos Atos",
   jardim: "O Jardim dos Bens Públicos", plenario: "Os Patamares do Controle", arquivo: "O Cofre dos Contratos", crepusculo: "O Crepúsculo do Dano" };
@@ -25,7 +30,7 @@ const TEMAS: [SalaNogueira, RegExp][] = [
   ["mezanino", /introdu|conceito|interpreta|fontes|lindb|poder/i],
 ];
 export function salaAdministrativo(curso: string | null | undefined, titulo: string | null | undefined): SalaNogueira {
-  if (/patrim[oô]nio p[uú]blico/i.test(curso ?? "")) return "plenario"; // improbidade e anticorrupção: controle da Administração
+  if (ehDefesa(curso)) return "plenario"; // improbidade e anticorrupção: controle da Administração
   let melhor: SalaNogueira = "mezanino", onde = Infinity;
   for (const [s, r] of TEMAS) { const m = r.exec(titulo ?? ""); if (m && m.index < onde) { onde = m.index; melhor = s; } }
   return melhor;
@@ -103,10 +108,26 @@ export const lugarNogueira = (f: SalaNogueira, i: number): Lugar => { const l = 
 
 /* ---------- materiais ---------- */
 const EXP = 0.56; // a luz pintada, antes do "filme" da câmera
+/** A CARA de cada sala: o tom que multiplica a madeira e o piso (a textura continua a mesma, com o veio). */
+type Tinta = Partial<Record<NomeMaterial, V3 | ((x: number, y: number, z: number) => V3)>>;
+const TINTA: Record<SalaNogueira, Tinta> = {
+  mezanino: { madeira: [1.12, 1.08, 1.02] }, // nogueira
+  colunata: { madeira: [2.0, 2.25, 2.1], friso: [2.0, 2.25, 2.1], capitel: [1.9, 2.1, 1.95], piso: [0.62, 0.56, 0.52] }, // carvalho cor de mel, piso escuro
+  cupula: { madeira: (_x, y) => (y > 5.35 ? [0.3, 0.62, 1.5] : [1.3, 1.04, 0.86]), friso: [1.3, 1.04, 0.86], capitel: [1.3, 1.04, 0.86] }, // cerejeira, e a cúpula azul-noite
+  nichosluz: { madeira: (x, _y, z) => ((Math.abs(x) > 4.21 && z > -11.2) || z < -14.01 || (z > 0.01 && Math.abs(x) > 1) ? [1.15, 0.95, 0.75] : [0.36, 0.38, 0.42]), friso: [0.4, 0.42, 0.45], capitel: [0.45, 0.45, 0.46], piso: [0.34, 0.31, 0.32] }, // ébano; só o fundo dos nichos brilha
+  jardim: { madeira: [1.35, 2.35, 2.55], friso: [1.6, 2.6, 2.9], capitel: [2.2, 3.1, 3.4], piso: [1.12, 1.28, 1.45] }, // pintada de verde-sálvia, com capitéis claros
+  plenario: { madeira: [1.2, 0.84, 0.78], friso: [1.2, 0.84, 0.78], capitel: [1.3, 0.95, 0.85], piso: [0.62, 0.46, 0.4] }, // mogno
+  arquivo: { madeira: (x, y, z) => (Math.abs(x - BLOCO.x) < BLOCO.m + 0.5 && Math.abs(z - BLOCO.z) < BLOCO.m + 0.5 && y < 5.3 ? [1.95, 1.9, 1.15] : [0.72, 0.78, 0.86]), piso: [0.55, 0.58, 0.66] }, // tabaco escuro; o cofre cor de bronze
+  crepusculo: { madeira: [0.5, 0.68, 0.98], friso: [0.52, 0.7, 1.0], capitel: [0.6, 0.78, 1.05], piso: [0.52, 0.6, 0.78] }, // madeira queimada, azulada
+};
+function pintar(m: Marcenaria, f: SalaNogueira) {
+  for (const [k, t] of Object.entries({ entalhe: TINTA[f].madeira /* a flor da porta tem a cor da porta */, ...TINTA[f] }) as [NomeMaterial, NonNullable<Tinta[NomeMaterial]>][]) { const b = m.baldes.get(k); if (!b) continue;
+    for (let i = 0; i < b.cor.length; i += 3) { const c = typeof t === "function" ? t(b.pos[i], b.pos[i + 1], b.pos[i + 2]) : t; b.cor[i] *= c[0]; b.cor[i + 1] *= c[1]; b.cor[i + 2] *= c[2]; } }
+}
 const URLS: Partial<Record<NomeMaterial, string>> = { madeira: "madeira", friso: "friso", capitel: "capitel", piso: "espinha", folhas: "folhas", entalhe: "entalhe" };
 export function materiaisNogueira() {
-  const tex = (n: string) => { const t = new THREE.Texture(); t.userData.url = `/galerias/salas/nogueira/${n}.jpg`; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
-  const feitos = {} as Record<NomeMaterial | "vidro" | "crepusculo" | "reflexo", THREE.Material>;
+  const tex = (n: string) => { const t = new THREE.Texture(); t.userData.url = n.includes(".") ? `/galerias/salas/${n}` : `/galerias/salas/nogueira/${n}.jpg`; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
+  const feitos = {} as Record<NomeMaterial | "vidro" | "crepusculo" | "reflexo" | "planta" | "musgo" | "cascalho", THREE.Material>;
   const pintado = (map: THREE.Texture | null, cor = 0xffffff, op: THREE.MeshLambertMaterialParameters = {}) => { // a luz vem do vértice (some-se a ela só o spot de cada obra)
     const m = new THREE.MeshLambertMaterial({ map, color: cor, vertexColors: true, ...op });
     m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <color_fragment>", "").replace("#include <emissivemap_fragment>", `totalEmissiveRadiance = diffuseColor.rgb * vColor.rgb * ${EXP.toFixed(2)}; diffuseColor.rgb *= 0.35;`).replace("#include <lights_fragment_end>", "irradiance = vec3(0.0);\n#include <lights_fragment_end>"); };
@@ -115,8 +136,10 @@ export function materiaisNogueira() {
   feitos.piso = pintado(tex(URLS.piso!), 0xffffff, { transparent: true, opacity: 0.84 });
   feitos.pedra = pintado(null, 0xb9ab93); feitos.luz = new THREE.MeshBasicMaterial({ vertexColors: true });
   feitos.vidro = new THREE.MeshBasicMaterial({ color: 0xeaf2f6, transparent: true, opacity: 0.06, depthWrite: false, side: THREE.DoubleSide });
-  const ceuT = tex("crepusculo"); ceuT.repeat.set(2.5, 1);
-  feitos.crepusculo = new THREE.MeshBasicMaterial({ color: 0xb4b8c4, map: ceuT, side: THREE.DoubleSide, fog: false });
+  const veio = (feitos.madeira as THREE.MeshLambertMaterial).map!; veio.wrapS = veio.wrapT = THREE.MirroredRepeatWrapping; // folha aberta, como na marcenaria: a emenda da foto some
+  feitos.crepusculo = new THREE.MeshBasicMaterial({ color: 0xe08d62, map: tex("paisagem-360-mar.jpg"), side: THREE.DoubleSide, fog: false, depthWrite: false }); // volta inteira: não falta chão embaixo da janela
+  feitos.planta = new THREE.MeshBasicMaterial({ map: tex("civil/jardim.webp"), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false });
+  const chao = (n: string, vezes: number, cor: number) => { const t = tex(n); t.repeat.set(vezes, vezes); return new THREE.MeshBasicMaterial({ map: t, color: cor, fog: false }); }; feitos.musgo = chao("civil/musgo.jpg", 26, 0xdfe6c8); feitos.cascalho = chao("tributario/seixo.jpg", 40, 0xffe9c4);
   return feitos;
 }
 export type MateriaisNogueira = ReturnType<typeof materiaisNogueira>;
@@ -226,11 +249,12 @@ function vao(m: Marcenaria, M: Mapa, u0: number, u1: number, tipo: Vao, n: Nivel
     }
   }
 }
+const ehPorta = (t: Vao) => t === "porta" || t === "fechada";
 /** Parede inteira: pilastras nos eixos (recuadas nos cantos), os vãos e o entablamento. */
 function parede(m: Marcenaria, M: Mapa, vaos: Vao[], n: Nivel, op: { e0?: number; e1?: number; b?: number; semEnt?: boolean; passo?: number; sanca?: boolean; pontas?: [boolean, boolean] } = {}) {
   const b = op.b ?? B, L = vaos.length * b, [p0, p1] = op.pontas ?? [true, true];
   vaos.forEach((t, k) => m.fila.push(() => vao(m, M, k * b, (k + 1) * b, t, n)));
-  for (let k = 0; k <= vaos.length; k++) { if ((k === 0 && !p0) || (k === vaos.length && !p1)) continue; m.fila.push(() => pilastra(m, M, k === 0 ? (op.e0 ? 0.33 : 0.36) : k === vaos.length ? L - (op.e1 ? 0.33 : 0.36) : k * b, n)); }
+  for (let k = 0; k <= vaos.length; k++) { if ((k === 0 && (!p0 || ehPorta(vaos[0]))) || (k === vaos.length && (!p1 || ehPorta(vaos[k - 1])))) continue; /* a coluna do canto cairia em cima do batente */ m.fila.push(() => pilastra(m, M, k === 0 ? (op.e0 ? 0.33 : 0.36) : k === vaos.length ? L - (op.e1 ? 0.33 : 0.36) : k * b, n)); }
   if (!op.semEnt) m.fila.push(() => entablamento(m, M, 0, L, n.A, op));
 }
 const CAIXOTAO: Pt[] = [[0, 0], [0.2, 0], [0.21, -0.03], [0.24, -0.05], [0.24, -0.16], [0.27, -0.18], [0.27, -0.3], [0.3, -0.32], [0.46, -0.33], [0.48, -0.36], [0.53, -0.36], [0.56, -0.4]];
@@ -294,7 +318,7 @@ export async function construirNogueira(g: THREE.Group, f: SalaNogueira, mats: M
   else if (f === "crepusculo") {
     caixa("painel", ["fechada", ...rep("painel", nz - 1)], rep("janela", 3)); piso(m, -L / 2, L / 2, -C, 0, 0, ret, (x, z) => 1 + 0.3 * Math.exp(-((z + C) / 2.5)) * (0.7 + 0.3 * Math.cos((x * Math.PI * 2) / B)));
     for (const [x, z] of BANCOS_CREP) { const P = pisoEm(0); for (const s of [-1, 1]) m.bloco(P, z - 0.22, z + 0.22, x + s * 0.95 - 0.045, x + s * 0.95 + 0.045, 0, 0.4); m.bloco(P, z - 0.24, z + 0.24, x - 1.02, x + 1.02, 0.4, 0.48, { tom: 0.95 }); m.placa(tetoEm(0.4), x - 1.02, x + 1.02, z - 0.24, z + 0.24, 0, { tom: 0.7 }); }
-    const R = 26, geo = new THREE.CylinderGeometry(R, R, 13, 48, 1, true, Math.PI * 0.6, Math.PI * 0.8); const ceuT = new THREE.Mesh(geo, mats.crepusculo); ceuT.scale.x = -1; ceuT.position.set(0, 4.9, -C + 8); g.add(ceuT); // horizonte na altura dos olhos
+    const vista = new THREE.Mesh(new THREE.SphereGeometry(80, 48, 24), mats.crepusculo); vista.scale.x = -1; vista.rotation.y = -0.69; vista.position.set(0, 1.6, -C / 2); vista.renderOrder = -10; g.add(vista); // o sol na janela do meio, o horizonte na altura dos olhos
   } else if (f === "plenario") {
     caixa("painel", ["fechada", ...rep("painel", nz - 1)], rep("painel", 3)); const { z: zs, passo, n, h } = PLAT, zt = zs - passo * (n - 1), dh = h / n;
     piso(m, -L / 2, L / 2, zs, 0, 0, ret, (_x, z) => 1 + 0.35 * Math.exp(-(z - zs) / 0.35)); piso(m, -L / 2, L / 2, -C, zt, h, ret); fundoDoPiso(g, -L / 2, L / 2, -C, zt, h);
@@ -327,6 +351,7 @@ export async function construirNogueira(g: THREE.Group, f: SalaNogueira, mats: M
   else mezanino(m = new Marcenaria(luzDaSala(ret, 5.6, luzDoMezanino)), L, C, nz, saida, entrada, bal);
   let ini = performance.now(); const pausa = async () => { if (performance.now() - ini < fatia) return true; const segue = await respiro(); ini = performance.now(); return segue; };
   for (const t of m.fila) { t(); if (!(await pausa())) return; }
+  pintar(m, f);
   for (const k of m.baldes.keys()) { const me = new THREE.Mesh(m.geometria(k)!, mats[k]); me.receiveShadow = k !== "luz"; if (k === "piso") me.renderOrder = 1; g.add(me); await pausa(); }
   if (bal.length) balaustres(g, mats, bal);
   corDaSanca(g, mats);
@@ -414,16 +439,16 @@ function ceuDaTarde() { const cv = document.createElement("canvas"); cv.width = 
 /* ---------- Sala 06: o jardim clássico lá fora e o sol no piso ---------- */
 function jardim(g: THREE.Group, mats: MateriaisNogueira, L: number, C: number, nz: number) {
   const x0 = L / 2 + 0.35, sol: V3 = [-0.55, 0.72, 0.42], m = new Marcenaria((x, y, z, nx, ny, nz1) => { const k = 0.75 + 1.5 * Math.max(0, nx * sol[0] + ny * sol[1] + nz1 * sol[2]) + 0.05 * Math.sin(x * 7 + z * 9 + y * 5); return [k * 1.02, k, k * 0.93]; });
-  const chao = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshBasicMaterial({ color: 0x9c8b6b })); chao.rotation.x = -Math.PI / 2; chao.position.set(x0 + 30, -0.06, -30.1); g.add(chao);
-  const gr = new THREE.Mesh(new THREE.PlaneGeometry(52, 60), new THREE.MeshBasicMaterial({ color: 0x55692f })); gr.rotation.x = -Math.PI / 2; gr.position.set(x0 + 5 + 26, -0.05, -30.1); g.add(gr);
-  const P = pisoEm(-0.05), sebe = (a: number, b: number, c: number, d: number, h: number) => m.bloco(P, c, d, a, b, 0, h, { mat: "folhas" }), bola = (x: number, z: number, y: number, r: number) => m.torno(x, z, Array.from({ length: 8 }, (_, k) => { const t = (k / 7) * Math.PI - Math.PI / 2; return [Math.max(0.001, r * Math.cos(t)), y + r + r * Math.sin(t)] as Pt; }), 12, { mat: "folhas" });
-  let s = 11; const ac = () => (s = (s * 16807) % 2147483647) / 2147483647, cip = (x: number, z: number, h: number, r: number) => { m.torno(x, z, [[0.3, 0], [0.8, 0.06], [1, 0.18], [0.98, 0.35], [0.8, 0.55], [0.58, 0.74], [0.3, 0.9], [0.01, 1]].map(([a, b]) => [a * r * (0.94 + 0.12 * ac()), b * h] as Pt), 11, { mat: "folhas", tom: 0.6 }); };
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), mats.cascalho); chao.rotation.x = -Math.PI / 2; chao.position.set(x0 + 30, -0.06, -30.1); g.add(chao);
+  const gr = new THREE.Mesh(new THREE.PlaneGeometry(52, 60), mats.musgo); gr.rotation.x = -Math.PI / 2; gr.position.set(x0 + 5 + 26, -0.05, -30.1); g.add(gr);
+  const P = pisoEm(-0.05), J = new Jardineiro(sorteio(5)), sebe = (a: number, b: number, c: number, d: number, h: number) => { m.bloco(P, c + 0.08, d - 0.08, a + 0.08, b - 0.08, 0, h - 0.08, { mat: "folhas", tom: 0.4 }); J.sebe(a, b, c, d, -0.05, h); }, bola = (x: number, z: number, y: number, r: number) => J.buxo([x, y, z], r);
+  let s = 11; const ac = () => (s = (s * 16807) % 2147483647) / 2147483647, cip = (x: number, z: number, h: number, r: number) => { J.cipreste([x, -0.05, z], h, r); };
   const z0 = -1.5, z1 = -C - 14; sebe(x0 + 0.1, x0 + 22, -1.45, -0.75, 6.4); /* sebe alta: esconde a sala anterior, que fica atrás */ sebe(x0 + 5, x0 + 5.6, z1, z0, 0.55); sebe(x0 + 10.5, x0 + 11.1, z1, z0, 0.6); sebe(x0 + 21, x0 + 23, z1, z0, 2.6);
   for (let z = z0 - 1; z > z1; z -= 3.3) { sebe(x0 + 6.2, x0 + 9.9, z - 0.25, z + 0.1, 0.42); bola(x0 + 8, z - 1.7, 0, 0.5); cip(x0 + 14 + ac() * 0.6, z, 6 + ac() * 1.6, 0.72); if (ac() > 0.4) cip(x0 + 18 + ac(), z + 1.6, 7 + ac() * 2, 0.85); }
   for (let z = z0; z > z1; z -= 4.6) for (let k = 0; k < 3; k++) bola(x0 + 25 + ac() * 5, z + ac() * 4, 1 + ac() * 1.5, 2 + ac() * 1.3);
   const Y = -0.05, zb0 = -1.5, zb1 = -C - 8, xb = x0 + 4.2; m.linha([[xb, Y, zb0], [xb, Y, zb1]], caixinha(0.3, 0, 0.12), { mat: "pedra", tom: 1.4 }); m.linha([[xb, Y, zb0], [xb, Y, zb1]], caixinha(0.32, 0.78, 0.92), { mat: "pedra", tom: 1.5 }); // balaustrada de pedra
   const bl: V3[] = []; for (let z = zb0; z > zb1; z -= 0.28) { if (Math.round((zb0 - z) / 0.28) % 11 === 0) m.bloco(P, z - 0.17, z + 0.17, xb - 0.18, xb + 0.18, 0, 1.02, { mat: "pedra", tom: 1.4 }); else bl.push([xb, Y + 0.12, z]); }
-  for (const k of m.baldes.keys()) g.add(new THREE.Mesh(m.geometria(k)!, mats[k])); const bs = new THREE.Group(); balaustres(bs, { ...mats, madeira: mats.pedra } as MateriaisNogueira, bl, 0.68); g.add(bs);
+  for (const k of m.baldes.keys()) g.add(new THREE.Mesh(m.geometria(k)!, mats[k])); J.montar(g, mats); const bs = new THREE.Group(); balaustres(bs, { ...mats, madeira: mats.pedra } as MateriaisNogueira, bl, 0.68); g.add(bs);
   const esf = new THREE.Mesh(new THREE.SphereGeometry(70, 48, 16, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshBasicMaterial({ map: ceuDaTarde(), side: THREE.BackSide, fog: false, depthWrite: false })); esf.renderOrder = -10; esf.position.set(0, -1, -C / 2); g.add(esf);
   // sol pelas janelas: a mancha de cada vidraça, inclinada, somada ao piso
   const cv = document.createElement("canvas"); cv.width = 256; cv.height = 512; const c = cv.getContext("2d")!; c.filter = "blur(3px)"; c.fillStyle = "rgba(255,206,136,0.3)"; c.beginPath(); c.moveTo(24, 500); c.lineTo(24, 160); c.arc(128, 160, 104, Math.PI, 0); c.lineTo(232, 500); c.closePath(); c.fill(); c.globalCompositeOperation = "destination-out"; c.fillStyle = "rgba(0,0,0,0.85)"; c.fillRect(120, 20, 16, 490); for (const x of [72, 180]) c.fillRect(x, 160, 5, 350); for (let y = 160; y < 500; y += 68) c.fillRect(20, y, 220, y === 160 ? 14 : 5);
@@ -434,7 +459,7 @@ function jardim(g: THREE.Group, mats: MateriaisNogueira, L: number, C: number, n
 
 /** Corredor de nogueira entre as salas: entra em z = 0, segue até -len; a saída fica na lateral direita, no fim. */
 export function corredorNogueira(g: THREE.Group, len: number, W: number, mats: MateriaisNogueira) {
-  const A = 3.3, m = new Marcenaria((_x, y, _z, _nx, ny) => { const k = (0.55 + 0.2 * Math.exp(-(((y - 2) / 1.2) ** 2))) * (ny > 0.5 ? 1.2 : ny < -0.5 ? 0.9 : 1); return [k, k * 0.95, k * 0.87]; }), h = W / 2, n: Nivel = { y0: 0, A, dado: true };
+  const A = 3.3, m = new Marcenaria((_x, y, _z, _nx, ny) => { const k = (0.86 + 0.26 * Math.exp(-(((y - 2) / 1.2) ** 2))) * (ny > 0.5 ? 1.2 : ny < -0.5 ? 0.9 : 1); return [k, k * 0.95, k * 0.87]; }), h = W / 2, n: Nivel = { y0: 0, A, dado: true };
   const lado = (M: Mapa, l: number, meio?: [number, number]) => { const k = Math.max(1, Math.round(l / 2.4)), b = l / k; if (meio) { m.placa(M, 0, meio[0], 0, A); m.placa(M, meio[1], l, 0, A); m.placa(M, meio[0], meio[1], PORTA.H, A); } else for (let i = 0; i < k; i++) vao(m, M, i * b, (i + 1) * b, "painel", n);
     m.faixa(M, 0, l, [[0, A], [0.05, A], [0.05, A + 0.12], [0.12, A + 0.16], [0.16, A + 0.24], [0.02, A + 0.24]]); m.faixa(M, 0, l, [[0.1, A + 0.25], [0, A + 0.42]], { mat: "luz" }); };
   const v = PORTA.L / 2; lado(paredeReta(-h, 0, 0, -1), len); lado(paredeReta(-h, -len, 1, 0), W); lado(paredeReta(h, -len, 0, 1), W, [h - v, h + v]); if (len > W + 0.3) lado(paredeReta(h, -len + W, 0, 1), len - W); lado(paredeReta(h, 0, -1, 0), W, [h - v, h + v]);

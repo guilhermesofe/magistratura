@@ -8,9 +8,10 @@ const sem = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").to
 
 /** Curso pelo nome do arquivo ("Constitucional_Intensivo_II_Aula_14_…" → "Intensivo II"); se não bater, o único curso da matéria que tem essa aula. */
 export function escolherCurso(arquivo: string, aula: number, cursos: { curso: string; aula: number }[]): string | null {
-  const nome = sem(arquivo.split(/[\\/]/).pop() ?? "");
-  const porNome = [...new Set(cursos.map((c) => c.curso))].sort((a, b) => b.length - a.length).find((c) => nome.includes(sem(c)) && cursos.some((x) => x.curso === c && x.aula === aula));
+  const nome = ` ${sem(arquivo.split(/[\\/]/).pop() ?? "").replace(/[^a-z0-9]+/g, " ")} `, diz = (c: string) => nome.includes(` ${sem(c).replace(/[^a-z0-9]+/g, " ")} `); // palavra inteira: "Intensivo I" não casa com "Intensivo II"
+  const porNome = [...new Set(cursos.map((c) => c.curso))].sort((a, b) => b.length - a.length).find((c) => diz(c) && cursos.some((x) => x.curso === c && x.aula === aula));
   if (porNome) return porNome;
+  if (["Intensivo I", "Intensivo II", ...cursos.map((c) => c.curso)].some(diz)) return null; // o nome diz o curso, mas ele não tem essa aula: não vai para outro curso
   const comAula = [...new Set(cursos.filter((c) => c.aula === aula).map((c) => c.curso))];
   return comAula.length === 1 ? comAula[0] : null;
 }

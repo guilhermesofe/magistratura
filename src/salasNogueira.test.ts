@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import * as THREE from "three";
-import { corredorNogueira, construirNogueira, lugaresNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, saidaNogueira, salaAdministrativo, SALAS_ADMINISTRATIVO } from "./salasNogueira";
+import { corredorNogueira, construirNogueira, lugaresNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, saidaNogueira, salaAdministrativo, salaNaGaleria, SALAS_ADMINISTRATIVO } from "./salasNogueira";
 import { temGaleria } from "./components/GaleriaPorDentro";
 
 const passeia = (f: (typeof SALAS_ADMINISTRATIVO)[number], de: [number, number, number], ate: (x: number, z: number, y: number) => boolean) => { // anda de 10 em 10 cm a partir da entrada
@@ -17,6 +17,10 @@ describe("galeria de Administrativo: 8 salas de nogueira, por tema", () => {
     expect(s("Aula 15 · Atos administrativos; responsabilidade civil do Estado")).toBe("nichosluz"); expect(s("Aula 16 · Responsabilidade civil do Estado")).toBe("crepusculo");
     expect(s("Aula 04 · Desapropriação", "Intensivo II")).toBe("jardim"); expect(s("Aula 07 · Licitação", "Intensivo II")).toBe("arquivo");
     expect(s("Aula 02 · Improbidade", "Defesa do Patrimônio Público")).toBe("plenario"); expect(temGaleria("Direito Administrativo", "Intensivo I")).toBe(true);
+  });
+  it("Defesa do Patrimônio Público não se mistura com os Intensivos", () => {
+    const i1 = { curso: "Intensivo I", titulo: "Aula 09 · Autarquias" }, i2 = { curso: "Intensivo II", titulo: "Aula 07 · Licitação" }, d = { curso: "Defesa do Patrimônio Público", titulo: "Aula 02 · Improbidade" };
+    expect(salaNaGaleria(d, i2)).toBeUndefined(); expect(salaNaGaleria(i1, d)).toBeUndefined(); expect(salaNaGaleria(i1, i2)).toBe("colunata"); expect(salaNaGaleria(d, d)).toBe("plenario");
   });
   it("da entrada se chega à porta de saída em todas; no mezanino, ao balcão; no plenário, ao platô", () => {
     for (const f of SALAS_ADMINISTRATIVO) { const o = saidaNogueira(f), x = -MEDIDAS_NOGUEIRA[f].L / 2 + 0.55; expect(passeia(f, [0, -0.6, 0], (a, b, y) => a < x && Math.abs(b - o.z) < 0.6 && Math.abs(y - o.y) < 0.1), f).toBe(true); }

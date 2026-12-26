@@ -63,6 +63,24 @@ export class Jardineiro {
     for (const { c, R } of camadas) { const n = Math.round((folhas * R * R) / peso), l0 = this.r(0.82, 1.1); for (let i = 0; i < n; i++) { const g = this.r(0, 6.28), e = Math.sqrt(this.sorte()) * R, p = new THREE.Vector3(c.x + Math.cos(g) * e, c.y + this.r(-0.16, 0.2) * R - (0.3 * e * e) / R, c.z + Math.sin(g) * e), s = alto * this.r(0.03, 0.048), fora = p.clone().sub(topo).divideScalar(0.4 * alto);
       const N = new THREE.Vector3(this.r(-0.75, 0.75), 1, this.r(-0.75, 0.75)).normalize(), u = new THREE.Vector3(Math.cos(g + 1), 0, Math.sin(g + 1)).cross(N).normalize(), v = N.clone().cross(u), l = l0 * (0.5 + 0.16 * Math.min(1, fora.length()) + 0.34 * Math.max(0, fora.dot(SOL)) + this.r(-0.07, 0.09)); this.cartao(p, u.multiplyScalar(s), v.multiplyScalar(s), 1, [l * 0.86, l * 1.08], [0.72, 0.8, 0.86]); } }
   }
+  /** Folhagem numa superfície: cartões de folha miúda, claros no lado do sol. */
+  private folha(p: THREE.Vector3, n: THREE.Vector3, s: number, k: number, tom: V3, base = 0.42) {
+    const u = new THREE.Vector3(this.r(-1, 1), this.r(-1, 1), this.r(-1, 1)).cross(n).normalize(), v = n.clone().cross(u).addScaledVector(n, 0.55).normalize(), l = base + 0.55 * Math.max(0, n.dot(SOL)) + this.r(-0.1, 0.12); this.cartao(p, u.multiplyScalar(s), v.multiplyScalar(s), k, [l * 0.72, l * 1.1], tom);
+  }
+  /** Cipreste italiano: coluna estreita e densa, com a ponta fina. */
+  cipreste([x, y, z]: V3, alto: number, raio: number) {
+    const R = (t: number) => raio * Math.min(1, 0.45 + 3.4 * t) * Math.pow(1 - t, 0.62) * 1.12, n = Math.round(170 * alto * raio);
+    for (let i = 0; i < n; i++) { const t = 0.015 + 0.975 * Math.pow(this.sorte(), 1.15), b = i * 2.39996, fora = new THREE.Vector3(Math.cos(b), 0.25, Math.sin(b)).normalize(), q = R(t) * this.r(0.72, 1.04), p = new THREE.Vector3(x + Math.cos(b) * q, y + t * alto, z + Math.sin(b) * q), s = this.r(0.13, 0.24) * (1.15 - 0.45 * t);
+      const lado = new THREE.Vector3(-Math.sin(b), 0, Math.cos(b)).applyAxisAngle(fora, this.r(-0.35, 0.35)), v = new THREE.Vector3(0, 1, 0).addScaledVector(fora, this.r(0, 0.3)).normalize(), l = 0.3 + 0.62 * Math.max(0, fora.dot(SOL)) + this.r(-0.08, 0.12); this.cartao(p, lado.multiplyScalar(s), v.multiplyScalar(s * 1.9), 0, [l * 0.6, l * 1.1], [0.72, 0.86, 0.72]); }
+    this.galho([new THREE.Vector3(x, y - 0.1, z), new THREE.Vector3(x, y + alto * 0.5, z), new THREE.Vector3(x, y + alto * 0.93, z)], raio * 0.5, 0.02, 6);
+  }
+  /** Buxo podado em bola. */
+  buxo([x, y, z]: V3, r: number) { const n = Math.round(Math.min(900, 420 * r)), k = Math.min(0.42, 0.1 + 0.16 * r); for (let i = 0; i < n; i++) { const h = 1 - (2 * (i + 0.5)) / n, b = i * 2.39996, e = Math.sqrt(1 - h * h), f = new THREE.Vector3(Math.cos(b) * e, h, Math.sin(b) * e); this.folha(new THREE.Vector3(x, y + r, z).addScaledVector(f, r * this.r(0.86, 1)), f, k * this.r(0.8, 1.2), 1, [0.72, 0.84, 0.66]); } }
+  /** Sebe podada reta: x0..x1, z0..z1, do chão (y) à altura h. */
+  sebe(x0: number, x1: number, z0: number, z1: number, y: number, h: number) {
+    const faces: [number, (a: number, b: number) => THREE.Vector3, THREE.Vector3][] = [[(z1 - z0) * h, (a, b) => new THREE.Vector3(x0, y + b * h, z0 + a * (z1 - z0)), new THREE.Vector3(-1, 0, 0)], [(z1 - z0) * (x1 - x0), (a, b) => new THREE.Vector3(x0 + b * (x1 - x0), y + h, z0 + a * (z1 - z0)), new THREE.Vector3(0, 1, 0)], [(x1 - x0) * h, (a, b) => new THREE.Vector3(x0 + a * (x1 - x0), y + b * h, z0), new THREE.Vector3(0, 0, -1)], [(x1 - x0) * h, (a, b) => new THREE.Vector3(x0 + a * (x1 - x0), y + b * h, z1), new THREE.Vector3(0, 0, 1)]];
+    const s = h > 1.5 ? 0.14 : 0.1; for (const [area, em, n] of faces) for (let i = Math.round((area * 1.7) / (4 * s * s)); i > 0; i--) this.folha(em(this.sorte(), this.sorte()), n, s * this.r(0.8, 1.25), 1, [0.72, 0.84, 0.66]);
+  }
   samambaia([x, y, z]: V3, R: number, n = 13) {
     for (let i = 0; i < n; i++) { const b = i * 2.4 + this.r(-0.3, 0.3), L = R * this.r(0.75, 1.1), up = this.r(0.55, 1.05), d = new THREE.Vector3(Math.cos(b), 0, Math.sin(b)), s = new THREE.Vector3(-d.z, 0, d.x).multiplyScalar(L * 0.3), l = this.r(0.72, 1.1), a = this.planta;
       const em = (t: number) => new THREE.Vector3(x, y, z).addScaledVector(d, L * t).add(new THREE.Vector3(0, L * (up * t * 1.25 - t * t * up * 1.05), 0)), m = 4; // a folha se dobra em arco

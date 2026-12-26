@@ -12,7 +12,7 @@ import { anotacoesDoItem, citacoesDe, registrarJurisNaApostila, excluirMarcacao,
 import { apostilaDaAula, aulasDaMateria, aulasDoCurso, aulasEmpresarial, itemFilaPorId, lerPreferencia, salvarPreferencia } from "../db";
 import { useCasaDoVade, VadeVivo, type CasaDoVade } from "./VadeVivo";
 import { GaleriaViva, useCasaDaGaleria, type Casa, type PropsDaGaleria } from "./GaleriaViva";
-import { SALAS_ADMINISTRATIVO, salaAdministrativo, NOME_DA_SALA, TITULO_DA_SALA } from "../salasNogueira";
+import { SALAS_ADMINISTRATIVO, salaAdministrativo, salaNaGaleria, NOME_DA_SALA, TITULO_DA_SALA } from "../salasNogueira";
 import type { ItemFila } from "../db";
 import { nomeConstitucional } from "../nomesDasSalas";
 import { salaCivil, SALAS_CIVIL, TITULO_CIVIL } from "../salasCivil";
@@ -321,9 +321,9 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
         if (!todas.some((a) => a.id === item!.id)) lidas.push({ id: item!.id, titulo: item!.titulo, sala: sala(item!), obras });
         if (vivo) setSalasCurso(estilos.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
           return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:${prefixo}-${estilo}`, titulo: titulo(estilo), tema: tema?.(estilo) ?? l[0]?.titulo, estilo,
-            obras: l.flatMap((a) => a.obras).map((o, i) => { const chave = chaveObra(o.galeria, o.obra); return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] }; }) }; }));
+            obras: l.flatMap((a) => a.obras).map((o, i) => { const chave = chaveObra(o.galeria, o.obra); return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] }; }) }; }).filter((x) => prefixo !== "adm" || x.ids.length)); // Administrativo: sala sem aula deste curso sai do caminho
       }).catch(() => { if (vivo) setSalasCurso([]); });
-      if (item && /direito administrativo/i.test(item.materia)) porTema(SALAS_ADMINISTRATIVO, (a) => salaAdministrativo(a.curso, a.titulo), (e) => NOME_DA_SALA[e as keyof typeof NOME_DA_SALA], "adm", (e) => TITULO_DA_SALA[e as keyof typeof TITULO_DA_SALA]);
+      if (item && /direito administrativo/i.test(item.materia)) porTema(SALAS_ADMINISTRATIVO, (a) => salaNaGaleria(a, item), (e) => NOME_DA_SALA[e as keyof typeof NOME_DA_SALA], "adm", (e) => TITULO_DA_SALA[e as keyof typeof TITULO_DA_SALA]);
       else if (item && /direito tribut/i.test(item.materia)) porTema(SALAS_TRIBUTARIO.filter(() => !!salaTributario(item.curso, item.aula)), (a) => salaTributario(a.curso, a.aula), (e) => TITULO_TRIBUTARIO[e as keyof typeof TITULO_TRIBUTARIO], "trib");
       else if (item && /direito civil/i.test(item.materia) && salaCivil(item.curso, item.aula)) porTema(SALAS_CIVIL, (a) => salaCivil(a.curso, a.aula), (e) => TITULO_CIVIL[e as keyof typeof TITULO_CIVIL], "civil");
       else if (item) (empresarial ? aulasEmpresarial(item.id) : aulasDoCurso(item.id)).then(async (todas) => {
