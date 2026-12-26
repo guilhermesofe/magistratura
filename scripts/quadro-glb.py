@@ -1,6 +1,8 @@
 """Gera um .glb com um quadro emoldurado a partir de uma imagem (obra de galeria).
 
-Uso: python3 scripts/quadro-glb.py imagem.jpg saida.glb NUMERO [largura_m]
+Uso: python3 scripts/quadro-glb.py imagem.jpg saida.glb NUMERO [largura_m] [--sem-moldura]
+--sem-moldura: tela esticada num bloco grosso, solto da parede; a pintura dobra pelas laterais (espelhada na quina).
+  Nós: sculpture.<N>.tela (frente), sculpture.<N>.beirada (as quatro laterais) e sculpture.<N>.chassi (o apoio recuado, atrás).
 Nós gerados: sculpture.<N>.tela (a pintura, de frente para +z), sculpture.<N>.moldura (madeira escura)
 e sculpture.<N>.filete (filete dourado por dentro). A galeria acha a obra pelo nome "sculpture.<N>".
 """
@@ -8,6 +10,8 @@ import json, struct, sys
 import numpy as np
 from PIL import Image
 
+SOLTA = "--sem-moldura" in sys.argv
+if SOLTA: sys.argv.remove("--sem-moldura")
 img_path, out, num = sys.argv[1], sys.argv[2], sys.argv[3]
 W = float(sys.argv[4]) if len(sys.argv) > 4 else 3.0
 iw, ih = Image.open(img_path).size
@@ -48,6 +52,18 @@ filete = juntar([caixa(-w2 - FIL, w2 + FIL, h2, h2 + FIL, -0.02, 0.025),
 tela = ([(-w2, -h2, 0.0), (w2, -h2, 0.0), (w2, h2, 0.0), (-w2, h2, 0.0)], [(0, 0, 1)] * 4, [0, 1, 2, 0, 2, 3])
 uv_tela = [(0, 1), (1, 1), (1, 0), (0, 0)]
 
+G, APOIO = 0.09, 0.05  # sem moldura: grossura do bloco e distância da parede (m)
+u, v = G / W, G / H  # a faixa da pintura que dobra na lateral
+P, N, I, UV = [], [], [], []
+for n, vs, uvs in [((1, 0, 0), [(w2, -h2, 0), (w2, -h2, -G), (w2, h2, -G), (w2, h2, 0)], [(1, 1), (1 - u, 1), (1 - u, 0), (1, 0)]),
+                   ((-1, 0, 0), [(-w2, -h2, -G), (-w2, -h2, 0), (-w2, h2, 0), (-w2, h2, -G)], [(u, 1), (0, 1), (0, 0), (u, 0)]),
+                   ((0, 1, 0), [(-w2, h2, 0), (w2, h2, 0), (w2, h2, -G), (-w2, h2, -G)], [(0, 0), (1, 0), (1, v), (0, v)]),
+                   ((0, -1, 0), [(-w2, -h2, -G), (w2, -h2, -G), (w2, -h2, 0), (-w2, -h2, 0)], [(0, 1 - v), (1, 1 - v), (1, 1), (0, 1)])]:
+    b = len(P); P += vs; N += [n] * 4; UV += uvs; I += [b, b + 1, b + 2, b, b + 2, b + 3]
+beirada = (P, N, I)
+chassi = caixa(-w2 + 0.07, w2 - 0.07, -h2 + 0.07, h2 - 0.07, -G - APOIO, -G + 0.001)
+PECAS = [("tela", tela, uv_tela, 0), ("beirada", beirada, UV, 3), ("chassi", chassi, None, 1)] if SOLTA else [("tela", tela, uv_tela, 0), ("moldura", moldura, None, 1), ("filete", filete, None, 2)]
+
 buf = bytearray(); views = []; accs = []
 
 
@@ -66,7 +82,7 @@ def add_acc(arr, tipo, comp, target, minmax=False):
 
 
 meshes, nodes = [], []
-for nome, (P, N, I), uv, mat in [("tela", tela, uv_tela, 0), ("moldura", moldura, None, 1), ("filete", filete, None, 2)]:
+for nome, (P, N, I), uv, mat in PECAS:
     attrs = {"POSITION": add_acc(P, "VEC3", 5126, 34962, True), "NORMAL": add_acc(N, "VEC3", 5126, 34962)}
     if uv: attrs["TEXCOORD_0"] = add_acc(uv, "VEC2", 5126, 34962)
     ind = add_acc(I, "SCALAR", 5125, 34963)
@@ -81,6 +97,7 @@ gltf = {
         {"name": "tela", "pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "metallicFactor": 0, "roughnessFactor": 0.8}},
         {"name": "moldura", "pbrMetallicRoughness": {"baseColorFactor": [0.07, 0.05, 0.04, 1], "metallicFactor": 0.1, "roughnessFactor": 0.45}},
         {"name": "filete", "pbrMetallicRoughness": {"baseColorFactor": [0.78, 0.6, 0.3, 1], "metallicFactor": 0.9, "roughnessFactor": 0.3}},
+        *([{"name": "beirada", "pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "baseColorFactor": [0.55, 0.55, 0.55, 1], "metallicFactor": 0, "roughnessFactor": 0.85}}] if SOLTA else []),
     ],
     "textures": [{"source": 0, "sampler": 0}],
     "samplers": [{"magFilter": 9729, "minFilter": 9987}],

@@ -198,6 +198,7 @@ export async function vestirQuadro(grupo: THREE.Object3D, evitar: string[] = [])
   let tela: THREE.Mesh | null = null; const simples: THREE.Object3D[] = [];
   grupo.traverse((o) => { if (/tela$/.test(o.name) && (o as THREE.Mesh).isMesh) tela = o as THREE.Mesh; if (/(moldura|filete)$/.test(o.name)) simples.push(o); });
   const t = tela as THREE.Mesh | null;
+  if (t && grupo.getObjectByName(t.name.replace(/tela$/, "beirada"))) { t.geometry.computeBoundingBox(); const b = t.geometry.boundingBox!; return { moldura: "nenhuma", cavalete: "madeira" as const, altura: b.max.y - b.min.y }; } // tela esticada, sem moldura (pedido do usuário)
   if (!t || !simples.some((o) => /filete$/.test(o.name))) return null; // não é quadro nosso (ex.: os de Constitucional já têm moldura)
   if (t.userData.vestido) return grupo.userData.quadro as { moldura: string; cavalete: "madeira" | "branco"; altura: number };
   t.geometry.computeBoundingBox(); const tam = t.geometry.boundingBox!.getSize(new THREE.Vector3()), W = tam.x, H = tam.y;

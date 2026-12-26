@@ -407,3 +407,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (26/12, usuário) ADMINISTRATIVO: AS SALAS NÃO PODEM FICAR IGUAIS. A assinatura é a madeira entalhada, mas cada sala tem a sua cara (tabela `TINTA` em `src/salasNogueira.ts`): 1 nogueira; 2 carvalho cor de mel; 3 cerejeira com cúpula azul-noite; 4 ébano com nichos acesos; 5 verde-sálvia com o jardim; 6 mogno; 7 tabaco com o cofre cor de bronze; 8 madeira queimada com pôr do sol no mar. Roteiro para o redesenho no Gemini: `docs/gemini-administrativo.md`.
 - (26/12, usuário) DEFESA DO PATRIMÔNIO PÚBLICO é curso à parte: só a sala dos Patamares do Controle, fora do caminho dos Intensivos I e II.
 - (26/12) Janela nunca mostra o fundo vazio: a paisagem dá a volta inteira, com chão ou água embaixo. Coluna de canto não entra na frente de porta.
+
+## Letreiro no alto e quadro sem moldura (26/12, decidido pelo usuário)
+- LETREIRO (todas as galerias): fixo no alto enquanto se anda, com o NOME da sala e, embaixo, o CURSO e o NÚMERO DA AULA ("Intensivo II · Aula 1"). Sala com várias aulas mostra todas ("Intensivo I · Aulas 3 e 4  |  Intensivo II · Aula 2"). Texto feito por `src/rotuloDaAula.ts`; o visual (vidro escuro, dois fios de ouro) está em `index.css`, `.nome-da-sala`.
+- QUADRO SEM MOLDURA (só quando o usuário pedir): "tela galeria": tecido esticado no chassi, laterais limpas, a pintura dobrando na lateral, solto da parede com sombra. `scripts/quadro-glb.py … --sem-moldura`; a peça `beirada` no .glb diz ao app para não pôr moldura.
+- TRIBUTÁRIO, INTENSIVO II, AULA 1: a PRIMEIRA obra é "A Condição Humana" (Magritte), sem moldura (`tributario-2#100`). As próximas entram depois dela em `obras-apostila.json`.

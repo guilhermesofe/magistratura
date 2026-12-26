@@ -16,6 +16,7 @@ import { SALAS_ADMINISTRATIVO, salaAdministrativo, salaNaGaleria, NOME_DA_SALA, 
 import type { ItemFila } from "../db";
 import { nomeConstitucional } from "../nomesDasSalas";
 import { salaCivil, SALAS_CIVIL, TITULO_CIVIL } from "../salasCivil";
+import { rotuloDaAula } from "../rotuloDaAula";
 import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTributario";
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import { mandarSala, salasNoDrive } from "../syncDb";
@@ -317,10 +318,10 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       // Administrativo: 8 salas de nogueira, uma por TEMA (cada sala reúne as aulas do tema; salasNogueira.ts)
       // Tributário: Sala 1 · A Fortaleza das Limitações, para as aulas de poder de tributar e limitações (salasTributario.ts)
       const porTema = (estilos: EstiloSala[], sala: (a: ItemFila) => EstiloSala | undefined, titulo: (e: EstiloSala) => string, prefixo: string, tema?: (e: EstiloSala) => string) => insistir(() => aulasDaMateria(item!.id)).then(async (todas) => {
-        const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, titulo: a.titulo, sala: sala(a), obras: await obrasDaAula(a).catch(() => []) })));
-        if (!todas.some((a) => a.id === item!.id)) lidas.push({ id: item!.id, titulo: item!.titulo, sala: sala(item!), obras });
+        const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, titulo: a.titulo, curso: a.curso, aula: a.aula, sala: sala(a), obras: await obrasDaAula(a).catch(() => []) })));
+        if (!todas.some((a) => a.id === item!.id)) lidas.push({ id: item!.id, titulo: item!.titulo, curso: item!.curso, aula: item!.aula, sala: sala(item!), obras });
         if (vivo) setSalasCurso(estilos.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
-          return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:${prefixo}-${estilo}`, titulo: titulo(estilo), tema: tema?.(estilo) ?? l[0]?.titulo, estilo,
+          return { id: l[0]?.id, ids: l.map((a) => a.id), chave: `sala:${prefixo}-${estilo}`, titulo: titulo(estilo), tema: tema?.(estilo) ?? l[0]?.titulo, aula: rotuloDaAula(l), estilo,
             obras: l.flatMap((a) => a.obras).map((o, i) => { const chave = chaveObra(o.galeria, o.obra); return { chave, galeria: o.galeria, obra: o.obra, pagina: 0, y: i, texto: o.texto, cor: corDaObra(chave), numeros: [] as NumeroNaObra[] }; }) }; }).filter((x) => prefixo !== "adm" || x.ids.length)); // Administrativo: sala sem aula deste curso sai do caminho
       }).catch(() => { if (vivo) setSalasCurso([]); });
       if (item && /direito administrativo/i.test(item.materia)) porTema(SALAS_ADMINISTRATIVO, (a) => salaNaGaleria(a, item), (e) => NOME_DA_SALA[e as keyof typeof NOME_DA_SALA], "adm", (e) => TITULO_DA_SALA[e as keyof typeof TITULO_DA_SALA]);
@@ -332,7 +333,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
         const porNumero = new Map<string, (typeof todas)[number]>();
         for (const a of todas) { const n = chaveAula(a); if (!porNumero.has(n) || a.id === item.id) porNumero.set(n, a); }
         const aulas = [...porNumero.values()].sort((a, b) => (a.curso ?? "").trim().toLowerCase().localeCompare((b.curso ?? "").trim().toLowerCase()) || (a.aula ?? 0) - (b.aula ?? 0));
-        const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: (/constitucional/i.test(a.materia) && nomeConstitucional(a.curso, a.aula)) || a.titulo, tema: a.titulo,
+        const salas = await Promise.all(aulas.map(async (a, k) => ({ id: a.id, titulo: (/constitucional/i.test(a.materia) && nomeConstitucional(a.curso, a.aula)) || a.titulo, tema: a.titulo, aula: rotuloDaAula([a]),
           arvore: /constitucional/i.test(a.materia) ? ARVORES_CONSTITUCIONAL[k] : undefined, // uma árvore diferente no meio de cada sala
           estilo: /empresarial/i.test(a.materia) ? salaEmpresarial(a.curso, a.aula) : undefined, // Empresarial: a sala de cada aula, na ordem do curso
           obras: (await obrasDaAula(a).catch(() => [])).map((o, i) => {
@@ -481,7 +482,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,
-      celular: { salas: salasNoDrive, mandar: (s) => mandarSala({ ...s, sala: { ...s.sala, materia: materia ?? "" } }) },
+      celular: { salas: salasNoDrive, mandar: (s) => mandarSala({ ...s, sala: { ...s.sala, materia: [materia, s.sala.materia].filter(Boolean).join(" · ") } }) },
       onEntrarSala: (sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); } });
   });
 
