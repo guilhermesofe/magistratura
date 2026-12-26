@@ -421,5 +421,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - PRAZO é SEMPRE AMPULHETA: o modelo do usuário, em ouro, com a areia caindo, LENTA (uma volta a cada 50 s) e translúcida.
 - As esferas viram CATEGORIAS JURÍDICAS (26/12): cada categoria tem sempre o mesmo símbolo. O usuário vai ditar a lista; anotar aqui cada uma.
 - SENTIDO OBJETIVO é SEMPRE MOTOR (26/12): o de quatro pistões, funcionando, translúcido (`"simbolo": "motor"`). O que desmonta foi comparado e ficou miúdo na esfera.
+- SENTIDO SUBJETIVO é SEMPRE O HOMEM E A ALMA (26/12, `"simbolo": "alma"`): homem em meditação, bem feito, liso (sem roupa, sem rosto, sem ser pessoa nenhuma), e a alma dele subindo em fumaça azul clara, como no vídeo do usuário. Ela nasce do corpo, paira e se desfaz, a cada 28 s. Pede esfera um pouco maior (r perto de 0,5). O corpo foi aprovado ("ficou bom"): não trocar.
 - Os outros símbolos são livres (já prontos: balança, lupa, escada, escudo); escolher o que lembra o conceito.
 - Esfera nova: uma linha em `public/galerias/esferas.json`, na obra dela (`galeria#obra`). Não cobrir a obra, o poste nem outra esfera (há teste).

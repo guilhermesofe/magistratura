@@ -1,11 +1,11 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele).
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma.
 import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
 
-export const SIMBOLOS = ["ampulheta", "motor", "balanca", "lupa", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "balanca", "lupa", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
 let lista: Promise<Record<string, Esfera[]>> | null = null;
@@ -86,6 +86,49 @@ async function motor() {
   return { g, anda: (t: number) => mix.setTime(VOLTA.de + ((t * VOLTA.passo) % (VOLTA.ate - VOLTA.de))) };
 }
 
+let corpos: Promise<GLTF> | null = null;
+const RUIDO = `float hh(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float rr(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(hh(i), hh(i + vec2(1.0, 0.0)), f.x), mix(hh(i + vec2(0.0, 1.0)), hh(i + vec2(1.0, 1.0)), f.x), f.y); }
+float ff(vec2 p) { return rr(p) * 0.55 + rr(p * 2.03 + 7.1) * 0.28 + rr(p * 4.1 + 3.7) * 0.17; }`;
+const CICLO = 28; // segundos: a alma nasce do corpo, paira e se desfaz em fumaça
+/** Sentido subjetivo: homem de manequim em meditação (scripts/corpo.py) e a alma dele subindo em fumaça azul, como no vídeo do usuário. */
+async function alma() {
+  corpos ??= new GLTFLoader().loadAsync("/galerias/salas/homem-e-alma.glb"); corpos.catch(() => { corpos = null; });
+  const { scene } = await corpos, g = new THREE.Group(), geo = (n: string) => (scene.getObjectByName(n) as THREE.Mesh).geometry, u = { t: { value: 0 }, vida: { value: 1 } };
+  const pele = new THREE.MeshStandardMaterial({ color: 0xfffaf0, roughness: 0.38, envMap: reflexo(), envMapIntensity: 0.9, emissive: 0xfff1dc, emissiveIntensity: 0.3, transparent: true, opacity: 0.9 });
+  pele.onBeforeCompile = (s) => { s.uniforms.vida = u.vida; s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float vAlt;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvAlt = position.y;");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float vAlt; uniform float vida;").replace("#include <opaque_fragment>", `float bo = pow(1.0 - abs(dot(normalize(normal), normalize(vViewPosition))), 2.2);
+      vec3 nv = normalize(normal); outgoingLight *= 0.52 + 0.62 * clamp(dot(nv, normalize(vec3(-0.45, 0.75, 0.5))) * 0.5 + 0.5, 0.0, 1.0) + 0.16 * smoothstep(0.2, 0.9, dot(nv, normalize(vec3(-0.6, 0.5, 0.6)))); // volume: luz de cima, à esquerda
+      outgoingLight = mix(outgoingLight, vec3(0.32, 0.66, 1.0), bo * (0.25 + 0.6 * smoothstep(0.3, 0.95, vAlt) * vida)); diffuseColor.a = mix(diffuseColor.a, 1.0, bo);
+      #include <opaque_fragment>`); };
+  const E = 0.58, chao = -0.64, tampa = peca(geo("homem"), new THREE.MeshBasicMaterial({ colorWrite: false }), 0.4), homem = peca(geo("homem"), pele, 0.5); for (const m of [tampa, homem]) { m.scale.setScalar(E); m.position.set(0, chao, 0); g.add(m); }
+  const mistura = { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor } as const; // entre somar luz e cobrir: aparece também em parede clara
+  const espirito = peca(geo("alma"), new THREE.ShaderMaterial({ ...mistura, uniforms: u, vertexShader: `uniform float t, vida; varying vec3 n, v, p; ${RUIDO}
+    void main() { p = position; float solto = 1.0 - smoothstep(0.25, 1.25, p.y); vec3 q = p; q.x += (0.05 + 0.30 * solto * solto) * sin(p.y * 3.4 - t * 0.55) * solto + 0.018 * sin(t * 0.4 + p.y * 2.0); q.z -= 0.22 * solto * solto;
+      q += normal * (rr(p.xy * 9.0 + vec2(0.0, -t * 0.5)) - 0.4) * (0.012 + 0.07 * solto + 0.12 * (1.0 - vida)); vec4 m = modelViewMatrix * vec4(q, 1.0); n = normalMatrix * normal; v = -m.xyz; gl_Position = projectionMatrix * m; }`,
+    fragmentShader: `uniform float t, vida; varying vec3 n, v, p; ${RUIDO}
+    void main() { float b = pow(1.0 - abs(dot(normalize(n), normalize(v))), 1.5), veu = ff(vec2(p.x * 5.0 + 0.6 * sin(p.y * 4.0 - t * 0.5), p.y * 2.6 - t * 0.35) + p.z * 3.0);
+      float corpo = smoothstep(0.42, 1.12, p.y + (veu - 0.5) * 0.75), some = smoothstep(1.0 - vida - 0.12, 1.0 - vida + 0.22, veu * 0.75 + 0.12);
+      float a = (0.30 + 0.34 * smoothstep(0.35, 0.75, veu) + 0.85 * b) * corpo * some; a = clamp(a, 0.0, 0.96); vec3 c = mix(vec3(0.16, 0.50, 0.90), vec3(0.86, 0.97, 1.0), clamp(b * 1.15 + smoothstep(0.55, 0.85, veu) * 0.35, 0.0, 1.0));
+      gl_FragColor = vec4(c * a, a * 0.80); }` }), 0.8);
+  espirito.frustumCulled = false; g.add(espirito);
+  const fumo = (z: number, semente: number, forca: number, ordem: number) => { const m = peca(new THREE.PlaneGeometry(1.5, 1.6), new THREE.ShaderMaterial({ ...mistura, uniforms: { ...u, s: { value: semente }, forca: { value: forca } }, vertexShader: "varying vec2 p; void main() { p = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+    fragmentShader: `uniform float t, vida, s, forca; varying vec2 p; ${RUIDO}
+    float fio(vec2 q, float k) { return pow(1.0 - abs(2.0 * ff(q) - 1.0), k); }
+    void main() { float y = p.y + 0.02, sobe = clamp((y + 0.42) / 1.1, 0.0, 1.0); // nasce no peito e na cabeça do homem
+      float meio = 0.10 * sin(y * 6.5 - t * 0.45 + s) * (1.0 - smoothstep(0.1, 0.6, sobe) * 0.6), larg = mix(0.075, 0.25, smoothstep(0.05, 0.6, sobe)); vec2 q = vec2(p.x - meio, y);
+      vec2 w = vec2(ff(q * vec2(4.2, 2.6) + vec2(s, -t * 0.22)), ff(q * vec2(3.6, 2.8) + vec2(5.2 + s, -t * 0.17))) - 0.5, d = q * vec2(3.4, 2.0) + w * 2.1 + vec2(s * 3.0, -t * 0.26);
+      float dentro = exp(-pow(abs(q.x + w.x * 0.16) / larg, 2.0)), pe = smoothstep(-0.44, -0.24, y), fim = 1.0 - smoothstep(0.42, 0.74, y + w.y * 0.25);
+      float f = 0.62 * fio(d, 7.0) + 0.42 * fio(d * 1.7 + 4.0, 9.0) + 0.34 * fio(d * 2.9 + 9.0, 8.0) + 0.16 * ff(d * 1.3), nucleo = exp(-pow(abs(q.x + w.x * 0.10) / 0.045, 2.0)) * (1.0 - smoothstep(0.25, 0.62, sobe)) * 0.45;
+      float a = clamp((f * dentro + nucleo * (0.2 + 0.8 * fio(d, 3.0))) * pe * fim * forca * mix(0.55, 1.0, vida), 0.0, 0.88) * smoothstep(0.74, 0.60, length(p)); vec3 c = mix(vec3(0.17, 0.52, 0.92), vec3(0.80, 0.95, 1.0), smoothstep(0.18, 1.0, a));
+      gl_FragColor = vec4(c * a, a * 0.76); }` }), ordem); m.position.z = z; g.add(m); };
+  fumo(-0.12, 0, 1, 0.3); fumo(0.05, 4.3, 0.85, 0.9);
+  const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+  const anda = (t: number) => { const f = (t % CICLO) / CICLO, sobe = passa(0, 0.38, f), vai = passa(0.8, 1, f); u.t.value = t % 3600; u.vida.value = passa(0.02, 0.26, f) * (1 - vai);
+    espirito.scale.setScalar(0.5 * (0.86 + 0.14 * sobe)); espirito.position.set(0.03 * Math.sin(t * 0.28), -0.62 + 0.46 * sobe + 0.05 * vai, -0.05); espirito.rotation.y = 0.18 * Math.sin(t * 0.21); };
+  return { g, anda };
+}
+
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
   const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
@@ -103,7 +146,8 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  if (e.simbolo === "ampulheta" || e.simbolo === "motor") { const a = await (e.simbolo === "motor" ? motor() : ampulheta()); dentro = a.g; mexe = a.anda; } else dentro = { balanca, lupa, escada, escudo }[e.simbolo]();
+  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : null;
+  if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, lupa, escada, escudo }[e.simbolo as "lupa"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0), peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3));
   const anel = peca(new THREE.TorusGeometry(R * 1.24, Math.max(0.007, R * 0.022), 12, 120), ouro()); anel.rotation.order = "YXZ"; corpo.add(anel);
