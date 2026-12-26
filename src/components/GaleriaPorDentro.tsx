@@ -1410,7 +1410,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const soDoLado = () => { if (!fortaleza) return;
       let porta: (typeof corredores)[number] | null = null; const dentro = doAndar((a) => { tmp.copy(pos); a.g.worldToLocal(tmp); return dentroDaLargura(a.est, a.L, tmp.x, 0.6) && tmp.z > -a.C - 0.5 && tmp.z < 0.6 && tmp.y > 0 && tmp.y < 9; });
       salas.forEach((a, k) => some(a.g, dentro === k || corredores.some((c) => c.fora && ((c.para === k + 1 && c.fora.a > 0) || (c.para === k && c.fora.b > 0)))));
-      for (const c of corredores) if (c.fora) { tmp.copy(pos); c.g.worldToLocal(tmp); const ver = c.fora.a > 0 || c.fora.b > 0 || pisoDoCaminho(tmp.x, tmp.z, tmp.y - olho, c.fora.sobe) !== null || dentro < 0; for (const o of c.g.children) o.visible = ver; if (c.fora.a > 0) porta = c; }
+      // um cânion de cada vez: dois juntos se atravessam (rocha em cacos na frente da varanda)
+      const longe = (c: (typeof corredores)[number]) => { tmp.copy(pos); c.g.worldToLocal(tmp); return pisoDoCaminho(tmp.x, tmp.z, tmp.y - olho, c.fora!.sobe) !== null ? -1 : tmp.length(); };
+      const mais = corredores.filter((c) => c.fora).map((c) => ({ c, d: c.fora!.a > 0 || c.fora!.b > 0 ? -2 : longe(c) })).sort((a, b) => a.d - b.d)[0];
+      for (const c of corredores) if (c.fora) { const ver = c === mais?.c && (mais.d < 0 || dentro < 0); for (const o of c.g.children) o.visible = ver; if (c.fora.a > 0) porta = c; }
       cam.far = civil || porta || dentro < 0 || corredores.some((c) => c.fora && c.fora.b > 0) ? 900 : 200; cam.updateProjectionMatrix();
       const k = salas.findIndex((x) => x.est === "fortaleza"), a = salas[k]; // Sala 1: o desfiladeiro das janelas fica só do lado das janelas (senão apareceria pela porta aberta)
       if (a) { if (porta?.para !== k + 1) planoDaPorta.set(tmp.set(0, 0, 1), 1e6); else { const q = a.g.localToWorld(new THREE.Vector3(-a.L / 2, 0, -a.C)), v = new THREE.Vector3(q.x - pos.x, 0, q.z - pos.z).normalize(), n = new THREE.Vector3(-v.z, 0, v.x); if (n.dot(a.g.localToWorld(new THREE.Vector3(0, 0, -a.C)).sub(q)) < 0) n.negate(); planoDaPorta.setFromNormalAndCoplanarPoint(n, q); }

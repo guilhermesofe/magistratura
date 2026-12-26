@@ -49,7 +49,7 @@ export const ESPERA: SalaNova = {
     for (const [i, z] of PORT.entries()) p.caixa("coluna", -X + PT.sai, X - PT.sai, PT.viga, i < 3 ? CEU : TETO + 0.02, z - PT.e / 2, z + PT.e / 2);
     for (const [i, [a, b0]] of VAOS.entries()) for (const s of [-1, 1]) { const b = i === VAOS.length - 1 ? -C : b0; teto(p, "viga", s > 0 ? FENDA : -X - 0.1, s > 0 ? X + 0.1 : -FENDA, a, b, TETO); p.poly("quadro", [[s * FENDA, TETO, a], [s * FENDA, TETO, b], [s * FENDA, CEU, b], [s * FENDA, CEU, a]], [-s, 0, 0]); }
     teto(p, "ceu", -FENDA - 0.1, FENDA + 0.1, 0.1, -C, CEU);
-    p.caixa("tabuas", -X - 0.1, -JAN, 0, CEU, -C - 0.4, -C); p.caixa("tabuas", JAN, X + 0.1, 0, CEU, -C - 0.4, -C, 2); p.caixa("tabuas", -JAN, JAN, PT.viga, CEU, -C - 0.4, -C); janela(p, -JAN, JAN, 0, PT.viga, -C - 0.3);
+    p.caixa("tabuas", -X - 0.1, -JAN, 0, CEU, -C - 0.4, -C); p.caixa("tabuas", JAN, X + 0.1, 0, CEU, -C - 0.4, -C, 2); p.caixa("tabuas", -JAN, JAN, PT.viga, CEU, -C - 0.4, -C); janela(p, -JAN, JAN, 0, PT.viga, -C - 0.3, 1, 2.6);
     paredeDaEntrada(p, "tabuas", -X - 0.1, X + 0.1, CEU, !op.primeira); vaoDaPorta(p, X, 0, PORTA.z, op.ultima); expositores(p, PEDESTAIS); p.montar(g, mats);
   },
 };

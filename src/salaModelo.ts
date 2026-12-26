@@ -70,9 +70,11 @@ export function trecho(p: Pedreiro, mat: string, lado: number, X: number, z0: nu
 }
 export const chaoPlano = (p: Pedreiro, mat: string, x0: number, x1: number, z0: number, z1: number, y = 0, de?: V3) => p.poly(mat, [[x0, y, z0], [x1, y, z0], [x1, y, z1], [x0, y, z1]], [0, 1, 0], de);
 export const teto = (p: Pedreiro, mat: string, x0: number, x1: number, z0: number, z1: number, y: number, de?: V3) => p.poly(mat, [[x0, y, z0], [x1, y, z0], [x1, y, z1], [x0, y, z1]], [0, -1, 0], de);
-/** Uma janela para o cânion em z: a vista e os montantes finos de bronze (folhas = quantos vidros). */
-export function janela(p: Pedreiro, x0: number, x1: number, y0: number, y1: number, z: number, folhas = 1) {
-  p.poly("vista", [[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], [0, 0, 1]); const e = 0.028;
+/** Uma janela para o cânion em z: a vista e os montantes finos de bronze (folhas = quantos vidros). varanda (m): janela até o piso; lá fora, uma laje de pedra com mureta, para o olhar não cair mais baixo do que a foto alcança. */
+export function janela(p: Pedreiro, x0: number, x1: number, y0: number, y1: number, z: number, folhas = 1, varanda = 0) {
+  const e = 0.028; if (!varanda) p.poly("vista", [[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], [0, 0, 1]);
+  else { const f = z - varanda, a = x0 - 3, b = x1 + 3, t = y1 + 1.5; p.poly("vista", [[a, y0, f], [b, y0, f], [b, t, f], [a, t, f]], [0, 0, 1]); for (const [x, s] of [[a, 1], [b, -1]]) p.poly("vista", [[x, y0, f], [x, y0, z - 0.1], [x, t, z - 0.1], [x, t, f]], [s, 0, 0]); p.poly("vista", [[a, t, f], [b, t, f], [b, t, z - 0.1], [a, t, z - 0.1]], [0, -1, 0]);
+    p.caixa("escovado", x0, x1, y0 - 0.2, y0, z - 0.1, z + 0.3); p.caixa("calcario", a, b, y0 - 0.2, y0, f, z - 0.1); p.caixa("calcario", a, b, y0, y0 + 0.9, f + 0.02, f + 0.32, 3); }
   for (let k = 0; k <= folhas; k++) { const x = x0 + ((x1 - x0) * k) / folhas; p.caixa("bronze", Math.max(x0, x - e), Math.min(x1, x + e), y0, y1, z + 0.02, z + 0.08); } for (const y of [y0, y1 - 2 * e]) p.caixa("bronze", x0, x1, y, y + 2 * e, z + 0.02, z + 0.08);
 }
 /** A vista das janelas: o cânion do rio, fotografado do alto da escada (horizonte.jpg) e lido pela DIREÇÃO do olhar, como coisa muito longe. Não há nada fora da sala: não vaza na escada.  Na largura do vidro a vista se abre um pouco mais que a de verdade: de longe já se vê o rio. */
@@ -80,8 +82,9 @@ export function vistaDoCanion(paraSala: { value: THREE.Matrix4 }, horizonte: THR
   const m = new THREE.ShaderMaterial({ uniforms: { paraSala, horizonte: { value: horizonte } },
     vertexShader: `uniform mat4 paraSala; varying vec3 olhar, vidro; void main() { vec4 w = modelMatrix * vec4(position, 1.0); vidro = (paraSala * w).xyz; olhar = mat3(paraSala) * (w.xyz - cameraPosition); gl_Position = projectionMatrix * viewMatrix * w; }`,
     fragmentShader: `uniform sampler2D horizonte; varying vec3 olhar, vidro;
-void main() { float t = olhar.y / max(length(olhar.xz), 1e-3) + (vidro.y - ${n3(meio)}) * ${n3(abre[1])}, a = abs(t); if (a > 0.36) a = 0.36 + 0.15 * (1.0 - exp((0.36 - a) / 0.4)); // muito para cima ou para baixo, a foto não acaba de repente
-  float u = 0.5 + (atan(olhar.x, -olhar.z) + vidro.x * ${n3(abre[0])} + ${n3(olha)}) / 3.14159; gl_FragColor = vec4(textureGrad(horizonte, vec2(1.0 - abs(1.0 - abs(u)), 0.5 + sign(t) * a / 1.03), dFdx(vec2(u, t)) * 0.7, dFdy(vec2(u, t)) * 0.7).rgb, 1.0);
+void main() { float t = olhar.y / max(length(olhar.xz), 1e-3) + (vidro.y - ${n3(meio)}) * ${n3(abre[1])}, a = min(abs(t), 0.49);
+  float u = 0.5 + (atan(olhar.x, -olhar.z) + vidro.x * ${n3(abre[0])} + ${n3(olha)}) / 3.14159, v = 1.0 - abs(1.0 - abs(u)); vec3 c = textureGrad(horizonte, vec2(v, 0.5 + sign(t) * a / 1.03), dFdx(vec2(u, t)) * 0.7, dFdy(vec2(u, t)) * 0.7).rgb;
+  gl_FragColor = vec4(c, 1.0);
   #include <colorspace_fragment>
 }` });
   return Object.assign(m, { fotos1: horizonte });
