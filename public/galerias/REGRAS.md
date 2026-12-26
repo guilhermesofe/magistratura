@@ -419,5 +419,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - O vidro é SEMPRE totalmente TRANSPARENTE (nunca colorido, fumê ou leitoso; nem a do meio, dourada na imagem).
 - Toda esfera tem um ANEL de ouro inclinado em volta (`ouro()`) e a etiqueta em cima (conceito · artigo). Vários itens: etiquetas pequenas embaixo.
 - PRAZO é SEMPRE AMPULHETA: o modelo do usuário, em ouro, com a areia caindo, LENTA (uma volta a cada 50 s) e translúcida.
+- As esferas viram CATEGORIAS JURÍDICAS (26/12): cada categoria tem sempre o mesmo símbolo. O usuário vai ditar a lista; anotar aqui cada uma.
+- SENTIDO OBJETIVO é SEMPRE MOTOR (26/12): o de quatro pistões, funcionando, translúcido (`"simbolo": "motor"`). O que desmonta foi comparado e ficou miúdo na esfera.
 - Os outros símbolos são livres (já prontos: balança, lupa, escada, escudo); escolher o que lembra o conceito.
 - Esfera nova: uma linha em `public/galerias/esferas.json`, na obra dela (`galeria#obra`). Não cobrir a obra, o poste nem outra esfera (há teste).
