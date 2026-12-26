@@ -8,7 +8,7 @@ import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { MeshoptDecoder } from "three/examples/jsm/libs/meshopt_decoder.module.js";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
-import { Circle, Lasso, RectangleHorizontal, Square, Maximize2, Minimize2 } from "lucide-react";
+import { Circle, Lasso, RectangleHorizontal, Maximize2, Minimize2 } from "lucide-react";
 import { telaClara, montarCavalete, vestirQuadro } from "../molduras";
 import { QuadroDoNumero } from "./QuadroDoNumero";
 import { arrumarQuadros } from "../lugarDosQuadros";
@@ -219,7 +219,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
   );
 }
 
-const FORMAS = [["livre", "Livre", Lasso], ["redondo", "Redondo", Circle], ["quadrado", "Quadrado", Square], ["retangulo", "Retângulo", RectangleHorizontal]] as const;
+const FORMAS = [["livre", "Livre", Lasso], ["redondo", "Redondo", Circle], ["retangulo", "Retângulo", RectangleHorizontal]] as const;
 /** Desenhar o contorno: livre (arrasta-se uma vez em volta da parte) ou uma forma pronta (puxa-se de um canto ao outro). Só risca a linha na tela (leve); a conta é feita ao soltar. */
 function Tracar({ n, cor, onFim }: { n: number; cor: string; onFim: (pts: P2[] | null) => void }) {
   const pts = useRef<P2[]>([]), linha = useRef<SVGPolylineElement>(null), curva = useRef<SVGPathElement>(null), canto = useRef<P2 | null>(null), fim = useRef(onFim); fim.current = onFim;

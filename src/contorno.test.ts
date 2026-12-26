@@ -18,14 +18,14 @@ it("vários contornos por número: o antigo continua valendo; tirar o último de
   expect(contornosDe({ contorno: a })).toEqual([a]); expect(contornosDe({})).toEqual([]); const dois = guardarContornos([...contornosDe({ contorno: a }), b]); expect(contornosDe(dois)).toEqual([a, b]);
   expect(JSON.parse(JSON.stringify(guardarContornos(contornosDe(dois).slice(0, -1))))).toEqual({ contorno: a }); expect(contornosDe(guardarContornos([]))).toEqual([]);
 });
-it("formas prontas: canto vivo no quadrado e no retângulo, redondo de verdade, puxando para qualquer lado", () => {
+it("formas prontas: canto vivo no retângulo, redondo de verdade, puxando para qualquer lado", () => {
   for (const [bx, by] of [[90, 40], [-90, 40], [30, -80]] as const) {
     const lados = (p: P2[]) => { const xs = p.map((q) => q[0]), ys = p.map((q) => q[1]); return [Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)]; };
-    const r = formaPuxada("retangulo", [100, 100], [100 + bx, 100 + by]), q = formaPuxada("quadrado", [100, 100], [100 + bx, 100 + by]), c = formaPuxada("redondo", [100, 100], [100 + bx, 100 + by]), L = Math.max(Math.abs(bx), Math.abs(by));
-    expect(lados(r)).toEqual([Math.abs(bx), Math.abs(by)]); expect(lados(q)).toEqual([L, L]); lados(c).forEach((l) => expect(l).toBeCloseTo(L, 5));
-    for (const p of [r, q]) for (const [x, y] of p) expect(caminhoFechado(p)).toContain(` ${x.toFixed(1)} ${y.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)} `); // a linha passa na quina
+    const r = formaPuxada("retangulo", [100, 100], [100 + bx, 100 + by]), c = formaPuxada("redondo", [100, 100], [100 + bx, 100 + by]), L = Math.max(Math.abs(bx), Math.abs(by));
+    expect(lados(r)).toEqual([Math.abs(bx), Math.abs(by)]); lados(c).forEach((l) => expect(l).toBeCloseTo(L, 5));
+    for (const p of [r]) for (const [x, y] of p) expect(caminhoFechado(p)).toContain(` ${x.toFixed(1)} ${y.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)} `); // a linha passa na quina
     const m = [100 + (Math.sign(bx) * L) / 2, 100 + (Math.sign(by) * L) / 2]; for (const [x, y] of c) expect(Math.hypot(x - m[0], y - m[1])).toBeCloseTo(L / 2, 5);
-    for (const p of [r, q, c]) { expect(tracoValido(p)).toBe(true); expect(resumirTraco(p)).toEqual(p); }
+    for (const p of [r, c]) { expect(tracoValido(p)).toBe(true); expect(resumirTraco(p)).toEqual(p); }
   }
-  expect(tracoValido(formaPuxada("quadrado", [5, 5], [7, 6]))).toBe(false); // só um clique: não cria
+  expect(tracoValido(formaPuxada("retangulo", [5, 5], [7, 6]))).toBe(false); // só um clique: não cria
 });
