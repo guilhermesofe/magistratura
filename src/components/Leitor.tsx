@@ -63,6 +63,11 @@ function gravarLocal(chave: string, valor: unknown) {
   try { localStorage.setItem(chave, JSON.stringify(valor)); } catch { /* sem armazenamento */ }
 }
 
+/** Banco ocupado (sincronizando, copiando) não pode apagar a galeria: tenta de novo por alguns segundos. */
+async function insistir<T>(ler: () => Promise<T>, vezes = 8): Promise<T> {
+  for (let k = 1; ; k++) try { return await ler(); } catch (e) { if (k >= vezes) throw e; await new Promise((f) => setTimeout(f, 200 * k)); }
+}
+
 /**
  * Leitor embutido: renderiza cada página só quando ela entra na tela.
  * Abre num portal no <body> para cobrir a janela inteira, mesmo quando chamado
@@ -205,7 +210,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
   // Números das obras ligados por fio a trechos da apostila
   const [fios, setFios] = useState<FiosPorObra>({}), [fiosLidos, setFiosLidos] = useState(false), [notasLidas, setNotasLidas] = useState(false);
   useEffect(() => {
-    lerPreferencia(CHAVE_FIOS).then(async (v) => {
+    insistir(() => lerPreferencia(CHAVE_FIOS)).then(async (v) => { // sem isto a galeria não aparece: se o banco estiver ocupado (sincronizando), tenta de novo
       let f = JSON.parse(v ?? "{}") as FiosPorObra;
       // uma vez só (pedido do usuário, 21/12): as obras de Constitucional ficam sem os números antigos (os do jeito antigo
       // não têm quadro de texto); os números novos, feitos na leitura com o quadro, ficam
@@ -219,7 +224,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
   }, []);
   // títulos escritos pelo usuário nas obras (null até ler do banco: não grava por cima do que ainda não leu)
   const [titulos, setTitulos] = useState<Record<string, string> | null>(null);
-  useEffect(() => { let vivo = true; lerPreferencia(CHAVE_TITULOS).then((v) => { if (vivo) setTitulos(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
+  useEffect(() => { let vivo = true; insistir(() => lerPreferencia(CHAVE_TITULOS)).then((v) => { if (vivo) setTitulos(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
   const mudarTitulo = (chave: string, t: string) => { // relê antes de gravar: a tela pode já ter sido trocada
     setTitulos((m) => ({ ...m, [chave]: t }));
     lerPreferencia(CHAVE_TITULOS).then((v) => { const m = { ...(v ? JSON.parse(v) : {}), [chave]: t.trim() }; if (!t.trim()) delete m[chave]; return salvarPreferencia(CHAVE_TITULOS, JSON.stringify(m)); })
@@ -298,18 +303,19 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     if (!doc) return;
     let vivo = true;
     (async () => {
-      const extras = await extrasDoItem(arquivo.item_id);
+      // a aula vem primeiro e não depende de mais nada: é ela que diz se há galeria ao lado
+      const item = await insistir(() => itemFilaPorId(arquivo.item_id)).catch(() => null);
+      if (vivo) { setMateria(item?.materia ?? ""); setCurso(item?.curso ?? null); setAulaAtual(item?.aula ?? null); }
+      const extras = await extrasDoItem(arquivo.item_id).catch((e) => { console.error("extras da aula", e); return []; });
       const doutrina = (await anotacoesDoItem(arquivo.item_id).catch(() => [])).filter((a) => a.texto.startsWith("📖") && a.texto.includes("🔎"));
       // Obras do palácio desta aula: cada uma vira cartão na margem, ao lado do trecho do seu tema
-      const item = await itemFilaPorId(arquivo.item_id).catch(() => null);
-      if (vivo) { setMateria(item?.materia ?? ""); setCurso(item?.curso ?? null); setAulaAtual(item?.aula ?? null); }
       const obras = item ? await obrasDaAula(item).catch(() => []) : [];
       // galeria: cada aula do curso é uma sala, na ordem (a desta apostila usa as posições das notas)
       // Empresarial: Intensivo I (1 a 8) e depois Intensivo II, numa galeria só
       const empresarial = !!item && /empresarial/i.test(item.materia);
       // Administrativo: 8 salas de nogueira, uma por TEMA (cada sala reúne as aulas do tema; salasNogueira.ts)
       // Tributário: Sala 1 · A Fortaleza das Limitações, para as aulas de poder de tributar e limitações (salasTributario.ts)
-      const porTema = (estilos: EstiloSala[], sala: (a: ItemFila) => EstiloSala | undefined, titulo: (e: EstiloSala) => string, prefixo: string, tema?: (e: EstiloSala) => string) => aulasDaMateria(item!.id).then(async (todas) => {
+      const porTema = (estilos: EstiloSala[], sala: (a: ItemFila) => EstiloSala | undefined, titulo: (e: EstiloSala) => string, prefixo: string, tema?: (e: EstiloSala) => string) => insistir(() => aulasDaMateria(item!.id)).then(async (todas) => {
         const lidas = await Promise.all(todas.map(async (a) => ({ id: a.id, titulo: a.titulo, sala: sala(a), obras: await obrasDaAula(a).catch(() => []) })));
         if (!todas.some((a) => a.id === item!.id)) lidas.push({ id: item!.id, titulo: item!.titulo, sala: sala(item!), obras });
         if (vivo) setSalasCurso(estilos.map((estilo) => { const l = lidas.filter((a) => a.sala === estilo);
@@ -469,7 +475,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     let salas: PropsDaGaleria["salas"];
     if (doc && salasCurso && notasLidas) salas = salasCurso.length
       ? salasCurso.map((x) => { const atual = x.ids ? x.ids.includes(arquivo.item_id ?? -1) : x.id === arquivo.item_id; return { id: atual ? arquivo.item_id ?? x.id : x.id, chave: x.chave, titulo: x.titulo, obras: atual && !x.ids && corredor.length >= x.obras.length ? corredor : comNumeros(x.obras), atual, arvore: x.arvore, estilo: x.estilo }; })
-      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : undefined }];
+      : [{ id: arquivo.item_id ?? undefined, titulo, obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,

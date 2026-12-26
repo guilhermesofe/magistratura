@@ -113,6 +113,7 @@
 - VADE MECUM VIVO (22/12): `src/components/VadeVivo.tsx`; mora no `Leitor` e a apostila só empresta a vaga (como a galeria). Guarda a rolagem ao mudar de lugar. Fechar o quadro no X zera (volta à lista).
 - PEIXES DE CONSTITUCIONAL (26/12): `src/peixes.ts` (rumo no processador, só no tanque à vista; corpo e cauda na placa de vídeo, com a animação do modelo gravada em `*-nado.png` por `scripts/peixes.mjs`). A água de baixo de cada sala ficou transparente só para o que nada logo abaixo; sem peixe, a cor é a mesma. Nove espécies; quem mora em cada tanque sai de `moradores()`; cada sala só baixa as suas.
 - ESCOLHER OUTRA AULA (26/12): em qualquer dia, sábado também, a lista tem três botões (Intensivo II, Intensivo I, Complementares). A escolhida fica guardada em `aula.escolhida.<data>` e continua o dia todo, até ser concluída (`aulaDoDia` em `src/db.ts`).
+- GALERIA QUE NÃO APARECIA AO LADO DA APOSTILA (26/12): se uma leitura do banco falhasse (números, curiosidades, julgados), a galeria sumia calada. Agora `Leitor.tsx` lê primeiro a aula, tenta de novo quando o banco está ocupado (`insistir`) e não depende dos extras.
 - NOMES DE CIVIL (26/12): propostos em `docs/nomes-civil.md` (25 do Intensivo I + 11 do II). Ainda não aplicados: esperam as salas e o aval do usuário.
 - ESCADA COM VIDRO CURVO (22/12): peças em `src/guardaDaEscada.ts` (medidas em `GUARDA`); o metal é uma malha só por lance, para ficar leve. Prévia: `docs/previa/escada-vidro-curvo.png`.
 - SALA 1 DE EMPRESARIAL (22/12): mureta do fundo tirada (peça e bloqueio de passagem).
