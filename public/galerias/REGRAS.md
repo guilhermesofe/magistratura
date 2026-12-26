@@ -414,7 +414,10 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - TRIBUTÁRIO, INTENSIVO II, AULA 1: a PRIMEIRA obra é "A Condição Humana" (Magritte), sem moldura (`tributario-2#100`). As próximas entram depois dela em `obras-apostila.json`.
 - NÚMERO DA SALA: a contagem não volta ao 1 ao trocar de Intensivo. O II continua de onde o I parou (Constitucional: I = 1 a 14, II = 15 em diante), em todas as galerias (`salasAntes`).
 
-## Esferas dos conceitos (26/12, ideia do usuário; ainda não montada)
+## Esferas dos conceitos (26/12, decidido pelo usuário; imagem em docs/imagens-tributario/esferas.jpg)
 - Certos conceitos não ganham obra própria: ficam DENTRO de uma esfera de vidro, FLUTUANDO perto da obra a que se ligam.
-- Esferas guardadas em `public/modelos/esferas` (LEIA-ME diz qual usar: `Sphere_004`).
-- Falta o usuário dizer quais conceitos, o que vai dentro de cada um e perto de qual obra.
+- O vidro é SEMPRE totalmente TRANSPARENTE (nunca colorido, fumê ou leitoso; nem a do meio, dourada na imagem).
+- Toda esfera tem um ANEL de ouro inclinado em volta (`ouro()`) e a etiqueta em cima (conceito · artigo). Vários itens: etiquetas pequenas embaixo.
+- PRAZO é SEMPRE AMPULHETA: o modelo do usuário, em ouro, com a areia caindo, LENTA (uma volta a cada 50 s) e translúcida.
+- Os outros símbolos são livres (já prontos: balança, lupa, escada, escudo); escolher o que lembra o conceito.
+- Esfera nova: uma linha em `public/galerias/esferas.json`, na obra dela (`galeria#obra`). Não cobrir a obra, o poste nem outra esfera (há teste).

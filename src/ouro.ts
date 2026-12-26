@@ -5,7 +5,7 @@ import * as THREE from "three";
 const COR = 0xfdd68a; // a cor da barra (253, 224, 154), um pouco mais quente
 /** O que o ouro reflete: um salão claro pintado (teto de luz, parede creme, piso). Sem isso, metal fica preto. Uma imagem pequena, feita uma vez só. */
 let reflexo: THREE.CanvasTexture | null = null;
-const salao = () => {
+export const salao = () => {
   if (reflexo) return reflexo;
   const c = document.createElement("canvas"); c.width = 256; c.height = 128; const x = c.getContext("2d")!, g = x.createLinearGradient(0, 0, 0, 128);
   for (const [k, cor] of [[0, "#fffaf0"], [0.2, "#e9dcc6"], [0.42, "#b9a88c"], [0.5, "#6f604b"], [0.56, "#8d7c62"], [0.8, "#c2b195"], [1, "#a39377"]] as const) g.addColorStop(k, cor);

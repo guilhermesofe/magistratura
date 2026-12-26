@@ -27,6 +27,7 @@ import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
+import { fazerEsfera, lerEsferas, lugarDaEsfera, type Esfera } from "../esferas";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
@@ -225,6 +226,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const tetoM = new THREE.MeshStandardMaterial({ color: K(0xb9bbbd, 0xe6dfd2), roughness: 0.95, emissive: K(0x6c6e70, 0xa8a193) }); // teto cinza médio, como na referência
     RectAreaLightUniformsLib.init();
     const fotosTrib = new Map<string, THREE.Texture>(), pedras = (sala: SalaMineral | "passagem" | "fora") => materiaisTributario(sala, fotosTrib); // Tributário: as salas dividem as mesmas fotos
+    const esferas: { sala: THREE.Group; anda: (t: number, olho: THREE.Vector3) => void }[] = []; // conceitos flutuando perto das obras
+    const conceitosDe: Record<string, Esfera[]> = {};
     const relogiosTrib: { value: number }[] = []; // a água da Nascente
     const PORTA_L = 2.4; // vão de passagem entre as salas: só um buraco, DO CHÃO AO TETO (sem verga, batente ou folha)
     let nogueira: MateriaisNogueira | null = null; const madeira = () => (nogueira ??= materiaisNogueira()); // salas de Administrativo
@@ -1088,6 +1091,13 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           suporte.updateMatrix(); const onde = [-lado, lado].map((s) => lugarDoPoste(tam, lado, s, plana && !pequena).applyMatrix4(suporte.matrix)), p = onde.find((q) => !pl || dentroDaPlanta(pl, q.x, q.z, 0.2)) ?? onde[0];
           if (est === "nascente" && piso < 0) { p.x = BEIRA_DA_AGUA; poste.position.set(p.x, 0, p.z); } else /* obra sobre a água: a legenda fica na beira, onde se lê */ poste.position.set(p.x, piso, p.z); poste.rotation.y = suporte.rotation.y - (lado * Math.PI) / 2; sala.add(poste); blocos.get(sala)?.push([p.x, p.z, 0.05, 0.05]); r.shadowMap.needsUpdate = true;
         }
+        // conceitos em esferas de vidro, flutuando ao lado da obra (public/galerias/esferas.json)
+        const conceitos = (await lerEsferas())[`${o.galeria}#${o.obra}`] ?? []; if (!vivo) return; if (conceitos.length) conceitosDe[`${o.galeria}#${o.obra}`] = conceitos;
+        for (const [k, e] of conceitos.entries()) {
+          const giraS = suporte.rotation.y, n = { x: -lado * Math.cos(giraS), z: lado * Math.sin(giraS) }, l = lugarDaEsfera(e, { x: suporte.position.x - (n.x * tam.x) / 2, z: suporte.position.z - (n.z * tam.x) / 2 }, n);
+          const f = await fazerEsfera(e, k + 1).catch((x) => { console.error("esfera", x); return null; }); if (!vivo) return; if (!f) continue;
+          f.g.position.set(l.x, ehPropria(est) ? lugarProprio(est, idx).chao ?? lugarProprio(est, idx).y : 0, l.z); sala.add(f.g); esferas.push({ sala, anda: f.anda }); blocos.get(sala)?.push([l.x, l.z, e.r * 0.8, e.r * 0.8]);
+        }
         // cartela do título: no quadro, na parede logo abaixo dele; na escultura ou vitrine, inclinada no chão, à frente da peça
         let cartela: THREE.Mesh | null = null, escrito = "";
         const chaveT = `${o.galeria}#${o.obra}`, naParede = plana && !pequena;
@@ -1424,7 +1434,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const parado = (ms: number) => Date.now() - mexeu > ms && !document.hidden && !pausada.current && !mao.current;
     const vezDaFoto = async () => { do { await new Promise((ok) => setTimeout(ok, 120)); if (!vivo) throw new Error("fechou"); } while (!parado(1500)); await quadroSeguinte(); };
     const marcasDaSala = (info: SalaDaGaleria) => { const ch = [...new Set(info.obras.map((o) => `${o.galeria}#${o.obra}`))].sort(), so = (m?: Record<string, unknown>) => ch.map((c) => m?.[c] ?? null);
-      return { marca: marcaDe([VERSAO_DAS_FOTOS, info.titulo, info.estilo, info.arvore, ch, so(titulosRef.current), so(adesivosRef.current), mapasRef.current?.[chaveDaSala(info)] ?? []]), marcaNums: marcaDe([info.aula, info.obras.map((o) => [o.chave, o.cor, o.numeros])]) }; };
+      return { marca: marcaDe([VERSAO_DAS_FOTOS, ...ch.flatMap((c) => conceitosDe[c] ?? []) /* esfera nova: fotografa de novo */, info.titulo, info.estilo, info.arvore, ch, so(titulosRef.current), so(adesivosRef.current), mapasRef.current?.[chaveDaSala(info)] ?? []]), marcaNums: marcaDe([info.aula, info.obras.map((o) => [o.chave, o.cor, o.numeros])]) }; };
     const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo), V = () => new THREE.Vector3();
     /** De onde se fotografa: a entrada e a frente de cada obra, em chão livre da própria sala. */
     const pontosDeFoto = (sa: Sala, nomes: Map<string, string>) => {
@@ -1456,7 +1466,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       });
       if (que === "tudo") { const m = maquina(r, cena);
         try { for (const [k, w] of ondes.entries()) fotos.push({ nome: `${id}-${k}`, dados: await m.cubo(w.olho, async () => { do await vezDaFoto(); while (naSala === i && !vista.sombras.has(i)); if (naSala !== i) throw new Error("fechou"); }, (foto) => {
-          const aqui = pos.clone(), viam = salas.map((x) => x.g.visible); pos.copy(w.olho); soDoLado(); foto(); pos.copy(aqui); salas.forEach((x, j) => { x.g.visible = viam[j]; }); }) }); } finally { m.guardar(); } }
+          const aqui = pos.clone(), viam = salas.map((x) => x.g.visible); pos.copy(w.olho); soDoLado(); for (const e of esferas) if (e.sala.visible) e.anda(0, pos); foto(); pos.copy(aqui); salas.forEach((x, j) => { x.g.visible = viam[j]; }); }) }); } finally { m.guardar(); } }
       await cel.mandar({ fotos, sala: { id, titulo: info.titulo, materia: info.aula ?? "" /* o Leitor põe a matéria na frente */, em: new Date().toISOString(), ...marcas, pontos } });
     };
     const vigia = window.setInterval(() => { if (mandando || Date.now() < esperaAte || !parado(5000)) return; mandando = true;
@@ -1477,6 +1487,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)); yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
       if (civ) civ.agua.tempo.value = civ.aguaNoite.tempo.value = (agora / 1000) % 3600; // a água corre
       for (const t of relogiosTrib) t.value = (agora / 1000) % 3600;
+      for (const e of esferas) if (e.sala.visible) e.anda(agora / 1000, pos);
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
