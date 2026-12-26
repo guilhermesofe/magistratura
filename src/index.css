@@ -1,4 +1,5 @@
-@import "tailwindcss";
+/* source("./"): procura classes só em src/. Sem isso ele lê o repositório inteiro (PDFs, 3D de 90 MB) a cada abertura, e o app demorava a abrir. */
+@import "tailwindcss" source("./");
 
 /*
  * Identidade Prumo (Vertex + Lex): azul-tribunal e latão, geometria reta,

@@ -68,6 +68,7 @@
 
 - **Coisas sumiam sem perguntar (23/12):** o `tauri-plugin-dialog` troca `window.confirm` por uma versão assíncrona, e o app não dá permissão para ela aparecer: todo `if (confirm(…))` valia "sim". Agora é `src/perguntar.ts` (`perguntar`, `avisar`); `perguntar.test.ts` impede a volta. Clique em número não tira mais.
 
+- **"O Prumo não conseguiu abrir" sem mensagem (26/12):** era lentidão. O Tailwind lia o repositório inteiro a cada abertura; agora só `src/` (`source("./")` em `index.css`; classe do Tailwind fora de `src/` não funciona mais). O aviso de erro só sai aos 2 min; aos 25 s diz "ainda está carregando".
 - **A Condição Humana, Magritte (26/12):** `galerias/tributario-2#100`, Tributário Intensivo II aula 1 (Sala 9), 1ª obra, tela sem moldura (1,9 × 2,36 m). Das duas imagens do usuário ficou a .jpg (menos compressão). Cartão em "ideia de “legislação tributária”" (escolha minha; muda em `obras-apostila.json`). Magritte morreu em 1967: ainda tem direito autoral, mais um motivo para o repositório ficar privado.
 - **Letreiro das salas (26/12):** nome + curso e aula, em todas as galerias e na lista do celular (`src/rotuloDaAula.ts`). A contagem das salas segue do Intensivo I para o II (`salasAntes`): Constitucional II começa na Sala 15.
 - **Plantas que chegaram no commit "sim" (26/12), na raiz, todas CC-BY (pedem crédito):** 3d_fern_-_01, fern_grass_02, japanese_maple, realistic_beech_fern, tropical_plant, tropical_plants_pack_m02p. Ainda não usadas.
