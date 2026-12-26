@@ -4,7 +4,7 @@ import { construirTributario, FORTALEZA, LUGARES_TRIBUTARIO, materiaisTributario
 import { construirNascente, lugaresNascente, NASCENTE, pisoNascente, PORTA_NASCENTE } from "./salaNascente";
 import { FORMAS } from "./salasForma";
 import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
-import { ANDAR, PORTA_DE_CIMA } from "./escadaNaRocha";
+import { ANDAR, PORTA_DE_CIMA, sobeAte } from "./escadaNaRocha";
 import { ESTILOS, temGaleria } from "./components/GaleriaPorDentro";
 
 const passeia = (de: [number, number, number], ate: (x: number, z: number, y: number) => boolean, passo = 0.08) => { // anda em passos pequenos, como no teclado
@@ -76,10 +76,12 @@ describe("Tributário · salas do molde (3 em diante)", () => {
     g.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; expect(reais[(m.material as THREE.Material).name], (m.material as THREE.Material).name).toBeInstanceOf(THREE.Material); });
     expect(pecas).toBeLessThan(28); expect(tri).toBeLessThan(12_000); expect(g.getObjectByName("porta-saida")!.position.y).toBe(NOVAS[e].saida.y);
   });
-  it("os andares não se atravessam: salas da mesma altura não ocupam o mesmo lugar", () => {
+  it("duas por andar: as vizinhas não se tocam e, nas empilhadas, um piso fica bem longe do outro", () => {
     const caixas: { b: THREE.Box3; e: string }[] = []; let m = new THREE.Matrix4();
     SALAS_TRIBUTARIO.forEach((e, i) => { const { L, C } = MEDIDAS_TRIBUTARIO[e], alto = e === "portico" || e === "nascente" ? 10 : e === "fortaleza" ? 12 : e === "incidencia" || e === "solidariedade" ? 9.5 : 8.8;
-      if (i) { const a = SALAS_TRIBUTARIO[i - 1], s = saidaTributario(a); m = m.clone().multiply(new THREE.Matrix4().makeTranslation(-MEDIDAS_TRIBUTARIO[a].L / 2 - 0.1, s.y, s.z)).multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2)).multiply(new THREE.Matrix4().makeTranslation(PORTA_DE_CIMA, ANDAR, 0)).multiply(new THREE.Matrix4().makeRotationY(Math.PI)); }
-      const b = new THREE.Box3(new THREE.Vector3(-L / 2, 0, -C), new THREE.Vector3(L / 2, alto, 0)).applyMatrix4(m).expandByScalar(-0.01); for (const o of caixas) expect(b.intersectsBox(o.b), `${e} x ${o.e}`).toBe(false); caixas.push({ b, e }); });
+      if (i) { const a = SALAS_TRIBUTARIO[i - 1], s = saidaTributario(a); m = m.clone().multiply(new THREE.Matrix4().makeTranslation(-MEDIDAS_TRIBUTARIO[a].L / 2 - 0.1, s.y, s.z)).multiply(new THREE.Matrix4().makeRotationY(Math.PI / 2)).multiply(new THREE.Matrix4().makeTranslation(PORTA_DE_CIMA, sobeAte(i) ? ANDAR : 0, 0)).multiply(new THREE.Matrix4().makeRotationY(Math.PI)); }
+      const b = new THREE.Box3(new THREE.Vector3(-L / 2, 0, -C), new THREE.Vector3(L / 2, alto, 0)).applyMatrix4(m).expandByScalar(-0.01); caixas.forEach((o, k) => { if (k === i - 1) expect(b.intersectsBox(o.b), `${e} x ${o.e}`).toBe(false); // vizinhas aparecem juntas pela porta aberta
+        const emPlanta = b.min.x < o.b.max.x && b.max.x > o.b.min.x && b.min.z < o.b.max.z && b.max.z > o.b.min.z; if (emPlanta) expect(Math.abs(b.min.y - o.b.min.y), `${e} em cima de ${o.e}`).toBeGreaterThan(4.5); }); // as outras nunca se veem juntas: basta que os pisos não se confundam
+      caixas.push({ b, e }); });
   });
 });

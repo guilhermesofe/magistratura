@@ -382,7 +382,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - A ida para o celular é AUTOMÁTICA, sem botão: obra, sala ou matéria nova vai sozinha. Quem mudar o visual de uma sala ou o modelo de uma obra sobe `VERSAO_DAS_FOTOS` (`src/fotosDaSala.ts`).
 
 ## Tributário: os andares na rocha (25/12, decidido pelo usuário; Sala 1 → Sala 2 pronta)
-- Cada sala de Tributário ATRAVESSA A ROCHA e é um andar: entra-se por um lado, sai-se do outro, sobe-se a escada encostada no paredão e entra-se na sala de cima. Vai só subindo; serão MUITOS andares (5 até o Intensivo II, depois os outros).
+- Cada sala de Tributário ATRAVESSA A ROCHA: entra-se por um lado, sai-se do outro. (26/12, usuário) SÃO DUAS SALAS POR ANDAR: 1 e 2, 3 e 4, 5 e 6... Da 1ª para a 2ª do andar vai-se pela varanda, sem subir; da 2ª para a seguinte sobe-se a escada encostada no paredão (`sobeAte`).
+- (26/12, usuário) PORTA QUE SE VÊ É PORTA QUE ABRE: nada de porta de enfeite no paredão. E nenhuma fresta no vão das portas: piso, lados e teto vão da sala até o túnel. Conferir olhando para cima, para baixo e de volta para a sala.
+- (26/12, usuário) O NOME DA SALA fica sempre no alto da galeria enquanto se anda e troca sozinho ao entrar noutra sala (vale para todas as matérias). O tema da aula aparece embaixo por alguns segundos.
 - A escada é a que o usuário mandou (Scaffold Stairs, `scaffold_stairs_steel_construction.glb`): um lance só, que se repete. O cenário é um só: o cânion do rio (`horseshoe_bend_near_grand_canyon.glb`).
 - A parte de fora SÓ APARECE quando se sai para a escada: portas de correr de corten abrem sozinhas quando se chega perto. Lá fora, as salas não são desenhadas.
 - Sala nova de Tributário: basta entrar em SALAS_TRIBUTARIO, na ordem; a escada até ela nasce sozinha (`src/escadaNaRocha.ts`). Conferir: a porta de saída fica na parede da esquerda e sobram 12,6 m entre as duas portas (há teste).

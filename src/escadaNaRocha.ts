@@ -8,6 +8,8 @@ import { Pedreiro, type V3 } from "./pedreiro";
 /* ============ MEDIDAS (metros), as mesmas do script ============ */
 export const ANDAR = 4.814; // quanto se sobe de uma sala para a outra
 export const PORTA_DE_CIMA = 12.6; // onde fica a porta da sala seguinte, pelo paredão
+/** DUAS SALAS POR ANDAR (usuário, 26/12): da 1ª para a 2ª do andar anda-se pela varanda; só da 2ª para a seguinte se sobe a escada. i: a sala aonde se chega (a primeira é 0). */
+export const sobeAte = (i: number) => i % 2 === 0;
 const D = 1.8, X0 = 2.1, X1 = -2.037, XP = -3.402, XF = 15.01, ZF = -4.2, ZM = -1.411, Z2 = -2.822, M = ANDAR / 2, VAO = { L: 1.9, H: 3.05 };
 const ACIMA = 5, ABAIXO = 5; // andares desenhados para cima e para baixo de quem está ali
 const FORA = "/galerias/salas/tributario/fora/";
@@ -16,12 +18,13 @@ const SITIO = { p: [-5, -13.6, -86] as V3, rumo: 0.25, k: 4 };
 const SOL = new THREE.Vector3(0.62, 0.6, -0.5).normalize();
 
 /** Altura do piso em (x, z) para quem está na altura y; null: ali não se pisa. */
-export function pisoDeFora(x: number, z: number, y: number): number | null {
+export function pisoDeFora(x: number, z: number, y: number, sobe = true): number | null {
   const g = 0.3, w = z + D, perto = (h: number) => (Math.abs(h - y) < 0.6 ? h : null), em = (a: number, b: number, v: number) => v > a && v < b;
   if (w > -g) { // dentro da rocha: os dois túneis
     if (z > 0.4) return null;
-    return Math.abs(x) < VAO.L / 2 - g ? perto(0) : Math.abs(x - PORTA_DE_CIMA) < VAO.L / 2 - g ? perto(ANDAR) : null;
+    return Math.abs(x) < VAO.L / 2 - g ? perto(0) : Math.abs(x - PORTA_DE_CIMA) < VAO.L / 2 - g ? perto(sobe ? ANDAR : 0) : null;
   }
+  if (!sobe && x < X0 + g && w < ZM + g) return null; // sem subir: a escada fica fechada pela grade
   const lance1 = em(ZF + g, Z2 - g, w), lance2 = em(Z2 + g, ZM - g, w);
   if (em(X1, X0 + g, x)) { // os lances são rampas lisas
     const t = Math.min(1, Math.max(0, (X0 - x) / (X0 - X1))), h = lance1 ? perto(M * t) : lance2 ? perto(ANDAR - M * t) : null; if (h !== null) return h; }
@@ -54,13 +57,14 @@ vec3 reflexoDeFora(vec3 p, vec3 n, vec3 g, vec3 v) { // o que o metal espelha: c
   c = mix(c, vec3(0.20, 0.12, 0.09), smoothstep(-0.1, 0.5, r.z) * smoothstep(1.0, 0.6, r.y));
   return c * exp(-max(p.z + ${f(D - 0.05)}, 0.0) / 0.75) * 0.9 + vec3(1.0, 0.86, 0.66) * (1.6 * pow(max(a, 0.0), 14.0) + 5.0 * pow(max(a, 0.0), 90.0)) * solAqui(p + g * 0.05);
 }`;
-export interface SolDeFora { mapa: { value: THREE.Texture | null }; matriz: { value: THREE.Matrix4 } }
-export const solDeFora = (): SolDeFora => ({ mapa: { value: null }, matriz: { value: new THREE.Matrix4() } });
+export interface SolDeFora { mapa: { value: THREE.Texture | null }; matriz: { value: THREE.Matrix4 }; /** altura da porta da sala seguinte: 0 (mesmo andar) ou ANDAR */ degrau: { value: number } }
+export const solDeFora = (): SolDeFora => ({ mapa: { value: null }, matriz: { value: new THREE.Matrix4() }, degrau: { value: ANDAR } });
 /** Só da rocha de perto: mistura a foto com ela mesma noutra escala (não se vê repetir), mancha escura escorrida, e os vãos das portas. */
 export const ROCHA_GLSL = `
+uniform float degrau;
 float acaso(vec2 v) { return fract(sin(dot(v, vec2(127.1, 311.7))) * 43758.5453); }
 float nuvem(vec2 v) { vec2 i = floor(v), q = fract(v); q = q * q * (3.0 - 2.0 * q); return mix(mix(acaso(i), acaso(i + vec2(1.0, 0.0)), q.x), mix(acaso(i + vec2(0.0, 1.0)), acaso(i + vec2(1.0, 1.0)), q.x), q.y); }`;
-export const FUROS = `{ float yf = mod(vPs.y + 0.3, ${f(ANDAR)}) - 0.3; if (yf < ${f(VAO.H + 0.2)} && min(abs(vPs.x), abs(vPs.x - ${f(PORTA_DE_CIMA)})) < ${f(VAO.L / 2 + 0.2)}) discard; }`;
+export const FUROS = `{ bool la = vPs.x > ${f(PORTA_DE_CIMA / 2)}; float yf = vPs.y - (la ? degrau : 0.0); if (yf > -0.3 && yf < ${f(VAO.H + 0.2)} && abs(vPs.x - (la ? ${f(PORTA_DE_CIMA)} : 0.0)) < ${f(VAO.L / 2 + 0.2)}) discard; }`;
 
 /* ============ PEÇAS ============ */
 export interface MateriaisDeFora { paraSala: { value: THREE.Matrix4 }; penhasco: THREE.Material; aco: THREE.Material; portal: THREE.Material; pisoTunel: THREE.Material; folha: THREE.Material; canion: THREE.MeshBasicMaterial; ceuAberto: THREE.Material; rio: THREE.Material; moita: THREE.Material; fita: THREE.Material; sol: SolDeFora }
@@ -113,20 +117,18 @@ export function pintarMoita(m: THREE.MeshBasicMaterial) {
   m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <begin_vertex>", "#include <begin_vertex>\nalto = position.y; tom = fract(sin(dot(instanceMatrix[3].xz, vec2(12.98, 78.23))) * 4375.85);");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\nvec2 tx = vMapUv * 2048.0; float mip = max(0.0, 0.5 * log2(max(dot(dFdx(tx), dFdx(tx)), dot(dFdy(tx), dFdy(tx))))); diffuseColor.a *= 1.0 + mip * 0.55; /* de longe a folha fina não some */\ndiffuseColor.rgb *= (0.55 + 1.25 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.12, 0.96, 0.86), vec3(0.74, 0.80, 0.72), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))) * mix(vec3(1.12, 1.0, 0.72), vec3(0.95, 1.0, 0.85), fract(tom * 7.0)), diffuseColor.rgb, 0.45 + 0.35 * fract(tom * 13.0));"); }; m.customProgramCacheKey = () => "tributario-planta"; return m;
 }
-const portas = (): [number, number][] => { const l: [number, number][] = []; for (let k = -ABAIXO; k <= ACIMA; k++) l.push([0, k], [PORTA_DE_CIMA, k]); return l; };
-/** Batentes de concreto em todos os andares; os dois túneis abertos; portas fechadas nos outros andares. */
-function vaos(p: Pedreiro) {
+/** Os dois vãos de verdade (sair da sala de baixo, entrar na seguinte): batentes de concreto e túneis. Nenhuma porta de enfeite: porta que se vê é porta que abre (usuário, 26/12). */
+export function vaos(p: Pedreiro, sobe: boolean) {
   const a = VAO.L / 2, h = VAO.H, e = 0.36, z0 = -D - 0.05, z1 = -D + 0.75;
-  for (const [x, k] of portas()) {
-    const y = k * ANDAR, abre = (x === 0 && k === 0) || (x > 0 && k === 1);
-    p.caixa("portal", x - a - e, x - a, y - 0.2, y + h + e, z0, z1, k); p.caixa("portal", x + a, x + a + e, y - 0.2, y + h + e, z0, z1, k); p.caixa("portal", x - a, x + a, y + h, y + h + e, z0, z1, k);
-    p.caixa("pisoTunel", x - a, x + a, y - 0.2, y, z0, abre ? 0 : z1);
-    if (!abre) { p.caixa("folha", x - a, x + a, y, y + h, z1 - 0.06, z1, k); p.caixa("fita", x - a + 0.05, x + a - 0.05, y + h - 0.03, y + h - 0.01, z1 - 0.2, z1 - 0.16); continue; }
-    const f0 = x ? -0.42 : -0.1; // onde o túnel começa, depois da porta de correr
+  for (const [x, y] of [[0, 0], [PORTA_DE_CIMA, sobe ? ANDAR : 0]]) {
+    p.caixa("portal", x - a - e, x - a, y - 0.2, y + h + e, z0, z1); p.caixa("portal", x + a, x + a + e, y - 0.2, y + h + e, z0, z1); p.caixa("portal", x - a, x + a, y + h, y + h + e, z0, z1);
+    p.caixa("pisoTunel", x - a, x + a, y - 0.2, y, z0, 0);
+    const f0 = x ? -0.42 : 0; // onde o túnel começa: encostado na sala. A folha corre para dentro da parede, sem deixar fresta
     for (const s of [-1, 1]) { p.poly("portal", [[x + s * a, y, z1], [x + s * a, y, f0], [x + s * a, y + h, f0], [x + s * a, y + h, z1]], [-s, 0, 0], [x + s * a, y, z1]);
-      p.poly("portal", [[x + s * a, y, f0], [x + s * (a + 0.4), y, f0], [x + s * (a + 0.4), y + h + 0.3, f0], [x + s * a, y + h + 0.3, f0]], [0, 0, 1]); p.caixa("fita", x + s * (a - 0.05), x + s * (a - 0.02), y + 0.004, y + 0.03, z1, f0 - 0.05); }
+      p.poly("portal", [[x + s * a, y, f0], [x + s * (a + 0.4), y, f0], [x + s * (a + 0.4), y + h + 0.3, f0], [x + s * a, y + h + 0.3, f0]], [0, 0, 1]); p.caixa("fita", x + s * (a - 0.05), x + s * (a - 0.02), y + 0.004, y + 0.03, z1, -0.45);
+      if (x) p.poly("portal", [[x + s * 1.2, y, f0], [x + s * 1.2, y, -0.28], [x + s * 1.2, y + h, -0.28], [x + s * 1.2, y + h, f0]], [-s, 0, 0]); } // o trilho da folha, entre o túnel e a parede da sala
     p.poly("portal", [[x - a, y + h, z1], [x + a, y + h, z1], [x + a, y + h, f0], [x - a, y + h, f0]], [0, -1, 0]);
-    if (x) p.poly("pisoTunel", [[x - 1.2, y + 0.001, 0], [x + 1.2, y + 0.001, 0], [x + 1.2, y + 0.001, f0], [x - 1.2, y + 0.001, f0]], [0, 1, 0]);
+    if (x) { p.poly("portal", [[x - 1.2, y + h, f0], [x + 1.2, y + h, f0], [x + 1.2, y + h, -0.28], [x - 1.2, y + h, -0.28]], [0, -1, 0]); p.poly("pisoTunel", [[x - 1.2, y + 0.001, 0], [x + 1.2, y + 0.001, 0], [x + 1.2, y + 0.001, f0], [x - 1.2, y + 0.001, f0]], [0, 1, 0]); }
   }
 }
 /** A rocha de perto: malha com o relevo da própria foto; plana só o bastante para a escada encostar, e some para trás nas beiradas. */
@@ -148,14 +150,14 @@ const lerAltura = async () => { const im = await new THREE.ImageLoader().loadAsy
   const em = (i: number, j: number) => d[(((j % 256) + 256) % 256) * 1024 + (((i % 256) + 256) % 256) * 4] / 255;
   return (u: number, v: number) => { const a = u * 256 - 0.5, b = (1 - v) * 256 - 0.5, i = Math.floor(a), j = Math.floor(b), s = a - i, t = b - j; return (em(i, j) * (1 - s) + em(i + 1, j) * s) * (1 - t) + (em(i, j + 1) * (1 - s) + em(i + 1, j + 1) * s) * t; }; };
 
-/** Monta a parte de fora no grupo g (na porta de saída da sala de baixo). nivel: o andar da sala de baixo (0 = a primeira). Devolve quem prepara a sombra do sol, uma vez só. */
-export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number): Promise<(r: THREE.WebGLRenderer) => void> {
+/** Monta a parte de fora no grupo g (na porta de saída da sala de baixo). nivel: o andar da sala de onde se sai (0 = o primeiro); sobe: a sala seguinte fica um andar acima. Devolve quem prepara a sombra do sol, uma vez só. */
+export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number, sobe = true): Promise<(r: THREE.WebGLRenderer) => void> {
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
   const [esc, can, rio, plantas, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), traz("plantas.glb"), lerAltura()]);
-  const p = new Pedreiro(); vaos(p); p.montar(g, mats as unknown as Record<string, unknown>);
+  const p = new Pedreiro(); vaos(p, sobe); mats.sol.degrau.value = sobe ? ANDAR : 0; p.montar(g, mats as unknown as Record<string, unknown>);
   const n = ABAIXO + ACIMA + 1, torre = new THREE.InstancedMesh(esc.andar, mats.aco, n), m = new THREE.Matrix4(); torre.name = "escada"; torre.frustumCulled = false;
   for (let i = 0; i < n; i++) torre.setMatrixAt(i, m.makeTranslation(0, (i - ABAIXO) * ANDAR, -D)); g.add(torre);
-  for (const [nome, k] of [["fecha-desce", 0], ["fecha-sobe", 1]] as const) { const q = new THREE.Mesh(esc[nome], mats.aco); q.position.set(0, k * ANDAR, -D); q.name = nome; g.add(q); } // a escada continua, mas o passeio é só entre as duas salas
+  for (const [nome, k] of [["fecha-desce", 0], ["fecha-sobe", sobe ? 1 : 0]] as const) { const q = new THREE.Mesh(esc[nome], mats.aco); q.position.set(0, k * ANDAR, -D); q.name = nome; g.add(q); } // a escada continua, mas o passeio é só entre as duas salas
   const r = new THREE.Mesh(rocha(altura), mats.penhasco); r.name = "penhasco"; g.add(r);
   const c = new THREE.Mesh(can.canion, mats.canion), { p: s, rumo, k } = SITIO; c.name = "canion"; c.scale.setScalar(k); c.rotation.y = rumo + Math.PI / 2; c.position.set(-s[0] * k, -s[1] * k - nivel * ANDAR, -s[2] * k).applyAxisAngle(new THREE.Vector3(0, 1, 0), c.rotation.y); c.frustumCulled = false; g.add(c);
   const tras = c.clone(); tras.name = "canion-tapa"; tras.position.y -= 0.12; tras.position.x += 0.1; c.renderOrder = 2; tras.renderOrder = 3; g.add(tras); /* por último: o que a escada e a rocha tapam nem é pintado */ // a mesma malha um dedo atrás: tapa as frestas entre os pedaços do escaneamento

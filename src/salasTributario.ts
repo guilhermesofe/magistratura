@@ -143,7 +143,7 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
     const rel = foto(url.replace(".jpg", "-relevo.jpg"), false), cor = new THREE.Color(hex).multiplyScalar(1 / claro); // a foto tem média 0,5: a cor pedida é a que se vê
     const m = new THREE.MeshStandardMaterial({ color: cor, map: foto(url, true), roughness: rough, metalness: metal, ...(metal ? { envMap: cofre(), envMapIntensity: brilho } : {}) });
     m.onBeforeCompile = (s) => {
-      Object.assign(s.uniforms, { relevoMap: { value: rel }, placa: { value: new THREE.Vector3(...placa) }, forca: { value: relevo }, paraSala, ...(sala === "fora" ? { sombraDoSol: sol.mapa, paraSol: sol.matriz } : {}) });
+      Object.assign(s.uniforms, { relevoMap: { value: rel }, placa: { value: new THREE.Vector3(...placa) }, forca: { value: relevo }, paraSala, ...(sala === "fora" ? { sombraDoSol: sol.mapa, paraSol: sol.matriz, degrau: sol.degrau } : {}) });
       s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute vec2 medida; varying vec2 vMed; varying vec3 vPs, vNs, vNw; uniform mat4 paraSala;")
         .replace("#include <begin_vertex>", "#include <begin_vertex>\nvMed = medida; vec4 pw = modelMatrix * vec4(transformed, 1.0); vPs = (paraSala * pw).xyz; vNw = mat3(modelMatrix) * normal; vNs = mat3(paraSala) * vNw;");
       s.fragmentShader = s.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec2 vMed; varying vec3 vPs, vNs, vNw; uniform sampler2D relevoMap; uniform vec3 placa; uniform float forca; uniform mat4 paraSala;\n${rocha ? ROCHA_GLSL : ""}\n${LUZES[sala]}`)
@@ -233,6 +233,9 @@ function paredeLateral(p: Pedreiro, s: number, porta: boolean) {
     if (k === N - 1) continue;
     const a = z1, b = z1 - BAIA, y0 = porta && s < 0 && k === 3 ? PORTA_TRIB.H : 0;
     p.poly("corten", [[s * FUNDO_BAIA, y0, a], [s * FUNDO_BAIA, y0, b], [s * FUNDO_BAIA, TOPO, b], [s * FUNDO_BAIA, TOPO, a]], cara, [s * FUNDO_BAIA, 0, s > 0 ? b : a], sorte);
+    if (y0) { const f = -L / 2 - 0.1, w = -FUNDO_BAIA; // o vão da saída: piso, lados e teto até encostar no túnel, sem fresta
+      p.poly("calcario", [[w, 0, a], [f, 0, a], [f, 0, b], [w, 0, b]], [0, 1, 0]); p.poly("painel", [[w, y0, a], [f, y0, a], [f, y0, b], [w, y0, b]], [0, -1, 0]);
+      for (const [z, n] of [[a, -1], [b, 1]] as const) p.poly("painel", [[w, 0, z], [f, 0, z], [f, y0, z], [w, y0, z]], [0, 0, n]); }
     if (!y0) p.caixa("fita", s * 7.26, s * 7.34, 0.004, 0.03, b + 0.06, a - 0.06);
   }
 }
