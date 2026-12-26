@@ -1,12 +1,13 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói.
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói; sentido lato = esfera armilar, tudo girando.
 import * as THREE from "three";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -225,6 +226,33 @@ async function vaso() {
   return { g, anda };
 }
 
+/** Sentido lato: a esfera armilar, o sentido que abrange TUDO: quatro aros um dentro do outro, planetas, gaiola e núcleo de luz, todos girando ao mesmo tempo.
+    Desenho nosso (o modelo que o usuário mandou como exemplo veio sem autor nem licença). Cada aro é uma malha só: leve. */
+function armilar() {
+  const g = new THREE.Group(), o = ouro(), claro = ouro({ roughness: 0.18 }); claro.emissive.set(0xffc25a); claro.emissiveIntensity = 0.25;
+  const eixoZ = new THREE.Vector3(0, 0, 1), junta = (l: THREE.BufferGeometry[]) => mergeGeometries(l.map((x) => { const y: THREE.BufferGeometry = x.index ? x.toNonIndexed() : x; y.deleteAttribute("uv"); return y; }))!;
+  const fio = (R: number, f: number): THREE.BufferGeometry => new THREE.TorusGeometry(R, f, 10, 120), traco = (x: number, y: number, w: number, h: number, giro = 0): THREE.BufferGeometry => new THREE.BoxGeometry(w, h, 0.012).rotateZ(giro).translate(x, y, 0);
+  const marcas = (n: number, R: number, forte: number) => Array.from({ length: n }, (_, i) => traco(0, R, i % forte ? 0.0032 : 0.008, i % forte ? 0.016 : 0.034).rotateZ((i / n) * Math.PI * 2));
+  const ROMANOS = ["XII", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"], L: Record<string, number> = { I: 0.017, V: 0.036, X: 0.036 };
+  const romano = (t: string) => { let x = -[...t].reduce((s, c) => s + L[c], 0) / 2; const l: THREE.BufferGeometry[] = []; for (const c of t) { const m = x + L[c] / 2; if (c === "I") l.push(traco(m, 0, 0.008, 0.05)); else if (c === "V") l.push(traco(m - 0.0075, 0, 0.0075, 0.052, 0.3), traco(m + 0.0075, 0, 0.0075, 0.052, -0.3)); else l.push(traco(m, 0, 0.0075, 0.056, 0.5), traco(m, 0, 0.0075, 0.056, -0.5)); x += L[c]; } return l; };
+  const pinos = (R: number, r2: number) => [1, -1].flatMap((s) => [new THREE.SphereGeometry(0.013, 14, 10).translate(s * R, 0, 0), new THREE.CylinderGeometry(0.005, 0.005, r2 - R, 10).rotateZ(Math.PI / 2).translate(s * (R + r2) / 2, 0, 0)]);
+  // de fora para dentro: cada aro fica preso por dois pinos no de fora e gira no próprio eixo
+  const RAIOS = [0.655, 0.535, 0.445, 0.36], volta = [0.16, -0.27, 0.36, -0.48], aros: THREE.Group[] = []; let pai: THREE.Object3D = g;
+  RAIOS.forEach((R, i) => { const aro = new THREE.Group(), l: THREE.BufferGeometry[] = [fio(R, i ? 0.0095 : 0.014), ...(i ? pinos(R, RAIOS[i - 1] - (i === 1 ? 0.082 : 0.03)) : [])];
+    if (!i) l.push(fio(R - 0.082, 0.007), fio(R - 0.017, 0.0035), ...Array.from({ length: 60 }, (_, k) => traco(0, R - 0.0125, 0.0035, 0.013).rotateZ((k / 60) * Math.PI * 2)), /* hastes que prendem os dois fios */ ...Array.from({ length: 12 }, (_, k) => traco(0, R - 0.047, 0.006, 0.066).rotateZ(((k + 0.5) / 12) * Math.PI * 2)), ...ROMANOS.flatMap((t, k) => romano(t).map((x) => x.translate(0, R - 0.048, 0).rotateZ(-(k / 12) * Math.PI * 2))));
+    else l.push(fio(R - 0.03, 0.006), ...marcas(72, R - 0.016, 6));
+    aro.add(new THREE.Mesh(junta(l), o)); aro.rotation.z = [0, 0.5, 1.35, 0.7][i]; const mesa = new THREE.Group(); mesa.add(aro); pai.add(mesa); aros.push(mesa); pai = aro; });
+  // planetas correndo em cima de cada aro
+  const planetas = [[1, 0.043, 0.3, 0], [2, 0.034, -0.42, 2], [3, 0.027, 0.6, 4]].map(([i, r, v, f]) => { const p = new THREE.Group(), b = junta([new THREE.SphereGeometry(r, 24, 16), new THREE.TorusGeometry(r * 1.45, r * 0.09, 8, 40).rotateX(1.2)]); b.translate(0, RAIOS[i], 0); p.add(new THREE.Mesh(b, claro)); aros[i].children[0].add(p); return { p, v, f }; });
+  // a gaiola, o eixo com a flecha e o núcleo de luz
+  const G = 0.215, gaiola = new THREE.Mesh(junta([...Array.from({ length: 6 }, (_, i) => new THREE.TorusGeometry(G, 0.0045, 8, 72).rotateY((i / 6) * Math.PI)), ...[-0.5, 0, 0.5].map((h) => new THREE.TorusGeometry(G * Math.cos(h), h ? 0.0045 : 0.008, 8, 72).rotateX(Math.PI / 2).translate(0, G * Math.sin(h), 0))]), o); pai.add(gaiola);
+  const flecha = new THREE.Mesh(junta([new THREE.CylinderGeometry(0.0045, 0.0045, 0.6, 10), new THREE.ConeGeometry(0.016, 0.05, 16).translate(0, 0.315, 0), new THREE.SphereGeometry(0.013, 14, 10).translate(0, -0.3, 0)]), o); pai.add(flecha);
+  const nucleo = new THREE.Group(), sol = new THREE.Mesh(new THREE.SphereGeometry(0.066, 32, 20), claro), raios = new THREE.Mesh(junta([0.3, 1.35, 2.4].map((a) => new THREE.TorusGeometry(0.098, 0.0028, 8, 64).rotateX(a).rotateY(a * 1.7))), claro); nucleo.add(sol, raios, peca(new THREE.SphereGeometry(0.125, 32, 20), vidro(0xffe9c4, 0.16, 0.9, { emissive: 0xffd08a, emissiveIntensity: 0.5 }), 1)); pai.add(nucleo);
+  const anda = (t: number) => { aros.forEach((a, i) => { a.rotation.set(0.35 * +!i, 0, 0); if (i) a.quaternion.setFromAxisAngle(eixos[i], t * volta[i] + i * 0.75); else a.rotation.y = 0.5 + t * volta[0]; });
+    for (const { p, v, f } of planetas) p.rotation.z = f + t * v; gaiola.rotation.y = -t * 0.4; raios.rotation.set(t * 0.5, t * 0.7, 0); claro.emissiveIntensity = 0.3 + 0.1 * Math.sin(t * 1.1); };
+  const eixos = aros.map((a) => new THREE.Vector3(1, 0, 0).applyAxisAngle(eixoZ, a.children[0].rotation.z)); return { g, anda };
+}
+
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
   const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const t = texto.toUpperCase(); x.font = fonte;
@@ -252,7 +280,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : e.simbolo === "materia" ? materia : e.simbolo === "vaso" ? vaso : null;
+  const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : e.simbolo === "materia" ? materia : e.simbolo === "vaso" ? vaso : e.simbolo === "armilar" ? armilar : null;
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);

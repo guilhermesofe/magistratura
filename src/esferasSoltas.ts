@@ -5,7 +5,7 @@ export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; iten
 /** Guardadas pelo nome fixo da sala, como os mapas mentais. */
 export type EsferasPorSala = Record<string, EsferaSolta[]>;
 /** As categorias do botão. Categoria nova: entra aqui (com a figura em public/galerias/esferas/<simbolo>.webp). */
-export const CATEGORIAS: { s: Esfera["simbolo"]; nome: string }[] = [{ s: "ampulheta", nome: "Prazo" }, { s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }, { s: "interpretacao", nome: "Interpretação" }, { s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }];
+export const CATEGORIAS: { s: Esfera["simbolo"]; nome: string }[] = [{ s: "ampulheta", nome: "Prazo" }, { s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }, { s: "interpretacao", nome: "Interpretação" }, { s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }, { s: "armilar", nome: "Sentido lato" }];
 export const RAIOS = [0.16, 0.22, 0.3, 0.36, 0.44, 0.54, 0.66, 0.8, 1];
 /** Nome da esfera entre as obras: é por ele que os números e as setas se prendem nela. */
 export const chaveDaEsfera = (id: string) => `esfera#${id}`;
