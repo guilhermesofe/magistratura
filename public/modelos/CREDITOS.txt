@@ -58,3 +58,5 @@ Créditos dos modelos 3D
 - `galerias/salas/tributario/fora/plantas.glb` e `plantas.webp`: do pacote `mojave-desert-plants-joshua-tree-shrubs-grass.zip` (raiz), enviado pelo usuário, que informou ser de uso livre. Falta o nome do autor e o link.
 - `stylised_low_poly_grass__ground_cover.glb` (raiz; GUARDADO): "Stylised Low Poly Grass & Ground Cover", Varvara (https://sketchfab.com/krauchankavarvara) — Sketchfab, CC-BY 4.0, enviado pelo usuário.
 - `galerias/salas/tributario/lascada*.jpg` (ardósia das Salas 9 e 10 de Tributário): "Weathered Slate Rock", KID — BlenderKit (07c707b1-cf7b-4ec7-a877-5b3a9ad06ba8), Royalty Free, adaptada por `scripts/ardosia-lascada.py`.
+- `galerias/salas/civica/peixes/koi*`: "Koi Fish", 7PLUS (https://sketchfab.com/3d-models/koi-fish-236859b809984f52b70c94fd040b9c59) — Sketchfab, CC-BY 4.0, enviado pelo usuário; adaptado por `scripts/peixes.mjs`.
+- `galerias/salas/civica/peixes/carpa*`: "Carp Fish", huykhoi2407 (https://sketchfab.com/3d-models/carp-fish-ef0c406d4ca84242a0464abecb7d7037) — Sketchfab, CC-BY 4.0, enviado pelo usuário; adaptado por `scripts/peixes.mjs`.
