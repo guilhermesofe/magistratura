@@ -5,7 +5,7 @@ import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, SOMBRA_DE
 
 const X = 8, C = 28, TETO = 8, CEU = 9.4, CLAR = { x: 2.3, z0: -1.1 }; // claraboia: meia-largura e onde começa (vai até o fundo)
 const NAVE = { x: 2.8, z: -1.9, t: 0.44, h: 0.15, n: 4 }, FUNDO = -NAVE.h * NAVE.n; // beira do platô, começo, piso de cada degrau, espelho e quantos
-const PONTE = { x: 2.95, z0: -10, z1: -12.9, y: 0.15, e: 0.27 }, PILARES = [-0.55, 0, 0.55];
+const PONTE = { x: 2.95, z0: -10, z1: -12.9, y: 0.012, e: 0.22 }, PILARES = [-0.55, 0, 0.55];
 const VIGA = { y: 5.8, z0: -13.6, z1: -15.6 };
 const ALC = { z0: -14, z1: -15.6, x: 8.9 }, XR = 7.6; // o recuo de luz na parede de travertino; dali para o fundo a parede avança
 const NICHO = { x0: 3.7, x1: 7.0, h: 3.9, fundo: 1.5 };
@@ -28,7 +28,7 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   vec3 q = p + S * ((${f(TETO)} - p.y) / S.y), a = p + S * (max(${f(CEU)} - p.y, 0.0) / S.y); float s = 0.05 + 0.022 * max(${f(TETO)} - p.y, 0.0);
   float sol = borda(${f(CLAR.x)} - abs(q.x), s) * borda(-3.0 - q.z, s) * borda(${f(CLAR.x + 0.55)} - a.x, s) * step(0.02, dot(g, S)) * (1.0 - tapa(p, S, ${caixa(X, VIGA.y, TETO + 0.3, VIGA.z0, VIGA.z1)}));
   if (p.y < 0.2 && p.z > ${f(-C + 0.03)}) { // no piso: uma faixa de sol em diagonal, da esquerda para a direita, como na imagem (e outra, fraca, depois da ponte)
-    float u = p.z - 0.62 * p.x, w = borda(p.x + 4.4, 0.35) * borda(3.1 - p.x, 0.25); sol = (borda(0.98 - abs(u + 7.0), 0.12) + 0.7 * borda(1.5 - abs(u + 19.0), 0.15)) * w * mix(0.35, 1.0, piso) * step(p.y, ${f(PONTE.y - 0.05)});
+    float u = p.z - 0.62 * p.x, w = borda(p.x + 4.4, 0.35) * borda(3.1 - p.x, 0.25); sol = (borda(0.98 - abs(u + 7.0), 0.12) + 0.7 * borda(1.5 - abs(u + 19.0), 0.15)) * w * mix(0.35, 1.0, piso) * step(p.y, 0.006);
     sol += 0.75 * piso * borda(0.62 - abs(p.z + 14.7 + (p.x - 8.0) * 0.12), 0.12) * smoothstep(4.0, 7.6, p.x); }
   total += vec3(1.0, 0.88, 0.72) * sol * clamp(dot(n, S) * 1.5, 0.0, 1.2) * (g.x > 0.5 ? 0.98 : fundo > 0.5 ? 1.15 : 1.75);
   float noRecuo = step(6.0, p.x) * borda(${f((ALC.z0 - ALC.z1) / 2)} - abs(p.z - ${f((ALC.z0 + ALC.z1) / 2)}), 0.03) * step(${f(XR + 0.02)}, p.x) * step(0.05, p.y); // o recuo da direita: sol da tarde, em diagonal
@@ -37,9 +37,9 @@ vec3 luzDaSala(vec3 p, vec3 n, vec3 g) {
   float parede = p.x > 0.0 && p.z < ${f(ALC.z1)} ? ${f(XR)} : ${f(X)}, naFita = smoothstep(${f(X - 3.4)}, ${f(X - 0.9)}, ax) * step(p.z, -0.05) * step(${f(-C)}, p.z) * (1.0 - step(p.x, 0.0) * borda(0.98 - abs(p.z - ${f(PORTA.z)}), 0.05)) * (1.0 - noRecuo);
   total += fitaAmbar(max(parede - 0.04 - ax, 0.0), max(p.y, 0.0), n, -n.x * sign(p.x)) * naFita * (p.x < 0.0 ? 1.5 : 0.75) * (1.0 - 0.3 * piso) * (1.0 - fundo);
   total *= 1.0 - 0.3 * (1.0 - piso) * (1.0 - naFita) * exp(-max(p.y - base, 0.0) / 0.35);
-  if (base < 0.0 && piso > 0.5 && p.y < 0.05) { float beira = min(${f(NAVE.x)} - ax, ${f(NAVE.z)} - p.z), k = clamp(floor(beira / ${f(NAVE.t)}), 0.0, ${f(NAVE.n - 1)}); total *= 1.0 - 0.3 * exp(-max(beira - k * ${f(NAVE.t)}, 0.0) / 0.14); } // sombra no canto de cada degrau
+  if (base < 0.0 && piso > 0.5 && p.y < -0.02) { float beira = min(${f(NAVE.x)} - ax, ${f(NAVE.z)} - p.z), k = clamp(floor(beira / ${f(NAVE.t)}), 0.0, ${f(NAVE.n - 1)}); total *= 1.0 - 0.3 * exp(-max(beira - k * ${f(NAVE.t)}, 0.0) / 0.14); } // sombra no canto de cada degrau
   vec2 b = abs(vec2(p.x, p.z - ${f((PONTE.z0 + PONTE.z1) / 2)})) - vec2(${f(PONTE.x)}, ${f((PONTE.z0 - PONTE.z1) / 2)}); // embaixo da ponte
-  if (p.y < ${f(PONTE.y - 0.05)}) total *= 1.0 - 0.75 * borda(-max(b.x, b.y), 0.3) * (1.0 - step(abs(g.y), 0.5) * step(${f(PONTE.y - PONTE.e)}, p.y)); else if (max(b.x, b.y) < 0.02 && p.y < 0.3) total = total * 2.6 + 0.35; // o corten da ponte pega a claraboia
+  if (p.y < -0.02) total *= 1.0 - 0.75 * borda(-max(b.x, b.y), 0.3) * (1.0 - step(abs(g.y), 0.5) * step(${f(PONTE.y - PONTE.e)}, p.y)); else if (max(b.x, b.y) < 0.02 && p.y > 0.006 && p.y < 0.3) total = total * 2.6 + 0.35; // o corten da ponte pega a claraboia
   if (piso > 0.5 && abs(p.y) < 0.1) { ${PEDESTAIS.map((e) => `total *= 1.0 - 0.6 * exp(-length(max(abs(p.xz - vec2(${f(e.x)}, ${f(e.z)})) - vec2(${f(e.w / 2)}, ${f(e.d / 2)}), 0.0)) / 0.2);`).join(" ")} }
   if (p.y > 0.2 && p.y < 0.5 && ax < 6.0 && ax > 3.2 && p.z < -0.5 && p.z > ${f(-C + 0.5)}) total *= abs(g.y) < 0.4 ? 0.75 : 0.62; // os pedestais
   return total * 3.14159;
@@ -67,7 +67,7 @@ export const PONTE_S10: SalaNova = {
       for (const s of [-1, 1]) { p.poly("blocos", [[s * a, y0, z], [s * a, y0, -C], [s * a, y1, -C], [s * a, y1, z]], [-s, 0, 0], [s * a, y1 - 1.3, z], k); if (!fim) chaoPlano(p, "blocos", s > 0 ? b : -a, s > 0 ? a : -b, z, -C, y0, [s > 0 ? b - 1 : -a, y0, z + 0.3 + k]); }
       p.poly("blocos", [[-a, y0, z], [a, y0, z], [a, y1, z], [-a, y1, z]], [0, 0, -1], [-a, y1 - 1.3, z], k + 5); if (!fim) chaoPlano(p, "blocos", -b, b, z, w, y0); else chaoPlano(p, "calcario", -a, a, z, -C, y0);
     }
-    { const { x, z0, z1, y, e } = PONTE, u = 0.22; p.caixa("corten", -x, x, y - 0.03, y, z1, z0, 1); p.caixa("corten", -x + u, x - u, y - e, y - 0.03, z1 + u / 2, z0 - u / 2, 2); // a ponte: chapa larga, viga embaixo e três pilares juntos
+    { const { x, z0, z1, y, e } = PONTE, u = 0.22; p.caixa("corten", -x, x, y - 0.03, y, z1, z0, 1); p.caixa("corten", -N, N, y - e, y - 0.03, z1 + u / 2, z0 - u / 2, 2); // a ponte: chapa larga, viga embaixo e três pilares juntos
       for (const [i, c] of PILARES.entries()) for (const z of [z0 - 0.55, z1 + 0.55]) p.caixa("corten", c - 0.17, c + 0.17, FUNDO, y - e, z - 0.17, z + 0.17, i + 3); }
     trecho(p, "xisto", -1, X, 0, -C, 0, TETO, 0.12, PORTA); const fita = (s: number, w: number, z0: number, z1: number) => p.caixa("fita", s > 0 ? w - 0.05 : -w + 0.01, s > 0 ? w - 0.01 : -w + 0.05, 0.004, 0.035, z1, z0); fita(-1, X, 0, PORTA.z + 1); fita(-1, X, PORTA.z - 1, -C);
     trecho(p, "travertino", 1, X, 0, ALC.z0, 0, TETO, 1, undefined, 2); trecho(p, "travertino", 1, XR, ALC.z1, -C, 0, TETO, 1.4, undefined, 5); p.poly("travertino", [[ALC.x, 0, ALC.z0], [ALC.x, 0, ALC.z1], [ALC.x, TETO, ALC.z1], [ALC.x, TETO, ALC.z0]], [-1, 0, 0]); fita(1, X, 0, ALC.z0); fita(1, XR, ALC.z1, -C);

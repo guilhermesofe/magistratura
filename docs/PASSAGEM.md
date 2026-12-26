@@ -2,6 +2,7 @@
 
 - **26/12, Tributário, INTENSIVO II COMEÇOU (Salas 9 e 10):** `src/salaFenda.ts` (Sala 9 · A Fenda da Incidência, Intensivo II aula 1) e `src/salaPonte.ts` (Sala 10 · A Ponte da Solidariedade, aula 2), pelas imagens do Gemini do usuário (`docs/imagens-tributario/sala-9.jpg`, `sala-10.jpg`). Faltam as Salas 11 a 16.
   - (26/12, 2ª volta) Planta e luz das duas refeitas MEDINDO as imagens (posição das peças pela perspectiva e cor de cada região). Sala 9: o feixe do rasgo se perde no ar atrás do bloco, sem faixa na parede da esquerda; teto e fundo escuros; duas manchas de sol no piso. Sala 10: ponte e viga mais longe da entrada; uma faixa de sol em diagonal no piso; o céu gira 4,93 para as nuvens caírem na claraboia.
+  - (26/12) A ponte da Sala 10 ficou rente ao piso (estava 15 cm acima e o usuário notou o degrau).
   - Os nomes são os que vieram com as imagens (trocam os de `docs/gemini-tributario.md`).
   - `salaTributario` já entende o Intensivo II: Sala = 8 + aula. Sala nova: basta criar o arquivo e pôr em `NOVAS`, `SALAS_TRIBUTARIO`, `TITULO_TRIBUTARIO` e `LUZES`.
   - CUIDADO: o apelido interno da sala não pode repetir o de outra matéria ("fenda" já é de Constitucional; as medidas se misturam e a tela escurece). Há teste.
