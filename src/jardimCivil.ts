@@ -2,6 +2,7 @@
 // A luz já vem pintada nos vértices (claro em cima e do lado do sol, escuro no miolo): nada a calcular na hora.
 import * as THREE from "three";
 import type { V3 } from "./pedreiro";
+import { dentroDe, naBorda, type P2 } from "./ilhasCivil";
 
 const SOL = new THREE.Vector3(-0.35, 0.85, 0.4).normalize();
 /** Sorteio com semente: o jardim é sempre o mesmo. */
@@ -12,6 +13,7 @@ const onda = (x: number, y: number, z: number) => Math.sin(x * 1.7 + 1.3 * Math.
 export class Jardineiro {
   planta = { p: [] as number[], u: [] as number[], c: [] as number[] }; pedra = { p: [] as number[], u: [] as number[], c: [] as number[] }; musgo = { p: [] as number[], u: [] as number[], c: [] as number[] };
   constructor(private sorte = sorteio(11), /** até onde as folhas vão (vidros e paredes): x0, x1, z0, z1 */ private cerca: [number, number, number, number] = [-1e3, 1e3, -1e3, 1e3], /** a cerca é o contrário: nada entra nela */ private deFora = false) {}
+  /** a ilha em volta: o musgo não passa da borda dela */ ilha?: P2[];
   private r(a: number, b: number) { return a + (b - a) * this.sorte(); }
   /** Cartão com um dos desenhos do atlas (k: 0 agulhas, 1 folhas, 2 samambaia). */
   private cartao(c: THREE.Vector3, u: THREE.Vector3, v: THREE.Vector3, k: number, claro: [number, number], tom: V3 = [1, 1, 1]) {
@@ -50,6 +52,17 @@ export class Jardineiro {
     for (let i = 0; i < folhas; i++) { const g = pontas[Math.floor(this.sorte() * pontas.length)], e = 0.085 * alto, p = g.clone().add(new THREE.Vector3(this.r(-e, e), this.r(-e * 0.6, e), this.r(-e, e))), s = alto * this.r(0.055, 0.095), fora = p.clone().sub(meio).divideScalar(0.42 * alto), l = 0.55 + 0.3 * Math.min(1, fora.length()) + 0.38 * Math.max(0, fora.dot(SOL)) + this.r(-0.08, 0.1);
       const u = new THREE.Vector3(this.r(-1, 1), this.r(-0.35, 0.35), this.r(-1, 1)).normalize(), v = new THREE.Vector3(this.r(-0.7, 0.7), 1, this.r(-0.7, 0.7)).cross(u).cross(u).negate().normalize(); this.cartao(p, u.multiplyScalar(s), v.multiplyScalar(s), 1, [l * 0.8, l * 1.12], tom); }
   }
+  /** Árvore de dentro da sala: troncos finos e altos, galhos abertos e a folhagem em camadas deitadas, com ar entre elas. */
+  bordo([x, y, z]: V3, alto: number, troncos = 3, folhas = 420) {
+    const camadas: { c: THREE.Vector3; R: number }[] = [], topo = new THREE.Vector3(x, y + 0.7 * alto, z);
+    for (let k = 0; k < troncos; k++) { const b = (k / troncos) * 6.28 + this.r(0.2, 0.9), i = 0.1 + 0.05 * this.sorte(), H = alto * (1 - 0.13 * k), P = (h: number, e: number) => new THREE.Vector3(x + Math.cos(b) * e * H, y + h * H, z + Math.sin(b) * e * H);
+      const t = this.galho([P(-0.03, 0.012), P(0.2, i * 0.3), P(0.42, i * 0.7 + this.r(-0.02, 0.02)), P(0.7, i * 1.15), P(0.93, i * 1.3)], 0.0125 * alto, 0.0028 * alto, 7);
+      for (let j = 0; j < 11; j++) { const h = 0.4 + 0.055 * j, p = t.getPoint(h), g = j * 2.4 + k * 1.3, L = alto * this.r(0.14, 0.23) * (1.25 - 0.75 * h), q = p.clone().add(new THREE.Vector3(Math.cos(g) * L, L * this.r(0.25, 0.6), Math.sin(g) * L)), m = p.clone().lerp(q, 0.55).add(new THREE.Vector3(0, L * 0.1, 0)); this.galho([p, m, q], 0.0042 * alto, 0.0012 * alto, 4); camadas.push({ c: q, R: alto * this.r(0.07, 0.115) }, { c: m, R: alto * this.r(0.05, 0.08) }); }
+      camadas.push({ c: t.getPoint(1), R: alto * 0.1 }); }
+    const peso = camadas.reduce((a, c) => a + c.R * c.R, 0);
+    for (const { c, R } of camadas) { const n = Math.round((folhas * R * R) / peso), l0 = this.r(0.82, 1.1); for (let i = 0; i < n; i++) { const g = this.r(0, 6.28), e = Math.sqrt(this.sorte()) * R, p = new THREE.Vector3(c.x + Math.cos(g) * e, c.y + this.r(-0.16, 0.2) * R - (0.3 * e * e) / R, c.z + Math.sin(g) * e), s = alto * this.r(0.03, 0.048), fora = p.clone().sub(topo).divideScalar(0.4 * alto);
+      const N = new THREE.Vector3(this.r(-0.75, 0.75), 1, this.r(-0.75, 0.75)).normalize(), u = new THREE.Vector3(Math.cos(g + 1), 0, Math.sin(g + 1)).cross(N).normalize(), v = N.clone().cross(u), l = l0 * (0.5 + 0.16 * Math.min(1, fora.length()) + 0.34 * Math.max(0, fora.dot(SOL)) + this.r(-0.07, 0.09)); this.cartao(p, u.multiplyScalar(s), v.multiplyScalar(s), 1, [l * 0.86, l * 1.08], [0.72, 0.8, 0.86]); } }
+  }
   samambaia([x, y, z]: V3, R: number, n = 13) {
     for (let i = 0; i < n; i++) { const b = i * 2.4 + this.r(-0.3, 0.3), L = R * this.r(0.75, 1.1), up = this.r(0.55, 1.05), d = new THREE.Vector3(Math.cos(b), 0, Math.sin(b)), s = new THREE.Vector3(-d.z, 0, d.x).multiplyScalar(L * 0.3), l = this.r(0.72, 1.1), a = this.planta;
       const em = (t: number) => new THREE.Vector3(x, y, z).addScaledVector(d, L * t).add(new THREE.Vector3(0, L * (up * t * 1.25 - t * t * up * 1.05), 0)), m = 4; // a folha se dobra em arco
@@ -58,14 +71,22 @@ export class Jardineiro {
   }
   /** Pedra de rio, com musgo no lado de cima. */
   rocha([x, y, z]: V3, w: number, h: number, d: number, verde = 0.5) {
+    const quente = this.ilha ? (w > 0.6 ? 1 : this.sorte() * 0.7) : 0, cor = [0.62 - 0.1 * quente, 0.6 - 0.16 * quente, 0.57 - 0.24 * quente].map((e) => e * (this.ilha ? 0.68 : 1)); // dentro da sala: pedra de rio cinza ou parda, menos clara
     const s = this.r(0, 50), g = new THREE.IcosahedronGeometry(1, 4), pos = g.getAttribute("position"), n = pos.count, P: THREE.Vector3[] = [], a = this.pedra, giro = this.r(0, 6);
     for (let i = 0; i < n; i++) { const v = new THREE.Vector3().fromBufferAttribute(pos, i), k = 0.84 + 0.2 * onda(v.x * 1.3 + s, v.y * 1.3, v.z * 1.3 + s) + 0.05 * onda(v.x * 5 + s, v.y * 5, v.z * 5); v.multiplyScalar(k); v.y = Math.sign(v.y) * Math.pow(Math.abs(v.y), 1.15); P.push(new THREE.Vector3(x + (v.x * Math.cos(giro) - v.z * Math.sin(giro)) * w, y + v.y * h, z + (v.x * Math.sin(giro) + v.z * Math.cos(giro)) * d)); }
-    for (let i = 0; i < n; i += 3) { const nn = P[i + 1].clone().sub(P[i]).cross(P[i + 2].clone().sub(P[i])).normalize(); for (const q of [P[i], P[i + 1], P[i + 2]]) { const f = q.clone().sub(new THREE.Vector3(x, y, z)).divide(new THREE.Vector3(w, h, d)).normalize().lerp(nn, 0.5).normalize(), l = (0.34 + 0.62 * Math.max(0, f.dot(SOL)) + 0.12 * f.y) * (0.6 + 0.4 * Math.min(1, Math.max(0, (q.y - y) / (0.4 * h) + 0.4))), m = THREE.MathUtils.smoothstep(f.y + 0.35 * onda(q.x * 6, q.y * 6, q.z * 6) + verde - 0.5, 0.55, 0.85), c = [0.62, 0.6, 0.57].map((e, j) => e * (1 - m) + [0.36, 0.44, 0.1][j] * m); a.p.push(...q.toArray()); a.u.push((q.x + q.y * 0.6) * 0.55, (q.z + q.y * 0.7) * 0.55); a.c.push(c[0] * l * 1.5, c[1] * l * 1.5, c[2] * l * 1.5); } }
+    for (let i = 0; i < n; i += 3) { const nn = P[i + 1].clone().sub(P[i]).cross(P[i + 2].clone().sub(P[i])).normalize(); for (const q of [P[i], P[i + 1], P[i + 2]]) { const f = q.clone().sub(new THREE.Vector3(x, y, z)).divide(new THREE.Vector3(w, h, d)).normalize().lerp(nn, 0.5).normalize(), l = (0.34 + 0.62 * Math.max(0, f.dot(SOL)) + 0.12 * (this.ilha ? Math.max(0, f.y) : f.y)) * (0.6 + 0.4 * Math.min(1, Math.max(0, (q.y - y) / (0.4 * h) + 0.4))), m = THREE.MathUtils.smoothstep(f.y + 0.35 * onda(q.x * 6, q.y * 6, q.z * 6) + verde - 0.5, 0.55, 0.85), c = cor.map((e, j) => e * (1 - m) + [0.36, 0.44, 0.1][j] * (this.ilha ? 0.62 : 1) * m); a.p.push(...q.toArray()); a.u.push((q.x + q.y * 0.6) * 0.55, (q.z + q.y * 0.7) * 0.55); a.c.push(c[0] * l * 1.5, c[1] * l * 1.5, c[2] * l * 1.5); } }
+  }
+  /** Cuba de pedra bruta da nascente: beira irregular, funda no meio. */
+  cuba([x, y, z]: V3, R: number, h: number) {
+    const N = 40, a = this.pedra, s = this.r(0, 40), perfil = [[0.98, -0.3], [1.02, 0.1], [0.98, 0.5], [0.93, 0.84], [0.8, 1], [0.64, 0.94], [0.52, 0.72], [0, 0.66]], em = (i: number, k: number) => { const b = (i / N) * Math.PI * 2, e = 1 + (k < 7 ? 0.2 * onda(Math.cos(b) * 1.15 + s, k * 0.16, Math.sin(b) * 1.15) : 0), bica = k > 1 && k < 6 ? 0.2 * Math.exp(-((b - Math.PI / 2) ** 2) / 0.09) : 0, [r, t] = perfil[k]; return new THREE.Vector3(x + Math.cos(b) * r * R * e * 1.15, y + t * h * (1 + (k < 6 ? 0.16 * onda(Math.cos(b) * 1.1, s, Math.sin(b) * 1.1) - bica : 0)), z + Math.sin(b) * r * R * e * 0.9); };
+    for (let i = 0; i < N; i++) for (let k = 0; k + 1 < perfil.length; k++) { const q = [em(i, k), em(i + 1, k), em(i + 1, k + 1), em(i, k + 1)], nn = q[2].clone().sub(q[0]).cross(q[3].clone().sub(q[1])).normalize(); if (nn.lengthSq() < 0.5) nn.set(0, 1, 0); const vira = k > 4 ? nn.y < 0 : nn.dot(new THREE.Vector3(q[0].x - x, 0.05, q[0].z - z)) < 0; if (vira) nn.negate();
+      for (const j of vira ? [0, 2, 1, 0, 3, 2] : [0, 1, 2, 0, 2, 3]) { const l = (0.42 + 0.6 * Math.max(0, nn.dot(SOL))) * (k > 4 ? 0.62 : 1); a.p.push(...q[j].toArray()); a.u.push((q[j].x + q[j].y * 0.6) * 0.55, (q[j].z + q[j].y * 0.7) * 0.55); a.c.push(l * 0.78, l * 0.68, l * 0.56); } }
   }
   /** Montinho de musgo: raio (x, z) e altura; a beira é irregular e entra na água. */
   monte([x, y, z]: V3, rx: number, rz: number, h: number) {
+    const prende = (v: THREE.Vector3) => { if (!this.ilha) return v; const e = naBorda(this.ilha, v.x, -v.z); if (dentroDe(this.ilha, v.x, -v.z)) { v.y = Math.min(v.y, y + 0.02 + e.d * 0.9); return v; } return new THREE.Vector3(e.x, y + 0.02, -e.s); };
     const N = 40, M = 12, s = this.r(0, 40), a = this.musgo, em = (i: number, j: number) => { const b = (i / N) * Math.PI * 2, t = j / M, e = 1 + 0.16 * onda(Math.cos(b) * 2 + s, Math.sin(b) * 2, s), X = Math.cos(b) * t * rx * e, Z = Math.sin(b) * t * rz * e; return new THREE.Vector3(x + X, y - 0.06 + (h + 0.06) * Math.pow(Math.cos((t * Math.PI) / 2), 0.7) * (1 + 0.22 * onda(X * 1.6 + s, Z * 1.6, 1)), z + Z); };
-    for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) { const q = [em(i, j), em(i + 1, j), em(i + 1, j + 1), em(i, j + 1)], nn = q[2].clone().sub(q[0]).cross(q[1].clone().sub(q[3])).normalize(); if (nn.y < 0) nn.negate(); for (const k of [0, 1, 2, 0, 2, 3]) { const l = 0.55 + 0.75 * Math.max(0, nn.dot(SOL)); a.p.push(...q[k].toArray()); a.u.push(q[k].x * 0.7, q[k].z * 0.7); a.c.push(l, l, l); } }
+    for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) { const q = [em(i, j), em(i + 1, j), em(i + 1, j + 1), em(i, j + 1)].map(prende), nn = q[2].clone().sub(q[0]).cross(q[1].clone().sub(q[3])).normalize(); if (nn.y < 0) nn.negate(); for (const k of [0, 1, 2, 0, 2, 3]) { const l = (0.55 + 0.75 * Math.max(0, nn.dot(SOL))) * (this.ilha ? 0.66 + 0.14 * onda(q[k].x * 1.9, 3, q[k].z * 1.9) : 1); a.p.push(...q[k].toArray()); a.u.push(q[k].x * 0.7, q[k].z * 0.7); a.c.push(l, l, l); } }
   }
   montar(g: THREE.Object3D, mats: Record<string, unknown>) {
     for (const [nome, a] of [["planta", this.planta], ["pedraDoJardim", this.pedra], ["musgo", this.musgo]] as const) { if (!a.p.length) continue; const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(a.p, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(a.u, 2)); geo.setAttribute("color", new THREE.Float32BufferAttribute(a.c, 3)); const m = new THREE.Mesh(geo, mats[nome] as THREE.Material); m.name = `jardim-${nome}`; g.add(m); }

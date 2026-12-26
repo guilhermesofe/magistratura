@@ -24,13 +24,13 @@ describe("Direito Civil · salas", () => {
     const n = CIVIS[e], em = passeio(e), s = n.saida; expect(em(s.x! + Math.sin(-s.rumo!) * 0.2, s.z - Math.cos(s.rumo!) * 0.2, s.y)).toBe(true); expect(em(0, 0.4, 0)).toBe(false); expect(em(0, -n.C - 0.3, 0, 0.5)).toBe(false);
     for (const l of n.lugares) { const d = l.chao !== undefined && l.chao !== l.y ? 2 : 1.3; expect(em(l.x + l.nx * d, l.z + l.nz * d, l.chao ?? l.y, 0.35), JSON.stringify(l)).toBe(true); } expect(n.lugares.length).toBeGreaterThanOrEqual(10);
   });
-  it("Sala 1: sobe-se a escada até a varanda; dela não se cai", () => { const em = passeio("nascimento"); expect(em(-7, -28, 5.4)).toBe(true); expect(em(-12.4, -21.4, 2.7)).toBe(true); expect(em(-4.8, -10, 5.4)).toBe(false); expect(em(8.3, -10, 0)).toBe(false); });
-  it("Sala 2: os três patamares, pelos degraus e pela rampa", () => { const em = passeio("capacidade"); expect(em(0, -5, 0)).toBe(true); expect(em(6, -19.5, 0.6)).toBe(true); expect(em(0, -30, 1.2)).toBe(true); expect(em(-7.6, -16.55, 0.6)).toBe(true); expect(CIVIS.capacidade.piso(6, -10.5)).toBeNull(); expect(CIVIS.capacidade.piso(-6.2, -15)).toBeNull(); });
+  it("Sala 1: sobe-se a escada até a varanda; dela não se cai; na água só pela ponte", () => { const em = passeio("nascimento"); expect(em(-7, -28, 5.4)).toBe(true); expect(em(-12.4, -21.4, 2.7)).toBe(true); expect(em(-4.8, -10, 5.4)).toBe(false); expect(em(5.5, -5, 0)).toBe(false); expect(em(5, -9.1, 0)).toBe(true); expect(em(-3.5, -18, 0)).toBe(false); expect(em(9, -30, 0)).toBe(true); });
+  it("Sala 2: os três patamares, pelos degraus e pela rampa", () => { const em = passeio("capacidade"); expect(em(0, -5, 0)).toBe(true); expect(em(7.9, -19.5, 0.6)).toBe(true); expect(em(5, -14, 0.6)).toBe(false); expect(em(5, -6.4, 0)).toBe(true); expect(em(0, -30, 1.2)).toBe(true); expect(em(-7.6, -16.55, 0.6)).toBe(true); expect(CIVIS.capacidade.piso(6, -10.5)).toBeNull(); expect(CIVIS.capacidade.piso(-6.2, -15)).toBeNull(); });
   it("a passagem liga as duas portas", () => { for (let z = 0.3; z > -PASSAGEM - 0.3; z -= 0.1) expect(pisoPassagem(0, z)).toBe(0); expect(pisoPassagem(1, -1)).toBeNull(); });
   it.each(SALAS_CIVIL)("%s: é leve e usa só materiais que existem", async (e) => {
     const falso = () => new Proxy({ paraSala: { value: new THREE.Matrix4() } }, { get: (o, k) => (k === "paraSala" ? o.paraSala : new THREE.MeshBasicMaterial({ name: String(k) })) }) as never, reais = comTela(() => materiaisTributario(e)) as Record<string, unknown>;
     const g = new THREE.Group(); await construirTributario(g, falso(), { primeira: false, ultima: false }, e); construirPassagem(g, falso()); let tri = 0, pecas = 0;
     g.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; const nome = (m.material as THREE.Material).name; expect(reais[nome], nome).toBeInstanceOf(THREE.Material); expect(Number.isFinite(new THREE.Box3().setFromObject(m).max.y), m.name).toBe(true); });
-    console.log(e, pecas, tri); expect(pecas).toBeLessThan(70); expect(tri).toBeLessThan(110_000);
+    console.log(e, pecas, tri); expect(pecas).toBeLessThan(85); expect(tri).toBeLessThan(135_000);
   });
 });

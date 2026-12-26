@@ -16,7 +16,7 @@ export const pousa = (l: { x: number; z: number; w: number; d: number; y?: numbe
 
 /** Folha dupla de cobre rosado, que corre para o lado. */
 export function folhaDeCobre(nome: string, mats: Pecas, largura = PORTA_CIVIL.L, alto = PORTA_CIVIL.H) {
-  const p = new Pedreiro(), g = new THREE.Group(), a = largura / 2 + 0.06, h = alto + 0.05; for (const s of [-1, 1]) { p.caixa("cobreLiso", Math.min(0.003 * s, a * s), Math.max(0.003 * s, a * s), 0.006, h, -0.03, 0.03, s); for (const z of [-0.055, 0.055]) p.caixa("bronzeC", s * 0.1 - 0.014, s * 0.1 + 0.014, 0.8, 1.9, z - 0.014, z + 0.014); }
+  const p = new Pedreiro(), g = new THREE.Group(), a = largura / 2 + 0.06, h = alto + 0.05; for (const s of [-1, 1]) { p.caixa("cobreLiso", Math.min(0.0004 * s, a * s), Math.max(0.0004 * s, a * s), -0.012, h, -0.03, 0.03, s); for (const z of [-0.055, 0.055]) p.caixa("bronzeC", s * 0.1 - 0.014, s * 0.1 + 0.014, 0.8, 1.9, z - 0.014, z + 0.014); }
   p.montar(g, mats as Record<string, unknown>); g.name = nome; g.userData.passo = largura + 0.14; return g;
 }
 /** Parede deitada em x (de frente para z), de x0 a x1, com um vão de porta no meio x = v (se houver). */
@@ -55,10 +55,10 @@ export function aguaClara(paraSala: { value: THREE.Matrix4 }, seixo: THREE.Textu
     vertexShader: "uniform mat4 paraSala; varying vec3 vP, vO; void main() { vec4 w = modelMatrix * vec4(position, 1.0); vP = (paraSala * w).xyz; vO = (paraSala * vec4(cameraPosition, 1.0)).xyz; gl_Position = projectionMatrix * viewMatrix * w; }",
     fragmentShader: `uniform sampler2D seixo, ondas; uniform float tempo; varying vec3 vP, vO;
 void main() { vec3 v = normalize(vP - vO); vec2 a = texture2D(ondas, vP.xz * 0.23 + vec2(tempo * 0.011, tempo * 0.007)).rg - 0.5, b = texture2D(ondas, vP.zx * 0.61 - vec2(tempo * 0.017, -tempo * 0.013)).rg - 0.5, o = a * 0.7 + b * 0.5;
-  vec3 n = normalize(vec3(o.x * 0.34, 1.0, o.y * 0.34)); vec2 q = vP.xz + v.xz / max(-v.y, 0.3) * 0.16 + o * 0.035; vec3 s = texture2D(seixo, q / 0.95).rgb, s2 = texture2D(seixo, q.yx / 1.7 + 0.31).rgb;
+  vec3 n = normalize(vec3(o.x * 0.34, 1.0, o.y * 0.34)); vec2 q = vP.xz + v.xz / max(-v.y, 0.3) * 0.16 + o * 0.035; vec3 s = texture2D(seixo, q / 1.35).rgb, s2 = texture2D(seixo, q.yx / 2.3 + 0.31).rgb;
   float pd = dot(s, vec3(0.33)); vec3 fundo = mix(s, s2, 0.35) * mix(vec3(0.62, 0.50, 0.26), vec3(0.36, 0.44, 0.24), smoothstep(0.3, 0.7, s2.g)) * 1.25; fundo *= 0.75 + 0.9 * pow(clamp(0.5 + (a.x + b.y) * 1.4, 0.0, 1.0), 3.0);
   float fr = clamp(0.10 + 0.80 * pow(1.0 - clamp(-dot(v, n), 0.0, 1.0), 2.6), 0.0, 0.86); // o quanto a água deixa ver o jardim refletido (a cópia de cabeça para baixo, embaixo dela)
-  vec3 cor = fundo * vec3(0.80, 0.84, 0.72) + vec3(0.9, 0.92, 0.9) * pow(clamp(0.5 + (a.y + b.x) * 1.7, 0.0, 1.0), 6.0) * 0.10; gl_FragColor = vec4(cor, 1.0 - fr);
+  vec3 cor = fundo * vec3(0.66, 0.64, 0.50) + vec3(0.9, 0.92, 0.9) * pow(clamp(0.5 + (a.y + b.x) * 1.7, 0.0, 1.0), 6.0) * 0.10; gl_FragColor = vec4(cor, 1.0 - fr);
   #include <colorspace_fragment>
 }` });
   return Object.assign(m, { foto1: seixo, foto2: ondas }); // à vista da galeria, que baixa as fotos
@@ -72,10 +72,17 @@ void main() { vec3 o = normalize(d); vec2 u = o.xz / (abs(o.y) + 0.25) * 2.2; fl
 }` });
 }
 export const redomaDoCeu = (g: THREE.Object3D, mats: Pecas, x: number, z: number) => { const c = new THREE.Mesh(new THREE.SphereGeometry(80, 24, 16), mats.ceuC as THREE.Material); c.position.set(x, 0, z); c.name = "ceu"; c.renderOrder = -5; g.add(c); };
-/** O reflexo na água: o jardim e o muro (claro, em volta) copiados de cabeça para baixo a partir da altura da água. */
-export function reflexoNaAgua(g: THREE.Object3D, mats: Pecas, y: number, muro: { x0: number; x1: number; z0: number; z1: number; h: number }) {
-  const r = new THREE.Group(); r.name = "reflexo"; for (const o of g.children) if (o.name.startsWith("jardim-")) r.add(new THREE.Mesh((o as THREE.Mesh).geometry, (o as THREE.Mesh).material)); const p = new Pedreiro(), { x0, x1, z0, z1, h } = muro;
-  p.poly("muroRefletido", [[x1, y, z0], [x1, y, z1], [x1, h, z1], [x1, h, z0]], [-1, 0, 0]); p.poly("muroRefletido", [[x0, y, z1], [x1, y, z1], [x1, h, z1], [x0, h, z1]], [0, 0, 1]); if (x0 < 0) p.poly("muroRefletido", [[x0, y, z0], [x0, y, z1], [x0, h, z1], [x0, h, z0]], [1, 0, 0]);
+/** Só os triângulos acima da água: o que está mergulhado, espelhado, sairia para fora dela. */
+function soAcima(geo: THREE.BufferGeometry, y: number) {
+  const P = geo.getAttribute("position"), fica: number[] = []; for (let i = 0; i < P.count; i += 3) if (Math.min(P.getY(i), P.getY(i + 1), P.getY(i + 2)) > y - 0.012) fica.push(i, i + 1, i + 2);
+  const g = new THREE.BufferGeometry(); for (const nome of Object.keys(geo.attributes)) g.setAttribute(nome, geo.getAttribute(nome)); g.setIndex(fica); return g;
+}
+/** O reflexo na água de dentro da sala: os jardins deste nível e a sala em volta (paredes, forro e aberturas claras), de cabeça para baixo a partir da água em y. */
+export function reflexoDaSala(g: THREE.Object3D, mats: Pecas, y: number, jardins: THREE.Object3D[], s: { x0: number; x1: number; C: number; H: number; claros: [number, number, number, number][]; /** contorno (x, s) do trecho refletido, se não for a sala inteira */ planta?: [number, number][] }) {
+  const r = new THREE.Group(), p = new Pedreiro(), { x0, x1, C, H } = s; r.name = "reflexo"; for (const j of jardins) for (const o of j.children) r.add(new THREE.Mesh(soAcima((o as THREE.Mesh).geometry, y), (o as THREE.Mesh).material));
+  const q = s.planta ?? [[x0, 0], [x1, 0], [x1, C], [x0, C]]; // em volta, sempre no mesmo sentido (direita da entrada, fundo, esquerda)
+  q.forEach(([a, b], i) => { const [c, d] = q[(i + 1) % q.length]; p.poly("muroRefletido", [[a, y, -b], [c, y, -d], [c, H, -d], [a, H, -b]], [-(d - b), 0, -(c - a)]); });
+  p.poly("forroRefletido", [[x0, H, 0], [x1, H, 0], [x1, H, -C], [x0, H, -C]], [0, -1, 0]); for (const [a, b, c, e] of s.claros) p.poly("claroRefletido", [[a, H - 0.05, -c], [b, H - 0.05, -c], [b, H - 0.05, -e], [a, H - 0.05, -e]], [0, -1, 0]);
   p.montar(r, mats as Record<string, unknown>); r.scale.y = -1; r.position.y = 2 * y; g.add(r);
 }
 /** Lâmina d'água deitada. */

@@ -18,6 +18,7 @@ import { VOZES } from "./salaVozes";
 import { FENDA } from "./salaFenda";
 import { PONTE_S10 } from "./salaPonte";
 import { CIVIS, ehCivil, type SalaCivil } from "./salasCivil";
+import { aguaCaindo } from "./ilhasCivil";
 import { aguaClara, ceuDaManha, folhaDeCobre, LUZ_PASSAGEM } from "./salaCivilComum";
 
 // Sala 2 · A Nascente dos Tributos: planta, luz e água em salaNascente.ts. Da Sala 3 em diante, cada sala segue o molde de salaModelo.ts.
@@ -179,14 +180,15 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
   if (sala === "passagem" || ehCivil(sala)) { // DIREITO CIVIL (salaCivilComum.ts): pedras e madeira feitas das fotos do usuário (scripts/materiais-civil.py)
     const V = "/galerias/salas/civil/", bloco: V3 = [2.0, 1.05, 0.5], cor = (k: number) => new THREE.MeshBasicMaterial({ color: k });
     const vivo = (r: number, g: number, b: number) => { const m = new THREE.MeshBasicMaterial(); m.color.setRGB(r, g, b); return m; }, metal = (color: number, roughness: number, forca: number) => ouro({ color, metalness: 0.95, roughness, envMap: casaClara(), envMapIntensity: forca }, { mapa: foto(`${T}corten.jpg`, true, 0.13), media: 0.22 });
+    const agua = aguaClara(paraSala, foto(`${T}seixo.jpg`, true), foto("/galerias/salas/civica/ondas.jpg", false));
     return { paraSala, sol, piso: mineral(`${V}arenito.jpg`, 0xe3cbb0, { rough: 0.8, varia: 0.45, placa: [2.3, 0.92, 0.37], lado: 3.6, relevo: 0.8 }), bloco: mineral(`${V}arenito.jpg`, 0xe0c3a5, { rough: 0.8, varia: 0.3, placa: [400, 400, 0], lado: 3, relevo: 0.8 }),
-      terracota: mineral(`${V}terracota.jpg`, 0xcda389, { rough: 0.88, varia: 0.4, placa: bloco, lado: 4, relevo: 0.9 }), terracotaLisa: mineral(`${V}terracota.jpg`, 0xcda389, { rough: 0.85, varia: 0.2, placa: [400, 400, 0], lado: 4, relevo: 0.6 }),
+      terracota: mineral(`${V}terracota.jpg`, sala === "capacidade" ? 0xd9bda0 : 0xcda389, { rough: 0.88, varia: 0.4, placa: bloco, lado: 4, relevo: 0.9 }), terracotaLisa: mineral(`${V}terracota.jpg`, sala === "capacidade" ? 0xd9bda0 : 0xcda389, { rough: 0.85, varia: 0.2, placa: [400, 400, 0], lado: 4, relevo: 0.6 }),
       marfim: mineral(`${V}calcario.jpg`, 0xe6ceb0, { rough: 0.86, varia: 0.35, placa: bloco, lado: 4, relevo: 0.8 }), marfimLiso: mineral(`${V}calcario.jpg`, 0xf0e2cb, { rough: 0.8, placa: [400, 400, 0], lado: 4.4, relevo: 0.5 }), forroLiso: mineral(`${V}calcario.jpg`, 0xe0ccb0, { rough: 0.9, placa: [400, 400, 0], lado: 5, relevo: 0.2 }),
       cedro: mineral(`${V}cedro.jpg`, 0xbb8763, { rough: 0.66, varia: 0.6, placa: [0.13, 400, 0], lado: 1.7, relevo: 0.6 }), cedroD: mineral(`${V}cedro-d.jpg`, 0xc39270, { rough: 0.62, varia: 0.5, placa: [400, 0.36, 0], lado: 1.7, relevo: 0.6 }),
       cobre: metal(0xb58874, 0.38, 1.15), cobreLiso: metal(0xac7f6a, 0.42, 1.1), bronzeC: metal(0x40372f, 0.5, 0.8), corten: cor(0x6a4030), latao: cor(0x40362c),
       vidro: new THREE.MeshBasicMaterial({ color: 0xf4ecdd, transparent: true, opacity: 0.085, depthWrite: false, side: THREE.DoubleSide }), noite: cor(0x4a4034), muroRefletido: cor(0xd8c8ae), sombraC: cor(0x1c1510), dia: vivo(3.2, 3.05, 2.8), claroC: vivo(3, 2.7, 2.1), ambar: vivo(2.6, 1.75, 0.95), ceuC: ceuDaManha(),
-      planta: new THREE.MeshBasicMaterial({ map: foto(`${V}jardim.webp`, true), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false }), pedraDoJardim: new THREE.MeshBasicMaterial({ map: foto(`${T}liso.jpg`, true), vertexColors: true, fog: false }), musgo: new THREE.MeshBasicMaterial({ map: foto(`${V}musgo.jpg`, true), vertexColors: true, fog: false }),
-      agua: aguaClara(paraSala, foto(`${T}seixo.jpg`, true), foto("/galerias/salas/civica/ondas.jpg", false)) } as never; // as mesmas funções servem às duas matérias
+      planta: new THREE.MeshBasicMaterial({ map: foto(`${V}jardim.webp`, true), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false }), pedraDoJardim: new THREE.MeshBasicMaterial({ map: foto(`${T}lascada.jpg`, true), vertexColors: true, fog: false }), musgo: new THREE.MeshBasicMaterial({ map: foto(`${V}musgo.jpg`, true), vertexColors: true, fog: false }),
+      agua, queda: aguaCaindo(agua.uniforms.tempo), forroRefletido: cor(0x9c7052), claroRefletido: cor(0xf3ecdf) } as never; // as mesmas funções servem às duas matérias
   }
   return { paraSala, sol,
     // a parte de fora (escadaNaRocha.ts): a rocha de perto, o aço da escada do usuário, os batentes e o cânion
