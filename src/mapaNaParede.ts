@@ -214,7 +214,7 @@ export function naTrilha(t: Trilha, p: THREE.Vector3, ate = 0.15) {
   return melhor;
 }
 /** Um lugar qualquer da sala (no mundo): o ponto e para onde a superfície dele olha. naObra: a seta chega pelo ar, não rente à parede. */
-export interface Lugar { p: THREE.Vector3; n: THREE.Vector3; naObra?: boolean }
+export interface Lugar { p: THREE.Vector3; n: THREE.Vector3; naObra?: boolean; /** esfera, solta no ar: a seta vai direto, em arco, sem subir ao teto */ noAr?: boolean }
 /** Seta de uma ideia a outra de OUTRO mapa da sala, ou a um lugar qualquer (obra, parede, chão…): na mesma parede, corre por ela; num quadro desta parede, corre deitada sobre ele; numa obra solta perto, faz um arco curto; longe ou em outra parede, atravessa pelo alto. */
 export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoMapa | Lugar, s: Seta, escolhida = false, vizinhos: PapelDoMapa[] = B instanceof PapelDoMapa ? [A, B] : [A]): THREE.Group | null {
   const a = A.caixas.find((c) => c.no.id === s.de), q0 = B instanceof PapelDoMapa ? { papel: B, b: B.caixas.find((c) => c.no.id === s.para) } : null, solto = q0 ? null : (B as Lugar), b = q0?.b; if (!a || (q0 && !b)) return null;
@@ -237,7 +237,7 @@ export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoM
     const nb = solto ? solto.n : q0!.papel.normal, chao = !!solto && nb.y > 0.5, fimNa = solto && naTrilha(A.trilha, pb, Infinity), dentroDe = (r: Ret, x: number, y: number) => x > r.x0 && x < r.x1 && y > r.y0 && y < r.y1;
     // outra obra no meio do caminho: vai pelo alto, nunca por cima dela
     const tampa = !!fimNa && !!sa && A.obrasNaParede.some((r) => !dentroDe(r, fimNa.s, fimNa.y) && Array.from({ length: 24 }, (_, i) => i / 24).some((f) => dentroDe(r, sa.s + (fimNa.s - sa.s) * f, sa.y + (fimNa.y - sa.y) * f)));
-    const perto = chao || (!!solto && pb.clone().sub(pa).dot(A.normal) < 1.2 && !tampa && (solto.naObra ? pa.distanceTo(pb) < 4.5 : nb.dot(A.normal) < 0.8 && pa.distanceTo(pb) < 3)); // arco curto, sem cruzar o caminho de quem passa
+    const perto = chao || (!!solto?.noAr && pa.distanceTo(pb) < 7) || (!!solto && pb.clone().sub(pa).dot(A.normal) < 1.2 && !tampa && (solto.naObra ? pa.distanceTo(pb) < 4.5 : nb.dot(A.normal) < 0.8 && pa.distanceTo(pb) < 3)); // arco curto, sem cruzar o caminho de quem passa
     const p0 = A.noMundo(a.x, a.y - a.h / 2 - 3).addScaledVector(A.normal, 0.015), p1 = solto ? pb.clone().addScaledVector(nb, 0.012) : q0!.papel.noMundo(b!.x, b!.y - b!.h / 2 - 6).addScaledVector(nb, 0.015), alto = Math.min(A.trilha.alto, solto ? Infinity : q0!.papel.trilha.alto) - 0.15;
     let c1 = new THREE.Vector3(), c2 = new THREE.Vector3();
     if (chao) { p0.copy(A.noMundo(a.x, a.y + a.h / 2 + 3)).addScaledVector(A.normal, 0.015); const h = Math.max(0.2, p0.y - p1.y); c1 = p0.clone().addScaledVector(A.normal, 0.05).setY(p0.y - h * 0.75); c2 = p1.clone().setY(p1.y + h * 0.3); } // chão: desce pela parede e só então avança

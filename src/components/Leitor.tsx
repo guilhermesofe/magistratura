@@ -21,9 +21,10 @@ import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTri
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import { mandarSala, salasNoDrive } from "../syncDb";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_ADESIVOS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { CHAVE_ADESIVOS, CHAVE_ESFERAS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
 import type { MapaMental, MapasPorSala } from "../mapaMental";
 import type { Adesivo, AdesivosPorObra } from "../adesivos";
+import { chaveDaEsfera, comEsfera, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { citacao, partesDaNota, textoSimples, type Citacao } from "../citacao";
 import { ancorar, type PaginaTexto } from "../ancoras";
 import { MATERIAL } from "../materiais";
@@ -248,6 +249,13 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       if (mapa && !r[sala]?.some((q) => q.id === id)) r[sala] = [...(r[sala] ?? []), mapa]; for (const s of Object.keys(r)) if (!r[s].length) delete r[s]; return r; };
     setMapas((m) => troca(m ?? {}));
     filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_MAPAS); await salvarPreferencia(CHAVE_MAPAS, JSON.stringify(troca(v ? JSON.parse(v) : {}))); }).catch((e) => { avisar(`O mapa mental não foi salvo: ${e}`); });
+  };
+  // esferas das categorias (mesma fila); tirar uma esfera tira também os números presos nela
+  const [esferas, setEsferas] = useState<EsferasPorSala | null>(null);
+  useEffect(() => { let vivo = true; filaAdesivos.then(() => lerPreferencia(CHAVE_ESFERAS)).then((v) => { if (vivo) setEsferas(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
+  const mudarEsfera = (sala: string, id: string, e: EsferaSolta | null) => {
+    setEsferas((m) => comEsfera(m ?? {}, sala, id, e)); const ch = chaveDaEsfera(id); if (!e && fios[ch]) mudarFios((f) => { const { [ch]: _t, ...r } = f; return r; });
+    filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_ESFERAS); await salvarPreferencia(CHAVE_ESFERAS, JSON.stringify(comEsfera(v ? JSON.parse(v) : {}, sala, id, e))); }).catch((x) => { avisar(`A esfera não foi salva: ${x}`); });
   };
   // números mudados de lugar (na apostila: página/x/y; na obra: o ponto p) — salvam sozinhos
   const noNumero = (chave: string, n: number, muda: (v: FioObra) => FioObra) => mudarFios((f) => ({ ...f, [chave]: (f[chave] ?? []).map((v) => (v.n === n ? muda(v) : v)) }));
@@ -483,6 +491,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       : [{ id: arquivo.item_id ?? undefined, titulo, aula: rotuloDaAula([{ curso, aula: aulaAtual }]), obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : /direito civil/i.test(materia ?? "") ? salaCivil(curso, aulaAtual) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
+      esferas: igual(esferas, a?.esferas), onEsfera: esferas ? mudarEsfera : undefined, numerosDasEsferas: igual(Object.fromEntries(Object.entries(fios).filter(([ch, l]) => ch.startsWith(chaveDaEsfera("")) && l.length)), a?.numerosDasEsferas),
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,
       celular: { salas: salasNoDrive, mandar: (s) => mandarSala({ ...s, sala: { ...s.sala, materia: [materia, s.sala.materia].filter(Boolean).join(" · ") } }) },
       onEntrarSala: (sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); } });

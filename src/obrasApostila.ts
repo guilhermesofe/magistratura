@@ -56,6 +56,8 @@ export const CHAVE_FIOS = "obra.fios";
 export const CHAVE_TITULOS = "obra.titulos";
 /** Mapas mentais nas paredes: { "sala:<aula>": MapaMental[] } (ver mapaMental.ts). */
 export const CHAVE_MAPAS = "galeria.mapas";
+/** Esferas das categorias, por sala (ver esferasSoltas.ts). */
+export const CHAVE_ESFERAS = "galeria.esferas";
 /** Adesivos colados nas obras: { "galeria#obra": Adesivo[] } (ver adesivos.ts). */
 export const CHAVE_ADESIVOS = "obra.adesivos";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;

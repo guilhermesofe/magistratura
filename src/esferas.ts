@@ -4,10 +4,13 @@ import * as THREE from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
 import { ouro } from "./ouro";
+import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
 export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
+  /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
+export interface BalaoDaEsfera { t: string; p: string }
 let lista: Promise<Record<string, Esfera[]>> | null = null;
 export const lerEsferas = () => (lista ??= fetch("/galerias/esferas.json").then((r) => r.json() as Promise<Record<string, Esfera[]>>).catch(() => { lista = null; return {} as Record<string, Esfera[]>; }));
 
@@ -159,15 +162,15 @@ async function interpretacao() {
   lidos ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/livro.glb"), new GLTFLoader().loadAsync("/galerias/salas/lupa.glb"), new THREE.TextureLoader().loadAsync("/galerias/placas/couro.webp")]); lidos.catch(() => { lidos = null; });
   const [livro, vidroDele, couro] = await lidos, g = new THREE.Group(), mesa = new THREE.Group(), copia = clone(livro.scene), foto = paginas(), o = ouro(); couro.colorSpace = THREE.SRGBColorSpace; couro.wrapS = couro.wrapT = THREE.RepeatWrapping;
   const papel = new THREE.MeshStandardMaterial({ map: foto, roughness: 0.85, side: THREE.DoubleSide }), capa = new THREE.MeshStandardMaterial({ map: couro, color: 0xa85a30, roughness: 0.5, side: THREE.DoubleSide });
-  papel.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <map_fragment>", `diffuseColor *= texture2D(map, vec2(gl_FrontFacing ? 0.5 - 0.5 * vMapUv.x : 0.5 + 0.5 * vMapUv.x, vMapUv.y));`); }; // frente da folha = página da esquerda; verso = da direita
-  const filete = new THREE.BoxGeometry(1, 1, 1);
+  papel.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <map_fragment>", `diffuseColor *= texture2D(map, vec2(gl_FrontFacing ? 0.5 - 0.5 * vMapUv.x : 0.5 + 0.5 * vMapUv.x, vMapUv.y));`).replace("#include <emissivemap_fragment>", "totalEmissiveRadiance += diffuseColor.rgb * 0.5;"); }; // luz própria: lê-se em qualquer sala; frente da folha = página da esquerda; verso = da direita
+  papel.customProgramCacheKey = () => "papel-do-livro"; capa.customProgramCacheKey = () => "capa-do-livro"; capa.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", "totalEmissiveRadiance += diffuseColor.rgb * 0.35;"); }; const filete = new THREE.BoxGeometry(1, 1, 1);
   const pecas: THREE.Mesh[] = []; copia.traverse((x) => { if ((x as THREE.Mesh).isMesh) pecas.push(x as THREE.Mesh); });
   for (const m of pecas) { const folha = m.parent!.name.startsWith("paper"), P = m.geometry.attributes.position, uv = new Float32Array(P.count * 2); m.geometry = m.geometry.clone();
     for (let i = 0; i < P.count; i++) { uv[i * 2] = folha ? P.getX(i) / 2 : P.getX(i) * 0.7; uv[i * 2 + 1] = folha ? (1 - P.getY(i)) / 2 : P.getZ(i); } m.geometry.setAttribute("uv", new THREE.BufferAttribute(uv, 2)); m.material = folha ? papel : capa; m.frustumCulled = false;
     if (m.parent!.name.startsWith("cover")) { const s = m.parent!.name.startsWith("cover-r") ? 1 : -1; for (const [x, z, a, b] of [[1.02, 0.86, 1.72, 0.025], [1.02, -0.86, 1.72, 0.025], [0.16, 0, 0.035, 1.745], [1.88, 0, 0.035, 1.745]]) { const f = peca(filete, o); f.position.set(s * x, -2, z); f.scale.set(a, 0.5, b); m.parent!.add(f); } } }
   const mix = new THREE.AnimationMixer(copia), D = livro.animations[0].duration; mix.clipAction(livro.animations[0]).play();
   const K = 0.24; copia.scale.multiplyScalar(K); mesa.add(copia); mesa.rotation.x = 0.82; mesa.position.set(0, -0.17, 0); g.add(mesa);
-  const lupa = new THREE.Group(); lupa.add(clone(vidroDele.scene)); lupa.scale.setScalar(K * 0.8); mesa.add(lupa);
+  const lupa = new THREE.Group(); const corpoLupa = clone(vidroDele.scene); lupa.add(corpoLupa); corpoLupa.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; const a = (m.material as THREE.MeshStandardMaterial).clone(); a.envMap = reflexo(); a.envMapIntensity = 2.2; a.emissive.set(0xffffff); a.emissiveMap = a.map; a.emissiveIntensity = 0.45; m.material = a; }); lupa.scale.setScalar(K * 0.8); mesa.add(lupa);
   const u = { foto: { value: foto }, volta: { value: new THREE.Matrix4() }, centro: { value: new THREE.Vector3() }, aberto: { value: 0 } };
   const lente = peca(new THREE.CircleGeometry(0.965, 48), new THREE.ShaderMaterial({ uniforms: u, transparent: true, depthWrite: false, side: THREE.DoubleSide, vertexShader: `uniform mat4 volta; varying vec3 p, c; varying vec2 d; void main() { d = position.xy; vec4 w = modelMatrix * vec4(position, 1.0); p = (volta * w).xyz; c = (volta * vec4(cameraPosition, 1.0)).xyz; gl_Position = projectionMatrix * viewMatrix * w; }`,
     fragmentShader: `uniform sampler2D foto; uniform vec3 centro; uniform float aberto; varying vec3 p, c; varying vec2 d;
@@ -196,6 +199,16 @@ function etiqueta(texto: string, alt: number) {
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const k = alt / px, m = peca(new THREE.PlaneGeometry(c.width * k, c.height * k), new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false }), 5);
   return { m, larg: c.width * k, alt: c.height * k };
 }
+/** Balão preso à esfera: a mesma placa dos balões da parede (textura e entalhe). alt: altura da letra (m). */
+function balao({ t, p }: BalaoDaEsfera, alt: number) {
+  const px = 44, fonte = `600 ${px}px "Newsreader Variable", Georgia, serif`, c = document.createElement("canvas"), x = c.getContext("2d")!, linhas: string[] = []; x.font = fonte;
+  for (const par of (t.trim() || "…").split("\n")) { let l = ""; for (const q of par.split(/\s+/)) { const n = l ? `${l} ${q}` : q; if (l && x.measureText(n).width > 430) { linhas.push(l); l = q; } else l = n; } linhas.push(l); }
+  const w = Math.ceil(Math.max(120, ...linhas.map((l) => x.measureText(l).width)) + 92), h = Math.ceil(linhas.length * px * 1.22 + 62); c.width = w + 12; c.height = h + 12;
+  placa(x, { x: c.width / 2, y: c.height / 2, w, h }, p, 13, (q, f) => { q.beginPath(); q.roundRect(6 - f, 6 - f, w + 2 * f, h + 2 * f, Math.max(4, 26 + f)); });
+  x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = METAIS[p]?.letra ?? "#fff"; linhas.forEach((l, i) => x.fillText(l, c.width / 2, c.height / 2 + (i - (linhas.length - 1) / 2) * px * 1.22 + px * 0.04));
+  const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const k = alt / px, m = peca(new THREE.PlaneGeometry(c.width * k, c.height * k), new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false }), 5);
+  return { m, larg: c.width * k, alt: c.height * k };
+}
 let luz: THREE.CanvasTexture | null = null; // clarão macio no chão, embaixo da esfera
 const clarao = () => { if (luz) return luz; const c = document.createElement("canvas"); c.width = c.height = 64; const x = c.getContext("2d")!, g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, "rgba(255,214,140,1)"); g.addColorStop(0.5, "rgba(255,214,140,0.35)"); g.addColorStop(1, "rgba(255,214,140,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return (luz = new THREE.CanvasTexture(c)); };
 
@@ -207,14 +220,19 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   const animado = e.simbolo === "ampulheta" ? ampulheta : e.simbolo === "motor" ? motor : e.simbolo === "alma" ? alma : e.simbolo === "interpretacao" ? interpretacao : null;
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
-  const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0), peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3));
+  const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);
   const anel = peca(new THREE.TorusGeometry(R * 1.24, Math.max(0.007, R * 0.022), 12, 120), ouro()); anel.rotation.order = "YXZ"; corpo.add(anel);
+  const baloes: THREE.Mesh[] = [];
   // etiquetas: num painel que se vira para quem olha
   const painel = new THREE.Group(), fio = new THREE.MeshBasicMaterial({ color: 0xffe2a4, transparent: true, opacity: 0.9, toneMapped: false }); corpo.add(painel);
   const liga = (a: [number, number], b: [number, number]) => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]), m = peca(new THREE.PlaneGeometry(0.005, l), fio, 4); m.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0); m.rotation.z = -Math.atan2(b[0] - a[0], b[1] - a[1]); const p = peca(new THREE.CircleGeometry(0.011, 16), fio, 4); p.position.set(a[0], a[1], 0.001); painel.add(m, p); };
   const letra = 0.052 + R * 0.05, tit = etiqueta(e.titulo, letra), yT = R * 1.02 + 0.1 + tit.alt / 2; tit.m.position.y = yT; painel.add(tit.m); liga([0, R], [0, yT - tit.alt / 2]);
   const it = (e.itens ?? []).map((t) => etiqueta(t, 0.046)), n = it.length;
   it.forEach((q, i) => { const meio = (n - 1) / 2, k = i - meio, lado = Math.sign(k), fundo = Math.abs(k) < 1, x = n === 1 ? 0 : fundo && n % 2 === 0 ? lado * (q.larg / 2 + 0.03) : lado * R * 1.25, y = fundo ? -R - 0.3 : -R - 0.1, a = n === 1 ? 0 : k * 0.42; q.m.position.set(x, y, 0); painel.add(q.m); liga([Math.sin(a) * R, -Math.cos(a) * R], [x * 0.82, y + q.alt / 2]); });
+  // balões: um para cada lado, empilhados, cada um com o seu fio; andam com a esfera
+  if (e.baloes?.length) { await Promise.all([texturasDasPlacas(), document.fonts.load('600 40px "Newsreader Variable"')]).catch(() => {});
+    for (const lado of [1, -1]) { const l = e.baloes.filter((_, i) => (i % 2 ? -1 : 1) === lado).map((b) => balao(b, 0.036 + R * 0.05)), FOLGA = 0.05; let y = (l.reduce((s, b) => s + b.alt, 0) + FOLGA * (l.length - 1)) / 2;
+      for (const b of l) { const x = lado * (R * 1.36 + 0.06 + b.larg / 2), yb = y - b.alt / 2, a = Math.max(-1, Math.min(1, yb / (R * 1.6))); y -= b.alt + FOLGA; b.m.position.set(x, yb, 0.004); painel.add(b.m); baloes.push(b.m); liga([lado * Math.cos(a) * R, Math.sin(a) * R], [x - (lado * b.larg) / 2, yb]); } } }
   const chao = peca(new THREE.PlaneGeometry(R * 3.4, R * 3.4), new THREE.MeshBasicMaterial({ map: clarao(), transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false }), 0); chao.rotation.x = -Math.PI / 2; chao.position.y = 0.012; g.add(chao);
   const v = new THREE.Vector3(), fase = semente * 1.7, ladoAnel = semente % 2 ? 1 : -1;
   const anda = (t: number, olho: THREE.Vector3) => {
@@ -225,7 +243,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
     anel.rotation.set(Math.PI / 2 + 0.3 - sobe + 0.04 * Math.sin(t * 0.3 + fase), vira, 0); anel.rotateY((0.2 + 0.03 * Math.cos(t * 0.26 + fase)) * ladoAnel);
     mexe?.(t + fase * 9);
   };
-  return { g, anda };
+  return { g, anda, casca, chao, baloes };
 }
 /** Onde a esfera fica: ao lado da obra, medido por quem a olha. meio: o meio da obra, na parede; n: para onde ela olha. */
 export const lugarDaEsfera = (e: Pick<Esfera, "d" | "r" | "fora">, meio: { x: number; z: number }, n: { x: number; z: number }) => { const f = Math.max(e.fora ?? 0.8, e.r * 1.24 + 0.12); return { x: meio.x + n.x * f + n.z * e.d, z: meio.z + n.z * f - n.x * e.d }; };

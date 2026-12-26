@@ -1,0 +1,22 @@
+// As esferas de cada sala: as que o usuário põe pelo botão de categorias e as que já vêm ao lado de uma obra (esferas.json), que ele também arrasta, renomeia e tira.
+import type { BalaoDaEsfera, Esfera } from "./esferas";
+/** p: o meio da esfera, nas medidas da sala; r: raio (m). */
+export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; itens?: string[]; /** balões presos a ela */ b?: BalaoDaEsfera[]; p: [number, number, number]; r: number; /** a que já veio com a obra e ninguém mexeu: altura do meio até o chão */ alt?: number; /** 1: a que veio com a obra foi tirada */ x?: 1 }
+/** Guardadas pelo nome fixo da sala, como os mapas mentais. */
+export type EsferasPorSala = Record<string, EsferaSolta[]>;
+/** As categorias do botão. Categoria nova: entra aqui (com a figura em public/galerias/esferas/<simbolo>.webp). */
+export const CATEGORIAS: { s: Esfera["simbolo"]; nome: string }[] = [{ s: "ampulheta", nome: "Prazo" }, { s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }, { s: "interpretacao", nome: "Interpretação" }];
+export const RAIOS = [0.16, 0.22, 0.3, 0.36, 0.44, 0.54, 0.66, 0.8, 1];
+/** Nome da esfera entre as obras: é por ele que os números e as setas se prendem nela. */
+export const chaveDaEsfera = (id: string) => `esfera#${id}`;
+/** As da obra, com o que o usuário mudou nelas, e as dele. */
+export function esferasDaSala(daObra: EsferaSolta[], minhas: EsferaSolta[] = []): EsferaSolta[] {
+  const m = new Map(minhas.map((e) => [e.id, e])), l = daObra.map((e) => m.get(e.id) ?? e), ja = new Set(l.map((e) => e.id));
+  return [...l, ...minhas.filter((e) => !ja.has(e.id) && !daObraId(e.id))].filter((e) => !e.x);
+}
+const daObraId = (id: string) => id.includes("#"); // "galeria#obra/0": a obra dela ainda não chegou (ou saiu da sala)
+/** Troca (ou põe) uma esfera; null tira. A que veio com a obra fica marcada como tirada, senão voltaria. */
+export function comEsfera(m: EsferasPorSala, sala: string, id: string, e: EsferaSolta | null): EsferasPorSala {
+  const l = m[sala] ?? [], fica = e ?? (daObraId(id) ? { id, s: "escudo" as const, t: "", p: [0, 0, 0] as [number, number, number], r: 0.3, x: 1 as const } : null);
+  const novo = l.some((q) => q.id === id) ? l.flatMap((q) => (q.id === id ? (fica ? [fica] : []) : [q])) : fica ? [...l, fica] : l, { [sala]: _s, ...r } = m; return novo.length ? { ...r, [sala]: novo } : r;
+}
