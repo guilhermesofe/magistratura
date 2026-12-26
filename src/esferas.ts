@@ -206,16 +206,17 @@ async function materia() {
   return { g, anda };
 }
 
-let vasoDele: Promise<GLTF> | null = null;
+let vasoDele: Promise<[GLTF, THREE.Texture, THREE.Texture]> | null = null;
 const REFAZ = 30; // segundos: os cacos soltos se encaixam um a um, o vaso inteiro gira, e se desfaz
-/** Sentido formal: o vaso que se reconstrói, a matéria ganhando FORMA (modelo do usuário, por scripts/vaso.py). As emendas brilham quando fecham. */
+/** Sentido formal: a ânfora de ouro que se reconstrói, a matéria ganhando FORMA (cacos do vaso do usuário, silhueta e relevo por scripts/vaso.py). As emendas brilham quando fecham. */
 async function vaso() {
-  vasoDele ??= new GLTFLoader().loadAsync("/galerias/salas/vaso.glb"); vasoDele.catch(() => { vasoDele = null; });
-  const { scene } = await vasoDele, copia = scene.clone(true), g = new THREE.Group(), K = 1.32, o = ouro(); o.side = THREE.DoubleSide;
+  vasoDele ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/vaso.glb"), ...["relevo", "patina"].map((n) => new THREE.TextureLoader().loadAsync(`/galerias/salas/vaso-${n}.webp`))] as [Promise<GLTF>, Promise<THREE.Texture>, Promise<THREE.Texture>]); vasoDele.catch(() => { vasoDele = null; });
+  const [{ scene }, relevo, patina] = await vasoDele; for (const x of [relevo, patina]) { x.wrapS = THREE.RepeatWrapping; x.anisotropy = 8; }
+  const copia = scene.clone(true), g = new THREE.Group(), K = 1.2, liso = ouro(), o = ouro({ normalMap: relevo, roughness: 0.24 }, { mapa: patina, media: 0.8 }); o.side = liso.side = THREE.DoubleSide;
   const cacos = copia.children.filter((c) => c.name.startsWith("caco")).map((c, i, l) => { const emenda = ouro(); emenda.side = THREE.DoubleSide; emenda.emissive.set(0xffc25a);
-    c.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; m.material = m.name.startsWith("quebra") ? emenda : o; });
+    c.traverse((x) => { const m = x as THREE.Mesh; if (!m.isMesh) return; m.material = m.name.startsWith("quebra") ? emenda : m.name.startsWith("liso") ? liso : o; });
     const fora = c.position.clone().normalize(), a = i * 2.4; if (Math.abs(fora.x) + Math.abs(fora.z) < 0.5) fora.set(Math.cos(a), fora.y, Math.sin(a)).normalize();
-    return { c, emenda, casa: c.position.clone(), longe: c.position.clone().multiplyScalar(0.6).addScaledVector(fora, 0.24), giro: new THREE.Vector3(Math.sin(a) * 1.3, Math.cos(a) * 1.6, Math.sin(a * 1.7) * 1.1), vez: i / l.length }; });
+    return { c, emenda, casa: c.position.clone(), longe: c.position.clone().multiplyScalar(0.7).addScaledVector(fora, 0.15), giro: new THREE.Vector3(Math.sin(a) * 1.3, Math.cos(a) * 1.6, Math.sin(a * 1.7) * 1.1), vez: i / l.length }; });
   copia.scale.setScalar(K); g.add(copia);
   const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
   const anda = (t: number) => { const f = (t % REFAZ) / REFAZ; copia.rotation.set(0.12, t * 0.25, 0);
