@@ -91,7 +91,7 @@ const RUIDO = `float hh(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(
 float rr(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(hh(i), hh(i + vec2(1.0, 0.0)), f.x), mix(hh(i + vec2(0.0, 1.0)), hh(i + vec2(1.0, 1.0)), f.x), f.y); }
 float ff(vec2 p) { return rr(p) * 0.55 + rr(p * 2.03 + 7.1) * 0.28 + rr(p * 4.1 + 3.7) * 0.17; }`;
 const CICLO = 28; // segundos: a alma nasce do corpo, paira e se desfaz em fumaça
-/** Sentido subjetivo: homem de manequim em meditação (scripts/corpo.py) e a alma dele subindo em fumaça azul, como no vídeo do usuário. */
+/** Sentido subjetivo: homem de estátua em meditação (scripts/corpo.py) e a alma dele subindo em fumaça azul, como no vídeo do usuário. */
 async function alma() {
   corpos ??= new GLTFLoader().loadAsync("/galerias/salas/homem-e-alma.glb"); corpos.catch(() => { corpos = null; });
   const { scene } = await corpos, g = new THREE.Group(), geo = (n: string) => (scene.getObjectByName(n) as THREE.Mesh).geometry, u = { t: { value: 0 }, vida: { value: 1 } };
@@ -112,17 +112,32 @@ async function alma() {
       float a = (0.30 + 0.34 * smoothstep(0.35, 0.75, veu) + 0.85 * b) * corpo * some; a = clamp(a, 0.0, 0.96); vec3 c = mix(vec3(0.16, 0.50, 0.90), vec3(0.86, 0.97, 1.0), clamp(b * 1.15 + smoothstep(0.55, 0.85, veu) * 0.35, 0.0, 1.0));
       gl_FragColor = vec4(c * a, a * 0.80); }` }), 0.8);
   espirito.frustumCulled = false; g.add(espirito);
-  const fumo = (z: number, semente: number, forca: number, ordem: number) => { const m = peca(new THREE.PlaneGeometry(1.5, 1.6), new THREE.ShaderMaterial({ ...mistura, uniforms: { ...u, s: { value: semente }, forca: { value: forca } }, vertexShader: "varying vec2 p; void main() { p = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
-    fragmentShader: `uniform float t, vida, s, forca; varying vec2 p; ${RUIDO}
-    float fio(vec2 q, float k) { return pow(1.0 - abs(2.0 * ff(q) - 1.0), k); }
-    void main() { float y = p.y + 0.02, sobe = clamp((y + 0.42) / 1.1, 0.0, 1.0); // nasce no peito e na cabeça do homem
-      float meio = 0.10 * sin(y * 6.5 - t * 0.45 + s) * (1.0 - smoothstep(0.1, 0.6, sobe) * 0.6), larg = mix(0.075, 0.25, smoothstep(0.05, 0.6, sobe)); vec2 q = vec2(p.x - meio, y);
-      vec2 w = vec2(ff(q * vec2(4.2, 2.6) + vec2(s, -t * 0.22)), ff(q * vec2(3.6, 2.8) + vec2(5.2 + s, -t * 0.17))) - 0.5, d = q * vec2(3.4, 2.0) + w * 2.1 + vec2(s * 3.0, -t * 0.26);
-      float dentro = exp(-pow(abs(q.x + w.x * 0.16) / larg, 2.0)), pe = smoothstep(-0.44, -0.24, y), fim = 1.0 - smoothstep(0.42, 0.74, y + w.y * 0.25);
-      float f = 0.62 * fio(d, 7.0) + 0.42 * fio(d * 1.7 + 4.0, 9.0) + 0.34 * fio(d * 2.9 + 9.0, 8.0) + 0.16 * ff(d * 1.3), nucleo = exp(-pow(abs(q.x + w.x * 0.10) / 0.045, 2.0)) * (1.0 - smoothstep(0.25, 0.62, sobe)) * 0.45;
-      float a = clamp((f * dentro + nucleo * (0.2 + 0.8 * fio(d, 3.0))) * pe * fim * forca * mix(0.55, 1.0, vida), 0.0, 0.88) * smoothstep(0.74, 0.60, length(p)); vec3 c = mix(vec3(0.17, 0.52, 0.92), vec3(0.80, 0.95, 1.0), smoothstep(0.18, 1.0, a));
-      gl_FragColor = vec4(c * a, a * 0.76); }` }), ordem); m.position.z = z; g.add(m); };
-  fumo(-0.12, 0, 1, 0.3); fumo(0.05, 4.3, 0.85, 0.9);
+  const foto = await new THREE.TextureLoader().loadAsync("/galerias/salas/fumaca.webp"); // fumaça de verdade, do modelo que o usuário escolheu
+  const fumo = (z: number, semente: number, forca: number, ordem: number, baixo = 0, k = 1) => { const m = peca(new THREE.PlaneGeometry(1.5, 1.6), new THREE.ShaderMaterial({ ...mistura, uniforms: { ...u, foto: { value: foto }, s: { value: semente }, forca: { value: forca } }, vertexShader: "varying vec2 p; void main() { p = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }",
+    fragmentShader: `uniform float t, vida, s, forca; uniform sampler2D foto; varying vec2 p; ${RUIDO}
+    float le(vec2 q, float qual) { vec2 c = texture2D(foto, clamp(vec2(q.x + 0.5, q.y), 0.0, 1.0)).rg; return mix(c.r, c.g, qual) * step(abs(q.x), 0.5) * step(0.0, q.y) * step(q.y, 1.0); }
+    float sobe(vec2 q, float qual, float fase) { // a foto corre para cima em dois tempos que se revezam: sobe sem parar e sem emenda
+      float a = fract(t * 0.05 + fase), b = fract(a + 0.5); vec2 w = vec2(ff(q * vec2(3.0, 2.4) + vec2(fase * 9.0, -t * 0.12)), ff(q * vec2(2.6, 2.2) + vec2(4.0, fase * 5.0 - t * 0.10))) - 0.5;
+      vec2 torce = w * vec2(0.30, 0.10) * smoothstep(0.02, 0.4, q.y); return le(q - vec2(0.0, (a - 0.5) * 0.24) + torce * (0.6 + a), qual) * (1.0 - abs(2.0 * a - 1.0)) + le(q - vec2(0.0, (b - 0.5) * 0.24) + torce * (0.6 + b), qual) * (1.0 - abs(2.0 * b - 1.0)); }
+    void main() { float y = (p.y + 0.42) / 1.16, gira = t * 0.22 + s, livre = 1.0, meio = 0.05 * sin(p.y * 5.0 - t * 0.4) * smoothstep(0.0, 0.3, y);
+      for (int k = 0; k < 2; k++) { float g = gira + float(k) * 1.5708, c = cos(g), larg = max(abs(c), 0.34); // duas folhas cruzadas em volta do eixo, girando como no modelo
+        vec2 q = vec2((p.x - meio) / (1.02 * larg) * (c < 0.0 ? -1.0 : 1.0), y); float peso = 0.25 + 0.75 * abs(c);
+        livre *= (1.0 - peso * 0.80 * sobe(q + vec2(0.0, 0.03), 0.0, float(k) * 0.33)) * (1.0 - peso * 0.72 * sobe(vec2(-q.x, q.y * 1.12 - 0.16), 1.0, float(k) * 0.33 + 0.17)); }
+      float nevoa = exp(-pow((p.x - meio) / mix(0.05, 0.24, smoothstep(0.0, 0.7, y)), 2.0)) * smoothstep(-0.02, 0.14, y) * (1.0 - smoothstep(0.5, 0.95, y)) * ff(vec2(p.x * 5.0, p.y * 3.0 - t * 0.3)) * 0.34;
+      float a = clamp(((1.0 - livre) * 1.6 + nevoa * 0.8) * forca * mix(0.6, 1.0, vida), 0.0, 0.94) * smoothstep(0.76, 0.62, length(p)); vec3 c = mix(vec3(0.17, 0.52, 0.92), vec3(0.84, 0.96, 1.0), smoothstep(0.15, 0.95, a));
+      gl_FragColor = vec4(c * a, a * 0.78);
+    }` }), ordem); m.position.set(0, baixo, z); m.scale.setScalar(k); g.add(m); };
+  // a fumaça contorna o corpo todo do homem: cascas em volta da pele (por trás dele, aparecem só na beirada) e fios finos que passam pela frente
+  const casca = (longe: number, forca: number, frente: boolean, semente: number) => { const m = peca(geo("contorno"), new THREE.ShaderMaterial({ ...mistura, side: frente ? THREE.FrontSide : THREE.BackSide, uniforms: { ...u, foto: { value: foto }, longe: { value: longe }, forca: { value: forca }, s: { value: semente } },
+    vertexShader: `uniform float t, longe, s; varying vec3 n, v, p; ${RUIDO}
+    void main() { p = position; float o = rr(vec2(p.x * 5.0 + s, p.y * 5.0 - t * 0.35) + p.z * 4.0); vec3 q = position + normal * longe * (0.45 + 1.1 * o); q.y += longe * 0.5 * o; vec4 m = modelViewMatrix * vec4(q, 1.0); n = normalMatrix * normal; v = -m.xyz; gl_Position = projectionMatrix * m; }`,
+    fragmentShader: `uniform float t, forca, s; uniform sampler2D foto; varying vec3 n, v, p; ${RUIDO}
+    void main() { float nv = abs(dot(normalize(n), normalize(v))); vec2 w = vec2(ff(p.xy * 4.0 + vec2(s, -t * 0.2)), ff(p.yx * 4.0 + vec2(-t * 0.15, s))) - 0.5;
+      vec2 uv = vec2(0.5 + 0.36 * sin(p.x * 3.4 + p.z * 2.2 + s + w.x * 1.6), fract(p.y * 0.55 - t * 0.035 + s * 0.3 + w.y * 0.25)); vec2 c = texture2D(foto, uv).rg; float fios = max(c.r, c.g), veu = smoothstep(0.40, 0.74, ff(vec2(p.x * 7.0 + s, p.y * 5.0 - t * 0.3) + w * 2.0 + p.z * 3.0));
+      float a = clamp((${frente ? "fios * 0.9 + veu * 0.10" : "0.03 + veu * veu * 0.55 + fios * 1.3"}) * (1.0 - 0.72 * smoothstep(0.36, 0.44, abs(p.x))) * (1.0 - 0.5 * smoothstep(0.16, 0.05, p.y)) * smoothstep(0.0, ${frente ? "0.6" : "0.5"}, nv) * forca, 0.0, 0.9);
+      vec3 k = mix(vec3(0.17, 0.52, 0.92), vec3(0.84, 0.96, 1.0), smoothstep(0.15, 0.9, a)); gl_FragColor = vec4(k * a, a * 0.76); }` }), frente ? 0.7 : 0.2); m.scale.setScalar(E); m.position.set(0, chao, 0); m.frustumCulled = false; g.add(m); };
+  casca(0.03, 0.75, false, 0); casca(0.07, 0.6, false, 2.1); casca(0.12, 0.5, false, 4.4); casca(0.022, 0.6, true, 1.3);
+  fumo(-0.2, 2.6, 0.75, 0.25, -0.2, 1.12); fumo(-0.12, 0, 1, 0.3); fumo(0.05, 4.3, 0.85, 0.9);
   const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
   const anda = (t: number) => { const f = (t % CICLO) / CICLO, sobe = passa(0, 0.38, f), vai = passa(0.8, 1, f); u.t.value = t % 3600; u.vida.value = passa(0.02, 0.26, f) * (1 - vai);
     espirito.scale.setScalar(0.5 * (0.86 + 0.14 * sobe)); espirito.position.set(0.03 * Math.sin(t * 0.28), -0.62 + 0.46 * sobe + 0.05 * vai, -0.05); espirito.rotation.y = 0.18 * Math.sin(t * 0.21); };

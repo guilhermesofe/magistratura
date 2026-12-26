@@ -1,4 +1,4 @@
-"""Esfera "sentido subjetivo" (usuário, 26/12): um homem em meditação e a alma que sobe dele. Corpo genérico e liso, de manequim: sem roupa, sem rosto, sem ser pessoa nenhuma.
+"""Esfera "sentido subjetivo" (usuário, 26/12): um homem em meditação e a alma que sobe dele. Corpo genérico e liso, de estátua: sem roupa, rosto sereno de estátua, sem ser pessoa nenhuma.
 Base: MakeHuman (malha, alvos, esqueleto e pesos em CC0, https://github.com/makehumancommunity/makehuman). Precisa de numpy e bpy (pip install bpy).
 uso: python3 scripts/corpo.py <makehuman/makehuman/data> <saida.glb> [foto.png]"""
 import json, sys
@@ -11,7 +11,7 @@ for l in open(f"{D}/3dobjs/base.obj"):
     if not p: continue
     if p[0] == "v": V.append([float(x) for x in p[1:4]])
     elif p[0] == "g": grupo = p[1]
-    elif p[0] == "f" and grupo == "body": F.append([int(x.split("/")[0]) - 1 for x in p[1:]])
+    elif p[0] == "f" and grupo in ("body", "helper-l-eye", "helper-r-eye"): F.append([int(x.split("/")[0]) - 1 for x in p[1:]])
 V = np.array(V)
 def alvo(nome, k):
     for l in open(f"{D}/targets/{nome}.target"):
@@ -20,6 +20,8 @@ def alvo(nome, k):
 for r in ("caucasian", "african", "asian"): alvo(f"macrodetails/{r}-male-young", 1 / 3)
 alvo("macrodetails/universal-male-young-averagemuscle-averageweight", 0.6); alvo("macrodetails/universal-male-young-maxmuscle-averageweight", 0.4)
 alvo("macrodetails/proportions/male-young-averagemuscle-averageweight-idealproportions", 0.8)
+for r in ("caucasian", "african", "asian"):
+    for o in ("eye-left-closure", "eye-right-closure"): alvo(f"expression/units/{r}/{o}", 1 / 3) # olhos fechados
 V *= 0.1 # metros
 
 esq = json.load(open(f"{D}/rigs/default.mhskel")); J = {k: V[i].mean(0) for k, i in esq["joints"].items()}; ossos = esq["bones"]
@@ -29,7 +31,7 @@ for i, n in enumerate(nomes):
     for v, w in pesos.get(n, []): W[v, i] = w
 N0 = len(V); W /= np.maximum(W.sum(1, keepdims=True), 1e-6)
 
-# ——— rosto de manequim: a pele da face se estica até sumirem olhos, nariz e boca; depois volta um volume suave ———
+# ——— pele de estátua: traços suaves, e um cabelo curto esculpido (só um volume liso) ———
 viz = [set() for _ in V]
 for f in F:
     for a, b in zip(f, f[1:] + f[:1]): viz[a].add(b); viz[b].add(a)
@@ -41,18 +43,16 @@ def alisa(m, vezes):
     for _ in range(vezes):
         s = np.stack([np.bincount(ida, V[volta, k], N0) for k in range(3)], 1) / grau[:, None]; q = usados[usados < N0]; V[q] += (m[:N0, None] * (s - V[:N0]))[q]
 topo = V[usados, 1].max(); ch = J["head____head"]; suave = lambda a, b, x: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
-testa = V[usados][np.abs(V[usados, 1] - (topo - 0.09)) < 0.02]; fz, tz = testa[:, 2].max(), testa[:, 2].min(); H = 0.119
-k = np.maximum(suave(topo - 0.232, topo - 0.205, V[:, 1]), suave(topo - 0.285, topo - 0.235, V[:, 1]) * suave((fz + tz) / 2, (fz + tz) / 2 + 0.03, V[:, 2])) # a cabeça original encolhe para dentro do ovo
-V[:, 0] *= 1 - 0.5 * k; V[:, 2] += (((fz + tz) / 2 - V[:, 2]) * 0.5 - 0.0) * k; V[:, 1] -= 0.06 * suave(topo - 0.2, topo, V[:, 1])
-n0 = len(V); ovo = []; NA, NB = 40, 26
-for b in range(NB + 1):
-    t = -np.cos(np.pi * b / NB)
-    for a in range(NA):
-        g = 2 * np.pi * a / NA; e = np.sqrt(max(1 - t * t, 0)) ** 0.92; larg = 0.0755 * (1 + 0.17 * t - 0.05 * t * t) * e; prof = (fz - tz) / 2 * (0.93 + 0.12 * t) * e
-        ovo.append([larg * np.cos(g), topo - H + H * t, (fz + tz) / 2 + 0.020 * (1 - t) / 2 * e - 0.002 + prof * np.sin(g)])
-V = np.vstack([V, ovo]); F += [[n0 + b * NA + a, n0 + (b + 1) * NA + a, n0 + (b + 1) * NA + (a + 1) % NA, n0 + b * NA + (a + 1) % NA] for b in range(NB) for a in range(NA)]
-We = np.zeros((len(ovo), len(nomes)), np.float32); We[:, nomes.index("head")] = 1; W = np.vstack([W, We]); usados = np.concatenate([usados, np.arange(n0, len(V))])
-alisa(np.full(len(V), 0.35) * ((V[:, 1] > topo - 0.32) & (V[:, 1] < topo - 0.2)), 12); alisa(np.full(len(V), 0.25), 3)
+cab = V[:, 1] > topo - 0.30
+alisa(np.full(len(V), 0.3) * ~cab, 3); alisa(np.full(len(V), 0.3) * cab, 1)
+N = np.zeros_like(V)
+for f in F:
+    n = np.cross(V[f[2]] - V[f[0]], V[f[-1]] - V[f[1]]); N[f] += n
+N /= np.maximum(np.linalg.norm(N, axis=1, keepdims=True), 1e-9)
+alto = topo - V[:, 1]; z = V[:, 2] - ch[2]; ax = np.abs(V[:, 0])
+linha = np.interp(z, [-0.10, -0.03, 0.015, 0.055, 0.075, 0.13], [0.200, 0.180, 0.105, 0.088, 0.058, 0.046]) # até onde desce o cabelo: nuca, atrás da orelha, costeleta, testa
+fora = np.einsum("ij,ij->i", N, V - np.array([0, topo - 0.10, ch[2] + 0.02])) > 0.03 # só a pele de fora da cabeça
+fio = suave(-0.004, 0.012, linha - alto) * cab * fora; V += N * (0.0095 * fio)[:, None]
 
 # ——— poses: cada osso aponta para onde se manda (x: esquerda dele, y: cima, z: frente); quem não é citado acompanha o pai ———
 def gira(a, b):
@@ -103,7 +103,8 @@ def dedosDe(lado, mao, palma, fecha):
     return d
 _, _, O0 = posa(senta)
 for l, sx in (("L", 1), ("R", -1)):
-    j = O0[f"lowerleg01.{l}"]; senta |= braco(l, senta, j + np.array([-0.015 * sx, 0.095, -0.085]), (0.75 * sx, -0.1, -0.7)); m = (0.12 * sx, -0.10, 1.0); senta[f"wrist.{l}"] = m; senta |= dedosDe(l, m, (0, 1, 0), 0.24)
+    j = O0[f"lowerleg01.{l}"]; senta |= braco(l, senta, j + np.array([-0.015 * sx, 0.095, -0.085]), (0.42 * sx, -0.1, -0.9)); m = (0.12 * sx, -0.10, 1.0); senta[f"wrist.{l}"] = m; senta |= dedosDe(l, m, (0, 1, 0), 0.24)
+senta |= {"neck01": (0, 0.93, 0.30), "neck02": (0, 0.93, 0.32), "head": (0, 0.985, 0.12)}
 SENTADO = posa(senta, torceS)[0]
 sobe = {"spine03": (0, 0.99, -0.10), "spine02": (0, 0.97, -0.05), "spine01": (0, 0.98, 0.02), "neck01": (0, 0.93, 0.10), "head": (0, 0.97, -0.24)}
 for o in ("upperleg01", "upperleg02"): sobe |= {f"{o}.L": (0.05, -0.97, -0.10), f"{o}.R": (-0.05, -0.99, 0.06)}
@@ -131,13 +132,15 @@ def malha(nome, P, vox, tris, liso, x):
     k = o.modifiers.new("d", "DECIMATE"); k.ratio = min(1, tris / sum(len(p.vertices) - 2 for p in o.data.polygons)); bpy.ops.object.modifier_apply(modifier="d")
     for p in o.data.polygons: p.use_smooth = True
     o.select_set(False); print(nome, len(o.data.polygons), [round(v, 3) for v in o.dimensions]); return o
-a, b = malha("homem", SENTADO, 0.0055, 26000, 5, 0), malha("alma", ALMA, 0.006, 16000, 5, 0)
+a, b = malha("homem", SENTADO, 0.0038, 44000, 2, 0), malha("alma", ALMA, 0.0045, 24000, 2, 0)
+leve = malha("contorno", SENTADO, 0.009, 8000, 4, 0) # só para a fumaça em volta do corpo
 bpy.ops.export_scene.gltf(filepath=SAIDA, export_format="GLB", export_materials="NONE", export_texcoords=False, export_yup=True)
 if FOTO:
+    bpy.data.objects.remove(leve)
     sc = bpy.context.scene; b.location.x = 1.5; copias = []
     for o, xs in ((a, (0, 3.2)), (b, (1.5, 4.7))):
         o.location.x = xs[0]; q = o.copy(); bpy.context.collection.objects.link(q); q.location.x = xs[1]; q.rotation_euler.z = 1.1
     mt = bpy.data.materials.new("m"); mt.diffuse_color = (.8, .8, .8, 1); w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes.get("Background") or w.node_tree.nodes.new("ShaderNodeBackground"); bg.inputs[0].default_value = (.35, .35, .38, 1)
     l = bpy.data.objects.new("l", bpy.data.lights.new("l", "SUN")); l.data.energy = 3; l.rotation_euler = (.8, .5, 0); bpy.context.collection.objects.link(l)
     c = bpy.data.objects.new("c", bpy.data.cameras.new("c")); c.data.type = "ORTHO"; c.data.ortho_scale = 5.9; c.location = (2.35, -8, 1.6); c.rotation_euler = (1.48, 0, 0); bpy.context.collection.objects.link(c); sc.camera = c
-    sc.render.engine = "CYCLES"; sc.cycles.samples = 12; sc.render.resolution_x = 1800; sc.render.resolution_y = 660; sc.render.filepath = FOTO; bpy.ops.render.render(write_still=True)
+    sc.render.engine = "CYCLES"; sc.cycles.samples = 12; sc.render.resolution_x = 1800; sc.render.resolution_y = 660; sc.render.filepath = FOTO; bpy.ops.render.render(write_still=True); c.data.ortho_scale = 0.62; c.location = (0, -8, 1.45); sc.render.resolution_x = 700; sc.render.filepath = FOTO + "2.png"; bpy.ops.render.render(write_still=True); c.location = (3.2, -8, 1.45); sc.render.filepath = FOTO + "3.png"; bpy.ops.render.render(write_still=True)
