@@ -33,3 +33,16 @@ export async function povoarJardim(g: THREE.Object3D, x0: number, zc: number, C:
   const [a, b, c] = await Promise.all([porBichos(g, tudo, ["pisco", "pisco", "pisco", "martim", "beija", "azul", "monarca", "preta", "monarca"], luz, 5), porBichos(g, patio, ["dodo"], luz, 3), porBando(g, new THREE.Vector3(x0, 0, zc), 46, 19, new THREE.Color(0.34, 0.36, 0.4), 4, 9)]);
   return { vidas: [...a.vidas, ...b.vidas], anda: (dt, olho) => { a.anda(dt, olho); b.anda(dt, olho); c(dt); } };
 }
+/** O CÂNION do Tributário visto das janelas: um bando que plana em círculo, sempre no rumo da janela (z do vidro). */
+export const VIDRO_DO_CANION: Record<string, number> = { fortaleza: 0.42, nascente: 0.42, espera: 0.28, vozes: 0.28 };
+export const bandoDaJanela = (g: THREE.Object3D, C: number, recuo: number, semente: number) => porBando(g, new THREE.Vector3(0, 0, -C - 62), 20, 10.5, new THREE.Color(0.2, 0.17, 0.16), semente, 6, { tam: 1.5, vidro: -C - recuo });
+const Z_GRADE = -5.955, H_GRADE = 1.06; // o corrimão da varanda (escada.glb)
+/** Pousos da varanda do cânion, num andar (y0): no corrimão e no piso. */
+export const pousosDaVaranda = (y0: number): Pouso[] => [...[4.6, 6.1, 7.9, 9.4, 11.2, 13.1].map((x) => ({ x, y: y0 + H_GRADE, z: Z_GRADE, t: "alto" as const })), ...[5.2, 7.3, 9.1, 11.8, 13.6].map((x, k) => ({ x, y: y0, z: -3.0 - (k % 3) * 0.8, t: "chao" as const }))];
+/** A escada na rocha: pássaros na varanda, que vêm do vazio do cânion e voltam para ele, e dois bandos planando, um no céu e outro lá embaixo, sobre o rio. */
+export async function povoarCanion(g: THREE.Object3D, andar: number, sobe: boolean, semente: number): Promise<Vivos["anda"]> {
+  const varanda = (y0: number): Recanto => ({ pousos: pousosDaVaranda(y0), livre: (x, z) => (x > 3.95 && x < 14.7 && z < -2.1 && z > -9) || (z < -6.3 && z > -40 && x > -6 && x < 26), teto: y0 + 2.6, chao: (x, z) => (x > 4.2 && x < 14.5 && z < -2.4 && z > -5.6 ? y0 : null), porta: { dentro: new THREE.Vector3(8.6, y0 + 2, -7.4), fora: new THREE.Vector3(17, y0 + 5, -36), aberta: () => true } });
+  const luz = new THREE.Color(1.12, 1.02, 0.9), l = await Promise.all([porBichos(g, varanda(0), ["pisco", "martim", "monarca"], luz, semente), ...(sobe ? [porBichos(g, varanda(andar), ["pisco", "martim"], luz, semente + 5)] : [])]), escuro = new THREE.Color(0.2, 0.17, 0.16);
+  const b = await Promise.all([porBando(g, new THREE.Vector3(6, 0, -62), 24, 31, escuro, semente, 7, { tam: 1.4 }), porBando(g, new THREE.Vector3(8, 0, -48), 20, -9, new THREE.Color(1.55, 1.7, 7), semente + 2, 5, { tam: 1.2 })]);
+  return (dt, olho) => { for (const x of l) x.anda(dt, olho); for (const x of b) x(dt); };
+}

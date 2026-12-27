@@ -458,3 +458,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - ELES CHEGAM PERTO de quem visita, e levantam voo se a pessoa avança demais. Nunca atravessam parede (há teste) nem atrapalham o clique em número, obra ou mapa.
 - URNA DE ROSAS nas salas sérias; no concreto do Tributário, a urna de pedra com violetas. Sempre no canto, sem tapar obra, mapa, porta nem degrau. As flores são pouso de borboleta.
 - JARDIM CLÁSSICO (`src/jardimClassico.ts`): canteiros de buxo, lavanda e rosas, fonte de três taças no eixo de uma janela, leões na saída do terraço, estátua no nicho de cerca viva. Planta de recorte sem borda branca.
+- CÂNION DO TRIBUTÁRIO (27/12, usuário): também tem pássaros. Na escada de fora, pousados no corrimão e na varanda, vindo do vazio e voltando para ele, com um bando no céu e outro sobre o rio. Nas salas com janela, um bando plana no vidro (`bandoDaJanela`).
+- COMPANHEIRO (27/12, usuário): haverá SEMPRE um pet, UM POR MATÉRIA (cada galeria com o seu), que anda junto de quem visita e passa com ele de sala em sala, em todas as galerias. Os modelos o usuário vai enviar.

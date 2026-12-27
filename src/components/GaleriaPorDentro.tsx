@@ -33,7 +33,7 @@ import { curvaPeloAr, ehBalao, mesmaPonta, type Ponta, type PontaNoMundo, type S
 import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
-import { cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
+import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
 import { eixoDoJardim } from "../jardimClassico";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -1276,7 +1276,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     /** Tributário: o cânion e a escada que levam à sala i. Se faltar alguma peça, a porta fica fechada e a sala de cima continua abrindo pela aula. */
     const montarFora = async (i: number) => { const c = corredores.find((x) => x.para === i && x.fora); if (!c) return;
       if (civil) { const mt = pedras("passagem"); c.g.updateWorldMatrix(true, false); mt.paraSala.value.copy(c.g.matrixWorld).invert(); construirPassagem(c.g, mt); c.fora!.pronta = true; return; }
-      try { const mt = pedras("fora"), sombra = await construirFora(c.g, mt, Math.floor((i - 1) / 2), c.fora!.sobe); relogiosTrib.push(mt.rio.tempo); await noQuadro(() => sombra(r)); c.fora!.pronta = true; } catch (e) { console.error("escada na rocha", e); } };
+      try { const mt = pedras("fora"), sombra = await construirFora(c.g, mt, Math.floor((i - 1) / 2), c.fora!.sobe); relogiosTrib.push(mt.rio.tempo); await noQuadro(() => sombra(r)); c.fora!.pronta = true; povoarCanion(c.g, ANDAR, c.fora!.sobe, i).then((f) => { canionVivo.push({ g: c.g, f }); (window as unknown as { __canion?: (x: number, y: number, z: number) => number[] }).__canion = (x, y, z) => c.g.localToWorld(V().set(x, y, z)).toArray(); /* só para testes */ }).catch((e) => console.error("bichos do cânion", e)); } catch (e) { console.error("escada na rocha", e); } };
+    const canionVivo: { g: THREE.Group; f: Vivos["anda"] }[] = [];
     /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
@@ -1302,6 +1303,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const corredorDe = (k: number) => (salas[k]?.g.visible ? corredores.find((c) => c.para === k) ?? { fora: undefined } : undefined);
       const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, quemMora(materia, est, i, aguas.length > 0), luz, i + 1));
       const bd = BANDO[est]; if (bd) anda.push(await porBando(g, V().set(0, 0, -C / 2), bd[0], bd[1], new THREE.Color(...(est === "oceano" ? [1.2, 1.2, 1.22] : [0.3, 0.3, 0.34]) as [number, number, number]), i + 1));
+      if (VIDRO_DO_CANION[est]) anda.push(await bandoDaJanela(g, C, VIDRO_DO_CANION[est], i + 1));
       if (est === "jardim") entram(await povoarJardim(g, L / 2 + 0.35, eixoDoJardim(C), C)); };
     const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), montarFora(i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g), montarPeixes(salas[i].g)]).then((x) => habitar(i).catch((e) => console.error("bichos", e)).then(() => x)))); } return p; };
     const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
@@ -1619,7 +1621,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (civ) civ.agua.tempo.value = civ.aguaNoite.tempo.value = (agora / 1000) % 3600; // a água corre
       for (const t of relogiosTrib) t.value = (agora / 1000) % 3600;
       for (const e of postas.values()) if (salas[e.i].g.visible) e.anda?.(agora / 1000, pos);
-      for (const [k, l] of vivos) if (salas[k].g.visible) for (const f of l) f(dt, pos); // pássaros e borboletas
+      for (const [k, l] of vivos) if (salas[k].g.visible) for (const f of l) f(dt, pos); for (const c of canionVivo) if (c.g.visible) c.f(dt, pos); // pássaros e borboletas
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
