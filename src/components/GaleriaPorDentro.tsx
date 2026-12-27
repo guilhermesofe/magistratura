@@ -16,7 +16,8 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { direcao, distancias, maquina, marcaDe, nomeDaSala, olharPara, oQueMandar, VERSAO_DAS_FOTOS, type Dir, type PontoDaSala, type SalaFotografada, type SalaNoCelular } from "../fotosDaSala";
 import { Destaque } from "./Destaque";
 import { contornosDe, pintarDestaque } from "../contorno";
-import { Braces, MessageCircle, MoveUpRight, Network, Trash2 } from "lucide-react";
+import { Braces, MessageCircle, MoveUpRight, Network, PawPrint, Trash2, Volume2, VolumeX } from "lucide-react";
+import { Sons, somLigado, type Cena } from "../sons";
 import { adesivosDoMapa, comAlvo, comSeta, type Alvo, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, setaPeloAr, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { CORES_DA_SETA, EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
@@ -35,7 +36,7 @@ import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
 import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
 import { aguaLivre, LAGOS, lagosDe, PASSO, porPatos, type Lago as Lago_ } from "../patos";
-import { porCompanheiro, type Beira, type Companheiro } from "../companheiro";
+import { apoioFirme, COMPANHEIRO, porCompanheiro, type Beira, type Companheiro, type Poleiro } from "../companheiro";
 import { eixoDoJardim } from "../jardimClassico";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -176,6 +177,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   useEffect(() => { porSetas.current(); }, [setas, setaAberta, puxando]);
   useEffect(() => { setErroSeta(""); }, [puxando]);
   useEffect(() => { if (marcando || mapaAberto || afixar) { setPuxando(null); setSetaAberta(null); } }, [marcando, mapaAberto, afixar]);
+  const sons = useRef<Sons | null>(null), chamaBicho = useRef<() => void>(() => {}), [comSom, setComSom] = useState(somLigado);
   useEffect(() => { if (!puxando && !setaAberta) return; const t = (e: KeyboardEvent) => { const apaga = setaAberta && (e.key === "Delete" || e.key === "Backspace") && !(e.target as HTMLElement).closest?.("input,textarea,[contenteditable=true]"); if (e.key !== "Escape" && !apaga) return; e.preventDefault(); e.stopImmediatePropagation(); if (apaga) setaCb.current?.(setaAberta.sala, setaAberta.id, null); setPuxando(null); setSetaAberta(null); }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [puxando, setaAberta]);
   useEffect(() => { if (marcando || mapaAberto || afixar) { setEscolhendo(false); setEsferaAberta(null); } }, [marcando, mapaAberto, afixar]);
   const celularRef = useRef(celular); celularRef.current = celular;
@@ -1288,7 +1290,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     // as beiras d'água da sala: de onde ele alcança a água sem entrar nela. Procura aos pouquinhos (0,6 ms por quadro), uma vez por sala
     const beiras = new Map<number, Beira[]>(), procuras = new Map<number, Generator<void>>(), beirasDaSala = () => beiras.get(aquiE) ?? [];
     const procurar = () => { const i = aquiE; if (!vidasDe.has(i) || !salas[i]) return; let q = procuras.get(i); if (!q) { const l: Beira[] = []; beiras.set(i, l); procuras.set(i, (q = acharBeiras(salas[i].g, l))); } const t0 = performance.now(); while (performance.now() - t0 < 0.6 && !q.next().done); };
-    const soltarPatos = (i: number, lago: Lago_, k: number) => { const { g, est } = salas[i]; porPatos(g, lago, luzDosBichos("civil", est), i * 5 + k).then((q) => { vivos.get(i)?.push(q.anda); ((window as unknown as { __patos?: unknown[] }).__patos ??= []).push({ g, lago, ...q }); /* só para testes */ }, (e) => console.error("patos", e)); };
+    const nadando = new Map<number, { x: number; z: number }[]>(); // os patos de cada sala, para se ouvir
+    const soltarPatos = (i: number, lago: Lago_, k: number) => { const { g, est } = salas[i]; porPatos(g, lago, luzDosBichos("civil", est), i * 5 + k).then((q) => { vivos.get(i)?.push(q.anda); nadando.set(i, [...(nadando.get(i) ?? []), ...q.nados]); ((window as unknown as { __patos?: unknown[] }).__patos ??= []).push({ g, lago, ...q }); /* só para testes */ }, (e) => console.error("patos", e)); };
     const molha = (o: THREE.Object3D) => { const h: THREE.Intersection[] = []; THREE.Mesh.prototype.raycast.call(o as THREE.Mesh, raio, h); return h.length > 0; }; // a água das fontes deixa o clique passar: aqui ela conta
     function* acharBeiras(g: THREE.Object3D, l: Beira[]): Generator<void> { const laminas: THREE.Object3D[] = [], y0 = alturaDe(g), de = V(), baixo = V().set(0, -1, 0); g.traverse((o) => { if (o.name === "agua") laminas.push(o); });
       for (const o of laminas) { const b = new THREE.Box3().setFromObject(o), agua = b.max.y, cabe: Beira[] = [];
@@ -1302,7 +1305,23 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         for (let x = Math.ceil(b2.min.x / PASSO); x * PASSO < b2.max.x; x++) for (let z = Math.ceil(b2.min.z / PASSO); z * PASSO < b2.max.z; z++) { raio.set(g.localToWorld(p.set(x * PASSO, b2.max.y + 1, z * PASSO)), baixo); raio.far = 1.15; if (raio.intersectObject(g, true).find((q) => q.object.visible)?.object.name === "agua") molhado.push([x, z]); yield; }
         const lago = aguaLivre(b2.max.y, molhado); if (lago) soltarPatos(i, lago, laminas.indexOf(o) + 1); } }
     (window as unknown as { __procura?: () => void }).__procura = () => { for (const q of procuras.values()) while (!q.next().done); }; /* só para testes: mede a água de uma vez */
-    const chamarAmigo = async () => { pediuAmigo = true; const c = await porCompanheiro(cena, materiaDe(salas[0].est), { piso: (x, z, y) => comAltura(y, () => chao(x, z)), pode: (x, z, y) => comAltura(y, () => pode(x, z)), degrau: degrauEm, beiras: beirasDaSala }); if (!vivo) return c.solta(); amigo = c; (window as unknown as { __amigo?: Companheiro }).__amigo = c; /* só para testes */ };
+    // onde gato pula: bancos, bases, molduras largas e esculturas; só com apoio medido para o corpo inteiro. Um raio por vez, sem pesar
+    const poleirosDe = new Map<number, Poleiro[]>(), subidas = new Map<number, Generator<void>>(), poleiros = () => poleirosDe.get(aquiE) ?? [];
+    const medirPoleiros = () => { const i = aquiE; if (!vidasDe.has(i) || !salas[i] || !COMPANHEIRO[materiaDe(salas[0].est)].gato) return; let q = subidas.get(i); if (!q) { const l: Poleiro[] = []; poleirosDe.set(i, l); subidas.set(i, (q = acharPoleiros(salas[i].g, l))); } const t0 = performance.now(); while (performance.now() - t0 < 0.5 && !q.next().done); };
+    function* acharPoleiros(g: THREE.Object3D, l: Poleiro[]): Generator<void> { const y0 = alturaDe(g), P = 0.05, baixo = new THREE.Vector3(0, -1, 0), p = new THREE.Vector3(), c = new THREE.Vector3(), obras = [...frentes.values()].map((q) => q.suporte).filter((o) => { for (let a: THREE.Object3D | null = o; a; a = a.parent) if (a === g) return true; return false; });
+      const pecas: { o: THREE.Object3D; base: THREE.Object3D; b: THREE.Box3 }[] = obras.map((o) => { const inv = o.matrixWorld.clone().invert(), b = new THREE.Box3(), m = new THREE.Matrix4(); let tri = 0; o.traverseVisible((q) => { const e = q as THREE.Mesh; if (!e.isMesh) return; tri += (e.geometry.index?.count ?? e.geometry.getAttribute("position").count) / 3; e.geometry.computeBoundingBox(); b.union(e.geometry.boundingBox!.clone().applyMatrix4(m.multiplyMatrices(inv, e.matrixWorld))); }); if (tri > 90000) b.makeEmpty(); return { o, base: o, b }; });
+      for (const [x, z, hw, hd] of blocos.get(g) ?? []) if (Math.min(hw, hd) > 0.2 && !obras.some((o) => Math.hypot(g.worldToLocal(o.getWorldPosition(c)).x - x, c.z - z) < 0.6)) pecas.push({ o: g, base: g, b: new THREE.Box3(new THREE.Vector3(x - hw, 0, z - hd), new THREE.Vector3(x + hw, 1, z + hd)) });
+      for (const { o, base, b } of pecas) { if (b.isEmpty() || Math.max(b.max.x - b.min.x, b.max.z - b.min.z) < 0.5 || Math.min(b.max.x - b.min.x, b.max.z - b.min.z) < 0.16) continue; const n = Math.min(60, Math.ceil((b.max.x - b.min.x) / P)), m = Math.min(60, Math.ceil((b.max.z - b.min.z) / P)), H: (number | null)[][] = [];
+        for (let i = 0; i < n; i++) { H.push([]); for (let j = 0; j < m; j++) { base.localToWorld(p.set(b.min.x + (i + 0.5) * P, 0, b.min.z + (j + 0.5) * P)); raio.set(p.setY(y0 + 3.4), baixo); raio.far = 3.2; const h = raio.intersectObject(o, true).find((q) => q.object.visible); H[i].push(h ? h.point.y - y0 : null); yield; } }
+        const f = apoioFirme(H, P, 0.25, 1.5); if (!f) continue; const em = base.localToWorld(new THREE.Vector3(b.min.x + (f.i + 0.5) * P, 0, b.min.z + (f.j + 0.5) * P)), giro = Math.atan2(-base.localToWorld(new THREE.Vector3(1, 0, 0)).sub(base.localToWorld(new THREE.Vector3())).z, base.localToWorld(new THREE.Vector3(1, 0, 0)).sub(base.localToWorld(new THREE.Vector3())).x);
+        for (let k = 0; k < 8; k++) for (let d = 0.35; d < 1.3; d += 0.1) { const x = em.x + Math.cos((k * Math.PI) / 4) * d, z = em.z - Math.sin((k * Math.PI) / 4) * d; yield; if (!comAltura(y0, () => pode(x, z))) continue; l.push({ x: em.x, z: em.z, y: y0 + f.y, dx: x, dz: z, rumo: giro + (f.deitado ? Math.PI / 2 : 0) }); break; } } }
+    // os sons da sala: o que está perto se ouve mais
+    const son = new Sons(); sons.current = son; const acordaSom = () => { if (el.offsetParent) son.acorda(); }; window.addEventListener("pointerdown", acordaSom); window.addEventListener("keydown", acordaSom); let andouEu = 0; const antesEu = new THREE.Vector3(), P_ = new THREE.Vector3(); chamaBicho.current = () => { son.assobia(); amigo?.passeio.chama(); };
+    const cenaDoSom = (): Cena => { const i = aquiE, y = pos.y - olho; andouEu += Math.min(0.3, Math.hypot(pos.x - antesEu.x, pos.z - antesEu.z)); antesEu.copy(pos); let agua: Cena["agua"] = null; for (const b of beirasDaSala()) { const x = b.x + Math.cos(b.rumo) * b.s, z = b.z - Math.sin(b.rumo) * b.s, d = Math.hypot(x - pos.x, z - pos.z); if (!agua || d < agua.d) agua = { d, x, z, forte: b.r > 0.15 ? 1 : 0.6 }; }
+      const aqui = salas[i]?.g, aves = aqui ? (vidasDe.get(i) ?? []).filter((v) => v.estado !== "fora").map((v) => { aqui.localToWorld(P_.copy(v.p)); return { x: P_.x, z: P_.z, e: v.especie }; }) : [], patos = (nadando.get(i) ?? []).map((v) => { aqui!.localToWorld(P_.set(v.x, 0, v.z)); return { x: P_.x, z: P_.z }; }), p = amigo?.passeio, m = p && COMPANHEIRO[materiaDe(salas[0].est)];
+      return { x: pos.x, z: pos.z, yaw, agua, aves, patos, andou: andouEu, bicho: p && m && Math.abs(p.y - y) < 1.5 ? { x: p.x, z: p.z, andou: p.andou, passada: Math.max(0.12, (m.passo * m.tam) / (m.salta ? 1 : 2)), ronrona: !!m.gato && (p.jeito === "carinho" || (p.mania?.q === "enrosca" && Math.hypot(p.x - pos.x, p.z - pos.z) < 2.5)) } : null }; };
+    (window as unknown as { __poleiros?: () => Poleiro[] }).__poleiros = () => { medirPoleiros(); for (const q of subidas.values()) while (!q.next().done); return poleiros(); }; /* só para testes */
+    const chamarAmigo = async () => { pediuAmigo = true; const c = await porCompanheiro(cena, materiaDe(salas[0].est), { piso: (x, z, y) => comAltura(y, () => chao(x, z)), pode: (x, z, y) => comAltura(y, () => pode(x, z)), degrau: degrauEm, beiras: beirasDaSala, poleiros }); if (!vivo) return c.solta(); amigo = c; (window as unknown as { __amigo?: Companheiro }).__amigo = c; /* só para testes */ };
     const canionVivo: { g: THREE.Group; f: Vivos["anda"] }[] = [];
     /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
@@ -1390,6 +1409,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     const teclas = new Set<string>();
     const baixa = (e: KeyboardEvent) => { if (["w", "a", "s", "d", "arrowup", "arrowdown", "arrowleft", "arrowright"].includes(e.key.toLowerCase())) { teclas.add(e.key.toLowerCase()); e.preventDefault(); e.stopPropagation(); } };
+    r.domElement.addEventListener("keydown", (e) => { if (e.key.toLowerCase() === "f" && !e.repeat && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); e.stopPropagation(); chamaBicho.current(); } }); // F: assobia
     const solta = (e: KeyboardEvent) => teclas.delete(e.key.toLowerCase());
     r.domElement.addEventListener("keydown", baixa); r.domElement.addEventListener("keyup", solta);
     r.domElement.addEventListener("blur", () => { if (r.domElement.isConnected) teclas.clear(); }); // trocando de apostila a galeria muda de lugar: continua andando
@@ -1635,7 +1655,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       quadro = requestAnimationFrame(passo);
       if (mudouTamanho) { mudouTamanho = false; ajustar(); }
       if (espiar) { const f = espiar; espiar = null; f(); }
-      if (pausada.current || !aberta1) { antes = performance.now(); return; }
+      if (pausada.current || !aberta1) { son.pausa(); antes = performance.now(); return; }
       conta++;
       const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
       const f = (teclas.has("w") ? 1 : 0) - (teclas.has("s") ? 1 : 0);
@@ -1652,7 +1672,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
       pos.y = olho + chao(pos.x, pos.z); // desce e sobe as escadas
-      if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); procurar(); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw }, pos, luzDoAmigo);
+      if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); procurar(); medirPoleiros(); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw, sala: aquiE }, pos, luzDoAmigo); son.anda(dt, cenaDoSom());
       // entrou no vão da saída (o começo do corredor): só então a sala seguinte começa a carregar
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {
@@ -1714,7 +1734,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     preparar(ate).catch((e) => { console.error("galeria", e); acender(vista = { salas: new Set([ate - 1, ate]), sombras: new Set([ate]) }); aberta1 = true; setAbrindo(false); });
     passo();
-    return () => { clearInterval(vigia); GESTOS.forEach((g) => window.removeEventListener(g, tocou, true)); window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = porEsferas.current = porSetas.current = () => {}; parede3D.current = null; longas.forEach((l) => descartarSeta(l.obj)); papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); alvoReflexo.dispose(); r.dispose(); r.forceContextLoss(); /* devolve a memória da placa de vídeo */ r.domElement.remove(); retomar = () => {}; window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
+    return () => { clearInterval(vigia); GESTOS.forEach((g) => window.removeEventListener(g, tocou, true)); window.removeEventListener("pointerdown", acordaSom); window.removeEventListener("keydown", acordaSom); son.fecha(); window.removeEventListener("keydown", lados, true); window.removeEventListener("keyup", solta); window.removeEventListener("blur", soltou); vivo = false; cartelas.current.clear(); colagens.current.clear(); porMapas.current = porEsferas.current = porSetas.current = () => {}; parede3D.current = null; longas.forEach((l) => descartarSeta(l.obj)); papeis.forEach((x) => x.papel.descartar()); saiuEm = Date.now(); cancelAnimationFrame(quadro); ro.disconnect(); alvoReflexo.dispose(); r.dispose(); r.forceContextLoss(); /* devolve a memória da placa de vídeo */ r.domElement.remove(); retomar = () => {}; window.removeEventListener("pointermove", narrasta); window.removeEventListener("pointerup", nsolta); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chaves]);
 
@@ -1740,6 +1760,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           className="absolute left-[88px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} /></button>}
         {onEsfera && !mapaAberto && !marcando && <button onClick={() => { setEsferaAberta(null); setEscolhendo(!escolhendo); }} aria-expanded={escolhendo} aria-label="Categorias" title="Pôr uma categoria na sala: prazo, sentido objetivo, interpretação…"
           className={`absolute left-[128px] top-2 z-10 grid h-[31px] w-[35px] place-items-center rounded hover:bg-black/65 ${escolhendo ? "bg-black/70" : "bg-black/45"}`}><Bolinha /></button>}
+        {!mapaAberto && !marcando && !puxando && <button onClick={() => chamaBicho.current()} aria-label="Assobiar" title="Assobiar: seu bichinho vem até você (tecla F)" className="absolute left-[212px] top-2 z-10 flex items-center rounded bg-black/45 px-2.5 py-1.5 text-white/90 hover:bg-black/65 hover:text-white"><PawPrint size={15} /></button>}
+        {!mapaAberto && !marcando && !puxando && <button onClick={() => { sons.current?.liga(!comSom); setComSom(!comSom); }} aria-pressed={comSom} aria-label={comSom ? "Desligar os sons" : "Ligar os sons"} title={comSom ? "Sons ligados: clique para silenciar" : "Sons desligados: clique para ligar"} className="absolute left-[254px] top-2 z-10 flex items-center rounded bg-black/45 px-2.5 py-1.5 text-white/90 hover:bg-black/65 hover:text-white">{comSom ? <Volume2 size={15} /> : <VolumeX size={15} />}</button>}
         {onEsfera && escolhendo && !mapaAberto && !marcando && <MenuDeCategorias onEscolher={(c) => { setEscolhendo(false); novaEsfera.current(c); }} />}
         {onSeta && onMapa && !mapaAberto && !marcando && <button onClick={() => { setEscolhendo(false); setEsferaAberta(null); setSetaAberta(null); setPuxando(puxando ? null : {}); }} aria-pressed={!!puxando} aria-label="Seta" title="Puxar uma seta: de um balão, obra ou categoria até outro"
           className={`absolute left-[170px] top-2 z-10 flex items-center rounded px-2.5 py-1.5 ${puxando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><MoveUpRight size={15} /></button>}

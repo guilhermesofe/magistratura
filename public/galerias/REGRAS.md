@@ -471,3 +471,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - ELES TÊM VIDA PRÓPRIA (usuário): com você parado, passeiam pela sala, cheiram um canto, vão até a água e bebem; na fonte alta apoiam as patinhas na borda. Depois voltam.
 - PATO É DA ÁGUA (usuário): os patos moram nos lagos do Civil (`src/patos.ts`): nadam, boiam, comem de cabeça na água, vêm para perto de você. Mexeu nos canteiros: medir o lago de novo (`LAGOS`).
 - PLANTA NASCE DA TERRA (usuário): samambaia e árvore sempre enraizadas no musgo, nunca soltas na água, no piso ou no ar; tronco com raízes. Casca e pedra sem emenda nem foto esticada.
+
+## Sons e jeito dos bichos (27/12, usuário)
+- **Sons**: água, pássaros, patos, passos do visitante e do bicho, ronronar. Baixinhos, mais altos de perto, do lado certo. Botão de mudo (fica guardado). Feitos em `src/sons.ts`, sem arquivo.
+- **Assobio** (patinha ou tecla F): o bichinho larga tudo e vem correndo.
+- **O bicho passeia livre**, com você parado ou andando; vai atrás só se você muda de sala, de andar ou vai longe. De vez em quando vem sozinho pedir carinho. Dá corridinhas.
+- **Desvio natural**: vê a obra antes, abre a curva, gira devagar, a cabeça vira primeiro. Nunca atravessa parede, obra nem quem visita.
+- **Manias**: cão senta, deita, se espreguiça, se sacode, cheira; gato senta, se lambe, deita, se espreguiça, se enrosca e ronrona.
+- **Gato sobe** sozinho em escada, banco, base, moldura larga e escultura, PULANDO; só onde o apoio plano medido cabe o corpo. Nunca pata no ar.
