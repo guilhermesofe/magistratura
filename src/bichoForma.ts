@@ -1,6 +1,6 @@
 /** O arquivo .bicho: a malha leve de um animal com todos os quadros da animação (scripts/bichos.py e bichos.mjs) e o desenho dele. */
 import * as THREE from "three";
-export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa";
+export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa" | "senta" | "leao" | "convite" | "esticado" | "delado" | "barriga" | "rosca";
 export type Forma = { geo: THREE.BufferGeometry; foto: THREE.Texture; quadros: THREE.DataTexture; trechos: Partial<Record<Trecho, [number, number]>> };
 const prontas = new Map<string, Promise<Forma>>();
 const baixar = async (nome: string): Promise<Forma> => {

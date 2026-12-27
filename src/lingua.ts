@@ -22,5 +22,7 @@ export function comLingua(f: Forma, b: Boca) {
   const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(N * 3), 3)); geo.setAttribute("uv", new THREE.BufferAttribute(U, 2)); geo.setAttribute("cabeca", new THREE.BufferAttribute(cab, 1)); geo.setAttribute("boca", new THREE.BufferAttribute(L, 3)); geo.setIndex(ix);
   /** O canto da boca e a raiz da língua neste quadro. */
   const onde = (a: THREE.Vector3, canto: THREE.Vector3, raiz: THREE.Vector3) => { canto.set(0, 0, 0); raiz.set(0, 0, 0); for (const [k, p] of [[a.x, 1 - a.z], [a.y, a.z]]) { eixos(k, M); canto.addScaledVector(v.setFromMatrixPosition(M), p); M.multiply(M0); raiz.addScaledVector(v.set(linha[0].x, linha[0].y, 0).applyMatrix4(M), p); } };
-  return { forma: { ...f, geo, quadros } as Forma, onde, solta: () => { geo.dispose(); quadros.dispose(); } };
+  /** A cabeça neste quadro, em relação à de pé: para onde virou e onde está o ponto `de` (a nuca). */
+  const cabeca = (a: THREE.Vector3, de: THREE.Vector3, giro: THREE.Matrix3, para: THREE.Vector3) => { const q0 = new THREE.Quaternion(), q1 = new THREE.Quaternion(), p0 = new THREE.Vector3(); eixos(a.x, M).multiply(M0); q0.setFromRotationMatrix(M); p0.copy(de).applyMatrix4(M); eixos(a.y, M).multiply(M0); q1.setFromRotationMatrix(M); para.copy(de).applyMatrix4(M).lerp(p0, 1 - a.z); giro.setFromMatrix4(M.makeRotationFromQuaternion(q0.slerp(q1, a.z))); };
+  return { cabeca, forma: { ...f, geo, quadros } as Forma, onde, solta: () => { geo.dispose(); quadros.dispose(); } };
 }
