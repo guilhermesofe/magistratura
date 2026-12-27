@@ -254,4 +254,13 @@ export function setaEntreMapas(sala: THREE.Object3D, A: PapelDoMapa, B: PapelDoM
   }
   g.userData = { mapa: s.id, fio }; return g;
 }
+/** Seta que sai de uma obra ou de uma esfera: a mesma haste e a mesma ponta das outras, pelo ar. */
+export function setaPeloAr(sala: THREE.Object3D, id: string, curva: THREE.CubicBezierCurve3, cor = "#2b2520", escolhida = false, u = 0.0055): THREE.Group {
+  const g = new THREE.Group(), M = 48, P = 13 * u, [v0, v1, v2, v3] = [curva.v0, curva.v1, curva.v2, curva.v3].map((v) => sala.worldToLocal(v.clone())), c = new THREE.CubicBezierCurve3(v0, v1, v2, v3), fim = 1 - Math.min(0.2, (0.7 * P) / Math.max(0.01, 3 * v2.distanceTo(v3)));
+  const malha = (geo: THREE.BufferGeometry, q: string, ordem: number, op = 1) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: q, toneMapped: false, transparent: true, opacity: op, depthWrite: false })); m.renderOrder = ordem; g.add(m); };
+  const haste = new THREE.CatmullRomCurve3(Array.from({ length: M + 1 }, (_, i) => c.getPoint((i / M) * fim)));
+  if (escolhida) malha(new THREE.TubeGeometry(haste, M, 5 * u, 8), "#b8975e", 3, 0.6); malha(new THREE.TubeGeometry(haste, M, 1.6 * u, 8), cor, 4);
+  const cone = new THREE.ConeGeometry(P * 0.42, P, 14); cone.translate(0, -P / 2, 0); cone.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), c.getTangent(1))); cone.translate(v3.x, v3.y, v3.z); malha(cone, cor, 4);
+  g.userData = { mapa: id, fio: Array.from({ length: M + 1 }, (_, i) => curva.getPoint(i / M)) }; return g;
+}
 export const descartarSeta = (g: THREE.Object3D) => { g.removeFromParent(); g.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); } }); };

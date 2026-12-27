@@ -8,7 +8,7 @@ import { figurasDoMapa } from "../mapaNaParede";
 import { PainelAdesivos } from "./PainelAdesivos";
 
 const BALOES: [Balao | undefined, string][] = [[undefined, "Caixa"], ["redondo", "Redondo"], ["nuvem", "Nuvem"], ["fala", "Fala"], ["losango", "Losango"], ["livre", "Só o texto"]];
-const CORES_DA_SETA: [string, string][] = [["", "preta"], ["#c0392b", "vermelha"], ["#d35400", "laranja"], ["#a67c00", "dourada"], ["#1f7a4d", "verde"], ["#1f5fa8", "azul"], ["#7d3c98", "roxa"], ["#c2185b", "rosa"], ["#37474f", "cinza"], ["#ffffff", "branca"]];
+export const CORES_DA_SETA: [string, string][] = [["", "preta"], ["#c0392b", "vermelha"], ["#d35400", "laranja"], ["#a67c00", "dourada"], ["#1f7a4d", "verde"], ["#1f5fa8", "azul"], ["#7d3c98", "roxa"], ["#c2185b", "rosa"], ["#37474f", "cinza"], ["#ffffff", "branca"]];
 /** O desenho de cada balão no botão (o mesmo traço da parede). */
 function Miniatura({ b }: { b?: Balao }) {
   const pinta = (e: HTMLCanvasElement | null) => { const cx = e?.getContext("2d"); if (!cx) return; cx.setTransform(2, 0, 0, 2, 0, 0); cx.clearRect(0, 0, 44, 30);

@@ -444,3 +444,4 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - BOTÃO DE CATEGORIAS (26/12): bolinha 3D ao lado dos botões de mapa, chave e balão. O usuário escolhe a categoria e arrasta a esfera para qualquer lugar da sala; liga números e setas a ela; e põe balões nela (vão junto quando ela anda). Vale também para as esferas que já vêm ao lado das obras. Toda categoria nova entra nessa lista. A legenda de cima e as penduradas embaixo também se mudam no painel da esfera.
 - Os outros símbolos são livres (já prontos: balança, lupa, escada, escudo); escolher o que lembra o conceito.
 - Esfera nova: uma linha em `public/galerias/esferas.json`, na obra dela (`galeria#obra`). Não cobrir a obra, o poste nem outra esfera (há teste).
+- SETAS (27/12, usuário): podem ligar balões, obras e categorias (esferas), em qualquer ordem, dentro da mesma sala.

@@ -58,6 +58,8 @@ export const CHAVE_TITULOS = "obra.titulos";
 export const CHAVE_MAPAS = "galeria.mapas";
 /** Esferas das categorias, por sala (ver esferasSoltas.ts). */
 export const CHAVE_ESFERAS = "galeria.esferas";
+/** Setas que saem de uma obra ou de uma esfera (por sala). */
+export const CHAVE_SETAS = "galeria.setas";
 /** Adesivos colados nas obras: { "galeria#obra": Adesivo[] } (ver adesivos.ts). */
 export const CHAVE_ADESIVOS = "obra.adesivos";
 export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`;
