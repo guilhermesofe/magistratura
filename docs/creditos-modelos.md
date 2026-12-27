@@ -44,3 +44,7 @@ Vistos e não usados: bird_fly.glb (domayor; chega com partes soltas), eastern-b
 
 O passo e o trote do filhote e do gato laranja foram feitos aqui (`scripts/passo.py`; o gato com `conserta`, que refaz as amarrações das pernas da frente).
 Guardados para depois: pavão (royal_peafowl, Arif, CC-BY), esquilo, cisne, águias, libélulas, caracal, sphynx e o pacote de 100 animais.
+
+## Jardins (27/12)
+
+Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Hera e folhas secas: feitas com a folha de rose_bush_-_detailed.glb, CC-BY 4.0. Casca (bark_brown_02) e rocha (mossy_rock): Poly Haven, CC0.

@@ -19,7 +19,7 @@ import { FENDA } from "./salaFenda";
 import { PONTE_S10 } from "./salaPonte";
 import { CIVIS, ehCivil, type SalaCivil } from "./salasCivil";
 import { aguaCaindo } from "./ilhasCivil";
-import { folhaDeLado, pedraInteira } from "./jardimCivil";
+import { folhaDeLado, pedraInteira, terraComMusgo } from "./jardimCivil";
 import { aguaClara, ceuDaManha, folhaDeCobre, LUZ_PASSAGEM } from "./salaCivilComum";
 
 // Sala 2 · A Nascente dos Tributos: planta, luz e água em salaNascente.ts. Da Sala 3 em diante, cada sala segue o molde de salaModelo.ts.
@@ -188,7 +188,7 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
       cedro: mineral(`${V}cedro.jpg`, 0xbb8763, { rough: 0.66, varia: 0.6, placa: [0.13, 400, 0], lado: 1.7, relevo: 0.6 }), cedroD: mineral(`${V}cedro-d.jpg`, 0xc39270, { rough: 0.62, varia: 0.5, placa: [400, 0.36, 0], lado: 1.7, relevo: 0.6 }),
       cobre: metal(0xb58874, 0.38, 1.15), cobreLiso: metal(0xac7f6a, 0.42, 1.1), bronzeC: metal(0x40372f, 0.5, 0.8), corten: cor(0x6a4030), latao: cor(0x40362c),
       vidro: new THREE.MeshBasicMaterial({ color: 0xf4ecdd, transparent: true, opacity: 0.085, depthWrite: false, side: THREE.DoubleSide }), noite: cor(0x4a4034), muroRefletido: cor(0xd8c8ae), sombraC: cor(0x1c1510), dia: vivo(3.2, 3.05, 2.8), claroC: vivo(3, 2.7, 2.1), ambar: vivo(2.6, 1.75, 0.95), ceuC: ceuDaManha(),
-      planta: folhaDeLado(new THREE.MeshBasicMaterial({ map: foto(`${V}jardim.webp`, true), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false })), pedraDoJardim: pedraInteira(new THREE.MeshBasicMaterial({ map: foto(`${T}lascada.jpg`, true), vertexColors: true, fog: false })), musgo: new THREE.MeshBasicMaterial({ map: foto(`${V}musgo.jpg`, true), vertexColors: true, fog: false }),
+      planta: folhaDeLado(new THREE.MeshBasicMaterial({ map: foto(`${V}jardim.webp`, true), vertexColors: true, alphaTest: 0.42, side: THREE.DoubleSide, fog: false })), pedraDoJardim: pedraInteira(new THREE.MeshBasicMaterial({ map: foto(`${V}rocha-liquen.jpg`, true), vertexColors: true, fog: false })), musgo: terraComMusgo(new THREE.MeshBasicMaterial({ map: foto(`${V}musgo.jpg`, true), vertexColors: true, fog: false }), foto(`${V}terra.jpg`, true)),
       agua, queda: aguaCaindo(agua.uniforms.tempo), forroRefletido: cor(0x9c7052), claroRefletido: cor(0xf3ecdf) } as never; // as mesmas funções servem às duas matérias
   }
   return { paraSala, sol,

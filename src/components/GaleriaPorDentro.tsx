@@ -27,7 +27,8 @@ import { lugarDoPoste, nomeDaObra, posteDaObra } from "../posteDaObra";
 import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
-import { EM_VOLTA_DO_TRONCO, plantarPes, sorteio } from "../mudas";
+import { VENTO, EM_VOLTA_DO_TRONCO } from "../mudas";
+import { canteiroDaArvore } from "../jardimCivil";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { fazerEsfera, lerEsferas, lugarDaEsfera } from "../esferas";
 import { MenuDeCategorias } from "./MenuDeCategorias";
@@ -892,7 +893,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             for (const [w, d, x, z] of [[E, B, 0, (E - B) / 2], [E, B, 0, (B - E) / 2], [B, E - 2 * B, (E - B) / 2, 0], [B, E - 2 * B, (B - E) / 2, 0]]) { const p = new THREE.Mesh(new THREE.BoxGeometry(w, A, d), civ.parede); p.position.set(x, A / 2, z - sa.C / 2); p.castShadow = p.receiveShadow = true; sa.g.add(p); } }
           sa.g.add(grupoC); sa.canteiro = CANTEIRO / 2 + 0.1;
           solo = tc.y * kc * 0.62; // a terra fica a ~64% da altura do canteiro: o tronco entra um pouco nela
-          { const v = new THREE.Group(); v.position.set(0, 0, -sa.C / 2); void plantarPes(v, EM_VOLTA_DO_TRONCO.map(([e, x, z, t, cores]) => ({ e, p: [x, solo, z] as [number, number, number], t, cores })), sorteio(7 + sa.C)).then(() => { if (vivo) sa.g.add(v); }); } // flores e folhagens na terra, em volta do tronco
+          { const v = new THREE.Group(); v.position.set(0, 0, -sa.C / 2); void canteiroDaArvore(v, CANTEIRO * 0.38, solo, tc.y * kc + 0.012, EM_VOLTA_DO_TRONCO, 7 + sa.C).then(() => { if (vivo) sa.g.add(v); }).catch((e) => console.error("canteiro", e)); } // flores e folhagens na terra, em volta do tronco
         }
         const arv = gl.scene, bb = new THREE.Box3().setFromObject(arv), tam = bb.getSize(new THREE.Vector3());
         // tronco: o meio dos pontos REAIS mais baixos (a caixa do .glb começa abaixo do 1º ponto: usar ela deixava a
@@ -1682,7 +1683,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (f || l || teclas.size) desliza = null;
       if (desliza) { const k = 1 - Math.exp(-dt * 6), g = Math.atan2(Math.sin(desliza.yaw - yaw), Math.cos(desliza.yaw - yaw)); yaw += g * k; pitch += (desliza.pitch - pitch) * k; if (Math.abs(g) < 0.003 && Math.abs(desliza.pitch - pitch) < 0.003) desliza = null; }
       if (civ) civ.agua.tempo.value = civ.aguaNoite.tempo.value = (agora / 1000) % 3600; // a água corre
-      for (const t of relogiosTrib) t.value = (agora / 1000) % 3600;
+      VENTO.value = (agora / 1000) % 3600; for (const t of relogiosTrib) t.value = VENTO.value;
       for (const e of postas.values()) if (salas[e.i].g.visible) e.anda?.(agora / 1000, pos);
       for (const [k, l] of vivos) if (salas[k].g.visible) for (const f of l) f(dt, pos); for (const c of canionVivo) if (c.g.visible) c.f(dt, pos); // pássaros e borboletas
       const v = 2.2 * dt;
