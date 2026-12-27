@@ -82,3 +82,5 @@ Fundo de pedras das águas (Direito Constitucional) — "Puddled Wet Rocks - PBR
 Dama da Justiça (esfera "Jurisprudência") — "Lady Justice", escultura feita no Nomad, enviada pelo usuário em 26/12; original em ferramentas/galeria/conceitos/dama-da-justica.zip. Uso permitido, conferido pelo usuário em 27/12; falta só o nome do autor.
 
 Efeitos (ex tunc, ex nunc, modulação): ideia de "Wooden Signpost / Direction Sign - Low Poly", wallstreetgoat (https://sketchfab.com/wallstreetgoat), https://sketchfab.com/3d-models/wooden-signpost-direction-sign-low-poly-670131fbf770479187b6ebb15488ee72 — CC-BY 4.0; a placa de ouro, a linha do tempo e o movimento são do app.
+
+Ato discricionário: `galerias/salas/homem-que-escolhe.glb`, feito por scripts/homem-que-escolhe.py a partir da malha do MakeHuman (CC0); portas, caminhos e muro são do app (ideia de uma imagem mostrada pelo usuário, que não foi usada).

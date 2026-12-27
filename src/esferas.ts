@@ -9,7 +9,7 @@ import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -324,6 +324,44 @@ async function efeitos(qual: 0 | 1 | null): Promise<Animado> {
   return { g, anda };
 }
 
+let escolhe: Promise<[GLTF, THREE.Texture]> | null = null;
+/** Discricionariedade (27/12, imagem e ideia do usuário): o homem de prata no cruzamento, duas portas de ouro, as duas certas; ele escolhe ora uma, ora outra, e entra. Em volta, um muro baixo de pedra, inteiro:
+    há margem de escolha, mas ninguém pula os limites da lei. */
+async function discricionario(): Promise<Animado> {
+  escolhe ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/homem-que-escolhe.glb"), new THREE.TextureLoader().loadAsync("/galerias/salas/civica/travertino.jpg"), document.fonts.load('700 40px "Newsreader Variable"').catch(() => {})]).then(([a, b]) => [a, b] as [GLTF, THREE.Texture]); escolhe.catch(() => { escolhe = null; });
+  const [{ scene }, foto] = await escolhe, g = new THREE.Group(), o = ouro({ roughness: 0.24 }), sorte = (i: number) => { const s = Math.sin(i * 91.7 + 4.1) * 43758.5453; return s - Math.floor(s); }; foto.wrapS = foto.wrapT = THREE.RepeatWrapping; foto.colorSpace = THREE.SRGBColorSpace; foto.anisotropy = 8;
+  const pedra = (cor: number, luz: number) => { const m = new THREE.MeshStandardMaterial({ map: foto, color: cor, roughness: 0.9 }); m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", `totalEmissiveRadiance += diffuseColor.rgb * ${luz.toFixed(2)} * (0.45 + 0.55 * clamp(dot(normalize(normal), normalize(vec3(-0.3, 0.8, 0.5))), 0.0, 1.0));`); }; m.customProgramCacheKey = () => `pedra-do-muro${luz}`; return m; }, // luz própria, com volume: a mesma pedra em qualquer sala
+    RM = 0.655, AM = 0.15, LONGE = 0.47, MEIO = 0.76;
+  // chão e os dois caminhos que se cruzam, com filete de ouro
+  g.add(peca(new THREE.CylinderGeometry(RM + 0.04, RM + 0.02, 0.035, 72).translate(0, -0.0185, 0), pedra(0x8d8676, 0.4)));
+  for (const s of [1, -1]) { const c = new THREE.Group(); c.rotation.y = s * MEIO; c.add(peca(new THREE.BoxGeometry(0.17, 0.012, RM * 2 - 0.04).translate(0, 0.006 - (s > 0 ? 0 : 0.0006), 0), pedra(0xfffaf0, 0.55))); for (const x of [-0.085, 0.085]) for (const z of [1, -1]) c.add(peca(new THREE.BoxGeometry(0.006, 0.016, RM - 0.13).translate(x, 0.007, z * (RM / 2 + 0.055)), o)); g.add(c); }
+  // o muro: três fiadas desencontradas de pedras irregulares e as de cima, mais largas
+  const bruta = new RoundedBoxGeometry(1, 1, 1, 3, 0.2), P = bruta.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), k = 1 + 0.09 * Math.sin(x * 7 + z * 5) * Math.cos(y * 6 + x * 3); P.setXYZ(i, x * k, y * (1 + 0.05 * Math.sin(x * 9 + z * 4)), z * k); } bruta.computeVertexNormals();
+  const lista: [THREE.Matrix4, THREE.Color][] = [], q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0); let n = 0;
+  for (const f of [0, 1, 2, 3]) { const capa = f === 3, quantas = capa ? 30 : 38, cortes = Array.from({ length: quantas }, (_, i) => (i + (f % 2) / 2 + (sorte(++n) - 0.5) * 0.4) / quantas); cortes.forEach((a, i) => { const b = i + 1 < quantas ? cortes[i + 1] : cortes[0] + 1, m = ((a + b) / 2) * Math.PI * 2, l = (b - a) * Math.PI * 2 * RM, h = capa ? 0.03 : 0.0415, R = RM + (sorte(++n) - 0.5) * 0.008;
+    lista.push([new THREE.Matrix4().compose(new THREE.Vector3(Math.sin(m) * R, capa ? AM - 0.015 : 0.02 + f * 0.04, Math.cos(m) * R), q.setFromAxisAngle(up, m + (sorte(++n) - 0.5) * 0.07).clone(), new THREE.Vector3(l * 0.985, h, (capa ? 0.088 : 0.07) + 0.01 * sorte(++n))), new THREE.Color().setHSL(0.09 + 0.03 * sorte(++n), 0.1 + 0.14 * sorte(++n), 0.3 + 0.22 * sorte(++n))]); }); }
+  const muro = new THREE.InstancedMesh(bruta, pedra(0xffffff, 0.75), lista.length); lista.forEach(([m, c], i) => { muro.setMatrixAt(i, m); muro.setColorAt(i, c); }); muro.raycast = () => {}; g.add(muro);
+  const limite = new THREE.MeshBasicMaterial({ color: 0xffdf94, transparent: true, opacity: 0, depthWrite: false, toneMapped: false }); g.add(peca(new THREE.TorusGeometry(RM, 0.007, 10, 120).rotateX(Math.PI / 2).translate(0, AM + 0.004, 0), limite, 2)); // acende quando ele escolhe: a escolha é aqui dentro
+  const placa = new THREE.Group(); placa.add(peca(new RoundedBoxGeometry(0.46, 0.085, 0.014, 3, 0.006), o)); const dizeres = gravado("LIMITES DA LEI", 0.42, 0.062, "#3f2606"); dizeres.position.z = 0.0085; placa.add(dizeres); placa.position.set(0, 0.078, RM + 0.052); g.add(placa);
+  // as portas: batente, folha com dois painéis em arco, maçaneta, e a luz do outro lado
+  const L = 0.27, H = 0.62, arco = (w: number, h: number, d: number) => { const s = new THREE.Shape(), a = w / 2 - d, b = h / 2 - d; s.moveTo(-a, -b); s.lineTo(a, -b); s.lineTo(a, b - 0.02); s.quadraticCurveTo(0, b + 0.022, -a, b - 0.02); s.closePath(); return s; }, relevo = (w: number, h: number) => { const s = arco(w, h, 0); s.holes.push(new THREE.Path(arco(w, h, 0.013).getPoints(10))); return new THREE.ExtrudeGeometry(s, { depth: 0.006, bevelEnabled: true, bevelSize: 0.003, bevelThickness: 0.003, bevelSegments: 2, curveSegments: 10 }); };
+  const portas = [-1, 1].map((s) => { const p = new THREE.Group(), folha = new THREE.Group(), couro = ouro({ color: 0xe9b95c, roughness: 0.34 }); p.position.set(s * Math.sin(MEIO) * LONGE, 0.012, -Math.cos(MEIO) * LONGE); p.rotation.y = -s * 0.52;
+    for (const x of [-1, 1]) p.add(peca(new RoundedBoxGeometry(0.034, H + 0.034, 0.05, 3, 0.006).translate((x * (L + 0.034)) / 2, (H + 0.034) / 2, 0), o)); p.add(peca(new RoundedBoxGeometry(L + 0.09, 0.04, 0.06, 3, 0.006).translate(0, H + 0.03, 0), o));
+    const luz = new THREE.MeshBasicMaterial({ color: 0xfff3cf, toneMapped: false }), claro = peca(new THREE.PlaneGeometry(L, H).translate(0, H / 2, -0.026), luz), tapete = new THREE.MeshBasicMaterial({ color: 0xffe2a0, transparent: true, opacity: 0, depthWrite: false, toneMapped: false, map: clarao(), blending: THREE.AdditiveBlending }), noChao = peca(new THREE.PlaneGeometry(0.46, 0.62).rotateX(-Math.PI / 2).translate(0, 0.006, 0.16), tapete, 1); p.add(claro, noChao);
+    folha.position.set((-s * L) / 2, 0, 0.006); const meio = (s * L) / 2; /* dobradiça do lado de dentro: aberta, a folha não passa por cima do muro */ folha.add(peca(new RoundedBoxGeometry(L - 0.004, H - 0.004, 0.022, 3, 0.004).translate(meio, H / 2, 0), couro)); for (const z of [1, -1]) for (const [w, h, y] of [[0.175, 0.32, 0.39], [0.175, 0.13, 0.12]]) { const m = peca(relevo(w, h), o); m.position.set(meio, y, z * 0.012); if (z < 0) m.rotation.y = Math.PI; folha.add(m); }
+    for (const z of [1, -1]) folha.add(peca(new THREE.SphereGeometry(0.014, 18, 12).translate(s * (L - 0.026), 0.27, z * 0.03), o)); p.add(folha); g.add(p); return { s, p, folha, tapete, claro }; });
+  // o homem
+  const homem = scene.clone(), malha = (() => { let m!: THREE.Mesh; homem.traverse((x) => { if ((x as THREE.Mesh).isMesh) m = x as THREE.Mesh; }); return m; })(), pele = prateado({ transparent: true, roughness: 0.36, envMapIntensity: 1.3 }), K = 0.54 / 1.744; malha.material = pele; malha.raycast = () => {}; malha.renderOrder = 0.5; malha.frustumCulled = false; const corpo = new THREE.Group(); corpo.add(homem); g.add(corpo);
+  g.position.y = -0.36; const inclina = new THREE.Group(); inclina.add(g); g.rotation.x = 0.36;
+  const VEZ = 11, anda = (t: number) => { const c = (t / VEZ) % 2, i = Math.floor(c), k = (c - i) * VEZ, s = i ? 1 : -1, para = Math.PI + s * -MEIO, vira = Math.PI + s * 0.55 * suave(0.8, 1.7, k) * (1 - suave(2.4, 3.3, k)) + (para - Math.PI) * suave(2.4, 3.3, k); // olha uma, olha a outra, decide
+    const vai = Math.min(1, Math.max(0, (k - 4) / 3.2)), foi = vai * vai * (3 - 2 * vai) * 0.35 + vai * 0.65, dist = foi * (LONGE + 0.03), entrou = suave(0.93, 1, vai), volta = suave(9.6, 10.6, k), naPorta = vai > 0 && vai < 1, aberta = suave(3.2, 4.4, k) * (1 - suave(7.5, 8.6, k));
+    if (k < 9) { corpo.position.set(s * Math.sin(MEIO) * dist, 0.013, -Math.cos(MEIO) * dist); corpo.rotation.y = vira; pele.opacity = 1 - entrou; } else { corpo.position.set(0, 0.013, 0); corpo.rotation.y = Math.PI; pele.opacity = volta; } corpo.visible = pele.opacity > 0.01; corpo.scale.setScalar(K);
+    const f = malha.morphTargetInfluences!, passo = foi * 2 * 8, a = Math.floor(passo) % 8, r = passo - Math.floor(passo), forca = naPorta ? 0.72 * suave(0, 0.1, vai) * (1 - suave(0.94, 1, vai)) : 0; f.fill(0); f[a] += (1 - r) * forca; f[(a + 1) % 8] += r * forca;
+    for (const p of portas) { const q1 = p.s === s ? aberta : 0; p.folha.rotation.y = p.s * 1.45 * q1; p.claro.visible = q1 > 0.002; p.tapete.opacity = 0.75 * q1; }
+    limite.opacity = 0.15 + 0.75 * suave(2.4, 3.4, k) * (1 - suave(8, 9.5, k)) * (0.85 + 0.15 * Math.sin(t * 2.4)); };
+  return { g: inclina, anda };
+}
+
 const QUICA = 1.2, QUIQUES_ATE = 16; // segundos de cada quique; quiques até recomeçar
 /** Os três planos do negócio jurídico: a mesma escada de três degraus em três esferas; em cada uma, o SEU degrau é de ouro maciço e a esferinha SOBE até ele: quica duas vezes em cada degrau por onde passa e fica quicando no seu (ideia da "Ball Bouncing Down Stairs" do usuário).
     0 existência: aros se fecham nela (passa a existir); 1 validade: leva o aro do selo; 2 eficácia: no 3º, cada batida irradia ondas (produz efeitos). */
@@ -373,7 +411,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null) } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
+  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);
