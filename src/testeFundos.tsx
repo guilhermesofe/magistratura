@@ -31,7 +31,7 @@ function Teste() {
   const fundo = q.get("fundo"); if (fundo) obras.push({ chave: `galerias/${fundo}`, galeria: `galerias/${fundo.split("#")[0]}`, obra: fundo.split("#")[1], pagina: 9, y: 0, texto: "", cor: "#1f5fa8", numeros: nums[`galerias/${fundo}`] ?? [] }); // &fundo=empresarial-2-fundo%23200: quadro da parede do fundo
   return <div style={{ position: "fixed", right: 0, top: 0, width: 760, height: 900 }}><GaleriaPorDentro
     mapas={mapas} onMapa={(s, id, m) => setMapas((x) => ({ ...x, [s]: [...(x[s] ?? []).filter((y) => y.id !== id), ...(m ? [m] : [])] }))}
-    setas={setas} onSeta={(s, id, x) => setSetas((m) => comSetaLivre(m, s, id, x))} esferas={esferas} onEsfera={(s, id, e) => setEsferas((m) => comEsfera(m, s, id, e))} numerosDasEsferas={Object.fromEntries(Object.entries(nums).filter(([c]) => c.startsWith("esfera#")))}
+    setas={setas} onSeta={(s, id, x) => setSetas((m) => comSetaLivre(m, s, id, x))} esferas={esferas} onEsfera={(s, id, e) => setEsferas((m) => comEsfera(m, s, id, e))} numerosDasEsferas={Object.fromEntries(Object.entries(nums).filter(([c]) => /^(esfera|mapa)#/.test(c)))}
     afixar={afixando} focar={focar} adesivos={adesivos} onAdesivos={(c, l) => setAdesivos((m) => ({ ...m, [c]: l as never[] }))} titulos={titulos} onTitulo={(c, t) => setTitulos((m) => ({ ...m, [c]: t }))}
     celular={{ salas: async () => NO_DRIVE, mandar: async (s) => { NO_DRIVE.set(s.sala.id, s.sala); const w = window as unknown as { __salas?: unknown[] }; (w.__salas ??= []).push(s); } }}
     onAfixar={(chave, p) => { const n = (nums[chave]?.length ?? 0) + 1; setNums({ ...nums, [chave]: [...(nums[chave] ?? []), { n, p, texto: "" }] }); setFocar(`${chave}|${n}`); }}

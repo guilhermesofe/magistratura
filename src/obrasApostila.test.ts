@@ -24,7 +24,7 @@ describe("obras na apostila", () => {
   });
 });
 
-import { caminhoDoFio, corDaObra, proximoNumero } from "./obrasApostila";
+import { caminhoDoFio, chaveDoItem, corDaObra, fiosComLugar, itemDaChave, proximoNumero, seguinteNumero } from "./obrasApostila";
 describe("fios das obras", () => {
   it("cor fixa por obra", () => { expect(corDaObra("g#100")).toBe(corDaObra("g#100")); expect(corDaObra("g#100")).toMatch(/^#/); });
   it("próximo número", () => { expect(proximoNumero()).toBe(1); expect(proximoNumero([{ n: 2, p: [0, 0, 0], arquivo: "", pagina: 1, x: 0, y: 0 }])).toBe(3); });
@@ -93,4 +93,16 @@ describe("tom de cada número (regra do usuário, 23/12)", () => {
 });
 it("texto colado do navegador: as marcas invisíveis não viram !---->, e o que já ficou salvo é limpo", () => {
   expect(limparTextoNumero("Bens<!----> Móveis<!--StartFragment-->: ok<!---->")).toBe("Bens Móveis: ok"); expect(limparTextoNumero("excluído" + "!----&gt;".repeat(40) + ".")).toBe("excluído."); expect(limparTextoNumero("<style>p{color:red}</style>a &gt; b! -- c")).toBe("a &gt; b! -- c");
+});
+
+describe("números em balões e itens de mapa (usuário, 27/12)", () => {
+  const f = (n: number) => ({ n, p: [0, 0, 0] as [number, number, number], arquivo: "a", pagina: 1, x: 0, y: 0 });
+  it("a contagem e a cor são do mapa inteiro (ou da esfera inteira), não de cada balão", () => {
+    const fios = { "mapa#m1/a": [f(1)], "mapa#m1/b": [f(2)], "mapa#m2/a": [f(7)], "esfera#g#100/2": [f(1)], "esfera#g#100/2~i0": [f(2)] };
+    expect(seguinteNumero(fios, chaveDoItem("m1", "c"))).toBe(3); expect(seguinteNumero(fios, "mapa#m3/a")).toBe(1); expect(seguinteNumero(fios, "esfera#g#100/2~b1")).toBe(3); expect(seguinteNumero(fios, "g#100")).toBe(1);
+    expect(corDaObra("mapa#m1/a")).toBe(corDaObra("mapa#m1/b")); expect(corDaObra("esfera#g#100/2~i0")).toBe(corDaObra("esfera#g#100/2")); expect(itemDaChave("mapa#m1/a")).toEqual({ mapa: "m1", no: "a" }); expect(itemDaChave("g#100")).toBeNull();
+  });
+  it("item apagado: o número some da vista, sem ser apagado", () => {
+    const fios = { "mapa#m1/a": [f(1)], "mapa#m1/b": [f(2)], "g#100": [f(1)] }; expect(Object.keys(fiosComLugar(fios, (_m, no) => no === "a"))).toEqual(["mapa#m1/a", "g#100"]);
+  });
 });

@@ -67,8 +67,15 @@ export const chaveObra = (galeria: string, obra: string) => `${galeria}#${obra}`
 const CORES_FIO = ["#c0392b", "#2e86c1", "#27ae60", "#8e44ad", "#d35400", "#16a085", "#b7950b", "#c2185b", "#1f3a93", "#6d4c41", "#00838f", "#7cb342"];
 /** Cada obra tem a SUA cor (os números dela variam só no tom: tomDoNumero) e obras diferentes têm cores diferentes: a cor vem do número
  *  da obra na galeria (100, 200, …: uma centena por obra), deslocada pela galeria. */
+/** Números também se prendem a um item de mapa ("mapa#<mapa>/<item>") e às legendas e balões de uma esfera ("esfera#<id>~i0", "~b0"). A contagem e a cor são do mapa inteiro, ou da esfera inteira. */
+export const chaveDoItem = (mapa: string, no: string) => `mapa#${mapa}/${no}`;
+export const itemDaChave = (chave: string) => { const m = /^mapa#([^/]+)\/(.+)$/.exec(chave); return m && { mapa: m[1], no: m[2] }; };
+export const baseDaChave = (chave: string) => (chave.startsWith("mapa#") ? chave.split("/")[0] : chave.startsWith("esfera#") ? chave.split("~")[0] : chave);
+export const seguinteNumero = (fios: FiosPorObra, chave: string) => proximoNumero(Object.entries(fios).flatMap(([c, l]) => (baseDaChave(c) === baseDaChave(chave) ? l : [])));
+/** Os que ainda têm onde ficar: o item apagado do mapa leva o número da vista, e "Desfazer" traz os dois de volta. */
+export const fiosComLugar = (fios: FiosPorObra, existe: (mapa: string, no: string) => boolean): FiosPorObra => Object.fromEntries(Object.entries(fios).filter(([c]) => { const k = itemDaChave(c); return !k || existe(k.mapa, k.no); }));
 export function corDaObra(chave: string) {
-  const [gal, obra = ""] = chave.split("#");
+  const [gal, obra = ""] = baseDaChave(chave).split("#");
   let h = 0;
   for (const c of gal) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const n = Number(obra);
