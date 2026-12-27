@@ -97,6 +97,6 @@ for n, (a, k) in conta.items(): # mostra o passeio de cada trecho
     c = np.median(Q[a:a + k], 1); print(n, k, 'passeio', (np.ptp(c, 0) / comp).round(3))
 Q = (Q - [mx, chao, mz]) / comp
 for n, (a, k) in conta.items(): # deitado ou sentado, a pele encosta no chão, nunca passa dele
-    if n in ('senta', 'leao', 'convite', 'esticado', 'delado', 'barriga', 'rosca'): y = Q[a:a + k, :, 1]; Q[a:a + k, :, 1] = np.where(y < 0.02, 0.004 + 0.016 * np.exp((y - 0.02) / 0.016), y)
+    if n in ('senta', 'leao', 'convite', 'esticado', 'delado', 'barriga', 'rosca', 'lava', 'patinha', 'empe', 'pao', 'arco'): y = Q[a:a + k, :, 1]; Q[a:a + k, :, 1] = np.where(y < 0.02, 0.004 + 0.016 * np.exp((y - 0.02) / 0.016), y)
 print(nome, 'vértices', len(vi), 'tri', len(tri), 'quadros', len(Q), 'caixa', Q.min((0, 1)).round(2), Q.max((0, 1)).round(2))
 Q.astype('f4').tofile(f'{pasta}/{nome}.pos'); np.array(uv, 'f4').tofile(f'{pasta}/{nome}.uv'); np.array(tri, 'u4').tofile(f'{pasta}/{nome}.tri'); json.dump({'n': len(vi), 'trechos': conta}, open(f'{pasta}/{nome}.json', 'w'))
