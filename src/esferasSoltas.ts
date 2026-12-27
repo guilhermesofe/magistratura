@@ -11,7 +11,7 @@ export const GRUPOS: { nome: string; itens: Categoria[]; /** já no menu, à esp
   { nome: "Quanto ao critério de definição", itens: [{ s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }] },
   { nome: "Quanto ao polo da relação", itens: [{ s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }] },
   { nome: "Quanto à extensão do conceito", itens: [{ s: "armilar", nome: "Sentido amplo (lato sensu)" }, { s: "funil", nome: "Sentido estrito (stricto sensu)" }] },
-  { nome: "Quanto aos destinatários", itens: [], faltam: ["Geral", "Individual"] },
+  { nome: "Quanto aos destinatários", itens: [{ s: "geral", nome: "Geral (destinatários indeterminados)", curto: "Geral", detalhe: "alcança a todos" }, { s: "individual", nome: "Individual (destinatário determinado)", curto: "Individual", detalhe: "alvo específico" }] },
   { nome: "Quanto ao fato regulado", itens: [{ s: "abstrato", nome: "Sentido abstrato" }, { s: "concreto", nome: "Sentido concreto" }] },
   { nome: "Quanto à imperatividade", itens: [], faltam: ["Cogente (ordem pública)", "Dispositiva"] },
   { nome: "Grau de Liberdade do Agente", itens: [{ s: "vinculado", nome: "Ato vinculado" }, { s: "discricionario", nome: "Ato discricionário" }] },

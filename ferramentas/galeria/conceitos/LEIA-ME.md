@@ -8,3 +8,5 @@ Sketchfab, CC-BY 4.0; créditos completos em `public/modelos/CREDITOS.txt`. `fun
 
 - `paradox.glb`: "Paradox Abstract Art of Python", daydev, CC-BY 4.0, https://sketchfab.com/3d-models/paradox-abstract-art-of-python-e738d9649db5468f8ab25fa1e602b4f8. Símbolo de ABSTRATO. 99 quadrados de fio; o app refaz a mesma torção em ouro, sem usar o arquivo.
 - `bloco-de-concreto.glb`, `bloco-de-concreto-topo.glb` e `bloco-de-concreto-w.glb` (este ainda SEM USO, guardado para outro): FisherAssociates, CC-BY 4.0, https://sketchfab.com/FisherAssociatesPrecast. Símbolo de CONCRETO.
+- `farol.glb`: "Lighthouse", James Truhlar, CC-BY 4.0. Símbolo de GERAL.
+- `carta.glb`: "Letter Envelope", nicholas.flatt, CC-BY 4.0. Dela veio o movimento do símbolo de INDIVIDUAL; o texto em inglês e o selo de marca não foram usados.
