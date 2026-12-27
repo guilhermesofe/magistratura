@@ -8,12 +8,9 @@ Anotar abaixo: arquivo · origem/licença · em quais apostilas usar.
 |---|---|---|---|
 | vr_gallery.glb / vr-gallery.zip | Maxim Mavrichev · CC-BY-4.0 | sala | — |
 | vr_gallery_1.glb | Maxim Mavrichev · CC-BY-4.0 | sala | — |
-| vr_round_art_gallery.glb / vr-round-art-gallery.zip | Maxim Mavrichev · CC-BY-4.0 | sala redonda | — |
 | vr_gallery (1).glb | Andrey 3D · CC-BY-4.0 | sala | — |
 | vr_art_gallery_01.glb | D86 · CC-BY-4.0 | sala | — |
 | gallery_round_flatfloor_baked.glb (165 MB) | Elin · CC-BY-4.0 | sala redonda | — |
-| vr_exhibition_gallery_baked.glb | ida61xq · CC-BY-4.0 | sala | — |
-| display_room_sky.glb | Hynix · CC-BY-4.0 | sala | — |
 | louvre_scene.glb | Dessertfox · CC-BY-4.0 | sala (referência do corredor) | — |
 | vr-modern-gallery-room.zip (FBX) | sem dados no arquivo | sala | — |
 | art-museum-vr.zip (FBX, 100 MB) | sem dados no arquivo | museu clássico | — |

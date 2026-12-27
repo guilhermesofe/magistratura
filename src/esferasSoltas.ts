@@ -23,6 +23,14 @@ export const CATEGORIAS: Categoria[] = GRUPOS.flatMap((g) => g.itens);
 /** Nomes que mudaram: a esfera posta antes, com o nome que veio do botão, passa a mostrar o novo. */
 const NOVO_NOME: Record<string, string> = { "Sentido lato": "Sentido amplo (lato sensu)", "Sentido estrito": "Sentido estrito (stricto sensu)", Abstrato: "Sentido abstrato", Concreto: "Sentido concreto" };
 export const RAIOS = [0.16, 0.22, 0.3, 0.36, 0.44, 0.54, 0.66, 0.8, 1];
+/** As que já vêm na sala, por estilo dela. Estas ficavam em volta de "A Condição Humana", tirada a pedido do usuário (27/12): continuam no mesmo lugar e com o mesmo id, para não perder o que ele mudou nelas nem os números presos nelas. */
+export const DA_SALA: Record<string, EsferaSolta[]> = { incidencia: [
+  { id: "galerias/tributario-2#100/0", s: "escudo", t: "Exclui multa e juros · art. 100", p: [6.66, 2.7, -10.75], r: 0.34, alt: 2.7 },
+  { id: "galerias/tributario-2#100/1", s: "ampulheta", t: "30 dias · art. 103, II", p: [6.66, 1.5, -10.3], r: 0.36, alt: 1.5 },
+  { id: "galerias/tributario-2#100/2", s: "escada", t: "Integração · art. 108", itens: ["Analogia", "Princ. tributários", "Princ. públicos", "Equidade"], p: [6.66, 1.55, -5.8], r: 0.44, alt: 1.55 },
+  { id: "galerias/tributario-2#100/3", s: "balanca", t: "In dubio pro reo · art. 112", p: [6.66, 2.9, -5.85], r: 0.38, alt: 2.9 },
+  { id: "galerias/tributario-2#100/4", s: "interpretacao", t: "Literal · art. 111", p: [6.66, 2.3, -4.3], r: 0.46, alt: 2.3 },
+] };
 /** Nome da esfera entre as obras: é por ele que os números e as setas se prendem nela. */
 export const chaveDaEsfera = (id: string) => `esfera#${id}`;
 /** As da obra, com o que o usuário mudou nelas, e as dele. */

@@ -29,7 +29,7 @@ import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { fazerEsfera, lerEsferas, lugarDaEsfera } from "../esferas";
 import { MenuDeCategorias } from "./MenuDeCategorias";
-import { type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
+import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -1006,6 +1006,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, est }: Sala, i: number) { return new Promise<void>((chegou) => {
     let feitas = 0; const molduraUsadas: string[] = [];
+    if (DA_SALA[est] && !daObra.has(i)) { daObra.set(i, [...DA_SALA[est]]); fazerEsferas(); }
     if (!ordem.length) chegou(); // sala vazia
     if (ordem.length) setCarregando((c) => ({ ...c, [i]: { t: ordem.length, f: 0 } }));
     ordem.forEach((o) => { const mural = doFundo(o), idx = mural ? 0 : ordem.filter((x) => !doFundo(x)).indexOf(o); // o do fundo não gasta lugar nas paredes dos lados

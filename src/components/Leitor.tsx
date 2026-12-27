@@ -222,6 +222,9 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
         await salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {});
         await salvarPreferencia("obra.fios.limpos.v1", "1").catch(() => {});
       }
+      // uma vez só (pedido do usuário, 27/12): saiu "A Condição Humana", de Magritte, com os números dela; cópia em "obra.fios.magritte"
+      const saiu = "galerias/tributario-2#100", { [saiu]: dela, ...resto } = f;
+      if (dela?.length) { const copiou = await salvarPreferencia("obra.fios.magritte", JSON.stringify(dela)).then(() => true, () => false); if (copiou) { f = resto; await salvarPreferencia(CHAVE_FIOS, JSON.stringify(f)).catch(() => {}); } }
       setFios(f); setFiosLidos(true);
     }).catch(() => {});
   }, []);

@@ -12,4 +12,3 @@ Sketchfab, CC-BY 4.0; créditos completos em `public/modelos/CREDITOS.txt`. `fun
 - `carta.glb`: "Letter Envelope", nicholas.flatt, CC-BY 4.0. Dela veio o movimento do símbolo de INDIVIDUAL; o texto em inglês e o selo de marca não foram usados.
 - `livro-acorrentado.glb`: "Chained (medieval) library book", Andy Woodhead, CC-BY 4.0. Símbolo de COGENTE.
 - `aperto-de-maos.glb`: "Handshake - Ramadhan Series", Without texture 3d, CC-BY 4.0. Símbolo de DISPOSITIVA.
-- `luvas-de-drones.glb`: "Boxing gloves handshake – Drotek Drone Show", droneshow.gallery, CC-BY 4.0, https://sketchfab.com/3d-models/boxing-gloves-handshake-drotek-drone-show-bdba8008e3f248baa89fe6b89cca3d62. Pontos de luz animados. SEM USO, guardado para outra cena.
