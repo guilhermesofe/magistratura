@@ -7,6 +7,7 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | pisco | robin__bird.glb | Assets_Animated | CC-BY |
 | martim | bird_animations_alex.glb | dunglcp | CC-BY |
 | beija | lowpoly_humming-bird_animated.glb | alexi.smnd | CC-BY |
+| laranja (só pousado) | bird-orange.zip | Wen Yeh | CC-BY-NC-SA |
 | bando | bird.glb | Blender Artist | CC-BY |
 | dodo | dodo__extinct_bird.glb | BlueMesh | CC-BY |
 | azul | animated_butterfly.glb | Artistic_side | CC-BY |
@@ -25,3 +26,5 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | **urna-rosas** | giardino-urn-roses.zip | **desconhecido** | **conferir com o usuário** |
 
 Não usar enquanto o repositório for público: birds.glb, barn-owl.zip, simple_urban_drain.glb (Sketchfab Standard).
+
+Vistos e não usados: bird_fly.glb (domayor; chega com partes soltas), eastern-blue-bird.zip (só pousado e sem autor/licença: falta o link), kingfisher.zip (é o mesmo pássaro do martim), realistic_common_quail (sem animação).

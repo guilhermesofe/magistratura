@@ -1,5 +1,6 @@
 # Passagem — Galerias (21/12, tarde)
 
+- **27/12, vasos e aves:** pedra e cor das flores por sala (`PEDRA`, `ROSAS`, `vasoDaSala` em `src/habitantes.ts`; a cor é trocada no shader de `porUrna`). `porBando` aceita `ave` (martim, pisco). Laranja: só pousado, no jardim. Pássaro atrás de vidro pousa perto da janela.
 - **27/12, tetos do Administrativo:** um desenho de caixas por sala em `src/tetosDeMadeira.ts` (`TETO_DA_SALA` em `salasNogueira.ts`). O usuário disse que OUTRAS salas também se parecem: levantar quais (Constitucional é a principal suspeita) e diferenciar. Cores das salas: aprovadas.
 - **27/12, jardim novo, bichos e vasos:** jardim da Sala 5 do Administrativo refeito em `src/jardimClassico.ts`. Bichos: `src/bichoForma.ts` (malha com os quadros da animação), `src/bichos.ts` (a vida deles, testada), `src/habitantes.ts` (quem mora onde, vasos e pousos); ligados em `habitar(i)` na GaleriaPorDentro, só andam em sala visível. Conversão: `scripts/bichos.py` + `scripts/bichos.mjs`. Créditos em `docs/creditos-modelos.md`.
   - Cânion do Tributário povoado (`povoarCanion` e `bandoDaJanela` em `src/habitantes.ts`). PRÓXIMO: o PET que acompanha o usuário por todas as salas, um por matéria (ele vai enviar os modelos; preferir com animação de andar e parado).
