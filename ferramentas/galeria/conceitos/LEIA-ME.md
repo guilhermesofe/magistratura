@@ -5,3 +5,5 @@ Sketchfab, CC-BY 4.0; créditos completos em `public/modelos/CREDITOS.txt`. `fun
 `dama-da-justica.zip`: jurisprudência; uso permitido, conferido pelo usuário em 27/12; o arquivo veio sem o nome do autor.
 
 `placa-de-setas.glb` (wallstreetgoat, CC-BY 4.0): efeitos ex tunc, ex nunc e modulação.
+
+- `paradox.glb`: "Paradox Abstract Art of Python", daydev, CC-BY 4.0, https://sketchfab.com/3d-models/paradox-abstract-art-of-python-e738d9649db5468f8ab25fa1e602b4f8. Símbolo de ABSTRATO. 99 quadrados de fio; o app refaz a mesma torção em ouro, sem usar o arquivo.

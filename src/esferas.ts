@@ -1,5 +1,5 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
-// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói; sentido lato = esfera armilar, tudo girando; sentido estrito = funil de que sai uma só esfera; planos da existência, validade e eficácia = escada de três degraus.
+// de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = camadas de ouro em volta do núcleo (o conteúdo), antes bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói; sentido lato = esfera armilar, tudo girando; sentido estrito = funil de que sai uma só esfera; planos da existência, validade e eficácia = escada de três degraus.
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -9,7 +9,7 @@ import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "vinculado", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "vinculado", "abstrato", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -195,19 +195,30 @@ async function interpretacao() {
   return { g, anda };
 }
 
-let bolinhasDele: Promise<[number, number, number, number][]> | null = null;
-const JUNTA = 32; // segundos: a matéria solta se junta, forma o corpo, gira e se solta
-/** Sentido material: 128 bolinhas de matéria que se juntam num corpo (lugar e tamanho de cada uma: "Quantum leap", do usuário, em salas/materia.json). Desenhadas em dois grupos, ouro e cristal: leve. */
-async function materia() {
-  bolinhasDele ??= fetch("/galerias/salas/materia.json").then((r) => r.json()); bolinhasDele.catch(() => { bolinhasDele = null; });
-  const lugares = await bolinhasDele, g = new THREE.Group(), w = new THREE.Matrix4(), v = new THREE.Vector3(), longe = new THREE.Vector3(), eixo = new THREE.Vector3(0, 1, 0);
-  const bolas = lugares.map(([x, y, z, r], i) => { const a = i * 2.39996, h = 1 - (2 * i + 1) / lugares.length, q = Math.sqrt(1 - h * h), R = 0.5 + 0.2 * ((i * 0.618) % 1); // solta: espalhada por igual na esfera de vidro
-    return { p: new THREE.Vector3(x, y, z), r, solta: new THREE.Vector3(Math.cos(a) * q * R, h * R, Math.sin(a) * q * R), atraso: ((i * 0.7549) % 1) * 0.14, giro: 0.5 + ((i * 0.5698) % 1) * 0.6 }; });
-  const cristal = vidro(0xffe9c4, 0.2, 0.9, { emissive: 0xffd99a, emissiveIntensity: 0.4 }), forma = new THREE.SphereGeometry(1, 24, 16), grupos = [false, true].map((c) => { const l = bolas.filter((_, i) => (i % 2 === 1) === c), m = new THREE.InstancedMesh(forma, c ? cristal : ouro(), l.length); m.renderOrder = c ? 1 : 0; m.frustumCulled = false; g.add(m); return { l, m }; });
-  const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
-  const anda = (t: number) => { const f = (t % JUNTA) / JUNTA; g.rotation.y = t * 0.22;
-    for (const { l, m } of grupos) { l.forEach((b, i) => { const j = passa(b.atraso, 0.24 + b.atraso, f) * (1 - passa(0.78 + b.atraso * 0.5, 0.92 + b.atraso * 0.5, f)); longe.copy(b.solta).applyAxisAngle(eixo, t * 0.12 * b.giro + (1 - j) * 0.4); longe.y += 0.02 * Math.sin(t * 0.9 * b.giro + i);
-      v.copy(b.p).multiplyScalar(1 + 0.025 * Math.sin(t * 0.8)).applyAxisAngle(eixo, (1 - j) * 1.6).lerp(longe, 1 - j); const r = b.r * (0.42 + 0.58 * j); m.setMatrixAt(i, w.makeScale(r, r, r).setPosition(v)); }); m.instanceMatrix.needsUpdate = true; } };
+let cascaDele: Promise<GLTF> | null = null;
+/** Sentido material (27/12, "Abstract Core" do usuário; antes eram as bolinhas): camadas de ouro, uma dentro da outra, abertas para quem olha, girando cada uma no seu tempo; no fundo de todas, aceso, o núcleo: o CONTEÚDO, a substância.
+    A luz sai do núcleo e corre pelas camadas. Uma casca só (scripts/nucleo.mjs), repetida em tamanhos diferentes. */
+async function materia(): Promise<Animado> {
+  cascaDele ??= new GLTFLoader().loadAsync("/galerias/salas/nucleo.glb"); cascaDele.catch(() => { cascaDele = null; });
+  let forma!: THREE.BufferGeometry; (await cascaDele).scene.traverse((x) => { if ((x as THREE.Mesh).isMesh) forma = (x as THREE.Mesh).geometry; });
+  const g = new THREE.Group(), todo = new THREE.Group(), QUANTAS = 14, FORA = 0.8, DENTRO = 0.27; g.add(todo); todo.rotation.set(0.2, Math.PI + 0.42, 0, "YXZ");
+  const camadas = Array.from({ length: QUANTAS }, (_, i) => { const m = ouro({ roughness: 0.26, emissive: 0xffa62e, emissiveIntensity: 0 }), c = peca(forma, m), k = i / (QUANTAS - 1); c.scale.setScalar(FORA + (DENTRO - FORA) * k); todo.add(c); return { c, m, k }; });
+  const miolo = new THREE.MeshStandardMaterial({ color: 0xffc56b, roughness: 0.45, emissive: 0xffb04a, emissiveIntensity: 0.42 }), nucleo = peca(new THREE.SphereGeometry(0.17, 40, 28), miolo), halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: clarao(), color: 0xffa648, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.raycast = () => {}; halo.renderOrder = 2; todo.add(nucleo, halo);
+  const anda = (t: number) => { const pulso = 0.5 + 0.5 * Math.sin(t * 1.1); nucleo.scale.setScalar(1 + 0.06 * pulso); halo.scale.setScalar(0.72 + 0.08 * pulso); (halo.material as THREE.SpriteMaterial).opacity = 0.2 + 0.1 * pulso; // luz suave: "o núcleo brilha muito" (usuário)
+    for (const { c, m, k } of camadas) { const o = t * 0.35 - (1 - k) * 2.6; c.rotation.set(0.1 * k * Math.sin(o), 0.1 * k * Math.cos(o * 0.8), k * (4.6 + t * 0.42)); // as de dentro giram mais, como no modelo
+      m.emissiveIntensity = 0.02 + 0.12 * k * k + 0.08 * Math.max(0, Math.sin(t * 1.1 - (1 - k) * 3.2)) ** 3; } };
+  return { g, anda };
+}
+
+/** Abstrato (27/12, "Paradox" do usuário): quadrados de fio de ouro, um dentro do outro, cada um torcido um pouco mais que o anterior: no modelo são 99, +5° de volta e −4,1° no próprio plano a cada um. Começam chapados,
+    um desenho simples, e se torcem até virar a figura que não existe no mundo: do concreto ao abstrato, e de volta. O fio do modelo sumia na parede: aqui é mais grosso, com menos quadrados e a mesma torção no total. */
+async function abstrato(): Promise<Animado> {
+  const g = new THREE.Group(), N = 84, FIO = 0.0038, LADO = 0.6, m = ouro({ roughness: 0.22, emissive: 0xffdf9c, emissiveIntensity: 0.12 }), fios = new THREE.InstancedMesh(new THREE.CylinderGeometry(FIO, FIO, 1, 6), m, N * 4); fios.raycast = () => {}; fios.frustumCulled = false; g.add(fios);
+  const cor = new THREE.Color(), escuro = new THREE.Color(0xe9dcc4), claro = new THREE.Color(0xffffff); for (let i = 0; i < N * 4; i++) fios.setColorAt(i, cor.lerpColors(claro, escuro, Math.floor(i / 4) / N));
+  const plano = new THREE.Matrix4(), giro = new THREE.Matrix4(), barra = new THREE.Matrix4(), q = [0, 1, 2, 3].map((k) => new THREE.Matrix4().makeRotationZ((k * Math.PI) / 2));
+  const anda = (t: number) => { const f = (t % 26) / 26, torce = 0.04 + 0.96 * suave(0.03, 0.42, f) * (1 - suave(0.72, 0.99, f)); g.rotation.y = 0.35 * Math.sin(t * 0.16);
+    for (let i = 0; i < N; i++) { const k = (i + 1) / N, h = LADO * k; plano.makeRotationY(torce * k * 8.64 + 0.05 * Math.sin(t * 0.5 - k * 4)).multiply(giro.makeRotationZ(-torce * k * 7.08));
+      for (let b = 0; b < 4; b++) { barra.makeScale(1, 2 * (h + FIO), 1).setPosition(h, 0, 0).premultiply(q[b]).premultiply(plano); fios.setMatrixAt(i * 4 + b, barra); } } fios.instanceMatrix.needsUpdate = true; };
   return { g, anda };
 }
 
@@ -424,7 +435,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario, vinculado: () => discricionario(true) } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
+  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario, vinculado: () => discricionario(true), abstrato } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);

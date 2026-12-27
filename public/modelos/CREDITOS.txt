@@ -84,3 +84,6 @@ Dama da Justiça (esfera "Jurisprudência") — "Lady Justice", escultura feita 
 Efeitos (ex tunc, ex nunc, modulação): ideia de "Wooden Signpost / Direction Sign - Low Poly", wallstreetgoat (https://sketchfab.com/wallstreetgoat), https://sketchfab.com/3d-models/wooden-signpost-direction-sign-low-poly-670131fbf770479187b6ebb15488ee72 — CC-BY 4.0; a placa de ouro, a linha do tempo e o movimento são do app.
 
 Atos discricionário e vinculado: `galerias/salas/homem-que-escolhe.glb`, feito por scripts/homem-que-escolhe.py a partir da malha do MakeHuman (CC0); portais, caminhos e muro são do app (ideia de uma imagem mostrada pelo usuário, que não foi usada).
+
+Sentido material: "Abstract Core", deslancer, CC-BY 4.0, https://sketchfab.com/3d-models/abstract-core-9f8584b1917d47f2ad14d65469b48f44 (uma casca enxuta em `galerias/salas/nucleo.glb`, por scripts/nucleo.mjs).
+Abstrato: refeito no app a partir de "Paradox Abstract Art of Python", daydev, CC-BY 4.0, https://sketchfab.com/3d-models/paradox-abstract-art-of-python-e738d9649db5468f8ab25fa1e602b4f8.
