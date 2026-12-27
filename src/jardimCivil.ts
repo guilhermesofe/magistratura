@@ -18,7 +18,8 @@ export class Jardineiro {
   private r(a: number, b: number) { return a + (b - a) * this.sorte(); }
   /** Cartão com um dos desenhos do atlas (k: 0 agulhas, 1 folhas, 2 samambaia). */
   private cartao(c: THREE.Vector3, u: THREE.Vector3, v: THREE.Vector3, k: number, claro: [number, number], tom: V3 = [1, 1, 1]) {
-    const q = ([[-1, -1], [1, -1], [1, 1], [-1, 1]] as const).map(([i, j]) => c.clone().addScaledVector(u, i).addScaledVector(v, j)), [x0, x1, z0, z1] = this.cerca; if (this.deFora ? q.some((e) => e.x > x0 && e.x < x1 && e.z > z0 && e.z < z1) : q.some((e) => e.x < x0 || e.x > x1 || e.z < z0 || e.z > z1)) return;
+    const dobra = u.clone().cross(v).normalize().multiplyScalar(k === 2 ? 0 : -0.36 * u.length()); // dobrado na diagonal, como folha de verdade: visto de lado ainda tem forma, e não custa nenhum triângulo
+    const q = ([[-1, -1], [1, -1], [1, 1], [-1, 1]] as const).map(([i, j]) => c.clone().addScaledVector(u, i).addScaledVector(v, j).addScaledVector(dobra, i * j)), [x0, x1, z0, z1] = this.cerca; if (this.deFora ? q.some((e) => e.x > x0 && e.x < x1 && e.z > z0 && e.z < z1) : q.some((e) => e.x < x0 || e.x > x1 || e.z < z0 || e.z > z1)) return;
     const du = k === 1 ? 0.5 : 0, dv = k === 2 ? 0 : 0.5, a = this.planta;
     for (const i of [0, 1, 2, 0, 2, 3]) { a.p.push(...q[i].toArray()); a.u.push(du + (i === 1 || i === 2 ? 0.497 : 0.003), dv + (i > 1 ? 0.497 : 0.003)); const l = claro[i > 1 ? 1 : 0]; a.c.push(l * tom[0], l * tom[1], l * tom[2]); }
   }
@@ -123,6 +124,11 @@ export class Jardineiro {
     if (this.pes.length) { const m = new THREE.Group(); void plantarPes(m, this.pes, sorteio(this.pes.length * 7 + 3), this.terraEm).then(() => g.add(m)); g.userData.mudas = m.userData.mudas; }
     for (const [nome, a] of [["planta", this.planta], ["pedraDoJardim", this.pedra], ["musgo", this.musgo]] as const) { if (!a.p.length) continue; const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(a.p, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(a.u, 2)); geo.setAttribute("color", new THREE.Float32BufferAttribute(a.c, 3)); if ("n" in a) geo.setAttribute("lado", new THREE.Float32BufferAttribute(a.n, 3)); const m = new THREE.Mesh(geo, mats[nome] as THREE.Material); m.name = `jardim-${nome}`; g.add(m); }
   }
+}
+/** O cartão de folhas visto quase de lado vira uma risca de pontinhos soltos: ali ele se desfaz. Vale só para as folhas da árvore (canto de cima, à direita, do desenho). */
+export function folhaDeLado(m: THREE.MeshBasicMaterial) {
+  m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying vec3 vDaVista;").replace("#include <project_vertex>", "#include <project_vertex>\nvDaVista = mvPosition.xyz;");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vDaVista;").replace("#include <alphatest_fragment>", "if (vMapUv.x > 0.5 && vMapUv.y > 0.5) diffuseColor.a *= smoothstep(0.1, 0.32, abs(dot(normalize(cross(dFdx(vDaVista), dFdy(vDaVista))), normalize(vDaVista))));\n#include <alphatest_fragment>"); }; m.customProgramCacheKey = () => "folhaDeLado"; return m;
 }
 /** A foto da pedra envolve pelos três lados (nunca estica), com o mesmo grão repetido miúdo para quem chega perto. */
 export function pedraInteira(m: THREE.MeshBasicMaterial) {

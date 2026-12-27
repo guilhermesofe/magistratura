@@ -49,6 +49,12 @@ export function guardaDeVidro(p: Pedreiro, a: V3, b: V3, alto = 1.02, passo = 1.
   const n = Math.max(1, Math.round(Math.hypot(b[0] - a[0], b[2] - a[2]) / passo)), em = (t: number, h: number): V3 => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t + h, a[2] + (b[2] - a[2]) * t], lado: V3 = Math.abs(b[0] - a[0]) > Math.abs(b[2] - a[2]) ? [0, 0, 1] : [1, 0, 0];
   p.poly("vidro", [em(0, 0.02), em(1, 0.02), em(1, alto), em(0, alto)], lado); for (let k = 0; k <= n; k++) p.barra("bronzeC", em(k / n, 0), em(k / n, alto), 0.022, 0.022); p.barra("cobre", em(0, alto + 0.02), em(1, alto + 0.02), 0.07, 0.045);
 }
+/** Corrimão preso na parede: suportes de bronze a cada metro e pouco, e as duas pontas entram na parede. px: o x da parede. */
+export function corrimao(p: Pedreiro, a: V3, b: V3, px: number, l = 0.05) {
+  p.barra("cobre", a, b, l, l); const n = Math.max(1, Math.round(Math.hypot(b[1] - a[1], b[2] - a[2]) / 1.15)), em = (t: number, dy = 0): V3 => [a[0], a[1] + (b[1] - a[1]) * t + dy, a[2] + (b[2] - a[2]) * t], na = ([, y, z]: V3): V3 => [px, y, z];
+  for (const q of [a, b]) p.barra("cobre", [q[0] + Math.sign(a[0] - px) * (l / 2), q[1], q[2]], na(q), l, l);
+  for (let k = 0; k < n; k++) { const t = (k + 0.5) / n, c = em(t, -0.075), s = Math.sign(a[0] - px); p.barra("bronzeC", em(t, -l / 2), c, 0.016, 0.016); p.barra("bronzeC", [c[0] + s * 0.008, c[1], c[2]], na(c), 0.016, 0.016); p.barra("bronzeC", na(c), [px + s * 0.008, c[1], c[2]], 0.06, 0.06); }
+}
 /** Água rasa sobre seixos: ondinha leve, o céu e o muro claro refletidos de raspão. */
 export function aguaClara(paraSala: { value: THREE.Matrix4 }, seixo: THREE.Texture, ondas: THREE.Texture) {
   const m = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { paraSala, seixo: { value: seixo }, ondas: { value: ondas }, tempo: { value: 0 } },

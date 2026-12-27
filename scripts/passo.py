@@ -58,21 +58,22 @@ PATAS = {}
 for pata in LADO:
     n = ('Hip', 'Knee1', 'Knee2', 'Ankle') if 'Hind' in pata else ('Hip', 'Knee', 'Ankle', 'Ball'); J = [acha(pata, q) for q in n]; PATAS[pata] = (J, [onde(b) for b in J])
 alt = PATAS['l_Hind'][1][0].y; suave = lambda x: x * x * (3 - 2 * x) # metade do passo para cada lado do quadril
-raiz = acha('ROOT')
-CAO = 'cao' in sys.argv # cachorro não pisa como gato: corpo alto, perna quase esticada no apoio, passada curta, pata baixa e pouco dobrada
-MODOS = (('passo', 0.62, LADO, alt * 0.46, 0.012, 0.008, 0.075), ('trote', 0.46, DIAGONAL, alt * 0.6, 0.025, -0.018, 0.1)) if CAO else (('passo', 0.64, LADO, alt * 0.62, 0.055, 0.012, 0.13), ('trote', 0.42, DIAGONAL, alt * 0.78, 0.075, -0.025, 0.15))
-DOBRA = 0.55 if CAO else 1 # quanto o calcanhar e os dedos dobram
+raiz = acha('ROOT'); print('alt', alt, {k: (round((v[1][0].x - v[1][3].x) / alt, 2), round(v[1][0].y / alt, 2)) for k, v in PATAS.items()})
+CAO = 'cao' in sys.argv # cachorro não pisa como gato: corpo alto, perna quase esticada no apoio, passada aberta e solta, a cabeça acompanha
+MODOS = (('passo', 0.62, {'l_Hind': 0, 'l_Front': 0.21, 'r_Hind': 0.5, 'r_Front': 0.71}, alt * 0.72, 0.035, 0.012, 0.12), ('trote', 0.45, DIAGONAL, alt * 0.86, 0.045, -0.025, 0.17)) if CAO else (('passo', 0.64, LADO, alt * 0.62, 0.055, 0.012, 0.13), ('trote', 0.42, DIAGONAL, alt * 0.78, 0.075, -0.025, 0.15))
+DOBRA = 0.8 if CAO else 1 # quanto o calcanhar e os dedos dobram
 for nome_, APOIO, FASE, PASSADA, baixa, balanca, sobe in MODOS:
     ac = bpy.data.actions.new(nome_); ac.use_fake_user = True; a.animation_data.action = ac
     for f in range(N + 1):
         for b in a.pose.bones: b.matrix_basis = local[b.name]
         bpy.context.view_layer.update(); T = 2 * math.pi * f / N
         m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + balanca * math.cos(2 * T)))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
-        gira(acha('Spine_02'), 0.03 * math.sin(T), (0, 0, 1)); gira(acha('Neck_01'), 0.04 * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * math.sin(2 * T))
+        gira(acha('Spine_02'), 0.03 * math.sin(T), (0, 0, 1)); C = 1.9 if CAO else 1; gira(acha('Neck_01'), 0.04 * C * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * C * math.sin(2 * T))
         for k, n in enumerate(('Tail_01_02', 'Tail_01_03', 'Tail_01_04')):
             c = acha(n); c and gira(c, 0.13 * math.sin(T - k * 0.7), (0, 0, 1))
         for pata, fase in FASE.items():
             u = (f / N + fase) % 1; J, R = PATAS[pata]; tras = 'Hind' in pata; solta = 0.38 if tras and nome_ == 'trote' else 0.55; h = PASSADA / 2; y0 = R[3].x + ((-alt * 0.06 if nome_ == 'trote' else 0) if tras else alt * 0.02)
+            if CAO: y0 += 0.65 * (R[0].x + alt * (0.1 if tras else 0.0) - R[3].x) # a passada fica centrada debaixo do quadril e do ombro, e não atrás do corpo
             if u < APOIO: # apoiada: anda para trás na velocidade do chão; no fim o calcanhar sobe e a ponta fica
                 s = u / APOIO; dy, dz, calc = h * (2 * s - 1), 0, solta * suave(max(0, (s - 0.7) / 0.3)); pe = calc
             else: # no ar: sai da ponta, dobra, estica à frente e chega chata

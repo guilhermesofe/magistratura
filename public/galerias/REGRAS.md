@@ -486,3 +486,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Plantas e flores
 - **Bem variadas e com flores**, em todas as matérias que têm jardim, cada canteiro com o seu conjunto (`src/mudas.ts`). Raiz sempre na terra ou no musgo, flor de tamanho natural, cor viva sem neon. Usar os modelos do usuário, com crédito. No Civil, até 40 mil triângulos de mudas por sala.
+- **Corrimão nunca solto no ar**: preso na parede por suportes, pontas entrando nela (`corrimao`). Só existe onde há parede ou guarda.
+- **Cachorro anda como cachorro** (`scripts/passo.py … cao`): passada aberta (0,72 da altura do quadril), centrada debaixo do corpo, a mão dobra ao subir, a cabeça acompanha; `passo` e `corre` medidos no modelo, para a pata não escorregar.
+- **Folha nunca é uma risca fina de lado**: o cartão de folhas é dobrado na diagonal (`cartao`) e o que fica de quina se desfaz (`folhaDeLado`).

@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import { Pedreiro, type V3 } from "./pedreiro";
 import { chaoPlano, n3 as f, perto, type LugarNovo, type SalaNova } from "./salaModelo";
-import { bancoDeCedro, folhaDeCobre, guardaDeVidro, lamina, LUZ_CIVIL, paredeComVao, pedestais, PORTA_CIVIL, pousa, redomaDoCeu, reflexoDaSala, tetoDeCedro } from "./salaCivilComum";
+import { bancoDeCedro, corrimao, folhaDeCobre, guardaDeVidro, lamina, LUZ_CIVIL, paredeComVao, pedestais, PORTA_CIVIL, pousa, redomaDoCeu, reflexoDaSala, tetoDeCedro } from "./salaCivilComum";
 import { Jardineiro, sorteio } from "./jardimCivil";
 import { bordaDaIlha, contorno, naAgua, pisoRecortado, ponteDeLajes, veuDagua } from "./ilhasCivil";
 
@@ -89,7 +89,8 @@ function escada(p: Pedreiro) {
   for (let k = 0; k < n; k++) { const s = s0 + k * d; p.caixa("piso", meio, x1, 0, e * (k + 1), -s1 - 0.01, -s, k); const t = s1 - k * d, y = meia + e * (k + 1); p.caixa("piso", x0, meio, y - 0.36, y, -t, -t + d, k + 20); }
   p.caixa("piso", x0, x1, meia - 0.3, meia, -b, -s1); p.caixa("piso", x0, -X, MZ.b, MZ.y, -s0, -a); p.caixa("piso", ESC.meio, -X, MZ.b, MZ.y, -s0, -s0 + 0.02);
   { const q = (s: number, h: number): V3 => [meio, h, -s]; for (const d of [-1, 1]) p.poly("marfim", [q(s0, 0), q(s1, 0), q(s1, meia + 0.05), q(s0, MZ.y + 0.05)], [d, 0, 0]); } // o muro entre os dois lances
-  p.barra("cobre", [x1 - 0.09, 0.95, -s0], [x1 - 0.09, meia + 0.95, -s1], 0.05, 0.05); p.barra("cobre", [meio + 0.09, 0.95, -s0], [meio + 0.09, meia + 0.95, -s1], 0.05, 0.05); p.barra("cobre", [x0 + 0.09, meia + 0.95, -s1], [x0 + 0.09, MZ.y + 0.95, -s0], 0.05, 0.05);
+  const ini = Math.max(s0, PIL[2][1] + 0.12), yi = 0.95 + (meia * (ini - s0)) / (s1 - s0); // na parede da direita, só começa onde há parede: antes disso é o vão da entrada
+  corrimao(p, [x1 - 0.09, yi, -ini], [x1 - 0.09, meia + 0.95, -s1], x1); corrimao(p, [meio + 0.09, 0.95, -s0 - 0.05], [meio + 0.09, meia + 0.95, -s1 + 0.05], meio); corrimao(p, [x0 + 0.09, meia + 0.95, -s1], [x0 + 0.09, MZ.y + 0.95, -s0], x0);
   guardaDeVidro(p, [meio, meia + 0.02, -s1], [meio, MZ.y + 0.02, -s0]); guardaDeVidro(p, [meio, MZ.y, -s0], [x1, MZ.y, -s0]); guardaDeVidro(p, [-X - 0.15, MZ.y, -s0], [-X - 0.15, MZ.y, -VAO_ESC.b]);
 }
 /** A parede da direita: pilares de terracota até o céu, panos lisos para as obras e, no alto, as lâminas de cedro. */

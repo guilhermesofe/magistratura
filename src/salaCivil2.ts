@@ -3,7 +3,7 @@
 import * as THREE from "three";
 import { Pedreiro, type V3 } from "./pedreiro";
 import { chaoPlano, n3 as f, perto, type LugarNovo, type SalaNova } from "./salaModelo";
-import { bancoDeCedro, folhaDeCobre, guardaDeVidro, lamina, LUZ_CIVIL, paredeComVao, pedestais, PORTA_CIVIL, pousa, reflexoDaSala, tetoDeCedro } from "./salaCivilComum";
+import { bancoDeCedro, corrimao, folhaDeCobre, guardaDeVidro, lamina, LUZ_CIVIL, paredeComVao, pedestais, PORTA_CIVIL, pousa, reflexoDaSala, tetoDeCedro } from "./salaCivilComum";
 import { Jardineiro, sorteio } from "./jardimCivil";
 import { bordaDaIlha, contorno, naAgua, pisoRecortado, ponteDeLajes, veuDagua, type P2 as Ponto } from "./ilhasCivil";
 
@@ -76,7 +76,7 @@ function patamares(p: Pedreiro) {
   for (const [x, d, y] of [[XD, D1, 0], [XD, D2, P2], [-XD, D2, P2]]) p.poly("bloco", [[x, y, -d], [x, y, -d - LANCE], [x, y + P2, -d - LANCE], [x, y + P2, -d]], [-x, 0, 0]);
   for (const [x, a, b, y] of [[-2.58, 4.3, 8.9, 0], [3.38, 17.6, D2, P2], [-1.68, 21.8, D2, P2], [-3, D2 + LANCE, 28.9, P3], [2.9, D2 + LANCE, 28.9, P3]]) p.caixa("cobreLiso", x, x + 0.085, y, y + 0.012, -b, -a);
   solido(p, "piso", -X, MURO.x0, RAMPA.s0, RAMPA.s1, [-0.1, -0.1], [0.001, P3]); solido(p, "terracota", MURO.x0, MURO.x1, RAMPA.s0 - 0.35, RAMPA.s1, [0, 0], [0.92, P3 + 0.92]); solido(p, "terracotaLisa", MURO.x0 - 0.015, MURO.x1 + 0.015, RAMPA.s0 - 0.37, RAMPA.s1 + 0.015, [0.92, P3 + 0.92], [0.98, P3 + 0.98]);
-  p.barra("cobre", [-X + 0.09, 0.92, -RAMPA.s0], [-X + 0.09, P3 + 0.92, -RAMPA.s1], 0.055, 0.055); p.barra("cobre", [MURO.x0 - 0.08, 0.72, -RAMPA.s0], [MURO.x0 - 0.08, P3 + 0.72, -RAMPA.s1], 0.05, 0.05);
+  corrimao(p, [-X + 0.09, 0.92, -RAMPA.s0], [-X + 0.09, P3 + 0.92, -RAMPA.s1], -X, 0.055); corrimao(p, [MURO.x0 - 0.08, 0.72, -RAMPA.s0], [MURO.x0 - 0.08, P3 + 0.72, -RAMPA.s1], MURO.x0);
   for (let k = 0; k < 8; k++) { const s = RAMPA.s0 + 0.5 + k * 2, y = naRampa(s) + 0.9; if (!NICHOS.some((n) => s > n.a && s < n.b && n.y < y)) p.caixa("cobre", -X, -X + 0.08, y - 0.02, y + 0.02, -s - 0.02, -s + 0.02); }
 }
 function laterais(p: Pedreiro) {
