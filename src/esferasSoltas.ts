@@ -13,7 +13,7 @@ export const GRUPOS: { nome: string; itens: Categoria[]; /** já no menu, à esp
   { nome: "Quanto à extensão do conceito", itens: [{ s: "armilar", nome: "Sentido amplo (lato sensu)" }, { s: "funil", nome: "Sentido estrito (stricto sensu)" }] },
   { nome: "Quanto aos destinatários", itens: [{ s: "geral", nome: "Geral (destinatários indeterminados)", curto: "Geral", detalhe: "alcança a todos" }, { s: "individual", nome: "Individual (destinatário determinado)", curto: "Individual", detalhe: "alvo específico" }] },
   { nome: "Quanto ao fato regulado", itens: [{ s: "abstrato", nome: "Sentido abstrato" }, { s: "concreto", nome: "Sentido concreto" }] },
-  { nome: "Quanto à imperatividade", itens: [], faltam: ["Cogente (ordem pública)", "Dispositiva"] },
+  { nome: "Quanto à imperatividade", itens: [{ s: "cogente", nome: "Cogente (ordem pública)", curto: "Cogente", detalhe: "ninguém afasta" }, { s: "dispositiva", nome: "Dispositiva (supletiva)", curto: "Dispositiva", detalhe: "vale no silêncio" }] },
   { nome: "Grau de Liberdade do Agente", itens: [{ s: "vinculado", nome: "Ato vinculado" }, { s: "discricionario", nome: "Ato discricionário" }] },
   { nome: "Planos (Escada Ponteana)", itens: [{ s: "existencia", nome: "Plano da existência", curto: "Existência" }, { s: "validade", nome: "Plano da validade", curto: "Validade" }, { s: "eficacia", nome: "Plano da eficácia", curto: "Eficácia" }] },
   { nome: "Efeitos Temporais & Prazos", itens: [{ s: "extunc", nome: "Efeitos ex tunc", curto: "Ex tunc" }, { s: "exnunc", nome: "Efeitos ex nunc", curto: "Ex nunc" }, { s: "modulacao", nome: "Modulação dos efeitos", curto: "Pro futuro (modulação)" }, { s: "ampulheta", nome: "Prazo" }] },

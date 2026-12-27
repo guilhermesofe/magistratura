@@ -92,3 +92,6 @@ Concreto: forma dos blocos (`galerias/salas/blocos.glb`, por scripts/blocos.py) 
 
 Geral: torre e rocha do farol (`galerias/salas/farol.glb`, adaptado por scripts/farol.py) de "Lighthouse", James Truhlar, CC-BY 4.0, https://sketchfab.com/3d-models/lighthouse-dba985a041bb4496ba46e940bfdcb0c8.
 Individual: movimento inspirado em "Letter Envelope", nicholas.flatt, CC-BY 4.0, https://sketchfab.com/3d-models/letter-envelope-a795aad99fd341ae957bda8eaf411903; envelope, lacre e texto feitos no app. Enviados pelo usuário.
+
+Cogente: livro (`galerias/salas/livro-trancado.glb`, adaptado por scripts/livro-trancado.py) de "Chained (medieval) library book", Andy Woodhead, CC-BY 4.0, https://sketchfab.com/3d-models/chained-medieval-library-book-8e4a74f2cb4c4101bb0cd843445ef23e; figuras feitas com MakeHuman (CC0).
+Dispositiva: mãos (`galerias/salas/aperto-de-maos.glb`, adaptadas por scripts/aperto-de-maos.py) de "Handshake - Ramadhan Series", Without texture 3d, CC-BY 4.0, https://sketchfab.com/3d-models/handshake-ramadhan-series-a784711be28440a1b0251cc21d904202. Enviados pelo usuário.

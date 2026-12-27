@@ -1,0 +1,15 @@
+<!-- grava os clipes das miniaturas do menu de categorias (ver gravar.sh) -->
+<canvas id="c"></canvas><script type="module">
+import * as T from "three"; import { fazerEsfera } from "/src/esferas.ts"; import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
+const L = 256, COL = 10, r = new T.WebGLRenderer({ canvas: c, preserveDrawingBuffer: true, antialias: true }); r.setScissorTest(true); r.toneMapping = T.ACESFilmicToneMapping;
+const s = new T.Scene(); s.background = new T.Color(0x5a4a38); s.environment = new T.PMREMGenerator(r).fromScene(new RoomEnvironment()).texture; s.environmentIntensity = 0.6;
+// a mesma vista das miniaturas paradas: a esfera de vidro enche o círculo
+const cam = new T.PerspectiveCamera(2 * Math.atan(Math.tan(Math.PI * 25 / 180) * 350 / 450) * 180 / Math.PI, 1, 0.05, 30);
+window.grava = async (simbolo, de, dura, n, extra) => {
+  const e = await fazerEsfera({ simbolo, titulo: "-", d: 0, y: 1.6, r: 0.46 }, 0); s.add(e.g); await new Promise((f) => setTimeout(f, 300));
+  const total = n + extra, lin = Math.ceil(total / COL); r.setSize(COL * L, lin * L, false); cam.position.set(0, 1.6, 1.45);
+  for (let i = 0; i < total; i++) { const t = de + ((i - extra) / n) * dura; cam.position.y = 1.6; e.anda(t, cam.position); const y = e.g.children[0].position.y; cam.lookAt(0, y + 0.0, 0); s.updateMatrixWorld(true); const X = (i % COL) * L, Y = (lin - 1 - Math.floor(i / COL)) * L; r.setViewport(X, Y, L, L); r.setScissor(X, Y, L, L); r.render(s, cam); }
+  s.remove(e.g); return c.toDataURL("image/jpeg", 0.95);
+};
+document.title = "ok";
+</script>
