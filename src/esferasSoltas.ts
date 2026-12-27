@@ -5,14 +5,19 @@ export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; iten
 /** Guardadas pelo nome fixo da sala, como os mapas mentais. */
 export type EsferasPorSala = Record<string, EsferaSolta[]>;
 /** curto: o nome dentro do menu, quando o do grupo já diz o resto. */
-export interface Categoria { s: Esfera["simbolo"]; nome: string; curto?: string }
+export interface Categoria { s: Esfera["simbolo"]; nome: string; curto?: string; /** o que ela abrange, em letra pequena no menu */ detalhe?: string }
 /** As categorias do botão, por grupo (o menu mostra os grupos; passar o mouse mostra as opções). Categoria nova: entra no grupo dela (com a figura em public/galerias/esferas/<simbolo>.webp). */
-export const GRUPOS: { nome: string; itens: Categoria[] }[] = [
-  { nome: "Sentidos", itens: [{ s: "motor", nome: "Sentido objetivo", curto: "Objetivo" }, { s: "alma", nome: "Sentido subjetivo", curto: "Subjetivo" }, { s: "materia", nome: "Sentido material", curto: "Material" }, { s: "vaso", nome: "Sentido formal", curto: "Formal" }, { s: "armilar", nome: "Sentido amplo (lato sensu)", curto: "Amplo (lato sensu)" }, { s: "funil", nome: "Sentido estrito (stricto sensu)", curto: "Estrito (stricto sensu)" }, { s: "abstrato", nome: "Sentido abstrato", curto: "Abstrato" }, { s: "concreto", nome: "Sentido concreto", curto: "Concreto" }] },
-  { nome: "Planos do negócio jurídico", itens: [{ s: "existencia", nome: "Plano da existência", curto: "Existência" }, { s: "validade", nome: "Plano da validade", curto: "Validade" }, { s: "eficacia", nome: "Plano da eficácia", curto: "Eficácia" }] },
-  { nome: "Tempo e efeitos", itens: [{ s: "ampulheta", nome: "Prazo" }, { s: "extunc", nome: "Efeitos ex tunc", curto: "Ex tunc" }, { s: "exnunc", nome: "Efeitos ex nunc", curto: "Ex nunc" }, { s: "modulacao", nome: "Modulação dos efeitos", curto: "Modulação" }] },
-  { nome: "Atos administrativos", itens: [{ s: "discricionario", nome: "Ato discricionário", curto: "Discricionário" }, { s: "vinculado", nome: "Ato vinculado", curto: "Vinculado" }] },
-  { nome: "Interpretação e fontes", itens: [{ s: "interpretacao", nome: "Interpretação" }, { s: "dama", nome: "Jurisprudência" }] },
+export const GRUPOS: { nome: string; itens: Categoria[]; /** já no menu, à espera do símbolo que o usuário vai dizer */ faltam?: string[] }[] = [ // nomes, ordem e opções ditados pelo usuário (27/12)
+  { nome: "Quanto ao critério de definição", itens: [{ s: "materia", nome: "Sentido material" }, { s: "vaso", nome: "Sentido formal" }] },
+  { nome: "Quanto ao polo da relação", itens: [{ s: "motor", nome: "Sentido objetivo" }, { s: "alma", nome: "Sentido subjetivo" }] },
+  { nome: "Quanto à extensão do conceito", itens: [{ s: "armilar", nome: "Sentido amplo (lato sensu)" }, { s: "funil", nome: "Sentido estrito (stricto sensu)" }] },
+  { nome: "Quanto aos destinatários", itens: [], faltam: ["Geral", "Individual"] },
+  { nome: "Quanto ao fato regulado", itens: [{ s: "abstrato", nome: "Sentido abstrato" }, { s: "concreto", nome: "Sentido concreto" }] },
+  { nome: "Quanto à imperatividade", itens: [], faltam: ["Cogente (ordem pública)", "Dispositiva"] },
+  { nome: "Grau de Liberdade do Agente", itens: [{ s: "vinculado", nome: "Ato vinculado" }, { s: "discricionario", nome: "Ato discricionário" }] },
+  { nome: "Planos (Escada Ponteana)", itens: [{ s: "existencia", nome: "Plano da existência", curto: "Existência" }, { s: "validade", nome: "Plano da validade", curto: "Validade" }, { s: "eficacia", nome: "Plano da eficácia", curto: "Eficácia" }] },
+  { nome: "Efeitos Temporais & Prazos", itens: [{ s: "extunc", nome: "Efeitos ex tunc", curto: "Ex tunc" }, { s: "exnunc", nome: "Efeitos ex nunc", curto: "Ex nunc" }, { s: "modulacao", nome: "Modulação dos efeitos", curto: "Pro futuro (modulação)" }, { s: "ampulheta", nome: "Prazo" }] },
+  { nome: "Hermenêutica & Jurisprudência", itens: [{ s: "interpretacao", nome: "Hermenêutica", detalhe: "métodos, alcance, integração" }, { s: "dama", nome: "Jurisprudência", detalhe: "súmulas, precedentes" }] },
 ];
 export const CATEGORIAS: Categoria[] = GRUPOS.flatMap((g) => g.itens);
 /** Nomes que mudaram: a esfera posta antes, com o nome que veio do botão, passa a mostrar o novo. */
