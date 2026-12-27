@@ -105,15 +105,17 @@ if 'apoio' in conta: # cachorro deitado: a pele das juntas se refaz sem pregas e
     def eixos(P): # normal e tangente de cada ponto da pele alisada
         n = np.zeros_like(P); c = np.cross(P[T_[:, 1]] - P[T_[:, 0]], P[T_[:, 2]] - P[T_[:, 0]]); [np.add.at(n, T_[:, q], c) for q in range(3)]; n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-12; t = P[viz] - P; t -= n * (t * n).sum(1, keepdims=True); t /= np.linalg.norm(t, axis=1, keepdims=True) + 1e-12; return np.stack([n, t, np.cross(n, t)], 1)
     L0 = liso(rr); relevo = np.einsum('nij,nj->ni', eixos(L0), rr - L0); alt = r[:, 1].max(); suave = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)); tronco = suave((rr[:, 1] - 0.42 * alt) / (0.12 * alt)) * suave((rr[:, 0] + 0.44) / 0.1) * suave((0.27 - rr[:, 0]) / 0.1)
-    for n in ('apoio', 'delado', 'barriga', 'rosca'):
+    for n in ('coca', 'apoio', 'esfinge', 'delado', 'barriga', 'rosca'):
         a, k = conta[n]
         for g in range(k):
             X = Q[a + g][pr]; L = liso(X); D = L + np.einsum('nij,ni->nj', eixos(L), relevo); f = np.linalg.norm(D - X, axis=1); X = np.where((f < 0.08)[:, None], D, X)
             forca = 1.0 if n == 'barriga' else g / (k - 1) if n == 'delado' else 0
             if forca: # o vão entre a anca e o ombro
                 e = np.linspace(X[tronco > 0.5][:, 0].min(), X[tronco > 0.5][:, 0].max(), 26); q = np.clip(np.digitize(X[:, 0], e) - 1, 0, 24); vao = np.array([X[(q == b) & (tronco > 0.5)][:, 1].min() if ((q == b) & (tronco > 0.5)).any() else 0.0 for b in range(25)]); vao = np.convolve(np.pad(np.clip(vao - 0.004, 0, 0.09), 2, 'edge'), np.ones(5) / 5, 'valid'); h = np.interp(X[:, 0], (e[1:] + e[:-1]) / 2, vao); X[:, 1] -= forca * h * tronco * (1 - suave((X[:, 1] - h) / 0.2))
+            if n == 'delado' and g: # de lado, a barriga relaxada preenche a cintura: sem afundar entre o ombro e a anca
+                e = np.linspace(X[tronco > 0.5][:, 0].min(), X[tronco > 0.5][:, 0].max(), 26); q = np.clip(np.digitize(X[:, 0], e) - 1, 0, 24); topo = np.array([X[(q == b) & (tronco > 0.5)][:, 1].max() if ((q == b) & (tronco > 0.5)).any() else 0.0 for b in range(25)]); casco = np.minimum(np.maximum.accumulate(topo), np.maximum.accumulate(topo[::-1])[::-1]); sobe = np.convolve(np.pad(np.clip(casco - topo, 0, 0.07) * 0.6, 2, 'edge'), np.ones(5) / 5, 'valid'); m1 = (e[1:] + e[:-1]) / 2; X[:, 1] += forca * tronco * np.interp(X[:, 0], m1, sobe) * np.clip(X[:, 1] / np.maximum(np.interp(X[:, 0], m1, topo), 1e-3), 0, 1)
             Q[a + g] = X[w]
 for n, (a, k) in conta.items(): # deitado ou sentado, a pele encosta no chão, nunca passa dele
-    if n in ('senta', 'leao', 'convite', 'esticado', 'apoio', 'delado', 'barriga', 'rosca', 'lava', 'patinha', 'empe', 'pao', 'arco'): y = Q[a:a + k, :, 1]; Q[a:a + k, :, 1] = np.where(y < 0.02, 0.004 + 0.016 * np.exp((y - 0.02) / 0.016), y)
+    if n in ('senta', 'leao', 'convite', 'esticado', 'coca', 'apoio', 'esfinge', 'delado', 'barriga', 'rosca', 'lava', 'patinha', 'empe', 'pao', 'arco'): y = Q[a:a + k, :, 1]; Q[a:a + k, :, 1] = np.where(y < 0.02, 0.004 + 0.016 * np.exp((y - 0.02) / 0.016), y)
 print(nome, 'vértices', len(vi), 'tri', len(tri), 'quadros', len(Q), 'caixa', Q.min((0, 1)).round(2), Q.max((0, 1)).round(2))
 Q.astype('f4').tofile(f'{pasta}/{nome}.pos'); np.array(uv, 'f4').tofile(f'{pasta}/{nome}.uv'); np.array(tri, 'u4').tofile(f'{pasta}/{nome}.tri'); json.dump({'n': len(vi), 'trechos': conta}, open(f'{pasta}/{nome}.json', 'w'))

@@ -520,3 +520,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **Corrigir pose = comparar lado a lado com a foto, na mesma posição e com contraste forte, e dizer primeiro as diferenças** (usuário).
 - **PLUMA DO DODÔ** (pinturas e museus que o usuário mandou): rabo em pluma branca e crespa, bico escurecendo na ponta (`scripts/penacho-dodo.py`, penas desenhadas por nós).
 - **Foto com marca-d'água ou de licença desconhecida é só referência**: nunca vira textura nem entra no repositório.
+- CACHORRO NA ESCADA (27/12, usuário): desce e sobe pelo MEIO do vão, com folga da parede e do corrimão, e só vira depois que o corpo inteiro saiu do último degrau.
+- CACHORRO DEITADO (27/12, usuário): nunca flutua: tronco, cabeça e patas tocam o chão, com sombra suave de contato embaixo de cada um. De lado: cotovelos e joelhos dobrados, lado do focinho e orelha no chão, queixo recolhido, cintura cheia. De barriga para cima: pouca torção de pescoço, punhos dobrados sobre o peito, pelo sem dobra pontuda.
+- CACHORRO LEVANTANDO (27/12, usuário): de lado → deitado de cabeça erguida → mãos plantadas, peito sobe → em pé. Nunca direto. No meio do caminho o pescoço acompanha os ombros, sem jogar a cabeça para trás.
+- CACHORRO SE COÇANDO (27/12, usuário): sentado, tomba a cabeça para a pata, olho meio fechado, a pata de trás bate rápido perto da orelha, para um instante e volta.

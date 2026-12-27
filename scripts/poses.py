@@ -162,14 +162,36 @@ def apoio(): # roteiro do usuário (27/12), estágio 3: esfinge assimétrica. Qu
     for l, s in lados: # as pernas de trás dobradas, pé inteiro no chão; a de baixo mais para dentro e para a frente
         k = l + 'F'; o = onde(J[k][0]); perna(k, (o.x + s * 0.13 * U, o.y - 0.3 * U, z3(k)), (-s * 0.12, 0.3, 1), (s * 0.3, 1, 0))
         em = l == b_; dobra_tras(l, s, *(((0.02 if em else 0.16), 0.16, (0.55, -1, 0.35)) if LAB else ((-0.06 if em else 0.08), 0.14, (0.5, -1, 0.6)))); LAB and coxa(l, 1.12)
-    curva(pescoco, -0.15, X); nivela(-0.05); cauda(-0.1, 0.35); rabo_no_chao()
+    curva(pescoco, 0.22, X); nivela(0.0 if LAB else 0.3); cauda(-0.1, 0.35); rabo_no_chao() # o pescoço segue a linha dos ombros
+def esfinge(): leao() # prancha do usuário: entre o meio-levantado e o de lado, o peito desce e ele fica deitado de cabeça erguida
+def coca(): # sentado, a pata de trás coça atrás da orelha; a cabeça tomba para ela (prancha do usuário)
+    senta(); k = 'lT'; s = 1 if onde(J['lT'][0]).x > onde(J['rT'][0]).x else -1; n = lambda v: V(v) * U
+    gira(RAIZ, -s * 0.24, Y); curva(costas, 0.12 if LAB else 0.3, X); curva(costas, s * 0.55, Z); curva(costas, s * 0.2, Y); assenta(); curva(pescoco, 0.45, X); curva(pescoco, s * 0.35, Z); nivela(0.1); gira(pescoco[-1], s * 0.3, Y); gira(pescoco[-1], -s * 0.3, Z)
+    for volta in range(3): # monta as pernas, mede o que passou do chão e sobe o corpo esse tanto
+        for f, a in (('lF', 0.06), ('rF', 0.16)): o = onde(J[f][0]); t = s if f == 'lF' else -s; perna(f, (o.x + t * a * U, o.y - 0.12 * U, z3(f)), O0[f][2] - O0[f][3], (0, 1, 0))
+        dobra_tras('r', -s, *((0.05, 0.12, (0.5, -1, 0.3)) if LAB else (-0.02, 0.1)))
+        c = onde(pescoco[-1]); h = onde(J[k][0]); pe = c + n((s * (0.47 if LAB else 0.56), 0.1, -0.2)); perna(k, pe, (s * 0.3, 0.1, -1), (s * 1.0, 0.1, 0.4), mole=0.1)
+        fundo = float(np.percentile(pele()[dono != 'r'][:, 2], 0.3)) - chao0
+        if volta < 2: poe(RAIZ, Matrix.Translation(V((0, 0, -0.01 * U - fundo))))
+    coxa('l', 1.08)
+    print('COCA', LAB, 'fundo', round(fundo / U, 3), 'alvo', round((pe - h).length / U, 2), 'falta', round((onde(J[k][3]) - pe).length / U, 2), 'perna', [round(x / U, 2) for x in ld(k)], 'joelho', round(math.degrees((onde(J[k][0]) - onde(J[k][1])).angle(onde(J[k][2]) - onde(J[k][1])))))
+    rabo_no_chao()
 def delado():
     zera(); gira(RAIZ, math.pi / 2, Y); curva(costas, 0.05, Z); assenta('t')
     for l, s in lados: # l fica em cima ou embaixo conforme o giro
         for k, g, abre in ((l + 'F', -1, 0), (l + 'T', -1, 0)):
-            o = onde(J[k][0]); baixo = onde(J['lF'][0]).z < onde(J['rF'][0]).z; meu = (l == 'l') == baixo; lado = -1 if onde(J['lF'][1]).x < onde(J['lF'][0]).x else 1; comp = U * (0.82 if 'F' in k else 0.86); y = o.y + (-0.32 * (1.25 if meu else 0.7) if 'F' in k else (0.02 if meu else 0.42)) * U # as de trás não se cruzam: a de cima fica mais para trás
-            perna(k, (o.x + lado * comp, y, chao0 + ((0.1 if LAB else 0.05) if meu else 0.12) * U), (-lado, 0.1 if 'F' in k else -0.35, 0.02), (0, 1 if 'F' in k else -1, 0.1), mole=0.6)
-    curva(pescoco, 0.05, Z); assenta('tc'); cauda(0, 0.3); rabo_no_chao()
+            o = onde(J[k][0]); baixo = onde(J['lF'][0]).z < onde(J['rF'][0]).z; meu = (l == 'l') == baixo; lado = -1 if onde(J['lF'][1]).x < onde(J['lF'][0]).x else 1; dobra = CAO; comp = U * ((0.6 if meu else 0.52) if 'F' in k else (0.76 if meu else 0.66 if LAB else 0.5)) if dobra else U * (0.82 if 'F' in k else 0.8); y = o.y + ((-0.3 if meu else -0.12) if 'F' in k else (0.04 if meu else 0.4)) * U if dobra else o.y + (-0.32 if 'F' in k else 0.18) * U * (1.25 if meu else 0.7) # as de trás não se cruzam: a de cima fica mais para trás
+            perna(k, (o.x + lado * comp, y, chao0 + ((0.1 if LAB else 0.05) if meu else 0.06 if CAO and 'T' in k else 0.12) * U), (-lado, (0.45 if 'F' in k else 0.35 if meu else 0.05) if dobra else 0.1 if 'F' in k else -0.35, 0.02), (0, 1 if 'F' in k else -1, 0.1), mole=0.6)
+    if CAO: curva(pescoco, lado * 0.45, Z) # queixo recolhido para o peito
+    if CAO: # a lateral da cabeça e a orelha descansam no chão (usuário); antes a cabeça é que segurava o corpo no ar
+        for _ in range(22): # desce pela base do pescoço e mantém o focinho rente ao chão, nem mergulhado nem empinado
+            nivela(0.16); z = float(np.percentile(pele()[dono == 'c'][:, 2], 5)) - chao0 # a orelha de baixo fica amassada debaixo da cabeça
+            if z < -0.02 * U: curva(pescoco[:-1], -0.05, X)
+            elif z > 0.005 * U: curva(pescoco[:-1], 0.05, X)
+            else: break
+    else: curva(pescoco, 0.05, Z); assenta('tc')
+    if CAO: print('ANGULOS', LAB, {k: round(math.degrees((onde(J[k][0]) - onde(J[k][1])).angle(onde(J[k][2]) - onde(J[k][1])))) for k in J})
+    cauda(0, 0.3); rabo_no_chao()
 def quadro(d, p): d = V(d).normalized(); p = V(p); p = (p - d * p.dot(d)).normalized(); return Matrix((d, p, d.cross(p))).transposed() # eixos: para onde aponta, para onde olha a palma
 def palma(k, dire, olha, dobra): # a mão inteira virada: sola para o lado certo, sem torcer o pulso; dobra: quanto os dedos caem a mais
     j, o = J[k], O0[k]
@@ -177,7 +199,7 @@ def palma(k, dire, olha, dobra): # a mão inteira virada: sola para o lado certo
         m = M @ b.matrix; e = m.to_scale(); R = quadro(d, V(olha) - V(dire).normalized() * dobra * (b == j[3])) @ quadro(d0, p0).inverted() @ pe0[b.name]
         b.matrix = Mi @ Matrix.Translation(m.translation) @ R.to_4x4() @ Matrix.Diagonal((*e, 1)); bpy.context.view_layer.update()
 def barriga_cao(l, s): # lado a lado com as fotos (27/12): perna de trás em Z (joelho para fora e para a cabeça, jarrete fechado); cotovelo nas costelas, antebraço deitado no peito, pulso dobrado
-    k = l + 'F'; o = onde(J[k][0]); s2 = 1 if o.x > onde(J[('r' if s > 0 else 'l') + 'F'][0]).x else -1; l3 = ld(k)[2]; c = V((-s2 * 0.2, -0.95, 0.28)).normalized(); w = o + V((s2 * 0.06, -0.2 if s > 0 else -0.12, 0.27)) * U; perna(k, w - c * l3, c, (s2 * 0.5, 1, 0.15), mole=0.5); palma(k, -c, (0, -0.15, -1), 0.35)
+    k = l + 'F'; o = onde(J[k][0]); s2 = 1 if o.x > onde(J[('r' if s > 0 else 'l') + 'F'][0]).x else -1; l3 = ld(k)[2]; c = V((s2 * 0.3, -0.9, 0.3)).normalized(); w = o + V((s2 * 0.02, -0.2 if s > 0 else -0.12, 0.27)) * U; perna(k, w - c * l3, c, (s2 * 0.5, 1, 0.15), mole=0.5); palma(k, -c, (0, -0.15, -1), 0.5)
     k = l + 'T'; o = onde(J[k][0]); l3 = ld(k)[2]; alta = s > 0; d = V((s2 * 0.1, -0.45, 0.9)) if alta else V((s2 * 0.2, 0.9, 0.22)); d.normalize(); h = o + (V((s2 * 0.2, 0.13, 0.2)) if alta else V((s2 * 0.2, 0.15, 0.05))) * U; perna(k, h + d * l3, -d, ((s2 * 0.45, -1, 0.2) if LAB else (s2 * 0.9, -0.75, 0.0)) if alta else (s2 * 0.8, -1.1, -0.15), mole=0.35 if alta else 0.7); coxa(l, 1.18)
 def barriga(): # fotos do usuário: o corpo torcido, uma perna de trás dobrada para o alto e a outra caída, bem abertas; mãos moles no peito; cabeça tombada
     zera(); gira(RAIZ, math.pi * (0.81 if CAO else 0.9), Y); curva(costas, -0.05 if LAB else -0.15, X); CAO and (curva(costas, 0.48, Y), curva(costas, 0.35 if LAB else 0.22, Z)); assenta('t')
@@ -185,7 +207,7 @@ def barriga(): # fotos do usuário: o corpo torcido, uma perna de trás dobrada 
         if CAO: barriga_cao(l, s); continue
         k = l + 'F'; o = onde(J[k][0]); s2 = 1 if o.x > onde(J[('r' if s > 0 else 'l') + 'F'][0]).x else -1; perna(k, (o.x + s2 * 0.08 * U, o.y + 0.1 * U, o.z + 0.24 * U), (0, -0.9, 0.35), (s2 * 0.6, 1, -0.1), mole=1.1)
         k = l + 'T'; o = onde(J[k][0]); alta = s > 0; perna(k, (o.x + s2 * (0.42 if alta else 0.66) * U, o.y + (0.12 if alta else 0.46) * U, o.z + (0.56 if alta else 0.1) * U), (-s2 * 0.35, -0.5, -0.6) if alta else (-s2 * 0.5, -0.8, 0.0), (s2 * 1.0, -0.9, 0.3), mole=0.8); LAB and coxa(l, 1.12)
-    curva(pescoco, 0.25, X); (curva(costas[-2:], 0.12, Z), curva(pescoco, 0.22, Z), curva(pescoco, 0.3, Y)) if CAO else gira(pescoco[-1], 0.45, Y)
+    curva(pescoco, 0.25, X); (curva(costas[-2:], 0.1, Z), curva(pescoco, 0.2, Z), curva(pescoco, 0.1, Y)) if CAO else gira(pescoco[-1], 0.45, Y)
     for _ in range(16): # o corpo todo no chão; a cabeça só encosta
         z = pele()[dono == 'c'][:, 2].min() - chao0
         if z < -0.01 * U: curva(pescoco, -0.08, X)
@@ -208,8 +230,8 @@ def rosca(): # deita de lado e se fecha: a barriga para dentro, o focinho junto 
 def quando(t, b, n): # ao levantar (o trecho anda para trás) a cabeça gira primeiro, depois o tórax, e o quadril por último
     if CAO and n in ('barriga', 'delado'): u = 1 - t; u = min(1, u * (1.7 if b in pescoco or 'Head' in b.name else 1.25 if b in costas[1:] else 1)); t = 1 - u
     return t * t * (3 - 2 * t)
-DE = {'esticado': 'leao', 'delado': 'apoio' if CAO else 'leao', 'rosca': 'leao', 'barriga': 'delado', 'lava': 'senta', 'patinha': 'senta'}; QUADROS = 6 if GATO else 7; feita = {}
-POSES = {f.__name__: f for f in ((senta, lava, patinha, empe, salto, pao, leao, convite, arco, esticado, *((apoio,) if CAO else ()), delado, barriga, rosca) if GATO else (senta, leao, convite, esticado, apoio, delado, barriga, rosca)) if not (LAB and f is esticado)} # a perna do labrador não estica para trás sem afinar
+DE = {'esticado': 'leao', 'esfinge': 'apoio', 'coca': 'senta', 'delado': 'esfinge' if CAO else 'leao', 'rosca': 'leao', 'barriga': 'delado', 'lava': 'senta', 'patinha': 'senta'}; QUADROS = 6 if GATO else 7; feita = {}
+POSES = {f.__name__: f for f in ((senta, lava, patinha, empe, salto, pao, leao, convite, arco, esticado, *((coca, apoio, esfinge) if CAO else ()), delado, barriga, rosca) if GATO else (senta, leao, convite, esticado, coca, apoio, esfinge, delado, barriga, rosca)) if not (LAB and f is esticado)} # a perna do labrador não estica para trás sem afinar
 if fotos:
     s = cena; s.render.engine = 'CYCLES'; s.cycles.samples = 4; s.cycles.max_bounces = 1; s.render.threads_mode = 'FIXED'; s.render.threads = 2; s.render.resolution_x = 600 if so else 300; s.render.resolution_y = 520 if so else 260; w = bpy.data.worlds.new('w'); s.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.6, .6, .6, 1)
     l = bpy.data.objects.new('l', bpy.data.lights.new('l', 'SUN')); l.data.energy = 2.6; l.rotation_euler = (.9, .2, .9); s.collection.objects.link(l); c = bpy.data.objects.new('c', bpy.data.cameras.new('c')); s.collection.objects.link(c); s.camera = c; c.data.type = 'ORTHO'; c.data.ortho_scale = U * 3.6; c.data.clip_end = U * 90; me = bpy.data.meshes.new('p'); me.from_pydata([(x * U * 9, y * U * 9, chao0) for x, y in ((-1, -1), (1, -1), (1, 1), (-1, 1))], [], [(0, 1, 2, 3)]); s.collection.objects.link(bpy.data.objects.new('p', me))
