@@ -19,6 +19,9 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | lavanda | flower.glb | PropShop™ | CC-BY |
 | cipreste | cypress_tree.glb | ElectroNick | CC-BY |
 | carvalho, cedro | petiolate_oak_tree.glb, cedar_tree.glb | Georgeous | CC-BY |
+| bananeira, costela, samambaia-larga | tropical_plants_pack_m02p.glb | MozzarellaARC | CC-BY |
+| capim-alto, folhagem-clara, folhagem-azul, palmeirinha | date_palm_and_vegetation.glb | borsh_and | CC-BY |
+| flor-lilas (e suas cores) | butterfly_and_flower.glb | Erina eka syaharani | CC-BY |
 | buxo.webp | shrub_tiles_pack | LOLIPOP | CC-BY |
 | leao-deitado | laying_lion.glb | Geoffrey Marchal | CC-BY-NC |
 | gauleses | 32296_mnpa_ludovisi_gauls.glb | Ancient World 3D | CC-BY-NC |

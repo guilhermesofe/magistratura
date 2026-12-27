@@ -482,3 +482,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **Gato em moldura grande e escultura** (vale mais que a regra antiga de não subir em obra): em coisa fina fica SENTADINHO, patas juntas, rabo caindo macio; em coisa larga também deita. Só com apoio plano medido (`apoioFirme`); nunca tapa a pintura.
 - **Corpo**: a cabeça gira inteira (`cabecaDe`), sem deformar; sentado o bicho não encolhe; rabo nunca passa do chão nem da parede; a beirada das coisas barra do focinho ao rabo. Pelo com fios finos. Conferir de vários ângulos antes de publicar.
 - **Vasinho no capitel** de cada estátua do Constitucional, com pedra e flores diferentes (`vasinho`).
+- **Mureta e parede do lado**: flancos e quatro patas (esticadas, quando deita) têm folga; apertado, o bicho se afasta sozinho (`desencosta`). O calcanhar é da perna, não do rabo.
+
+## Plantas e flores
+- **Bem variadas e com flores**, em todas as matérias que têm jardim, cada canteiro com o seu conjunto (`src/mudas.ts`). Raiz sempre na terra ou no musgo, flor de tamanho natural, cor viva sem neon. Usar os modelos do usuário, com crédito. No Civil, até 40 mil triângulos de mudas por sala.

@@ -32,5 +32,6 @@ describe("Direito Civil · salas", () => {
     const g = new THREE.Group(); await construirTributario(g, falso(), { primeira: false, ultima: false }, e); construirPassagem(g, falso()); let tri = 0, pecas = 0;
     g.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; pecas++; tri += (m.geometry.index?.count ?? m.geometry.getAttribute("position").count) / 3; const nome = (m.material as THREE.Material).name; expect(reais[nome], nome).toBeInstanceOf(THREE.Material); expect(Number.isFinite(new THREE.Box3().setFromObject(m).max.y), m.name).toBe(true); });
     console.log(e, pecas, tri); expect(pecas).toBeLessThan(85); expect(tri).toBeLessThan(135_000);
+    let mudas = 0; g.traverse((o) => { mudas += (o.userData.mudas as number | undefined) ?? 0; }); console.log(e, "flores e folhagens", mudas); expect(mudas).toBeGreaterThan(5_000); expect(mudas).toBeLessThan(40_000);
   });
 });

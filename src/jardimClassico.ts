@@ -2,21 +2,9 @@
  *  fonte de três taças no meio, ciprestes, a estátua no nicho de sebe e as árvores do fundo. Tudo dos modelos do usuário (créditos em docs/creditos-modelos.md). */
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { paradaDe } from "./bichoForma";
+import { plantar, plantarPes, SOL, type Pe, sorteio, type Muda } from "./mudas";
 import { materiaisDaAgua, montarAgua } from "./agua";
 type V3 = [number, number, number];
-const SOL = new THREE.Vector3(-0.55, 0.72, 0.42).normalize();
-const sorteio = (s: number) => () => (s = (s * 16807) % 2147483647) / 2147483647;
-/** Luz pintada: sol de frente, céu por cima e o miolo da planta mais escuro. */
-const pintada = (geo: THREE.BufferGeometry, miolo: number, base = 0.6) => { const g = geo.clone(), P = g.getAttribute("position"), N = g.getAttribute("normal"), c = new Float32Array(P.count * 3), v = new THREE.Vector3(); g.computeBoundingBox(); const b = g.boundingBox!, r = Math.max(b.max.x, b.max.z);
-  for (let k = 0; k < P.count; k++) { v.fromBufferAttribute(N, k); const fora = miolo ? Math.min(1, Math.hypot(P.getX(k), P.getZ(k)) / r + Math.max(0, P.getY(k) - 0.55) * 0.9) : 1, luz = base + 0.62 * Math.max(0, miolo ? Math.abs(v.dot(SOL)) * 0.7 + 0.15 : v.dot(SOL)) + 0.12 * v.y, q = luz * (1 - miolo * (1 - fora)) * (miolo ? 1 : 0.72 + 0.28 * Math.min(1, P.getY(k) * 3)); c.set([q * 1.03, q, q * 0.93], k * 3); }
-  g.setAttribute("color", new THREE.BufferAttribute(c, 3)); return g; };
-type Muda = { p: V3; h: number; giro?: number; tom?: number; larg?: number };
-const plantar = async (g: THREE.Group, nome: string, mudas: Muda[], o: { miolo?: number; cor?: V3; base?: number; corte?: number } = {}) => {
-  const f = await paradaDe(nome), mat = new THREE.MeshBasicMaterial({ map: f.foto, vertexColors: true, alphaTest: o.corte ?? 0.4, side: THREE.DoubleSide, fog: false }), m = new THREE.InstancedMesh(pintada(f.geo, o.miolo ?? 0, o.base), mat, mudas.length), M = new THREE.Matrix4(), e = new THREE.Vector3(), giro = new THREE.Quaternion(), cor = new THREE.Color(), [r, v, b] = o.cor ?? [1, 1, 1];
-  mudas.forEach((d, k) => { m.setMatrixAt(k, M.compose(new THREE.Vector3(...d.p), giro.setFromAxisAngle(THREE.Object3D.DEFAULT_UP, d.giro ?? 0), e.set(d.h * (d.larg ?? 1), d.h, d.h * (d.larg ?? 1)))); const t = d.tom ?? 1; m.setColorAt(k, cor.setRGB(r * t, v * t, b * t)); });
-  m.raycast = () => {}; m.computeBoundingSphere(); g.add(m); return m;
-};
 /** BUXO podado: três cascas de folha miúda, uma por cima da outra (a de dentro fechada e escura), com a superfície levemente irregular e raminhos soltos. */
 class Buxo {
   fora = { p: [] as number[], u: [] as number[], c: [] as number[] }; dentro = { p: [] as number[], u: [] as number[], c: [] as number[] };
@@ -70,6 +58,10 @@ export async function jardimClassico(g: THREE.Group, x0: number, C: number, pedr
       const m = (zA + zB) / 2, cu = (a + b) / 2; J.bola(X(cu), m, Y, 0.52, 1.75); // cone no meio
       for (let z = zA + 0.65; z < zB - 0.6; z += 0.3) for (const x of [a + 0.68, b - 0.68]) lav.push({ p: [X(x) + (ac() - 0.5) * 0.12, Y - 0.05, z + (ac() - 0.5) * 0.1], h: 0.62 + ac() * 0.16, giro: ac() * 6, tom: 0.92 + ac() * 0.2, larg: 0.85 });
       for (const q of [-1, 1]) for (const k of [1.25, 2.35]) ros.push({ p: [X(cu) + (ac() - 0.5) * 0.35, Y, m + q * k], h: 0.95 + ac() * 0.25, giro: ac() * 6, tom: 0.95 + ac() * 0.15, larg: 1.15 }); }
+  // flores do campo e folhagens: cada canteiro com as suas cores, e uma faixa colorida ao pé da sebe do fundo
+  const flores: Pe[] = [], CORES: NonNullable<Pe["cores"]>[] = [["branca", "rosa"], ["amarela", "branca"], ["coral", "amarela"], ["lilas", "branca"]]; let canteiro = 0;
+  for (const u0 of [5.4, 12.2]) for (const m of [zc + 5.6, zc - 5.6, zc - 14]) { const cores = CORES[canteiro++ % 4]; for (const s of [-1, 1]) flores.push({ e: "flor-lilas", p: [X(u0 + 1.85 + s * 0.62), Y, m + s * 0.45], t: 1.5, cores }, { e: "flor-lilas", p: [X(u0 + 1.85 - s * 0.62), Y, m + s * 0.45], t: 1.45, cores }); }
+  for (const [k, z] of [zc + 4.8, zc - 4.8, zc - 9.6].entries()) flores.push({ e: "flor-lilas", p: [X(16.9), Y, z], t: 1.6, cores: CORES[(k + 2) % 4] }, { e: "folhagem-azul", p: [X(17), Y, z + 1], t: 1.7 }, { e: "folhagem-clara", p: [X(17), Y, z - 1], t: 1.7 });
   for (const z of [zc + 7.2, zc + 2.4, zc - 2.4, zc - 7.2, zc - 12]) rosa.push({ p: [X(16.9), Y - 0.05, z + (ac() - 0.5) * 0.4], h: 0.95 + ac() * 0.2, giro: ac() * 6, larg: 0.95 });
   for (const s of [-1, 1]) for (const z of [zc + s * 3.4]) urnas.push({ p: [X(fu), Y, z], h: 1.55 }); urnas.push({ p: [X(fu), Y, zc - 9.9], h: 1.55 });
   for (const q of urnas) sombra(q.p[0] + 0.25, q.p[2] - 0.2, 0.55, 0.5, 1.2);
@@ -89,7 +81,7 @@ export async function jardimClassico(g: THREE.Group, x0: number, C: number, pedr
   const ceu = await new THREE.TextureLoader().loadAsync("/galerias/salas/domos/azul-nuvens.jpg"); ceu.colorSpace = THREE.SRGBColorSpace; ceu.wrapS = THREE.RepeatWrapping; const eg = new THREE.SphereGeometry(80, 64, 24, 0, Math.PI * 2, 0, Math.PI / 2 + 0.12), eu = eg.getAttribute("uv"); for (let k = 0; k < eu.count; k++) eu.setY(k, Math.min(1, (1 - eu.getY(k)) * 1.06)); const esf = new THREE.Mesh(eg, new THREE.MeshBasicMaterial({ map: ceu, side: THREE.BackSide, fog: false, depthWrite: false })); esf.renderOrder = -10; esf.position.set(0, -1, zc); esf.rotation.y = 2.4; esf.raycast = () => {}; g.add(esf);
   const fonte = async () => { const m = (await new GLTFLoader().loadAsync("/galerias/salas/civica/fonte-tres-tacas.glb")).scene; m.position.set(X(fu), Y, zc); m.traverse((o) => { const q = o as THREE.Mesh; o.raycast = () => {}; if (!q.isMesh) return; const v = q.material as THREE.MeshStandardMaterial, n = q.geometry.getAttribute("normal"), c = new Float32Array(n.count * 3), d = new THREE.Vector3(); for (let k = 0; k < n.count; k++) { d.fromBufferAttribute(n, k); const l = 0.72 + 0.62 * Math.max(0, d.dot(SOL)) + 0.1 * d.y; c.set([l * 0.88, l * 0.85, l * 0.78], k * 3); } q.geometry.setAttribute("color", new THREE.BufferAttribute(c, 3)); q.material = new THREE.MeshBasicMaterial({ map: v.map, vertexColors: true, fog: false }); }); g.add(m);
     const agua = materiaisDaAgua(false), n = new THREE.Group(); n.position.y = Y; montarAgua(n, { t: "taca", x: X(fu), z: zc, R: 1.3, tres: true }, agua, pedra, pedra); g.add(n); esf.onBeforeRender = () => { agua.tempo.value = (performance.now() / 1000) % 3600; }; }; // a água corre enquanto o céu está à vista
-  await Promise.all([plantar(g, "lavanda", lav, { base: 0.95, cor: [1.1, 1.05, 1.1] }), plantar(g, "roseira", ros, { base: 0.85, miolo: 0.25 }), plantar(g, "roseira-rosa", rosa, { base: 0.72, miolo: 0.3, cor: [1.05, 1.05, 0.95] }), plantar(g, "urna-violeta", urnas, { base: 0.95, cor: [1.18, 1.12, 1.02] }), plantar(g, "urna-rosas", rosas, { base: 0.75 }), plantar(g, "leao-deitado", leao, { base: 0.75, corte: 0 }),
+  await Promise.all([plantarPes(g, flores, sorteio(31)), plantar(g, "lavanda", lav, { base: 0.95, cor: [1.1, 1.05, 1.1] }), plantar(g, "roseira", ros, { base: 0.85, miolo: 0.25 }), plantar(g, "roseira-rosa", rosa, { base: 0.72, miolo: 0.3, cor: [1.05, 1.05, 0.95] }), plantar(g, "urna-violeta", urnas, { base: 0.95, cor: [1.18, 1.12, 1.02] }), plantar(g, "urna-rosas", rosas, { base: 0.75 }), plantar(g, "leao-deitado", leao, { base: 0.75, corte: 0 }),
     plantar(g, "gauleses", [{ p: [X(fundo + 0.6), Y, zc], h: 3.0, giro: Math.PI }], { base: 0.42, corte: 0, cor: [0.9, 0.86, 0.78] }), plantar(g, "cipreste", cip, { miolo: 0.55, base: 0.8, cor: [1.5, 1.55, 1.05] }), plantar(g, "carvalho", carv, { miolo: 0.45, base: 0.85, cor: [1.2, 1.5, 0.85] }), plantar(g, "cedro", ced, { miolo: 0.5, base: 0.85, cor: [1.15, 1.45, 0.9] }), fonte()]);
   return { fonte: { x: X(fu), y: Y, z: zc } };
 }

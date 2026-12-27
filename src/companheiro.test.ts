@@ -24,4 +24,8 @@ describe("companheiro", () => {
         for (let f = 0; f < k - 1; f++) { const l: number[] = []; for (let q = 0; q < c.n; q++) { const i = ((a + f) * c.n + q) * 4, j = i + c.n * 4; if (D[i + 1] / 8192 < piso + 0.02 && D[j + 1] / 8192 < piso + 0.02) l.push((D[i] - D[j]) / 8192); } if (l.length > 5) v.push(l.sort((x, y) => x - y)[l.length >> 1]); }
         const mede = v.sort((x, y) => x - y)[v.length >> 1] * k; expect(Math.abs(mede - passo) / passo, `${t} ${mede.toFixed(3)}`).toBeLessThan(0.12); const pt = patasNoChao(D, c.n, [a, k]); expect(pt.every((l) => l.some(Boolean) && l.some((x) => !x))).toBe(true); } });
   }
+  it("junto da mureta ele se afasta de lado: nenhuma pata entra nela", () => {
+    const t = { piso: () => 0, pode: (_x: number, z: number) => z > 0 }, b = COMPANHEIRO.constitucional, p = new Passeio(b, t), d = { x: 0, y: 0, z: 2, yaw: 0 };
+    for (const z of [0.02, -0.3]) { p.anda(0.03, d); p.x = 0; p.z = z; p.y = 0; p.rumo = 0; for (let k = 0; k < 90; k++) { (p as unknown as { desencosta: (dt: number) => void }).desencosta(0.033); } expect(p.z).toBeGreaterThan(b.tam * 0.2); }
+  });
 });

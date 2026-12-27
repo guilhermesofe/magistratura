@@ -27,6 +27,7 @@ import { lugarDoPoste, nomeDaObra, posteDaObra } from "../posteDaObra";
 import { telaClara, vestirQuadro } from "../molduras";
 import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
+import { EM_VOLTA_DO_TRONCO, plantarPes, sorteio } from "../mudas";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { fazerEsfera, lerEsferas, lugarDaEsfera } from "../esferas";
 import { MenuDeCategorias } from "./MenuDeCategorias";
@@ -888,6 +889,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
             for (const [w, d, x, z] of [[E, B, 0, (E - B) / 2], [E, B, 0, (B - E) / 2], [B, E - 2 * B, (E - B) / 2, 0], [B, E - 2 * B, (B - E) / 2, 0]]) { const p = new THREE.Mesh(new THREE.BoxGeometry(w, A, d), civ.parede); p.position.set(x, A / 2, z - sa.C / 2); p.castShadow = p.receiveShadow = true; sa.g.add(p); } }
           sa.g.add(grupoC); sa.canteiro = CANTEIRO / 2 + 0.1;
           solo = tc.y * kc * 0.62; // a terra fica a ~64% da altura do canteiro: o tronco entra um pouco nela
+          { const v = new THREE.Group(); v.position.set(0, 0, -sa.C / 2); void plantarPes(v, EM_VOLTA_DO_TRONCO.map(([e, x, z, t, cores]) => ({ e, p: [x, solo, z] as [number, number, number], t, cores })), sorteio(7 + sa.C)).then(() => { if (vivo) sa.g.add(v); }); } // flores e folhagens na terra, em volta do tronco
         }
         const arv = gl.scene, bb = new THREE.Box3().setFromObject(arv), tam = bb.getSize(new THREE.Vector3());
         // tronco: o meio dos pontos REAIS mais baixos (a caixa do .glb começa abaixo do 1º ponto: usar ela deixava a

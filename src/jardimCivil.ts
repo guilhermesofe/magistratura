@@ -2,6 +2,7 @@
 // A luz já vem pintada nos vértices (claro em cima e do lado do sol, escuro no miolo): nada a calcular na hora.
 import * as THREE from "three";
 import type { V3 } from "./pedreiro";
+import { plantarPes, type Especie, type Pe } from "./mudas";
 import { dentroDe, naBorda, type P2 } from "./ilhasCivil";
 
 const SOL = new THREE.Vector3(-0.35, 0.85, 0.4).normalize();
@@ -94,6 +95,10 @@ export class Jardineiro {
       const [x0, x1, z0, z1] = this.cerca, fim = em(1); if (fim.x < x0 || fim.x > x1 || fim.z < z0 || fim.z > z1) continue;
       for (let k = 0; k < m; k++) { const A = em(k / m), B = em((k + 1) / m), q = [A.clone().sub(s), A.clone().add(s), B.clone().add(s), B.clone().sub(s)]; for (const j of [0, 1, 2, 0, 2, 3]) { const t = (k + (j > 1 ? 1 : 0)) / m; a.p.push(...q[j].toArray()); a.u.push(j === 1 || j === 2 ? 0.44 : 0.06, 0.003 + 0.494 * t); const c = l * (0.8 + 0.75 * t); a.c.push(c, c, c); } } }
   }
+  pes: Pe[] = [];
+  /** Planta ou flor dos modelos do usuário, com a raiz no musgo desta ilha: muda("costela", [x, y, z], tamanho, cores das pétalas). */
+  muda(e: Especie, [x, y, z]: V3, t = 1, cores?: Pe["cores"]) { if (this.ilha && this.musgoEm(x, z) < this.nivel + 0.07) this.monte([x, this.nivel, z], 0.42, 0.4, 0.15, 16, 5); this.pes.push({ e, p: [x, y, z], t, cores }); }
+  private terraEm = (x: number, z: number) => { const h = this.musgoEm(x, z); if (h < this.nivel + 0.03) return null; const e = this.ilha ? naBorda(this.ilha, x, -z) : { d: 9 }; return Math.max(this.nivel, Math.min(h, this.nivel + 0.02 + e.d * 0.9)); };
   /** Pedra de rio, com musgo no lado de cima. */
   rocha([x, y, z]: V3, w: number, h: number, d: number, verde = 0.5) {
     const quente = this.ilha ? (w > 0.6 ? 1 : this.sorte() * 0.7) : 0, cor = [0.62 - 0.1 * quente, 0.6 - 0.16 * quente, 0.57 - 0.24 * quente].map((e) => e * (this.ilha ? 0.68 : 1)); // dentro da sala: pedra de rio cinza ou parda, menos clara
@@ -115,6 +120,7 @@ export class Jardineiro {
     for (let i = 0; i < N; i++) for (let j = 0; j < M; j++) { const q = [em(i, j), em(i + 1, j), em(i + 1, j + 1), em(i, j + 1)].map(prende), nn = q[2].clone().sub(q[0]).cross(q[1].clone().sub(q[3])).normalize(); if (nn.y < 0) nn.negate(); for (const k of [0, 1, 2, 0, 2, 3]) { const l = (0.55 + 0.75 * Math.max(0, nn.dot(SOL))) * (this.ilha ? 0.66 + 0.14 * onda(q[k].x * 1.9, 3, q[k].z * 1.9) : 1); a.p.push(...q[k].toArray()); a.u.push(q[k].x * 0.7, q[k].z * 0.7); a.c.push(l, l, l); } }
   }
   montar(g: THREE.Object3D, mats: Record<string, unknown>) {
+    if (this.pes.length) { const m = new THREE.Group(); void plantarPes(m, this.pes, sorteio(this.pes.length * 7 + 3), this.terraEm).then(() => g.add(m)); g.userData.mudas = m.userData.mudas; }
     for (const [nome, a] of [["planta", this.planta], ["pedraDoJardim", this.pedra], ["musgo", this.musgo]] as const) { if (!a.p.length) continue; const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(a.p, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(a.u, 2)); geo.setAttribute("color", new THREE.Float32BufferAttribute(a.c, 3)); if ("n" in a) geo.setAttribute("lado", new THREE.Float32BufferAttribute(a.n, 3)); const m = new THREE.Mesh(geo, mats[nome] as THREE.Material); m.name = `jardim-${nome}`; g.add(m); }
   }
 }
