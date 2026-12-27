@@ -1,0 +1,27 @@
+# Créditos: bichos, plantas e vasos (27/12)
+
+Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` por `scripts/bichos.py`. Os originais estão na raiz do repositório e em `ferramentas/galeria/plantas/`.
+
+| No Prumo | Original | Autor | Licença |
+|---|---|---|---|
+| pisco | robin__bird.glb | Assets_Animated | CC-BY |
+| martim | bird_animations_alex.glb | dunglcp | CC-BY |
+| beija | lowpoly_humming-bird_animated.glb | alexi.smnd | CC-BY |
+| bando | bird.glb | Blender Artist | CC-BY |
+| dodo | dodo__extinct_bird.glb | BlueMesh | CC-BY |
+| azul | animated_butterfly.glb | Artistic_side | CC-BY |
+| monarca | butter_flying.glb | TPackard | CC-BY |
+| preta | orchard_swallowtail.glb | eb78 | CC-BY-SA |
+| urna-violeta | garden_urn.glb | Lyskilde | CC-BY |
+| roseira | rose_bush.glb | RosticOstafi | CC-BY |
+| roseira-rosa | sm__rose_bush_cao.glb | Chi.Cao | CC-BY-NC |
+| lavanda | flower.glb | PropShop™ | CC-BY |
+| cipreste | cypress_tree.glb | ElectroNick | CC-BY |
+| carvalho, cedro | petiolate_oak_tree.glb, cedar_tree.glb | Georgeous | CC-BY |
+| buxo.webp | shrub_tiles_pack | LOLIPOP | CC-BY |
+| leao-deitado | laying_lion.glb | Geoffrey Marchal | CC-BY-NC |
+| gauleses | 32296_mnpa_ludovisi_gauls.glb | Ancient World 3D | CC-BY-NC |
+| **coruja** | owl.zip | **desconhecido** | **conferir com o usuário** |
+| **urna-rosas** | giardino-urn-roses.zip | **desconhecido** | **conferir com o usuário** |
+
+Não usar enquanto o repositório for público: birds.glb, barn-owl.zip, simple_urban_drain.glb (Sketchfab Standard).

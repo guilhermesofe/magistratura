@@ -1,0 +1,17 @@
+// Segunda metade de bichos.py: afina a malha e junta tudo num arquivo só.  node scripts/bichos.mjs PASTA/NOME TRIANGULOS
+// NOME.bicho = tamanho do cabeçalho (u32), cabeçalho JSON { n, q, tri, trechos }, quadros (int16 x4: posição/8192 e normal em octaedro), uv (u16 x2), índice (u16), foto webp
+import { readFileSync, writeFileSync } from "node:fs";
+import { basename } from "node:path";
+import { MeshoptSimplifier } from "three/examples/jsm/libs/meshopt_simplifier.module.js";
+const [, , c, TRI] = process.argv, le = (e, T) => { const b = readFileSync(`${c}.${e}`); return new T(b.buffer.slice(b.byteOffset, b.byteOffset + b.length)); };
+const { n, trechos } = JSON.parse(readFileSync(`${c}.json`, "utf8")), P = le("pos", Float32Array), uv = le("uv", Float32Array), q = P.length / 3 / n; let ix = le("tri", Uint32Array); const r = P.subarray((trechos.voa?.[0] ?? 0) * n * 3, ((trechos.voa?.[0] ?? 0) + 1) * n * 3);
+await MeshoptSimplifier.ready; if (ix.length / 3 > +TRI) { let e; [ix, e] = MeshoptSimplifier.simplifyWithAttributes(ix, r, 3, uv, 2, [0.4, 0.4], null, +TRI * 3, 0.15, []); if (ix.length / 3 > +TRI * 1.3) [ix, e] = MeshoptSimplifier.simplifySloppy(ix, r, 3, null, +TRI * 3, 0.05); console.log("erro", e); }
+const novo = new Map(); for (const i of ix) if (!novo.has(i)) novo.set(i, novo.size); const N = novo.size, velho = [...novo.keys()], I = Uint16Array.from(ix, (i) => novo.get(i)), D = new Int16Array(N * q * 4), U = new Uint16Array(N * 2);
+velho.forEach((v, k) => { U[k * 2] = Math.round(Math.min(1, Math.max(0, uv[v * 2])) * 65535); U[k * 2 + 1] = Math.round(Math.min(1, Math.max(0, uv[v * 2 + 1])) * 65535); });
+const mesmo = new Map(), dono = velho.map((v) => { const p = [0, 1, 2].map((e) => r[v * 3 + e].toFixed(4)).join(); if (!mesmo.has(p)) mesmo.set(p, mesmo.size); return mesmo.get(p); }); // na emenda da foto a luz não quebra
+for (let f = 0; f < q; f++) { const p = (k, e) => P[(f * n + velho[k]) * 3 + e], M = new Float64Array(mesmo.size * 3);
+  for (let t = 0; t < I.length; t += 3) { const [a, b, d] = I.subarray(t, t + 3), x = [0, 1, 2].map((e) => p(b, e) - p(a, e)), y = [0, 1, 2].map((e) => p(d, e) - p(a, e)), m = [x[1] * y[2] - x[2] * y[1], x[2] * y[0] - x[0] * y[2], x[0] * y[1] - x[1] * y[0]]; for (const k of [a, b, d]) for (let e = 0; e < 3; e++) M[dono[k] * 3 + e] += m[e]; }
+  for (let k = 0; k < N; k++) { const o = (f * N + k) * 4; for (let e = 0; e < 3; e++) D[o + e] = Math.max(-32767, Math.min(32767, Math.round(p(k, e) * 8192)));
+    const m = M.subarray(dono[k] * 3, dono[k] * 3 + 3), s = Math.abs(m[0]) + Math.abs(m[1]) + Math.abs(m[2]) || 1; let u = m[0] / s, v = m[1] / s; if (m[2] < 0) [u, v] = [(1 - Math.abs(v)) * (u < 0 ? -1 : 1), (1 - Math.abs(u)) * (v < 0 ? -1 : 1)]; D[o + 3] = Math.round((u * 0.5 + 0.5) * 255) * 256 + Math.round((v * 0.5 + 0.5) * 255) - 32768; } }
+let h = Buffer.from(JSON.stringify({ n: N, q, tri: I.length / 3, trechos })); h = Buffer.concat([h, Buffer.alloc((4 - (h.length % 4)) % 4, 32)]); const t = Buffer.alloc(4); t.writeUInt32LE(h.length); const ib = Buffer.from(I.buffer);
+const s = Buffer.concat([t, h, Buffer.from(D.buffer), Buffer.from(U.buffer), ib, Buffer.alloc((4 - (ib.length % 4)) % 4), readFileSync(`${c}.webp`)]); writeFileSync(`public/galerias/salas/bichos/${basename(c)}.bicho`, s); console.log(basename(c), "vértices", N, "triângulos", I.length / 3, "quadros", q, Math.round(s.length / 1024), "KB");
