@@ -1,7 +1,7 @@
 // DIREITO TRIBUTÁRIO: Sala 7 · O Recinto Intocável (docs/imagens-tributario/sala-7.jpg): um lugar onde o tributo não entra.
 // Quatro paredes de travertino claro, separadas nos cantos por fendas de luz, sobre um degrau, com um fosso de seixos em volta e uma laje só para entrar.
 import { Pedreiro, type V3 } from "./pedreiro";
-import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, teto, trecho, vaoDaPorta, type Expositor, type SalaNova } from "./salaModelo";
+import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, ralo, teto, trecho, vaoDaPorta, type Expositor, type SalaNova } from "./salaModelo";
 
 const X = 8.5, C = 19, TETO = 8.4, CEU = 10, MZ = -11.3; // MZ: meio do recinto
 const R = { fora: 3, e: 0.42, frente: 2.32, alto: 5.3, porta: 0.92, portaH: 3.15 }, BASE = { l: 3.65, y: 0.28 }, FOSSO = { l: 5.15, y: -0.22 }, LAJE = 1.1; // recinto, degrau, fosso e a laje de entrada
@@ -64,7 +64,7 @@ export const RECINTO: SalaNova = {
       for (const t of [-1, 1]) p.caixa("fita", t * ((R.frente + R.fora - R.e) / 2) - 0.05, t * ((R.frente + R.fora - R.e) / 2) + 0.05, BASE.y, BASE.y + 0.03, Math.min(a, b) + 0.12, Math.max(a, b) - 0.12); }
     for (const s of [-1, 1]) { let a = 0; for (const [i, z] of [...FENDAS, null].entries()) { const b = z === null ? -C : z + FL / 2; trecho(p, "muralha", s, X, a, b, 0, TETO, z === null ? 0.12 : 0.3, PORTA, i + (s > 0 ? 3 : 0));
         const fita = (z0: number, z1: number) => p.caixa("fita", s > 0 ? X - 0.05 : -X + 0.01, s > 0 ? X - 0.01 : -X + 0.05, 0.004, 0.035, z1, z0); if (z === null && s < 0) { fita(a - 0.1, PORTA.z + 1); fita(PORTA.z - 1, b); } else fita(a - 0.1, b + 0.1);
-        if (z === null) break; trecho(p, "muralha", s, X + 0.3, z + FL / 2, z - FL / 2, 0, TETO, 0.05, undefined, i + 8); p.poly("muralha", [[s * X, 0, z - FL / 2], [s * (X + 0.35), 0, z - FL / 2], [s * (X + 0.35), TETO, z - FL / 2], [s * X, TETO, z - FL / 2]], [0, 0, 1]); a = z - FL / 2; } }
+        if (z === null) break; const ra = [s * (X + 0.09), s * (X + 0.3)].sort((m, n) => m - n); ralo(p, ra[0], ra[1], z - FL / 2, z + FL / 2); trecho(p, "muralha", s, X + 0.3, z + FL / 2, z - FL / 2, 0, TETO, 0.05, undefined, i + 8); p.poly("muralha", [[s * X, 0, z - FL / 2], [s * (X + 0.35), 0, z - FL / 2], [s * (X + 0.35), TETO, z - FL / 2], [s * X, TETO, z - FL / 2]], [0, 0, 1]); a = z - FL / 2; } }
     p.caixa("muralha", -X - 0.1, X + 0.1, 0, TETO, -C - 0.3, -C, 4); p.caixa("fita", -X, X, 0.004, 0.035, -C + 0.01, -C + 0.05);
     const a = MZ + FURO, b = MZ - FURO; teto(p, "viga", -X - 0.4, X + 0.4, 0, a, TETO); teto(p, "viga", -X - 0.4, X + 0.4, b, -C, TETO); teto(p, "viga", -X - 0.4, -FURO, a, b, TETO); teto(p, "viga", FURO, X + 0.4, a, b, TETO);
     for (const s of [-1, 1]) { p.poly("quadro", [[s * FURO, TETO, a], [s * FURO, TETO, b], [s * FURO, CEU, b], [s * FURO, CEU, a]], [-s, 0, 0]); const z = MZ + s * FURO; p.poly("quadro", [[-FURO, TETO, z], [FURO, TETO, z], [FURO, CEU, z], [-FURO, CEU, z]], [0, 0, -s]); } teto(p, "ceu", -FURO, FURO, a, b, CEU);

@@ -1,0 +1,16 @@
+<body style="margin:0"><script type="module">
+// Vista das janelas das Salas 6 e 8 de Tributário: o cânion da escada fotografado em volta inteira (360 x 180 graus), sem a escada nem a rocha de perto. Abrir com o vite (/scripts/horizonte-canion.html?w=5120&n=2048).
+import * as T from "three"; import { construirFora, FUROS } from "/src/escadaNaRocha.ts"; import { materiaisTributario } from "/src/salasTributario.ts";
+const q=new URLSearchParams(location.search),W=+(q.get("w")??1600),N=+(q.get("n")??1024),[ox,oy,oz]=JSON.parse(q.get("o")??"[5,8,-24]"),gira=+(q.get("gira")??Math.PI);
+const r=new T.WebGLRenderer({preserveDrawingBuffer:true,antialias:true});document.body.append(r.domElement);r.toneMapping=T.NoToneMapping;r.setClearColor(0x6e4438);
+const cena=new T.Scene(),g=new T.Group();cena.add(g);const banco=new Map(),m=materiaisTributario("fora",banco);
+const antes=m.canion.onBeforeCompile;m.canion.onBeforeCompile=(s,x)=>{antes(s,x);s.fragmentShader=s.fragmentShader.replace(/if \(\(pc\.z > -1\.0[^;]*discard;/,"")};m.canion.customProgramCacheKey=()=>"volta";
+const rocha=m.penhasco.onBeforeCompile;m.penhasco.onBeforeCompile=(s,x)=>{rocha(s,x);s.fragmentShader=s.fragmentShader.replace(FUROS,"").replace("#include <opaque_fragment>","outgoingLight = mix(vec3(dot(outgoingLight,vec3(.33))),outgoingLight,.55)*vec3(1.1,.72,.62)*mix(vec3(1.),vec3(.42,.46,.5),smoothstep(-6.,15.,vPs.x));\n#include <opaque_fragment>")};m.penhasco.customProgramCacheKey=()=>"volta-rocha"; // sem os vãos das portas nem a sombra da escada
+const claro=new T.DataTexture(new Uint8Array([255,255,255,255]),1,1);claro.needsUpdate=true;m.sol.mapa.value=claro;
+await construirFora(g,m,+(q.get("nivel")??2),true,!q.get("escada"));g.traverse(o=>{if(["escada","fecha-desce","fecha-sobe"].includes(o.name)||(o.isMesh&&!["penhasco","canion","canion-tapa","rio","plantas","ceu-de-fora"].includes(o.name)))o.visible=false});
+await Promise.all([...banco.values()].filter(x=>!x.image&&x.userData.url).map(async x=>{x.image=await new T.ImageLoader().loadAsync(x.userData.url);x.needsUpdate=true}));
+const alvo=new T.WebGLCubeRenderTarget(N,{type:T.HalfFloatType,generateMipmaps:true,minFilter:T.LinearMipmapLinearFilter,anisotropy:8}),cam=new T.CubeCamera(.3,1500,alvo);cam.position.set(ox,oy,oz);cam.updateMatrixWorld();g.updateMatrixWorld(true);cam.update(r,cena);
+const H=W/2;r.setSize(W,H,false);const p=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({uniforms:{c:{value:alvo.texture}},vertexShader:"varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",fragmentShader:`varying vec2 u;uniform samplerCube c;void main(){float a=(u.x-.5)*6.2831853+${gira.toFixed(4)},e=(u.y-.5)*3.14159265;vec3 d=vec3(sin(a)*cos(e),sin(e),cos(a)*cos(e));gl_FragColor=vec4(textureCube(c,vec3(-d.x,d.yz)).rgb,1.);
+#include <colorspace_fragment>
+}`}));const s2=new T.Scene();s2.add(p);r.render(s2,new T.Camera());window.g=1;window.ok=1;
+</script>

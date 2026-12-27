@@ -176,20 +176,21 @@ const semAcento = (t: string) => t.normalize("NFD").replace(/\p{M}/gu, "").toLow
 const GRUPOS = ["Intensivo II", "Intensivo I", "Complementares"] as const;
 export const grupoDaAula = (curso: string | null): (typeof GRUPOS)[number] => (curso === "Intensivo II" || curso === "Intensivo I" ? curso : "Complementares");
 
-/** Todas as aulas, em qualquer dia: um botão para cada grupo; a busca procura em todos. */
+/** Todas as aulas, em qualquer dia: um botão para cada grupo; a busca procura só no grupo escolhido. */
 function ListaAulas({ aulas, busca, setBusca, escolher }: {
   aulas: (ProximaAula & { vista: number; questoes: number })[]; busca: string; setBusca: (s: string) => void; escolher: (a: ProximaAula) => void;
 }) {
   const [grupo, setGrupo] = useState<(typeof GRUPOS)[number]>("Intensivo II");
   const t = semAcento(busca.trim());
-  const lista = aulas.filter((a) => (!t && grupoDaAula(a.curso) === grupo) || (t !== "" && t.split(/\s+/).every((w) => semAcento(`${a.materia} ${a.curso} aula ${a.aula} ${a.titulo}`).includes(w))));
+  const lista = aulas.filter((a) => grupoDaAula(a.curso) === grupo && t.split(/\s+/).every((w) => semAcento(`${a.materia} ${a.curso} aula ${a.aula} ${a.titulo}`).includes(w)));
   return (
     <div className="mt-3 max-h-[50vh] overflow-auto rounded-md border border-line bg-surface px-4 py-2 text-[13px]">
       <input autoFocus value={busca} onChange={(e) => setBusca(e.target.value)} placeholder="Matéria, curso ou número da aula"
         className="mb-2 w-full rounded-md border border-line bg-paper px-2 py-1.5" />
-      {!t && <div className="mb-2 flex gap-2">
+      <div className="mb-2 flex gap-2">
         {GRUPOS.map((g) => <button key={g} onClick={() => setGrupo(g)} className={`rounded-md border px-3 py-1.5 ${g === grupo ? "border-brass font-semibold text-ink" : "border-line text-ink-3 hover:text-ink"}`}>{g}</button>)}
-      </div>}
+      </div>
+      {!lista.length && <div className="px-2 py-1 text-ink-3">Nada em {grupo}. Tente outro botão.</div>}
       {lista.slice(0, 300).map((a) => (
         <button key={a.id} onClick={() => escolher(a)} className="flex w-full items-center gap-2 rounded px-2 py-1 text-left hover:bg-sunken">
           <span className={`h-2 w-2 shrink-0 rounded-full ${a.vista ? "bg-brass" : "bg-sunken"}`} title={a.vista ? "vista" : "pendente"} />

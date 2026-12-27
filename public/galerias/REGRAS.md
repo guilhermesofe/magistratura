@@ -445,3 +445,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Os outros símbolos são livres (já prontos: balança, lupa, escada, escudo); escolher o que lembra o conceito.
 - Esfera nova: uma linha em `public/galerias/esferas.json`, na obra dela (`galeria#obra`). Não cobrir a obra, o poste nem outra esfera (há teste).
 - SETAS (27/12, usuário): podem ligar balões, obras e categorias (esferas), em qualquer ordem, dentro da mesma sala.
+- VISTA DO CÂNION (27/12, usuário): margem do rio cheia de verde, mas sem pesar (na escada, uma parte das plantas; na foto das janelas, todas); tamareira só ao longe; rochas bonitas e naturais, todas da mesma cor de pedra, clara e quente no sol, mais escura na sombra; nuvem sem afunilar em triângulo na frente.
+- RALO (27/12, usuário): onde sobrar buraco ou houver água no chão, um ralo (`ralo()` em `salaModelo.ts`, grelha de bronze). Nada de mureta ou ralo onde a vista já resolve ("precisa mesmo disso?"): janela até o chão.

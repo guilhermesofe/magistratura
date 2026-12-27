@@ -64,6 +64,8 @@ export const ROCHA_GLSL = `
 uniform float degrau;
 float acaso(vec2 v) { return fract(sin(dot(v, vec2(127.1, 311.7))) * 43758.5453); }
 float nuvem(vec2 v) { vec2 i = floor(v), q = fract(v); q = q * q * (3.0 - 2.0 * q); return mix(mix(acaso(i), acaso(i + vec2(1.0, 0.0)), q.x), mix(acaso(i + vec2(0.0, 1.0)), acaso(i + vec2(1.0, 1.0)), q.x), q.y); }`;
+/** O céu de fora, virado: a faixa de nuvem passa por cima (de frente ela afunilava num triângulo) e o sol fica do lado em que brilha no rio. */
+export const CEU_DE_FORA = `o.xz = 0.70711 * vec2(-o.z - o.x, o.z - o.x);`;
 export const FUROS = `{ bool la = vPs.x > ${f(PORTA_DE_CIMA / 2)}; float yf = vPs.y - (la ? degrau : 0.0); if (yf > -0.3 && yf < ${f(VAO.H + 0.2)} && abs(vPs.x - (la ? ${f(PORTA_DE_CIMA)} : 0.0)) < ${f(VAO.L / 2 + 0.2)}) discard; }`;
 
 /* ============ PEÇAS ============ */
@@ -86,6 +88,7 @@ export function pintarCanion(m: THREE.MeshBasicMaterial, paraSala: { value: THRE
       diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * mix(vec3(dot(a1 / m1, vec3(0.4, 0.45, 0.15))), a1 / m1, 0.45), 0.95 * colado); fino = mix(fino, mix(1.0, g3, 0.35) * mix(1.0, g2, 0.35), colado);
       diffuseColor.rgb *= clamp(fino, 0.25, 2.2) * mix(vec3(1.0), vec3(0.62, 0.70, 0.50), verde * exp(-longe / 300.0));
       diffuseColor.rgb *= mix(vec3(1.0), vec3(1.0, 0.68, 0.60), 0.85 * exp(-longe / 120.0) * (1.0 - verde)); // de perto a terra é vermelha (foto do lugar)
+      diffuseColor.rgb *= mix(vec3(1.0), vec3(1.55, 1.12, 0.86), smoothstep(0.55, 1.0, diffuseColor.b / max(diffuseColor.r, 0.01))); /* a sombra da foto era roxa: volta ao vermelho da mesma pedra */
       diffuseColor.rgb = bruma(pow(diffuseColor.rgb, vec3(1.0, 1.04, 1.1)) * vec3(1.32, 1.18, 1.06), length(pc));`); };
   m.customProgramCacheKey = () => "tributario-canion2"; return m;
 }
@@ -115,7 +118,7 @@ void main() {
 /** Moita: folhas recortadas; escura embaixo, clara em cima, cada uma no seu tom. */
 export function pintarMoita(m: THREE.MeshBasicMaterial) {
   m.onBeforeCompile = (s) => { s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <begin_vertex>", "#include <begin_vertex>\nalto = position.y; tom = fract(sin(dot(instanceMatrix[3].xz, vec2(12.98, 78.23))) * 4375.85);");
-    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\nvec2 tx = vMapUv * 2048.0; float mip = max(0.0, 0.5 * log2(max(dot(dFdx(tx), dFdx(tx)), dot(dFdy(tx), dFdy(tx))))); diffuseColor.a *= 1.0 + mip * 0.55; /* de longe a folha fina não some */\ndiffuseColor.rgb *= (0.55 + 1.25 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.12, 0.96, 0.86), vec3(0.74, 0.80, 0.72), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))) * mix(vec3(1.12, 1.0, 0.72), vec3(0.95, 1.0, 0.85), fract(tom * 7.0)), diffuseColor.rgb, 0.45 + 0.35 * fract(tom * 13.0));"); }; m.customProgramCacheKey = () => "tributario-planta"; return m;
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float alto, tom;").replace("#include <map_fragment>", "#include <map_fragment>\nvec2 tx = vMapUv * vec2(2048.0, 3072.0); float mip = max(0.0, 0.5 * log2(max(dot(dFdx(tx), dFdx(tx)), dot(dFdy(tx), dFdy(tx))))); diffuseColor.a *= 1.0 + mip * 0.55; /* de longe a folha fina não some */\ndiffuseColor.rgb *= (0.55 + 1.25 * clamp(alto, 0.0, 1.0)) * mix(vec3(1.12, 0.96, 0.86), vec3(0.74, 0.80, 0.72), tom); diffuseColor.rgb = mix(vec3(dot(diffuseColor.rgb, vec3(0.3, 0.6, 0.1))) * mix(vec3(1.12, 1.0, 0.72), vec3(0.95, 1.0, 0.85), fract(tom * 7.0)), diffuseColor.rgb, 0.45 + 0.35 * fract(tom * 13.0));"); }; m.customProgramCacheKey = () => "tributario-planta"; return m;
 }
 /** Os dois vãos de verdade (sair da sala de baixo, entrar na seguinte): batentes de concreto e túneis. Nenhuma porta de enfeite: porta que se vê é porta que abre (usuário, 26/12). */
 export function vaos(p: Pedreiro, sobe: boolean) {
@@ -151,7 +154,7 @@ const lerAltura = async () => { const im = await new THREE.ImageLoader().loadAsy
   return (u: number, v: number) => { const a = u * 256 - 0.5, b = (1 - v) * 256 - 0.5, i = Math.floor(a), j = Math.floor(b), s = a - i, t = b - j; return (em(i, j) * (1 - s) + em(i + 1, j) * s) * (1 - t) + (em(i, j + 1) * (1 - s) + em(i + 1, j + 1) * s) * t; }; };
 
 /** Monta a parte de fora no grupo g (na porta de saída da sala de baixo). nivel: o andar da sala de onde se sai (0 = o primeiro); sobe: a sala seguinte fica um andar acima. Devolve quem prepara a sombra do sol, uma vez só. */
-export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number, sobe = true): Promise<(r: THREE.WebGLRenderer) => void> {
+export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel: number, sobe = true, mataToda = false): Promise<(r: THREE.WebGLRenderer) => void> {
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
   const [esc, can, rio, plantas, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), traz("plantas.glb"), lerAltura()]);
   const p = new Pedreiro(); vaos(p, sobe); mats.sol.degrau.value = sobe ? ANDAR : 0; p.montar(g, mats as unknown as Record<string, unknown>);
@@ -166,7 +169,7 @@ export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel
   for (const nome of Object.keys(plantas)) { if (nome.startsWith("em-")) continue; // cada espécie, perto (1) e longe (2), é desenhada de uma vez só
     const l = plantas["em-" + nome].getAttribute("position"), lu = plantas["em-" + nome].getAttribute("uv"), moitas = new THREE.InstancedMesh(plantas[nome], mats.moita, l.count);
     for (let i = 0; i < l.count; i++) { const luz = Math.floor(lu.getX(i) / 10), h = lu.getX(i) - luz * 10, v = lu.getY(i); o.position.fromBufferAttribute(l, i).applyMatrix4(c.matrix); o.position.y -= 0.04; o.rotation.y = v * 6.28; o.scale.set(h * (0.9 + 0.35 * v), h, h * (0.9 + 0.35 * v)); o.updateMatrix(); moitas.setMatrixAt(i, o.matrix); moitas.setColorAt(i, cor.setScalar(Math.min(1, 0.12 + luz * 0.1))); }
-    moitas.name = "plantas"; moitas.frustumCulled = false; g.add(moitas); }
+    if (!mataToda && nome.endsWith("-2") && !nome.startsWith("tamareira")) moitas.count = Math.ceil(l.count * 0.55); /* na escada, uma parte: não pesar (usuário, 27/12). A foto das janelas usa todas */ moitas.name = "plantas"; moitas.frustumCulled = false; g.add(moitas); }
   const ceu = new THREE.Mesh(new THREE.SphereGeometry(760, 48, 24), mats.ceuAberto); ceu.name = "ceu-de-fora"; ceu.frustumCulled = false; g.add(ceu);
   return (rr) => { // sombra da escada na rocha e nela mesma: um desenho só, visto do sol (nada se mexe ali)
     const alvo = new THREE.WebGLRenderTarget(1024 * 2, 1024 * 2, { depthTexture: new THREE.DepthTexture(2048, 2048, THREE.UnsignedIntType) }), R = 13, cam = new THREE.OrthographicCamera(-R, R, R, -R, 1, 61), meio = new THREE.Vector3(5.2, ANDAR / 2, -D - 2), so = new THREE.Scene();

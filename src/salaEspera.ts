@@ -41,7 +41,7 @@ export const ESPERA: SalaNova = {
     { x: X, z: -10.9, nx: -1 }, { x: -X, z: -10.9, nx: 1 }, { x: X, z: -17.8, nx: -1 }, { x: -X, z: -17.8, nx: 1 }, { x: X, z: -24.5, nx: -1 }, { x: -X, z: -24.4, nx: 1 }, { x: X, z: -29, nx: -1 }, { x: -X, z: -4.2, nx: 1 }, { x: X, z: -4.2, nx: -1 }, { x: 3.1, z: 0, nx: 0 }, { x: -3.1, z: 0, nx: 0 },
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : -1, deita: 0, luz: [l.x - (l.nx ? Math.sign(l.x) * 2.9 : 0), TETO, l.nx ? l.z : -2.8] as V3, forca: 55, alcance: 10 })),
   construir(g, mats, op, expositores) {
-    const p = new Pedreiro(); chaoPlano(p, "calcario", -X - 0.1, -VIA, 0, -C); chaoPlano(p, "calcario", VIA, X + 0.1, 0, -C); chaoPlano(p, "escovado", -VIA, VIA, 0, -C);
+    const p = new Pedreiro(); chaoPlano(p, "calcario", -X - 0.1, -VIA, 0, -C); chaoPlano(p, "calcario", VIA, X + 0.1, 0, -C); chaoPlano(p, "escovado", -VIA, VIA, 0, -C); chaoPlano(p, "escovado", -JAN, JAN, -C, -C - 0.3);
     for (const s of [-1, 1]) { p.caixa("latao", s * VIA - 0.035, s * VIA + 0.035, 0, 0.006, -C, 0);
       for (const [i, [a, b]] of VAOS.entries()) { const w = i === VAOS.length - 1 ? -C : b; trecho(p, "travertino", s, X, a, w, 0, TETO, 0.12, PORTA, i + (s > 0 ? 6 : 0));
         const fita = (z0: number, z1: number) => p.caixa("fita", s > 0 ? X - 0.05 : -X + 0.01, s > 0 ? X - 0.01 : -X + 0.05, 0.004, 0.035, z1, z0); if (s < 0 && PORTA.z < a && PORTA.z > b) { fita(a, PORTA.z + 1); fita(PORTA.z - 1, b); } else fita(a, b); }
@@ -49,7 +49,7 @@ export const ESPERA: SalaNova = {
     for (const [i, z] of PORT.entries()) p.caixa("coluna", -X + PT.sai, X - PT.sai, PT.viga, i < 3 ? CEU : TETO + 0.02, z - PT.e / 2, z + PT.e / 2);
     for (const [i, [a, b0]] of VAOS.entries()) for (const s of [-1, 1]) { const b = i === VAOS.length - 1 ? -C : b0; teto(p, "viga", s > 0 ? FENDA : -X - 0.1, s > 0 ? X + 0.1 : -FENDA, a, b, TETO); p.poly("quadro", [[s * FENDA, TETO, a], [s * FENDA, TETO, b], [s * FENDA, CEU, b], [s * FENDA, CEU, a]], [-s, 0, 0]); }
     teto(p, "ceu", -FENDA - 0.1, FENDA + 0.1, 0.1, -C, CEU);
-    p.caixa("tabuas", -X - 0.1, -JAN, 0, CEU, -C - 0.4, -C); p.caixa("tabuas", JAN, X + 0.1, 0, CEU, -C - 0.4, -C, 2); p.caixa("tabuas", -JAN, JAN, PT.viga, CEU, -C - 0.4, -C); janela(p, -JAN, JAN, 0, PT.viga, -C - 0.3, 1, 2.6);
+    p.caixa("tabuas", -X - 0.1, -JAN, 0, CEU, -C - 0.4, -C); p.caixa("tabuas", JAN, X + 0.1, 0, CEU, -C - 0.4, -C, 2); p.caixa("tabuas", -JAN, JAN, PT.viga, CEU, -C - 0.4, -C); janela(p, -JAN, JAN, 0, PT.viga, -C - 0.3);
     paredeDaEntrada(p, "tabuas", -X - 0.1, X + 0.1, CEU, !op.primeira); vaoDaPorta(p, X, 0, PORTA.z, op.ultima); expositores(p, PEDESTAIS); p.montar(g, mats);
   },
 };

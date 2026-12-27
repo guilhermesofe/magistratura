@@ -1,0 +1,12 @@
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script><body style="margin:0"><script type="module">
+import * as T from "three"; import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const r=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});r.setSize(4096,2048,false);document.body.append(r.domElement);r.setClearColor(0,0);
+const g=await new GLTFLoader().loadAsync("/palma.glb");g.scene.updateMatrixWorld(true);const c=new T.Scene(),L=[],C=1024;
+const pecas=[];g.scene.traverse(o=>{if(o.isMesh)pecas.push(o)});r.autoClear=false;r.clear();
+const cel=(n,k,l,giro)=>{const o=pecas.find(p=>p.name.startsWith(n));const m=new T.Mesh(o.geometry.clone().applyMatrix4(o.matrixWorld),new T.MeshBasicMaterial({map:o.material.map,alphaTest:.4,side:2,color:0xffffff}));m.material.map.anisotropy=16;m.geometry.computeVertexNormals();
+ m.material.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace("#include <common>","#include <common>\nvarying float yy;").replace("#include <begin_vertex>","#include <begin_vertex>\nyy=position.y;");s.fragmentShader=s.fragmentShader.replace("#include <common>","#include <common>\nvarying float yy;").replace("#include <opaque_fragment>","#include <opaque_fragment>\nvec3 nn=normalize(cross(dFdx(vViewPosition2),dFdy(vViewPosition2)));")};m.material.onBeforeCompile=()=>{};
+ m.geometry.rotateY(giro);m.geometry.computeBoundingBox();const b=m.geometry.boundingBox,h=b.max.y-b.min.y,w=b.max.x-b.min.x,q=Math.max(h,w)*1.02;const cam=new T.OrthographicCamera(b.min.x,b.min.x+q,b.min.y+q,b.min.y,-50,50);c.clear();c.add(m);
+ r.setViewport(k*C,(1-l)*C,C,C);r.setScissor(k*C,(1-l)*C,C,C);r.setScissorTest(true);r.render(c,cam);L.push([k,l,+q.toFixed(3),+h.toFixed(3),+b.min.x.toFixed(3)])};
+cel("SM_DatePalm_1",0,0,0);cel("SM_DatePalm_1",1,0,Math.PI/2);cel("SM_DatePalm_2",2,0,0);cel("SM_DatePalm_2",3,0,Math.PI/2);cel("SM_DatePalm_3",0,1,0);cel("SM_DatePalm_3",1,1,Math.PI/2);
+window.ok=1;window.g=L;
+</script>
