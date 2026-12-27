@@ -9,7 +9,7 @@ import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -89,18 +89,20 @@ let corpos: Promise<GLTF> | null = null;
 const RUIDO = `float hh(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 float rr(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(hh(i), hh(i + vec2(1.0, 0.0)), f.x), mix(hh(i + vec2(0.0, 1.0)), hh(i + vec2(1.0, 1.0)), f.x), f.y); }
 float ff(vec2 p) { return rr(p) * 0.55 + rr(p * 2.03 + 7.1) * 0.28 + rr(p * 4.1 + 3.7) * 0.17; }`;
+/** Prata das esferas: a mesma textura polida do ouro, em prateado. */
+const prateado = (op: THREE.MeshStandardMaterialParameters = {}) => ouro({ color: 0xe9eef6, roughness: 0.24, envMapIntensity: 1.45, emissive: 0x8d98a8, emissiveIntensity: 0.1, ...op });
 const CICLO = 28; // segundos: a alma nasce do corpo, paira e se desfaz em fumaça
-/** Sentido subjetivo: homem de estátua em meditação (scripts/corpo.py) e a alma dele subindo em fumaça azul, como no vídeo do usuário. */
+/** Sentido subjetivo: homem de estátua em meditação (scripts/corpo.py) e a alma dele subindo em fumaça dourada, como no vídeo do usuário. */
 async function alma() {
   corpos ??= new GLTFLoader().loadAsync("/galerias/salas/homem-e-alma.glb"); corpos.catch(() => { corpos = null; });
   const { scene } = await corpos, g = new THREE.Group(), geo = (n: string) => (scene.getObjectByName(n) as THREE.Mesh).geometry, u = { t: { value: 0 }, vida: { value: 1 } };
-  const pele = new THREE.MeshStandardMaterial({ color: 0xfffaf0, roughness: 0.38, envMap: reflexo(), envMapIntensity: 0.9, emissive: 0xfff1dc, emissiveIntensity: 0.3, transparent: true, opacity: 0.9 });
-  pele.onBeforeCompile = (s) => { s.uniforms.vida = u.vida; s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float vAlt;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvAlt = position.y;");
+  const pele = prateado({ transparent: true, roughness: 0.3, envMapIntensity: 1.2, emissiveIntensity: 0.04 }), polir = pele.onBeforeCompile; // de prata (27/12, pedido do usuário)
+  pele.onBeforeCompile = (s, r) => { polir.call(pele, s, r); s.uniforms.vida = u.vida; s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nvarying float vAlt;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvAlt = position.y;");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying float vAlt; uniform float vida;").replace("#include <opaque_fragment>", `float bo = pow(1.0 - abs(dot(normalize(normal), normalize(vViewPosition))), 2.2);
-      vec3 nv = normalize(normal); outgoingLight *= 0.52 + 0.62 * clamp(dot(nv, normalize(vec3(-0.45, 0.75, 0.5))) * 0.5 + 0.5, 0.0, 1.0) + 0.16 * smoothstep(0.2, 0.9, dot(nv, normalize(vec3(-0.6, 0.5, 0.6)))); // volume: luz de cima, à esquerda
-      outgoingLight = mix(outgoingLight, vec3(0.32, 0.66, 1.0), bo * (0.25 + 0.6 * smoothstep(0.3, 0.95, vAlt) * vida)); diffuseColor.a = mix(diffuseColor.a, 1.0, bo);
+      vec3 nv = normalize(normal); outgoingLight *= 0.34 + 0.70 * clamp(dot(nv, normalize(vec3(-0.45, 0.75, 0.5))) * 0.5 + 0.5, 0.0, 1.0) + 0.16 * smoothstep(0.2, 0.9, dot(nv, normalize(vec3(-0.6, 0.5, 0.6)))); // volume: luz de cima, à esquerda
+      outgoingLight = mix(outgoingLight, vec3(1.0, 0.86, 0.52), bo * (0.12 + 0.6 * smoothstep(0.3, 0.95, vAlt) * vida)); diffuseColor.a = mix(diffuseColor.a, 1.0, bo);
       #include <opaque_fragment>`); };
-  const E = 0.58, chao = -0.64, tampa = peca(geo("homem"), new THREE.MeshBasicMaterial({ colorWrite: false }), 0.4), homem = peca(geo("homem"), pele, 0.5); for (const m of [tampa, homem]) { m.scale.setScalar(E); m.position.set(0, chao, 0); g.add(m); }
+  pele.customProgramCacheKey = () => "prata-do-homem"; const E = 0.58, chao = -0.64, tampa = peca(geo("homem"), new THREE.MeshBasicMaterial({ colorWrite: false }), 0.4), homem = peca(geo("homem"), pele, 0.5); for (const m of [tampa, homem]) { m.scale.setScalar(E); m.position.set(0, chao, 0); g.add(m); }
   const mistura = { transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor } as const; // entre somar luz e cobrir: aparece também em parede clara
   const espirito = peca(geo("alma"), new THREE.ShaderMaterial({ ...mistura, uniforms: u, vertexShader: `uniform float t, vida; varying vec3 n, v, p; ${RUIDO}
     void main() { p = position; float solto = 1.0 - smoothstep(0.25, 1.25, p.y); vec3 q = p; q.x += (0.05 + 0.30 * solto * solto) * sin(p.y * 3.4 - t * 0.55) * solto + 0.018 * sin(t * 0.4 + p.y * 2.0); q.z -= 0.22 * solto * solto;
@@ -108,7 +110,7 @@ async function alma() {
     fragmentShader: `uniform float t, vida; varying vec3 n, v, p; ${RUIDO}
     void main() { float b = pow(1.0 - abs(dot(normalize(n), normalize(v))), 1.5), veu = ff(vec2(p.x * 5.0 + 0.6 * sin(p.y * 4.0 - t * 0.5), p.y * 2.6 - t * 0.35) + p.z * 3.0);
       float corpo = smoothstep(0.42, 1.12, p.y + (veu - 0.5) * 0.75), some = smoothstep(1.0 - vida - 0.12, 1.0 - vida + 0.22, veu * 0.75 + 0.12);
-      float a = (0.30 + 0.34 * smoothstep(0.35, 0.75, veu) + 0.85 * b) * corpo * some; a = clamp(a, 0.0, 0.96); vec3 c = mix(vec3(0.16, 0.50, 0.90), vec3(0.86, 0.97, 1.0), clamp(b * 1.15 + smoothstep(0.55, 0.85, veu) * 0.35, 0.0, 1.0));
+      float a = (0.30 + 0.34 * smoothstep(0.35, 0.75, veu) + 0.85 * b) * corpo * some; a = clamp(a, 0.0, 0.96); vec3 c = mix(vec3(0.70, 0.52, 0.20), vec3(1.0, 0.95, 0.76), clamp(b * 1.15 + smoothstep(0.55, 0.85, veu) * 0.35, 0.0, 1.0));
       gl_FragColor = vec4(c * a, a * 0.80); }` }), 0.8);
   espirito.frustumCulled = false; g.add(espirito);
   const foto = await new THREE.TextureLoader().loadAsync("/galerias/salas/fumaca.webp"); // fumaça de verdade, do modelo que o usuário escolheu
@@ -123,7 +125,7 @@ async function alma() {
         vec2 q = vec2((p.x - meio) / (1.02 * larg) * (c < 0.0 ? -1.0 : 1.0), y); float peso = 0.25 + 0.75 * abs(c);
         livre *= (1.0 - peso * 0.80 * sobe(q + vec2(0.0, 0.03), 0.0, float(k) * 0.33)) * (1.0 - peso * 0.72 * sobe(vec2(-q.x, q.y * 1.12 - 0.16), 1.0, float(k) * 0.33 + 0.17)); }
       float nevoa = exp(-pow((p.x - meio) / mix(0.05, 0.24, smoothstep(0.0, 0.7, y)), 2.0)) * smoothstep(-0.02, 0.14, y) * (1.0 - smoothstep(0.5, 0.95, y)) * ff(vec2(p.x * 5.0, p.y * 3.0 - t * 0.3)) * 0.34;
-      float a = clamp(((1.0 - livre) * 1.6 + nevoa * 0.8) * forca * mix(0.6, 1.0, vida), 0.0, 0.94) * smoothstep(0.76, 0.62, length(p)); vec3 c = mix(vec3(0.17, 0.52, 0.92), vec3(0.84, 0.96, 1.0), smoothstep(0.15, 0.95, a));
+      float a = clamp(((1.0 - livre) * 1.6 + nevoa * 0.8) * forca * mix(0.6, 1.0, vida), 0.0, 0.94) * smoothstep(0.76, 0.62, length(p)); vec3 c = mix(vec3(0.68, 0.51, 0.21), vec3(1.0, 0.95, 0.76), smoothstep(0.15, 0.95, a));
       gl_FragColor = vec4(c * a, a * 0.78);
     }` }), ordem); m.position.set(0, baixo, z); m.scale.setScalar(k); g.add(m); };
   // a fumaça contorna o corpo todo do homem: cascas em volta da pele (por trás dele, aparecem só na beirada) e fios finos que passam pela frente
@@ -134,7 +136,7 @@ async function alma() {
     void main() { float nv = abs(dot(normalize(n), normalize(v))); vec2 w = vec2(ff(p.xy * 4.0 + vec2(s, -t * 0.2)), ff(p.yx * 4.0 + vec2(-t * 0.15, s))) - 0.5;
       vec2 uv = vec2(0.5 + 0.36 * sin(p.x * 3.4 + p.z * 2.2 + s + w.x * 1.6), fract(p.y * 0.55 - t * 0.035 + s * 0.3 + w.y * 0.25)); vec2 c = texture2D(foto, uv).rg; float fios = max(c.r, c.g), veu = smoothstep(0.40, 0.74, ff(vec2(p.x * 7.0 + s, p.y * 5.0 - t * 0.3) + w * 2.0 + p.z * 3.0));
       float a = clamp((${frente ? "fios * 0.9 + veu * 0.10" : "0.03 + veu * veu * 0.55 + fios * 1.3"}) * (1.0 - 0.72 * smoothstep(0.36, 0.44, abs(p.x))) * (1.0 - 0.5 * smoothstep(0.16, 0.05, p.y)) * smoothstep(0.0, ${frente ? "0.6" : "0.5"}, nv) * forca, 0.0, 0.9);
-      vec3 k = mix(vec3(0.17, 0.52, 0.92), vec3(0.84, 0.96, 1.0), smoothstep(0.15, 0.9, a)); gl_FragColor = vec4(k * a, a * 0.76); }` }), frente ? 0.7 : 0.2); m.scale.setScalar(E); m.position.set(0, chao, 0); m.frustumCulled = false; g.add(m); };
+      vec3 k = mix(vec3(0.68, 0.51, 0.21), vec3(1.0, 0.95, 0.76), smoothstep(0.15, 0.9, a)); gl_FragColor = vec4(k * a, a * 0.76); }` }), frente ? 0.7 : 0.2); m.scale.setScalar(E); m.position.set(0, chao, 0); m.frustumCulled = false; g.add(m); };
   casca(0.03, 0.75, false, 0); casca(0.07, 0.6, false, 2.1); casca(0.12, 0.5, false, 4.4); casca(0.022, 0.6, true, 1.3);
   fumo(-0.2, 2.6, 0.75, 0.25, -0.2, 1.12); fumo(-0.12, 0, 1, 0.3); fumo(0.05, 4.3, 0.85, 0.9);
   const passa = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
@@ -280,6 +282,17 @@ async function funil(): Promise<Animado> {
   return { g, anda };
 }
 
+let damaDele: Promise<GLTF> | null = null;
+/** Jurisprudência: a Dama da Justiça (escultura do usuário, scripts/dama-da-justica.py), de prata; a balança e a espada, de ouro. Os pratos balançam de leve nas correntes. */
+async function dama(): Promise<Animado> {
+  damaDele ??= new GLTFLoader().loadAsync("/galerias/salas/dama-da-justica.glb"); damaDele.catch(() => { damaDele = null; }); const { scene } = await damaDele, g = new THREE.Group(), d = scene.clone();
+  const prata = prateado({ vertexColors: true, side: THREE.DoubleSide }), o = ouro({ vertexColors: true, side: THREE.DoubleSide, roughness: 0.22 });
+  d.traverse((x) => { const m = x as THREE.Mesh; if (m.isMesh) { m.material = m.name === "corpo" ? prata : o; m.raycast = () => {}; } }); d.rotation.y = FRENTE_DA_DAMA; g.add(d);
+  const [a, b] = ["prato-a", "prato-b"].map((q) => d.getObjectByName(q)!), anda = (t: number) => { a.rotation.set(0.055 * Math.sin(t * 1.15), 0, 0.045 * Math.sin(t * 0.93 + 1)); b.rotation.set(0.05 * Math.sin(t * 1.05 + 2.2), 0, 0.05 * Math.sin(t * 1.21 + 0.4)); };
+  return { g, anda };
+}
+const FRENTE_DA_DAMA = 0.08;
+
 const QUICA = 1.2, QUIQUES_ATE = 16; // segundos de cada quique; quiques até recomeçar
 /** Os três planos do negócio jurídico: a mesma escada de três degraus em três esferas; em cada uma, o SEU degrau é de ouro maciço e a esferinha SOBE até ele: quica duas vezes em cada degrau por onde passa e fica quicando no seu (ideia da "Ball Bouncing Down Stairs" do usuário).
     0 existência: aros se fecham nela (passa a existir); 1 validade: leva o aro do selo; 2 eficácia: no 3º, cada batida irradia ondas (produz efeitos). */
@@ -329,7 +342,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2) } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
+  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);

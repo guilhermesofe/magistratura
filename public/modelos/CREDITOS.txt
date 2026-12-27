@@ -78,3 +78,5 @@ Créditos dos modelos 3D
 - `galerias/salas/ampulheta.glb` (original em `modelos/esferas/ampulheta-original.glb`): "Sands of Time", Antonio Gloria (https://sketchfab.com/3d-models/sands-of-time-0a227353cd804df2b5414107d9e36d18) — Sketchfab, CC-BY 4.0, enviado pelo usuário; adaptada por `scripts/ampulheta.py`.
 
 Fundo de pedras das águas (Direito Constitucional) — "Puddled Wet Rocks - PBR Seamless", de -Arthur- (https://sketchfab.com/.arthur), CC-BY 4.0. https://sketchfab.com/3d-models/puddled-wet-rocks-pbr-seamless-407f5e39952c4d1484a886d575c2b9ca — adaptado: reduzido, com o relevo aplicado na cor.
+
+Dama da Justiça (esfera "Jurisprudência") — "Lady Justice", escultura feita no Nomad, enviada pelo usuário em 26/12; original em ferramentas/galeria/conceitos/dama-da-justica.zip. AUTOR E LICENÇA A CONFIRMAR com o usuário.
