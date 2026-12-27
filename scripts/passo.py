@@ -60,24 +60,33 @@ for pata in LADO:
 alt = PATAS['l_Hind'][1][0].y; suave = lambda x: x * x * (3 - 2 * x) # metade do passo para cada lado do quadril
 raiz = acha('ROOT'); print('alt', alt, {k: (round((v[1][0].x - v[1][3].x) / alt, 2), round(v[1][0].y / alt, 2)) for k, v in PATAS.items()})
 CAO = 'cao' in sys.argv # cachorro não pisa como gato: corpo alto, perna quase esticada no apoio, passada aberta e solta, a cabeça acompanha
-MODOS = (('passo', 0.62, {'l_Hind': 0, 'l_Front': 0.21, 'r_Hind': 0.5, 'r_Front': 0.71}, alt * 0.72, 0.035, 0.012, 0.12), ('trote', 0.45, DIAGONAL, alt * 0.86, 0.045, -0.025, 0.17)) if CAO else (('passo', 0.64, LADO, alt * 0.62, 0.055, 0.012, 0.13), ('trote', 0.42, DIAGONAL, alt * 0.78, 0.075, -0.025, 0.15))
+MODOS = (('passo', 0.62, LADO, alt * 0.88, 0.05, -0.024, 0.15), ('trote', 0.45, DIAGONAL, alt * 0.86, 0.045, -0.025, 0.17), ('galope', 0.3, {'l_Hind': 0, 'r_Hind': 0.92, 'l_Front': 0.62, 'r_Front': 0.44}, alt * 1.18, 0.05, 0, 0.32)) if CAO else (('passo', 0.64, LADO, alt * 0.62, 0.055, 0.012, 0.13), ('trote', 0.42, DIAGONAL, alt * 0.78, 0.075, -0.025, 0.15))
 DOBRA = 0.8 if CAO else 1 # quanto o calcanhar e os dedos dobram
 for nome_, APOIO, FASE, PASSADA, baixa, balanca, sobe in MODOS:
     ac = bpy.data.actions.new(nome_); ac.use_fake_user = True; a.animation_data.action = ac
     for f in range(N + 1):
         for b in a.pose.bones: b.matrix_basis = local[b.name]
         bpy.context.view_layer.update(); T = 2 * math.pi * f / N
-        m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + balanca * math.cos(2 * T)))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
-        gira(acha('Spine_02'), 0.03 * math.sin(T), (0, 0, 1)); C = 1.9 if CAO else 1; gira(acha('Neck_01'), 0.04 * C * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * C * math.sin(2 * T))
+        m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + (balanca * math.cos(2 * T) if nome_ != 'galope' else 0.07 * math.cos(2 * T - 4 * math.pi * 0.91))))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
+        G = nome_ == 'galope'; gira(acha('Spine_02'), 0.0 if G else 0.03 * math.sin(T), (0, 0, 1)); C = 0 if G else 1.9 if CAO else 1; gira(acha('Neck_01'), 0.04 * C * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * C * math.sin(2 * T))
+        if G: # galope: encolhe (os pés de trás entram debaixo do corpo), empurra e estica; um instante todo no ar em cada ponta
+            q = math.cos(T - 2 * math.pi * 0.95); gira(raiz, -0.13 * q); gira(acha('Spine_02'), 0.2 * q); gira(acha('Neck_01'), 0.3 - 0.1 * q); gira(acha('Neck_Top'), -0.2)
+        elif CAO: # (fotos e a aula da AnimSchool, enviadas pelo usuário) o quadril desce com as pernas abertas e gira com elas; o peito balança menos e ao contrário; a espinha serpenteia e a cabeça segue reta, mais baixa andando
+            A, B = (0.075, 0.06) if nome_ == 'passo' else (0.03, 0.03); gira(raiz, -A * math.cos(T), (0, 0, 1)); gira(acha('Spine_02'), A * math.cos(T) + B * math.sin(T), (0, 0, 1)); gira(acha('Neck_01'), -B * math.sin(T), (0, 0, 1))
+            if nome_ == 'passo': gira(acha('Spine_02'), -0.03 * math.cos(2 * T)); gira(acha('Neck_01'), 0.2); gira(acha('Neck_Top'), -0.1)
+        if CAO and acha('Tail_01_02'): # quem anda leva o rabo atrás, na linha das costas; quem corre, mais alto (fotos do usuário)
+            c, d = acha('Tail_01_02'), next(x for x in (acha('Tail6'), acha('Tail_01_05')) if x); v = onde(d) - onde(c); gira(c, {'passo': 0.05, 'trote': 0.3, 'galope': 0.45 + 0.12 * math.sin(T)}[nome_] - math.atan2(v.y, v.x))
         for k, n in enumerate(('Tail_01_02', 'Tail_01_03', 'Tail_01_04')):
             c = acha(n); c and gira(c, 0.13 * math.sin(T - k * 0.7), (0, 0, 1))
         for pata, fase in FASE.items():
-            u = (f / N + fase) % 1; J, R = PATAS[pata]; tras = 'Hind' in pata; solta = 0.38 if tras and nome_ == 'trote' else 0.55; h = PASSADA / 2; y0 = R[3].x + ((-alt * 0.06 if nome_ == 'trote' else 0) if tras else alt * 0.02)
+            u = (f / N + fase) % 1; J, R = PATAS[pata]; tras = 'Hind' in pata; solta = 0.38 if tras and nome_ == 'trote' else 0.85 if CAO and tras else 0.55; punho = 1.15 if CAO and not tras else 0.5; h = PASSADA / 2; y0 = R[3].x + ((-alt * 0.06 if nome_ == 'trote' else 0) if tras else alt * 0.02)
             if CAO: y0 += 0.65 * (R[0].x + alt * (0.1 if tras else 0.0) - R[3].x) # a passada fica centrada debaixo do quadril e do ombro, e não atrás do corpo
             if u < APOIO: # apoiada: anda para trás na velocidade do chão; no fim o calcanhar sobe e a ponta fica
                 s = u / APOIO; dy, dz, calc = h * (2 * s - 1), 0, solta * suave(max(0, (s - 0.7) / 0.3)); pe = calc
             else: # no ar: sai da ponta, dobra, estica à frente e chega chata
-                s = (u - APOIO) / (1 - APOIO); dy = h * math.cos(math.pi * s); dz = alt * sobe * math.sin(math.pi * s ** 0.8) ; calc = solta * (1 - suave(min(1, s / 0.75))) + ((0.35 if nome_ == 'passo' else 0.12) if tras else 0.5) * math.sin(math.pi * min(1, s / 0.8)); pe = solta * (1 - suave(min(1, s / 0.55))) + (0.5 if nome_ == 'passo' or not tras else 0.3) * math.sin(math.pi * min(1, s / 0.7))
+                s = (u - APOIO) / (1 - APOIO); dy = h * math.cos(math.pi * s); dz = alt * sobe * (0.7 if CAO and tras else 1) * math.sin(math.pi * s ** 0.8) ; calc = solta * (1 - suave(min(1, s / 0.75))) + ((0.35 if nome_ == 'passo' else 0.12) if tras else punho) * math.sin(math.pi * min(1, s / 0.8)); pe = solta * (1 - suave(min(1, s / 0.55))) + (punho if nome_ == 'passo' or not tras else 0.3) * math.sin(math.pi * min(1, s / 0.7))
+            if G and not tras and u >= APOIO: # galope: cada pata da frente dobra só o bastante e logo se estica, buscando o chão à frente (nunca pendurada)
+                s = (u - APOIO) / (1 - APOIO); dy = h * math.cos(math.pi * s ** 0.72); dz = alt * 0.3 * math.sin(math.pi * s ** 0.85); pe = calc = solta * (1 - suave(min(1, s / 0.3))) + 0.62 * math.sin(math.pi * min(1, s / 0.62))
             calc *= DOBRA; pe *= DOBRA; ponta = alt * 0.1; b3 = Vector((y0 + dy, R[3].y + dz)) + Vector((-ponta * (1 - math.cos(pe)), ponta * math.sin(pe))) # gira em volta da ponta dos dedos
             v = R[2] - R[3]; g = -calc * (0.7 if tras else 1); v = Vector((v.x * math.cos(g) - v.y * math.sin(g), v.x * math.sin(g) + v.y * math.cos(g))) # a canela inclina para a frente quando o calcanhar sobe
             b2 = b3 + v; b0 = onde(J[0]); l1, l2 = (R[1] - R[0]).length, (R[2] - R[1]).length; d = b2 - b0; D = min(d.length, (l1 + l2) * 0.998)

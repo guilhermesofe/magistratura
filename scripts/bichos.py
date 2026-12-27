@@ -50,14 +50,20 @@ for t in trechos:
     fr = np.arange(float(a), float(b), float(p)); conta[n] = [len(quadros), len(fr)]; quadros += [pose(f) for f in fr]
 Q = np.stack(quadros)
 if media: k, m = conta['anda']; conta['pousa'] = [len(Q), 1]; Q = np.concatenate([Q, Q[k:k + m].mean(0, keepdims=True)]) # só veio andando: parado é o meio do passo, com as pernas debaixo do corpo
-def passo(P, n): # n quadros de caminhada: as pernas balançam no quadril, o pé de trás sobe, o corpo ginga
-    R = []
+def passo(P, n): # n quadros de caminhada da ave: o pé plantado anda para trás na velocidade do chão, o outro sobe e dobra; o corpo ginga, e a cabeça fica parada no ar e avança a cada passo
+    R = []; L = np.ptp(P[0][:, 1]); h = 0.125 * L; chao = P[0][:, 2].min(); alto = P[0][:, 2].max(); AP = 0.6; macio = lambda x: x * x * (3 - 2 * x); quadril = chao + 0.23 * L; pes_ = P[0][P[0][:, 2] < chao + 0.05 * L]; meio = (pes_[:, 0].min() + pes_[:, 0].max()) / 2
+    w = macio(np.clip((quadril - P[0][:, 2]) / (0.14 * L), 0, 1)); frente = P[0][:, 1]
     for f in range(n):
-        t = 2 * np.pi * f / n; p = P[f % len(P)].copy(); w = np.clip((-1.6 - p[:, 2]) / 1.2, 0, 1); w = w * w * (3 - 2 * w)
-        for lado_, fase in ((1, 0), (-1, np.pi)):
-            k = p[:, 0] * lado_ > 0; a = 0.42 * np.sin(t + fase) * w[k]; y, z = p[k, 1] - 0.4, p[k, 2] + 1.6; sobe = 0.55 * max(0, np.cos(t + fase)) * w[k]
-            p[k, 1] = 0.4 + y * np.cos(a) - z * np.sin(a); p[k, 2] = -1.6 + y * np.sin(a) + z * np.cos(a) + sobe
-        g = 0.05 * np.sin(t) * (1 - w); x, z = p[:, 0].copy(), p[:, 2].copy(); p[:, 0] = x + z * g; p[:, 2] = z - x * g + 0.08 * np.abs(np.cos(t)) * (1 - w); R.append(p)
+        u0 = f / n; t = 2 * np.pi * u0; p = P[f % len(P)] * (1 - w[:, None]) + P[0] * w[:, None]
+        for lado_, fase in ((1, 0), (-1, 0.5)):
+            k = (P[0][:, 0] - meio) * lado_ > 0; u = (u0 + fase) % 1
+            if u < AP: tras, sobe, dobra = h * (2 * u / AP - 1), 0, 0.5 * macio(max(0, (u / AP - 0.8) / 0.2))
+            else: s_ = (u - AP) / (1 - AP); tras, sobe, dobra = h * np.cos(np.pi * s_), 0.085 * L * np.sin(np.pi * s_), 0.5 * (1 - macio(min(1, s_ / 0.3))) + 0.75 * np.sin(np.pi * min(1, s_ / 0.85))
+            pe = np.clip((chao + 0.07 * L - p[k, 2]) / (0.03 * L), 0, 1); y0 = p[k][pe > 0.5][:, 1].min() + 0.05 * L if u < AP else np.median(p[k][pe > 0.5][:, 1]); y, z = p[k, 1] - y0, p[k, 2] - chao; c, s1 = np.cos(dobra), np.sin(dobra)
+            p[k, 1] += pe * (y * c - y - z * s1) + tras * w[k]; p[k, 2] += pe * (y * s1 + z * c - z) + sobe * w[k] # a ponta dos dedos fica, o calcanhar levanta
+            baixo = p[k, 2].min(); p[k, 2] += np.where(w[k] > 0.5, max(0, chao + sobe * 0.5 - baixo), 0)
+        g = 0.06 * np.sin(t); x, z = p[:, 0] - meio, p[:, 2].copy(); p[:, 0] = meio + x + (z - quadril) * g * (1 - w); p[:, 2] = z - x * g * (1 - w) + 0.012 * L * np.abs(np.cos(t)) * (1 - w)
+        q = (2 * u0 + 0.1) % 1; vai = 1 - 2 * q / 0.65 if q < 0.65 else -np.cos(np.pi * (q - 0.65) / 0.35); cab = macio(np.clip((p[:, 2] - (chao + 0.68 * L)) / (0.2 * L), 0, 1)); p[:, 1] -= 0.045 * L * vai * cab; R.append(p)
     return R
 if 'dodo' in resto: a, k = conta['pousa']; conta['anda'] = [len(Q), 24]; Q = np.concatenate([Q, np.stack(passo(Q[a:a + 24], 24))])
 # índice e uv (um vértice para cada par vértice/uv)
@@ -74,7 +80,7 @@ for o in objs:
         tri.append(q)
     base += len(d.vertices)
 if 'dodo' in resto: # olhos: uma conta escura no meio da mancha marrom de cada lado da cabeça
-    A = np.array(atlas); A[T:, T:] = (18, 14, 12, 255); Image.fromarray(A).save(f'{pasta}/{nome}.webp', quality=90, exact=True); U = np.array(uv); V = np.array(vi); p0 = Q[0][V]; cor = A[(U[:, 1] * 1023).astype(int), (U[:, 0] * 1023).astype(int)].astype(int)
+    A = np.array(atlas); A[T:, T:] = (18, 14, 12, 255); Image.fromarray(A).save(f'{pasta}/{nome}.webp', quality=90, exact=True); U = np.array(uv); V = np.array(vi); p0 = Q[0][V]; cor = A[(U[:, 1] * (len(A) - 1)).astype(int), (U[:, 0] * (len(A) - 1)).astype(int)].astype(int)
     cab = p0[:, 2] > 2.4; c = np.where(cab & (p0[:, 0] > 0.45) & (cor[:, 0] - cor[:, 2] > 14) & (p0[:, 1] > p0[cab, 1].min() + 1.3))[0]; olho = p0[c].mean(0); eixo = (p0[cab, 0].min() + p0[cab, 0].max()) / 2; print('olho', olho.round(2), 'eixo', eixo)
     for s in (1, -1):
         m = olho if s > 0 else olho * [-1, 1, 1] + [2 * eixo, 0, 0]; alvo = V[np.argmin(((p0 - m) ** 2).sum(1))]

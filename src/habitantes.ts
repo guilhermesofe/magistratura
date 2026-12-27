@@ -6,7 +6,8 @@ const BORBOLETAS: Especie[] = ["azul", "monarca", "preta"];
 /** Coruja só à noite; martim-pescador só com água; beija-flor só com jardim; nas salas sérias, uma borboleta e, sala sim, sala não, um pisco. */
 export function quemMora(m: Materia, est: string, i: number, agua: boolean): Especie[] {
   const b = BORBOLETAS[i % 3], c = BORBOLETAS[(i + 1) % 3];
-  if (est === "noturna") return ["coruja", "preta"]; if (est === "crepusculo") return ["preta"];
+  if (est === "noturna") return ["coruja", ...Array<Especie>(34).fill("luzente")]; // usuário, 27/12: "muitas borboletas azuis que brilham no escuro"
+  if (est === "crepusculo") return ["preta"];
   if (m === "civil") return ["beija", b, c, "pisco"];
   if (m === "constitucional") return agua ? ["martim", b] : [b, "pisco"];
   return i % 2 || m === "tributario" ? [b, "pisco"] : [b];
@@ -41,9 +42,9 @@ export async function povoarJardim(g: THREE.Object3D, x0: number, zc: number, C:
   const Y = -0.05, p = (u: number, y: number, z: number, t: Pouso["t"]): Pouso => ({ x: x0 + u, y: Y + y, z, t }), luz = new THREE.Color(1.3, 1.26, 1.16), livre = (x: number, z: number) => x > x0 + 0.45 && x < x0 + 18 && z < -1.3 && z > -C - 10;
   const flores = [5.2, 9.4, -6.4, -10.4].map((d) => p(3.55, 1.0, zc - d, "flor")), canteiros = [5.4, 12.2].flatMap((a) => [-8.5, -5.6, -2.9, 2.9, 5.6].flatMap((d) => [p(a + 0.7, 0.68, zc + d, "flor"), p(a + 1.85, 1.0, zc + d - 0.4, "flor")])), urnas = [-3.4, 3.4, -9.9].map((d) => p(10.6, 1.52, zc + d, "flor"));
   const agua = [0, 1.1, 2.3, 3.4, 4.6, 5.6].map((a) => p(10.6 + Math.cos(a) * 1.38, 0.44, zc + Math.sin(a) * 1.38, "agua")), alto = [...[-8, -5, -2.6, 2.6, 4.4, 6.5].map((d) => p(4.2, 0.925, zc + d, "alto")), p(4.05, 1.12, zc + 2, "alto"), p(4.05, 1.12, zc - 2, "alto"), ...[-7, -4, 4, 7].map((d) => p(5.6, 0.5, zc + d, "alto"))], peitoril = [-9.6, -7.2, -4.4, -1.4, 1.2, 4, 7, 9.4].map((d) => p(0.6, 0, zc + d, "chao")), chao = [[1.2, -9], [2.2, -5.5], [1.4, -2], [2.6, 0.5], [1.3, 3.4], [2.4, 6.5], [1.6, 8.6]].map(([u, d]) => p(u, 0.0, zc + d, "chao"));
-  const tudo: Recanto = { pousos: [...flores, ...canteiros, ...urnas, ...agua, ...alto, ...chao, ...peitoril, ...[[8, 0.7], [12.9, -0.8], [6.2, -0.6]].map(([u, d]) => p(u, 0.01, zc + d, "chao"))], livre, teto: 4.5, chao: (x) => (x < x0 + 3.1 ? Y : null) }, patio: Recanto = { pousos: chao, livre: (x) => x > x0 + 0.7 && x < x0 + 3.05, teto: 1, chao: () => Y };
-  const [a, b, c, d] = await Promise.all([porBichos(g, tudo, ["pisco", "pisco", "pisco", "martim", "beija", "azul", "monarca", "preta", "monarca", "laranja", "laranja"], luz, 5), porBichos(g, patio, ["dodo"], luz, 3), porBando(g, new THREE.Vector3(x0, 0, zc), 46, 19, new THREE.Color(0.34, 0.36, 0.4), 4, 9), porBando(g, new THREE.Vector3(x0 + 13, 0, zc), 9, 4.6, luz, 9, 3, { tam: 0.24, ave: "pisco" })]);
-  return { vidas: [...a.vidas, ...b.vidas], anda: (dt, olho) => { a.anda(dt, olho); b.anda(dt, olho); c(dt); d(dt); } };
+  const tudo: Recanto = { pousos: [...flores, ...canteiros, ...urnas, ...agua, ...alto, ...chao, ...peitoril, ...[[8, 0.7], [12.9, -0.8], [6.2, -0.6]].map(([u, d]) => p(u, 0.01, zc + d, "chao"))], livre, teto: 4.5, chao: (x) => (x < x0 + 3.1 ? Y : null) };
+  const [a, c, d] = await Promise.all([porBichos(g, tudo, ["pisco", "pisco", "pisco", "martim", "beija", "azul", "monarca", "preta", "monarca", "laranja", "laranja"], luz, 5), porBando(g, new THREE.Vector3(x0, 0, zc), 46, 19, new THREE.Color(0.34, 0.36, 0.4), 4, 9), porBando(g, new THREE.Vector3(x0 + 13, 0, zc), 9, 4.6, luz, 9, 3, { tam: 0.24, ave: "pisco" })]);
+  return { vidas: a.vidas, anda: (dt, olho) => { a.anda(dt, olho); c(dt); d(dt); } };
 }
 /** O CÂNION do Tributário visto das janelas: um bando que plana em círculo, sempre no rumo da janela (z do vidro). */
 export const VIDRO_DO_CANION: Record<string, number> = { fortaleza: 0.42, nascente: 0.42, espera: 0.28, vozes: 0.28 };

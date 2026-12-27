@@ -489,3 +489,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **Corrimão nunca solto no ar**: preso na parede por suportes, pontas entrando nela (`corrimao`). Só existe onde há parede ou guarda.
 - **Cachorro anda como cachorro** (`scripts/passo.py … cao`): passada aberta (0,72 da altura do quadril), centrada debaixo do corpo, a mão dobra ao subir, a cabeça acompanha; `passo` e `corre` medidos no modelo, para a pata não escorregar.
 - **Folha nunca é uma risca fina de lado**: o cartão de folhas é dobrado na diagonal (`cartao`) e o que fica de quina se desfaz (`folhaDeLado`).
+- **TODA MELHORIA ENTRA EM TODAS AS GALERIAS** (usuário, 27/12), sem atrapalhar as obras nem os números do palácio da memória: bicho, planta, vaso e som nunca tapam obra, número, fio ou placa.
+- **Vaso em cima de estátua ou coluna tem proporção** com a peça: a boca do vaso não passa muito do topo, e ele fica no centro dela (`vasinho` mede o topo).
+- **Verdes de uma família só**: natural é variado, mas aparentado. Nenhuma folha azulada ou neon (`VERDE` em `src/mudas.ts`). Na beira do canteiro, forração cobrindo a terra (`forrar`).
+- **Brincam com passarinhos e borboletas** (`brinca`): convida abaixado, corre, o amiguinho voa e volta. Nunca encosta nem machuca.
+- **Sala escura (noturna)**: muitas borboletas azuis que brilham (`luzente`), com luz no chão embaixo.
+- **O DODÔ é pet** no Administrativo, junto do gato laranja (`DODO`): anda gingando, um pé plantado de cada vez, cabeça que avança a cada passo; não senta como cachorro. Os dois não se atravessam.
+- **Passo, trote e GALOPE do cachorro** vêm das fotos do usuário, da aula da AnimSchool e do Pixelblog 25 (SLYNYRD). Correndo: encolhe, empurra, estica, um instante no ar; patas da frente separadas, buscando o chão, NUNCA penduradas; rabo atrás e para cima.
+- **Língua de fora** (`src/lingua.ts`): correndo, recuperando o fôlego, feliz (carinho, brincadeira, assobio) e, de vez em quando, com sede, até beber.
