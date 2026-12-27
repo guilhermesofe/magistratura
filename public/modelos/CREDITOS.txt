@@ -83,4 +83,4 @@ Dama da Justiça (esfera "Jurisprudência") — "Lady Justice", escultura feita 
 
 Efeitos (ex tunc, ex nunc, modulação): ideia de "Wooden Signpost / Direction Sign - Low Poly", wallstreetgoat (https://sketchfab.com/wallstreetgoat), https://sketchfab.com/3d-models/wooden-signpost-direction-sign-low-poly-670131fbf770479187b6ebb15488ee72 — CC-BY 4.0; a placa de ouro, a linha do tempo e o movimento são do app.
 
-Ato discricionário: `galerias/salas/homem-que-escolhe.glb`, feito por scripts/homem-que-escolhe.py a partir da malha do MakeHuman (CC0); portas, caminhos e muro são do app (ideia de uma imagem mostrada pelo usuário, que não foi usada).
+Atos discricionário e vinculado: `galerias/salas/homem-que-escolhe.glb`, feito por scripts/homem-que-escolhe.py a partir da malha do MakeHuman (CC0); portais, caminhos e muro são do app (ideia de uma imagem mostrada pelo usuário, que não foi usada).
