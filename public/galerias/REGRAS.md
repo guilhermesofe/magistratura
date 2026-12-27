@@ -464,3 +464,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - FLORES E VASOS VARIAM (27/12, usuário): cada sala tem a sua cor de flor e a sua pedra de vaso (`vasoDaSala` em `src/habitantes.ts`; há teste). As pedras são as fotos que o usuário enviou. Alguns vasos são de uma cor só, outros MISTURADOS, com cada rosa inteira da sua cor.
 - TETO CONDIZ COM A SALA (27/12, usuário): mesmo estilo, mesma madeira e mesmo tom das paredes.
 - PAISAGENS COM AVES VARIADAS (27/12, usuário): garças, bandos escuros, trio de martins no cânion, trio de piscos no jardim. O passarinho laranja só fica pousado.
+- COMPANHEIRO, UM POR MATÉRIA (27/12, usuário): `src/companheiro.ts`. Constitucional: filhote de labrador. Administrativo: gato laranja. Empresarial: gato preto e branco. Tributário: lebre. Civil: pato. Passeia com quem visita, muda de sala junto e nunca atravessa parede, obra ou água.
+- ESCADA E RAMPA (usuário): ele sobe e desce; cada pata pisa no SEU degrau; o corpo inclina inteiro, nunca estica.
+- CADA BICHO COM O SEU ANDAR (usuário): coelho e lebre SÓ saltam, com pausa entre os pulos, até para se virar; pato ginga; cão e gato pisam uma pata de cada vez. A pata no chão não escorrega (há teste). Conferir sempre também POR CIMA, da altura dos olhos.
+- ANIMAIS CARINHOSOS (usuário): chegam perto quando você para, olham para você, inclinam a cabeça e abanam o rabo; pássaros e borboletas se viram para você.

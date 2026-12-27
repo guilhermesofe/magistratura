@@ -1,0 +1,83 @@
+# ENSINA O PASSO a um modelo de quatro patas que só veio parado (esqueleto "Hip/Knee/Ankle…SHJnt", cabeça em -y no Blender).
+#   python3 scripts/passo.py ARQUIVO.glb SAIDA.blend [conserta]   → ações "passo" e "trote" (24 quadros, em volta) ao lado da animação do modelo
+# conserta: o modelo veio com as pernas da frente presas aos ossos trocados (gato laranja): refaz os pesos pela altura das juntas e usa a pose de desenho nas pernas
+# Passo lateral de cão e gato: cada pata toca o chão num quarto diferente da volta; 64% da volta apoiada e chata no chão, o resto dobrada no ar (a pata segue um ponto; as juntas são calculadas para chegar lá).
+import bpy, sys, math
+from mathutils import Matrix, Vector
+arq, sai = sys.argv[1:3]
+acha_ = lambda *p: next((b for b in a.pose.bones if all(q in b.name for q in p)), None)
+bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=arq); cena = bpy.context.scene
+a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); antes = a.animation_data.action
+for t in list(a.animation_data.nla_tracks): a.animation_data.nla_tracks.remove(t)
+a.animation_data.action = antes; antes.name = 'parado'; a.animation_data.action_slot = antes.slots[0]; cena.frame_set(1); bpy.context.view_layer.update()
+if 'conserta' in sys.argv:
+    pernas = [b for b in a.pose.bones if 'Leg' in b.name or 'Clavicle' in b.name]; poses = []
+    for f in range(1, int(antes.frame_range[1]), 2): cena.frame_set(f); poses.append({b.name: b.matrix_basis.copy() for b in a.pose.bones})
+    antes.name = 'velha'; antes = bpy.data.actions.new('parado'); a.animation_data.action = antes
+    for k, q in enumerate(poses):
+        for b in a.pose.bones:
+            b.rotation_mode = 'QUATERNION'; b.matrix_basis = Matrix() if b in pernas else q[b.name]
+            for c in ('rotation_quaternion', 'location', 'scale'): b.keyframe_insert(c, frame=1 + k * 2)
+    cena.frame_set(1); bpy.context.view_layer.update(); L = lambda x, de, ate: (lambda t: t * t * (3 - 2 * t))(min(1, max(0, (x - de) / (ate - de))))
+    for o in [o for o in bpy.data.objects if o.type == 'MESH' and any(m.type == 'ARMATURE' for m in o.modifiers)]:
+        nome = {g.index: g.name for g in o.vertex_groups}; grupo = lambda n: o.vertex_groups.get(n) or o.vertex_groups.new(name=n)
+        for v in o.data.vertices:
+            p = o.matrix_world @ v.co; frente_ = [q for q in v.groups if 'FrontLeg' in nome[q.group] or 'Clavicle' in nome[q.group]]; coxa = L(p.y, -e * 0.1, e * 0.75) if any('HindLeg' in nome[q.group] and q.weight > 0.002 for q in v.groups) else 1 # a coxa solta a barriga aos poucos
+            J = {n: next(b for b in a.data.bones if ('l_Front' if p.x > 0 else 'r_Front') in b.name and n in b.name) for n in ('Hip', 'Knee', 'Ankle', 'Ball')}; z = {n: (a.matrix_world @ b.head_local).z for n, b in J.items()}; e = z['Knee']; meio = L(abs(p.x), 0.004, 0.02)
+            if not ((p.z < e * 0.85 and -e * 1.6 < p.y < -e * 0.4) or sum(q.weight for q in frente_) > 0.002 or coxa < 1): continue
+            perna = 0 if coxa < 1 and p.y > -e * 0.1 else (1 - L(p.z, e * 0.8, e * 1.3)) * (meio if p.z > e * 0.7 else 1) * (1 - L(p.y, -e * 0.66, -e * 0.42)); resto = {nome[q.group]: q.weight * (coxa if 'HindLeg' in nome[q.group] else 1) for q in v.groups if q not in frente_ and not (p.z < e * 1.25 and 'Jaw' in nome[q.group])}; t = sum(resto.values())
+            novo = {k: w / t * (1 - perna) for k, w in resto.items()} if t > 0.15 else {min((b for b in a.data.bones if 'Spine' in b.name), key=lambda b: abs((a.matrix_world @ b.head_local).y - p.y)).name: 1 - perna} # sem dono: a vértebra mais perto
+            hip, tor, pe = L(p.z, e * 0.88, e * 1.12), 1 - L(p.z, z['Ankle'] * 0.6, z['Ankle'] * 1.75), 1 - L(p.z, z['Ankle'] * 0.3, z['Ankle'] * 0.75)
+            for n, w in (('Hip', hip), ('Knee', (1 - hip) * (1 - tor)), ('Ankle', tor * (1 - pe)), ('Ball', tor * pe)): novo[J[n].name] = novo.get(J[n].name, 0) + w * perna
+            for q in [q.group for q in v.groups]: o.vertex_groups[q].remove([v.index])
+            for k, w in novo.items():
+                if w > 0.001: grupo(k).add([v.index], w, 'REPLACE')
+    bpy.context.view_layer.update()
+base = {b.name: b.matrix.copy() for b in a.pose.bones}; local = {b.name: b.matrix_basis.copy() for b in a.pose.bones}
+antes.use_fake_user = True; a.animation_data.action = None
+for b in a.pose.bones: b.rotation_mode = 'QUATERNION'; b.matrix_basis = local[b.name]
+def acha(*p): return next((b for b in a.pose.bones if all(q in b.name for q in p)), None)
+Mw = a.matrix_world.to_3x3().normalized().to_4x4()
+def gira(b, ang, eixo=(1, 0, 0)): # gira em torno de um eixo do MUNDO, na junta
+    e = Mw.inverted().to_3x3() @ Vector(eixo); m = b.matrix.copy(); p = m.translation.copy(); b.matrix = Matrix.Translation(p) @ Matrix.Rotation(ang, 4, e) @ Matrix.Translation(-p) @ m; bpy.context.view_layer.update()
+# o ombro não pode saltar: do alto da pata para cima, o peso passa para a espinha
+for o in [o for o in bpy.data.objects if o.type == 'MESH' and any(m.type == 'ARMATURE' for m in o.modifiers)]:
+    alvo = o.vertex_groups.get(acha('Spine_Top').name)
+    for lado in 'lr':
+        z0 = (a.matrix_world @ acha(lado + '_Front', 'Hip').head).z; gs = {o.vertex_groups[b.name].index for b in a.pose.bones if (lado + '_Front' in b.name or lado + '_Clav' in b.name) and b.name in o.vertex_groups}
+        for v in o.data.vertices:
+            k = min(1, max(0, ((o.matrix_world @ v.co).z - z0 * 0.93) / (z0 * 0.2)))
+            for g, w in [(q.group, q.weight) for q in v.groups if q.group in gs]:
+                if k: o.vertex_groups[g].add([v.index], w * (1 - k), 'REPLACE'); alvo.add([v.index], w * k, 'ADD')
+N = 24; LADO = {'l_Hind': 0, 'l_Front': 0.25, 'r_Hind': 0.5, 'r_Front': 0.75}; DIAGONAL = {'l_Hind': 0, 'r_Front': 0, 'r_Hind': 0.5, 'l_Front': 0.5}
+def onde(b): q = a.matrix_world @ b.head; return Vector((q.y, q.z)) # plano de lado: y (para trás) e z
+def rumo(b, alvo_, filho): v = onde(filho) - onde(b); w = alvo_ - onde(b); return math.atan2(v.x * w.y - v.y * w.x, v.dot(w)) # giro em +x leva y para z
+PATAS = {}
+for pata in LADO:
+    n = ('Hip', 'Knee1', 'Knee2', 'Ankle') if 'Hind' in pata else ('Hip', 'Knee', 'Ankle', 'Ball'); J = [acha(pata, q) for q in n]; PATAS[pata] = (J, [onde(b) for b in J])
+alt = PATAS['l_Hind'][1][0].y; suave = lambda x: x * x * (3 - 2 * x) # metade do passo para cada lado do quadril
+raiz = acha('ROOT')
+for nome_, APOIO, FASE, PASSADA, baixa, balanca, sobe in (('passo', 0.64, LADO, alt * 0.62, 0.055, 0.012, 0.13), ('trote', 0.42, DIAGONAL, alt * 0.78, 0.075, -0.025, 0.15)):
+    ac = bpy.data.actions.new(nome_); ac.use_fake_user = True; a.animation_data.action = ac
+    for f in range(N + 1):
+        for b in a.pose.bones: b.matrix_basis = local[b.name]
+        bpy.context.view_layer.update(); T = 2 * math.pi * f / N
+        m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + balanca * math.cos(2 * T)))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
+        gira(acha('Spine_02'), 0.03 * math.sin(T), (0, 0, 1)); gira(acha('Neck_01'), 0.04 * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * math.sin(2 * T))
+        for k, n in enumerate(('Tail_01_02', 'Tail_01_03', 'Tail_01_04')):
+            c = acha(n); c and gira(c, 0.13 * math.sin(T - k * 0.7), (0, 0, 1))
+        for pata, fase in FASE.items():
+            u = (f / N + fase) % 1; J, R = PATAS[pata]; tras = 'Hind' in pata; solta = 0.38 if tras and nome_ == 'trote' else 0.55; h = PASSADA / 2; y0 = R[3].x + ((-alt * 0.06 if nome_ == 'trote' else 0) if tras else alt * 0.02)
+            if u < APOIO: # apoiada: anda para trás na velocidade do chão; no fim o calcanhar sobe e a ponta fica
+                s = u / APOIO; dy, dz, calc = h * (2 * s - 1), 0, solta * suave(max(0, (s - 0.7) / 0.3)); pe = calc
+            else: # no ar: sai da ponta, dobra, estica à frente e chega chata
+                s = (u - APOIO) / (1 - APOIO); dy = h * math.cos(math.pi * s); dz = alt * sobe * math.sin(math.pi * s ** 0.8) ; calc = solta * (1 - suave(min(1, s / 0.75))) + ((0.35 if nome_ == 'passo' else 0.12) if tras else 0.5) * math.sin(math.pi * min(1, s / 0.8)); pe = solta * (1 - suave(min(1, s / 0.55))) + (0.5 if nome_ == 'passo' or not tras else 0.3) * math.sin(math.pi * min(1, s / 0.7))
+            ponta = alt * 0.1; b3 = Vector((y0 + dy, R[3].y + dz)) + Vector((-ponta * (1 - math.cos(pe)), ponta * math.sin(pe))) # gira em volta da ponta dos dedos
+            v = R[2] - R[3]; g = -calc * (0.7 if tras else 1); v = Vector((v.x * math.cos(g) - v.y * math.sin(g), v.x * math.sin(g) + v.y * math.cos(g))) # a canela inclina para a frente quando o calcanhar sobe
+            b2 = b3 + v; b0 = onde(J[0]); l1, l2 = (R[1] - R[0]).length, (R[2] - R[1]).length; d = b2 - b0; D = min(d.length, (l1 + l2) * 0.998)
+            c = (l1 * l1 + D * D - l2 * l2) / (2 * l1 * D); an = math.acos(max(-1, min(1, c))); lado = 1 if (R[1] - R[0]).x * (R[2] - R[0]).y - (R[1] - R[0]).y * (R[2] - R[0]).x > 0 else -1; t = math.atan2(d.y, d.x) - lado * an
+            gira(J[0], rumo(J[0], b0 + Vector((math.cos(t), math.sin(t))) * l1, J[1])); gira(J[1], rumo(J[1], b2, J[2])); gira(J[2], rumo(J[2], b3, J[3]))
+            # a pata: mesma inclinação de quando está parada, mais a do calcanhar
+            q0 = Mw.to_3x3() @ base[J[3].name].to_3x3().normalized() @ Vector((0, 1, 0)); q1 = Mw.to_3x3() @ J[3].matrix.to_3x3().normalized() @ Vector((0, 1, 0)); gira(J[3], math.atan2(q1.y * q0.z - q1.z * q0.y, q1.y * q0.y + q1.z * q0.z) + pe)
+        for b in a.pose.bones: b.keyframe_insert('rotation_quaternion', frame=f); b.keyframe_insert('location', frame=f); b.keyframe_insert('scale', frame=f)
+bpy.ops.wm.save_as_mainfile(filepath=sai); print('ok', sai)

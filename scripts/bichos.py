@@ -1,14 +1,15 @@
 # BICHOS dos jardins e das salas (pássaros, corujas e borboletas do usuário): tira de cada modelo a malha em cada quadro da animação.
-#   python3 scripts/bichos.py ARQUIVO.glb NOME PASTA FRENTE trecho=clipe:de:ate:passo [...] [so=OBJETO]
+#   python3 scripts/bichos.py ARQUIVO.glb|.blend NOME PASTA FRENTE trecho=clipe:de:ate:passo [...] [so=OBJETO]
 #   depois: node scripts/bichos.mjs PASTA/NOME TRIANGULOS   → public/galerias/salas/bichos/NOME.bicho
 # FRENTE: para onde o bicho olha no Blender (+x -x +y -y). Sai com 1 de comprimento, cabeça em +x, costas em +y e os pés em y = 0.
 import bpy, sys, json, numpy as np
 from PIL import Image
 arq, nome, pasta, frente, *resto = sys.argv[1:]
 parado = 'parado' in resto; resto = [r for r in resto if r != 'parado'] # planta, vaso ou estátua: um quadro só, 1 de ALTURA, no meio do pé
+media = 'media' in resto; resto = [r for r in resto if r != 'media']
 T0 = next((int(r[5:]) for r in resto if r.startswith('foto=')), 1024); resto = [r for r in resto if not r.startswith('foto=')]
 so = next((r[3:] for r in resto if r.startswith('so=')), None); trechos = [r for r in resto if not r.startswith(('so=', 'dec=')) and r != 'dodo'] # dodo: o modelo vem com os olhos soltos e sem passo; os dois são feitos aqui
-bpy.ops.wm.read_factory_settings(use_empty=True); bpy.ops.import_scene.gltf(filepath=arq); cena = bpy.context.scene
+bpy.ops.wm.open_mainfile(filepath=arq) if arq.endswith('.blend') else (bpy.ops.wm.read_factory_settings(use_empty=True), bpy.ops.import_scene.gltf(filepath=arq)); cena = bpy.context.scene
 objs = [o for o in bpy.data.objects if o.type == 'MESH' and o.name != 'Icosphere' and (not so or o.name in so.split(','))]
 dec = next((float(r[4:]) for r in resto if r.startswith('dec=')), 0) # estátua escaneada: menos triângulos, sem abrir as emendas
 if dec:
@@ -48,6 +49,7 @@ for t in trechos:
     if c: usa(c)
     fr = np.arange(float(a), float(b), float(p)); conta[n] = [len(quadros), len(fr)]; quadros += [pose(f) for f in fr]
 Q = np.stack(quadros)
+if media: k, m = conta['anda']; conta['pousa'] = [len(Q), 1]; Q = np.concatenate([Q, Q[k:k + m].mean(0, keepdims=True)]) # só veio andando: parado é o meio do passo, com as pernas debaixo do corpo
 def passo(P, n): # n quadros de caminhada: as pernas balançam no quadril, o pé de trás sobe, o corpo ginga
     R = []
     for f in range(n):
@@ -80,7 +82,7 @@ if 'dodo' in resto: # olhos: uma conta escura no meio da mancha marrom de cada l
         Q = np.concatenate([Q, Q[:, [alvo]] - [0.05 * s, 0, 0] + np.array(e, 'f4')[None] * 0.17], 1); n0 = len(vi); vi += [b0 + i for i in range(len(e))]; uv += [(0.9, 0.9)] * len(e)
         for i in range(6):
             for j in range(10): a, b, d, f = i * 10 + j, i * 10 + (j + 1) % 10, i * 10 + 10 + j, i * 10 + 10 + (j + 1) % 10; tri += [[n0 + a, n0 + d, n0 + f], [n0 + a, n0 + f, n0 + b]]
-Q = Q[:, vi]; r0 = Q[(conta.get('pousa') or conta['voa'])[0]] # referência: pousado
+Q = Q[:, vi]; r0 = Q[(conta.get('pousa') or conta.get('voa') or conta['anda'])[0]] # referência: pousado
 ax = {'+x': (0, 1), '-x': (0, -1), '+y': (1, 1), '-y': (1, -1)}[frente]
 def gira(p): f = p[..., ax[0]] * ax[1]; s = {'+x': p[..., 1], '-x': -p[..., 1], '+y': -p[..., 0], '-y': p[..., 0]}[frente]; return np.stack([f, p[..., 2], -s], -1)
 Q = gira(Q); r0 = gira(r0); comp = np.ptp(r0[:, 0]); chao = r0[:, 1].min(); mx = (r0[:, 0].max() + r0[:, 0].min()) / 2; mz = np.median(r0[:, 2])

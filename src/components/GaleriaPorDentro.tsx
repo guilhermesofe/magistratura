@@ -34,6 +34,7 @@ import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
 import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
+import { porCompanheiro, type Companheiro } from "../companheiro";
 import { eixoDoJardim } from "../jardimClassico";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -95,6 +96,7 @@ const retangulo = (L: number, C: number): [number, number][] => { const p: [numb
   for (let k = 0; k < n; k++) p.push([L / 2 - (L * k) / n, -C]); for (let k = 0; k < m; k++) p.push([-L / 2, -C + (C * k) / m]); return p; };
 export interface SalaDaGaleria { id?: number; /** número da sala no letreiro (sem ele, a posição na galeria) */ numero?: number; titulo: string; /** o assunto, embaixo do nome */ tema?: string; /** curso e número da aula ("Intensivo II · Aula 1") */ aula?: string; obras: ObraNoCorredor[]; atual?: boolean; estilo?: EstiloSala; arvore?: string; /** nome fixo da sala (os mapas mentais dela ficam guardados por ele) */ chave?: string }
 /** A sala vai além da sua largura (o vão da escada da Sala 1 de Civil)? */
+const materiaDe = (est: EstiloSala): Materia => (ehNogueira(est) ? "administrativo" : ehCivil(est) ? "civil" : ehTributario(est) ? "tributario" : ehForma(est) || est === "onda" ? "empresarial" : "constitucional");
 const dentroDaLargura = (est: EstiloSala, L: number, x: number, folga: number) => { const a = ehCivil(est) ? CIVIS[est].ate : undefined; return x > (a?.[0] ?? -L / 2) - folga && x < (a?.[1] ?? L / 2) + folga; };
 const chaveDaSala = (sa: SalaDaGaleria) => sa.chave ?? `sala:${sa.id ?? sa.titulo}`;
 /** Disciplinas com galeria ao lado da apostila. Cada disciplina tem a sua, personalizada, quando o usuário mandar:
@@ -1277,12 +1279,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const montarFora = async (i: number) => { const c = corredores.find((x) => x.para === i && x.fora); if (!c) return;
       if (civil) { const mt = pedras("passagem"); c.g.updateWorldMatrix(true, false); mt.paraSala.value.copy(c.g.matrixWorld).invert(); construirPassagem(c.g, mt); c.fora!.pronta = true; return; }
       try { const mt = pedras("fora"), sombra = await construirFora(c.g, mt, Math.floor((i - 1) / 2), c.fora!.sobe); relogiosTrib.push(mt.rio.tempo); await noQuadro(() => sombra(r)); c.fora!.pronta = true; povoarCanion(c.g, ANDAR, c.fora!.sobe, i).then((f) => { canionVivo.push({ g: c.g, f }); (window as unknown as { __canion?: (x: number, y: number, z: number) => number[] }).__canion = (x, y, z) => c.g.localToWorld(V().set(x, y, z)).toArray(); /* só para testes */ }).catch((e) => console.error("bichos do cânion", e)); } catch (e) { console.error("escada na rocha", e); } };
+    // O COMPANHEIRO da matéria: anda pela sala com você e muda de sala junto
+    let luzDoAmigo = luzDosBichos("constitucional", ""), amigo: Companheiro | null = null, pediuAmigo = false; const temProprias = salas.some((x) => ehPropria(x.est)), caixas = new WeakMap<THREE.Object3D, THREE.Box3>(), degraus = new Map<string, number>(), raio = new THREE.Raycaster();
+    const comAltura = <T,>(y: number, f: () => T) => { const a = andar, p = pos.y; andar = temProprias || lista.current.some((x) => x.estilo && ehPropria(x.estilo)) ? y : 0; pos.y = olho + y; const r = f(); andar = a; pos.y = p; return r; };
+    const degrauEm = (x: number, z: number, y: number) => { const k = `${Math.round(x / 0.05)},${Math.round(z / 0.05)},${Math.round(y / 0.5)}`; let h = degraus.get(k); if (h === undefined) { h = y; const perto: THREE.Object3D[] = []; for (const g of [...salas.map((q) => q.g), ...corredores.map((q) => q.g)]) if (g.visible) g.traverseVisible((o) => { const e = o as THREE.Mesh; if (!e.isMesh || (e as unknown as THREE.InstancedMesh).isInstancedMesh || (e.material as THREE.Material).transparent) return; let b = caixas.get(e); if (!b) caixas.set(e, (b = new THREE.Box3().setFromObject(e))); if (x > b.min.x && x < b.max.x && z > b.min.z && z < b.max.z && b.max.y > y - 0.25 && b.min.y < y + 0.25) perto.push(e); });
+        raio.set(V().set(x, y + 0.22, z), V().set(0, -1, 0)); raio.far = 0.44; const t = raio.intersectObjects(perto, false).find((q) => q.face && Math.abs(q.face.normal.y) > 0.6); if (t) h = t.point.y; if (degraus.size > 6000) degraus.clear(); degraus.set(k, h); } return h; };
+    const chamarAmigo = async () => { pediuAmigo = true; const c = await porCompanheiro(cena, materiaDe(salas[0].est), { piso: (x, z, y) => comAltura(y, () => chao(x, z)), pode: (x, z, y) => comAltura(y, () => pode(x, z)), degrau: degrauEm }); if (!vivo) return c.solta(); amigo = c; (window as unknown as { __amigo?: Companheiro }).__amigo = c; /* só para testes */ };
     const canionVivo: { g: THREE.Group; f: Vivos["anda"] }[] = [];
     /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
     const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda);
-      const materia: Materia = ehNogueira(est) ? "administrativo" : ehCivil(est) ? "civil" : ehTributario(est) ? "tributario" : ehForma(est) || est === "onda" ? "empresarial" : "constitucional", luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
+      const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
       const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
       const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
       const dentro = (x: number, z: number, m: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, m) !== null : pl ? dentroDaPlanta(pl, x, z, m) : Math.abs(x) < L / 2 - m && z < -m && z > -C + m) && !(sa.esc?.fundo && Math.abs(x) < ESCADA.W / 2 + m && z < -C + ESCADA.RUN + m) && !(sa.esc?.frente && Math.abs(x) < ESCADA.W / 2 + m && z > -ESCADA.RUN - m) && !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < (sa.canteiro ?? 0.5) + m) && !(est === "divisoria" && Math.abs(z + C / 2) < 0.3 + m && Math.abs(x) > DIV_VAO / 2 - m);
@@ -1626,6 +1634,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
       pos.y = olho + chao(pos.x, pos.z); // desce e sobe as escadas
+      if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw }, pos, luzDoAmigo);
       // entrou no vão da saída (o começo do corredor): só então a sala seguinte começa a carregar
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {
@@ -1642,7 +1651,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (op <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
       }
       const aqui = doAndar(({ g, L, C, est }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return g.visible && dentroDaLargura(est, L, tmp.x, 0.5) && tmp.z < 0.5 && tmp.z > -C - 0.5; });
-      if (aqui >= 0) aquiE = aqui;
+      if (aqui >= 0) { if (aquiE !== aqui || conta < 3) luzDoAmigo = luzDosBichos(materiaDe(salas[aqui].est), salas[aqui].est); aquiE = aqui; }
       if (aqui >= 0 && aqui !== naSala) { // entrou de vez noutra sala (já no piso dela, fora da escada): a apostila ao lado troca junto
         const sa = salas[aqui]; tmp.set(pos.x, 0, pos.z); sa.g.worldToLocal(tmp);
         if (tmp.z < (sa.esc?.frente ? -ESCADA.RUN - 0.4 : -1.2) && tmp.z > -sa.C + (sa.esc?.fundo ? ESCADA.RUN + 0.4 : 1.2)) {
