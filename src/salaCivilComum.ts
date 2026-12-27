@@ -85,7 +85,7 @@ function soAcima(geo: THREE.BufferGeometry, y: number) {
 }
 /** O reflexo na água de dentro da sala: os jardins deste nível e a sala em volta (paredes, forro e aberturas claras), de cabeça para baixo a partir da água em y. */
 export function reflexoDaSala(g: THREE.Object3D, mats: Pecas, y: number, jardins: THREE.Object3D[], s: { x0: number; x1: number; C: number; H: number; claros: [number, number, number, number][]; /** contorno (x, s) do trecho refletido, se não for a sala inteira */ planta?: [number, number][] }) {
-  const r = new THREE.Group(), p = new Pedreiro(), { x0, x1, C, H } = s; r.name = "reflexo"; for (const j of jardins) for (const o of j.children) r.add(new THREE.Mesh(soAcima((o as THREE.Mesh).geometry, y), (o as THREE.Mesh).material));
+  const r = new THREE.Group(), p = new Pedreiro(), { x0, x1, C, H } = s; r.name = "reflexo"; for (const j of jardins) { for (const o of j.children) if ((o as THREE.Mesh).isMesh && !(o as THREE.InstancedMesh).isInstancedMesh) r.add(new THREE.Mesh(soAcima((o as THREE.Mesh).geometry, y), (o as THREE.Mesh).material)); (j.userData.rochasEm as ((g: THREE.Object3D) => void) | undefined)?.(r); }
   const q = s.planta ?? [[x0, 0], [x1, 0], [x1, C], [x0, C]]; // em volta, sempre no mesmo sentido (direita da entrada, fundo, esquerda)
   q.forEach(([a, b], i) => { const [c, d] = q[(i + 1) % q.length]; p.poly("muroRefletido", [[a, y, -b], [c, y, -d], [c, H, -d], [a, H, -b]], [-(d - b), 0, -(c - a)]); });
   p.poly("forroRefletido", [[x0, H, 0], [x1, H, 0], [x1, H, -C], [x0, H, -C]], [0, -1, 0]); for (const [a, b, c, e] of s.claros) p.poly("claroRefletido", [[a, H - 0.05, -c], [b, H - 0.05, -c], [b, H - 0.05, -e], [a, H - 0.05, -e]], [0, -1, 0]);

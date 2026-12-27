@@ -6,6 +6,7 @@
 # Passo lateral de cão e gato: cada pata toca o chão num quarto diferente da volta; 64% da volta apoiada e chata no chão, o resto dobrada no ar (a pata segue um ponto; as juntas são calculadas para chegar lá).
 import bpy, sys, math
 from mathutils import Matrix, Vector
+from joelho import poe_joelho
 arq, sai = sys.argv[1:3]
 acha_ = lambda *p: next((b for b in a.pose.bones if all(q in b.name for q in p)), None)
 bpy.ops.wm.open_mainfile(filepath=arq) if arq.endswith('.blend') else (bpy.ops.wm.read_factory_settings(use_empty=True), bpy.ops.import_scene.gltf(filepath=arq)); cena = bpy.context.scene
@@ -52,6 +53,12 @@ if 'conserta' in sys.argv:
             t = sum(novo.values())
             for k, w in novo.items(): grupo(k).add([v.index], w / t, 'REPLACE')
     bpy.context.view_layer.update()
+JOELHO = poe_joelho(a)
+if JOELHO: # no 'parado' ele também precisa de chave, senão fica com a dobra do último passo
+    for b in a.pose.bones:
+        if 'Joelho' in b.name:
+            b.rotation_mode = 'QUATERNION'
+            for c in ('rotation_quaternion', 'location', 'scale'): b.keyframe_insert(c, frame=1)
 base = {b.name: b.matrix.copy() for b in a.pose.bones}; local = {b.name: b.matrix_basis.copy() for b in a.pose.bones}
 antes.use_fake_user = True; a.animation_data.action = None
 for b in a.pose.bones: b.rotation_mode = 'QUATERNION'; b.matrix_basis = local[b.name]
@@ -73,18 +80,38 @@ def onde(b): q = a.matrix_world @ b.head; return Vector((q.y, q.z)) # plano de l
 def rumo(b, alvo_, filho): v = onde(filho) - onde(b); w = alvo_ - onde(b); return math.atan2(v.x * w.y - v.y * w.x, v.dot(w)) # giro em +x leva y para z
 PATAS = {}
 for pata in LADO:
-    n = ('Hip', 'Knee1', 'Knee2', 'Ankle') if 'Hind' in pata else ('Hip', 'Knee', 'Ankle', 'Ball'); J = [acha(pata, q) for q in n]; PATAS[pata] = (J, [onde(b) for b in J])
-alt = PATAS['l_Hind'][1][0].y; suave = lambda x: x * x * (3 - 2 * x) # metade do passo para cada lado do quadril
+    n = ('Hip', 'Knee1', 'Knee2', 'Ankle') if 'Hind' in pata else ('Hip', 'Knee', 'Ankle', 'Ball'); J = [acha('BackLeg.' + pata[0].upper()), acha(pata, 'Joelho'), acha(pata, 'Knee1'), acha(pata, 'Knee2')] if JOELHO and 'Hind' in pata else [acha(pata, q) for q in n]; PATAS[pata] = (J, [onde(b) for b in J])
+alt = onde(acha('l_Hind', 'Hip')).y; suave = lambda x: x * x * (3 - 2 * x) # metade do passo para cada lado do quadril
 raiz = acha('ROOT'); print('alt', alt, {k: (round((v[1][0].x - v[1][3].x) / alt, 2), round(v[1][0].y / alt, 2)) for k, v in PATAS.items()})
-CAO = 'cao' in sys.argv # cachorro não pisa como gato: corpo alto, perna quase esticada no apoio, passada aberta e solta, a cabeça acompanha
-MODOS = (('passo', 0.62, LADO, alt * 0.88, 0.05, -0.024, 0.15), ('trote', 0.45, DIAGONAL, alt * 0.86, 0.045, -0.025, 0.17), ('galope', 0.3, {'l_Hind': 0, 'r_Hind': 0.92, 'l_Front': 0.62, 'r_Front': 0.44}, alt * 1.18, 0.05, 0, 0.32)) if CAO else (('passo', 0.64, LADO, alt * 0.98, 0.075, 0.014, 0.13), ('trote', 0.42, DIAGONAL, alt * 1.12, 0.085, -0.025, 0.15), ('galope', 0.27, {'l_Hind': 0, 'r_Hind': 0.95, 'l_Front': 0.58, 'r_Front': 0.47}, alt * 1.28, 0.06, 0, 0.32))
+CAO = 'cao' in sys.argv # o adulto (JOELHO) dá passada longa e calma; a do filhote é curtinha. cachorro não pisa como gato: corpo alto, perna quase esticada no apoio, passada aberta e solta, a cabeça acompanha
+MODOS = (('passo', 0.62, LADO, alt * (1.16 if JOELHO else 0.94), 0.07 if JOELHO else 0.05, -0.024, 0.15), ('trote', 0.45, DIAGONAL, alt * (1.08 if JOELHO else 0.9), 0.06 if JOELHO else 0.045, -0.025, 0.17), ('galope', 0.25 if JOELHO else 0.3, {'l_Hind': 0, 'r_Hind': 0.92, 'l_Front': 0.62, 'r_Front': 0.44}, alt * (1.3 if JOELHO else 1.18), 0.05, 0, 0.36 if JOELHO else 0.32)) if CAO else (('passo', 0.64, LADO, alt * 0.98, 0.075, 0.014, 0.13), ('trote', 0.42, DIAGONAL, alt * 1.12, 0.085, -0.025, 0.15), ('galope', 0.27, {'l_Hind': 0, 'r_Hind': 0.95, 'l_Front': 0.58, 'r_Front': 0.47}, alt * 1.28, 0.06, 0, 0.32))
 DOBRA = 0.8 if CAO else 1 # quanto o calcanhar e os dedos dobram
+# O PÉ DO CACHORRO, quadro a quadro, por fotos e pela aula da AnimSchool (usuário, 27/12). Graus. cano = quanto o osso do pé (do calcanhar ou do pulso até os dedos) inclina para a FRENTE; pe = quanto a pata levanta atrás, sobre a ponta dos dedos.
+# Anda na ponta dos dedos: chega com a perna esticada à frente, o cano passa por cima da pata, no fim o calcanhar sobe e vai para a frente (nunca deita no chão); no ar a mão dobra para trás e só abre ao chegar.
+def curva(pts, u):
+    for (u0, x0), (u1, x1) in zip(pts, pts[1:]):
+        if u <= u1: return x0 + (x1 - x0) * suave((u - u0) / (u1 - u0))
+    return pts[-1][1]
+def pe_de_cao(u, tras, A, y0, h, R, modo):
+    W = 1 - A; q = 1 if modo == 'passo' else 1.12
+    if tras: cano = [(0, -24), (A * .5, -6), (A * .8, 14), (A, 38), (A + .3 * W, 50 * q), (A + .65 * W, 12), (1, -24)]; dedo = [(0, 0), (A * .7, 0), (A, 42), (A + .3 * W, 64 * q), (A + .65 * W, 30), (1, 0)]
+    else: cano = [(0, -6), (A * .5, 0), (A * .8, 8), (A, 40), (A + .3 * W, 85), (A + .6 * W, 62), (A + .85 * W, 10), (1, -6)]; dedo = [(0, 0), (A * .75, 0), (A, 48), (A + .3 * W, 105), (A + .6 * W, 80), (A + .85 * W, 15), (1, 0)]
+    if JOELHO and not tras: cano = [(t, x * 0.5 if x > 0 else x) for t, x in cano]; dedo = [(t, x * 0.66) for t, x in dedo] # labrador: o osso da mão é curtinho, dobrado demais faz degrau no pulso
+    v0 = R[2] - R[3]; l0 = math.degrees(math.atan2(-v0.x, v0.y)) if tras else 0; ponta = alt * (0.17 if JOELHO and not tras else 0.13)
+    def cv(x): g = math.radians(curva(cano, x) - l0); return Vector((v0.x * math.cos(g) - v0.y * math.sin(g), v0.x * math.sin(g) + v0.y * math.cos(g)))
+    def chao(x): p = math.radians(curva(dedo, x)); return Vector((y0 + h * (2 * min(1, x / A) - 1), R[3].y)) + Vector((-ponta * (1 - math.cos(p)), ponta * math.sin(p)))
+    p = math.radians(curva(dedo, u)); v = cv(u)
+    if u <= A: b3 = chao(u); return b3 + v, b3, p
+    s = (u - A) / W; b2 = (chao(A) + cv(A)).lerp(Vector((y0 - h, R[3].y)) + cv(1), (1 - math.cos(math.pi * s)) / 2); b2.y += alt * (0.05 if tras else 0.17 if JOELHO else 0.12) * q * math.sin(math.pi * s); b3 = b2 - v
+    falta = alt * 0.035 * math.sin(math.pi * s) - (b3.y - R[3].y - ponta * math.sin(p)); 
+    if falta > 0: b2.y += falta; b3.y += falta # os dedos nunca raspam
+    return b2, b3, p
 for nome_, APOIO, FASE, PASSADA, baixa, balanca, sobe in MODOS:
     ac = bpy.data.actions.new(nome_); ac.use_fake_user = True; a.animation_data.action = ac
     for f in range(N + 1):
         for b in a.pose.bones: b.matrix_basis = local[b.name]
         bpy.context.view_layer.update(); T = 2 * math.pi * f / N
-        m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + (balanca * math.cos(2 * T) if nome_ != 'galope' else 0.07 * math.cos(2 * T - 4 * math.pi * 0.91))))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
+        m = raiz.matrix.copy(); m.translation += Mw.inverted().to_3x3() @ Vector((0, 0, alt * (-baixa + (balanca * math.cos(2 * T) if nome_ != 'galope' else (0.12 if JOELHO else 0.07) * math.cos(2 * T - 4 * math.pi * 0.91))))) / a.matrix_world.to_scale().x; raiz.matrix = m; bpy.context.view_layer.update() # o corpo baixa um dedo e balança
         G = nome_ == 'galope'; gira(acha('Spine_02'), 0.0 if G else 0.03 * math.sin(T), (0, 0, 1)); C = 0 if G else 1.9 if CAO else 1; gira(acha('Neck_01'), 0.04 * C * math.sin(2 * T)); gira(acha('Neck_Top'), -0.03 * C * math.sin(2 * T))
         if G: # galope: encolhe (os pés de trás entram debaixo do corpo), empurra e estica; um instante todo no ar em cada ponta
             q = math.cos(T - 2 * math.pi * 0.95); K = 1 if CAO else 1.5 if q > 0 else 0.12; gira(raiz, -0.13 * K * q); gira(acha('Spine_02'), 0.2 * K * q); # o gato se encolhe muito; esticado, as costas ficam retas, sem vinco
@@ -111,7 +138,9 @@ for nome_, APOIO, FASE, PASSADA, baixa, balanca, sobe in MODOS:
             if tras and not CAO and u >= APOIO: s = (u - APOIO) / (1 - APOIO); pe = solta + (1.0 - solta) * suave(min(1, s / 0.3)) if s < 0.3 else 1.0 * (1 - suave(min(1, (s - 0.3) / 0.6))) # gato: a pata de trás sai mole, com os dedos apontados para trás, e só endireita ao chegar à frente
             calc *= DOBRA; pe *= DOBRA; ponta = alt * (0.17 if tras and not CAO else 0.1); b3 = Vector((y0 + dy, R[3].y + dz)) + Vector((-ponta * (1 - math.cos(pe)), ponta * math.sin(pe))) # gira em volta da ponta dos dedos
             v = R[2] - R[3]; g = -calc * (0.7 if tras else 1); v = Vector((v.x * math.cos(g) - v.y * math.sin(g), v.x * math.sin(g) + v.y * math.cos(g))) # a canela inclina para a frente quando o calcanhar sobe
-            b2 = b3 + v; b0 = onde(J[0]); l1, l2 = (R[1] - R[0]).length, (R[2] - R[1]).length; d = b2 - b0; D = min(d.length, (l1 + l2) * 0.998)
+            b2 = b3 + v
+            if CAO and not (G and not tras): b2, b3, pe = pe_de_cao(u, tras, APOIO, y0, h, R, nome_)
+            b0 = onde(J[0]); l1, l2 = (R[1] - R[0]).length, (R[2] - R[1]).length; d = b2 - b0; D = min(d.length, (l1 + l2) * 0.998)
             c = (l1 * l1 + D * D - l2 * l2) / (2 * l1 * D); an = math.acos(max(-1, min(1, c))); lado = 1 if (R[1] - R[0]).x * (R[2] - R[0]).y - (R[1] - R[0]).y * (R[2] - R[0]).x > 0 else -1; t = math.atan2(d.y, d.x) - lado * an
             gira(J[0], rumo(J[0], b0 + Vector((math.cos(t), math.sin(t))) * l1, J[1])); gira(J[1], rumo(J[1], b2, J[2])); gira(J[2], rumo(J[2], b3, J[3]))
             # a pata: mesma inclinação de quando está parada, mais a do calcanhar
