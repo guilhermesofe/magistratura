@@ -2,6 +2,7 @@
 // Eixo da sala: entra em z = 0 e segue para -z; saída na parede esquerda, no fundo. Vão de parede = 2,8 m entre pilastras.
 import * as THREE from "three";
 import { eixoDoJardim, jardimClassico } from "./jardimClassico";
+import { tetoDeCaixas, type Desenho, type Ret } from "./tetosDeMadeira";
 import { caixinha, Marcenaria, paredeCurva, paredeReta, pisoEm, redonda, tetoEm, type Luz, type Mapa, type NomeMaterial, type V3 } from "./malhaDeMadeira";
 
 export type SalaNogueira = "mezanino" | "colunata" | "cupula" | "nichosluz" | "jardim" | "plenario" | "arquivo" | "crepusculo";
@@ -279,10 +280,13 @@ function caixotao(m: Marcenaria, y: number, x0: number, x1: number, z0: number, 
     for (let k = 0, n = Math.round((lz - 2 * i - 0.1) / p); k < n; k++) { const v = z0 + i + 0.05 + ((k + 0.5) * (lz - 2 * i - 0.1)) / n, e = p * 0.24; m.bloco(M, x0 + i, x0 + i + d, v - e, v + e, h0, h1, { tom: t }); m.bloco(M, x1 - i - d, x1 - i, v - e, v + e, h0, h1, { tom: t }); }
   }
 }
-function roseta(m: Marcenaria, x: number, y: number, z: number) {
-  const N = 12, P = (r: number, k: number, h: number): V3 => [x + r * Math.cos((k / N) * Math.PI * 2), y - h, z + r * Math.sin((k / N) * Math.PI * 2)];
+function roseta(m: Marcenaria, x: number, y: number, z: number, e = 1) {
+  const N = 12, P = (r0: number, k: number, h: number): V3 => { const r = r0 * e; return [x + r * Math.cos((k / N) * Math.PI * 2), y - h, z + r * Math.sin((k / N) * Math.PI * 2)]; };
   for (let k = 0; k < N; k++) for (const [r0, h0, r1, h1] of [[0.12, 0, 0.115, 0.02], [0.115, 0.02, 0.05, k % 2 ? 0.045 : 0.015], [0.05, 0.03, 0.0001, 0.055]]) m.qm([P(r0, k, h0), P(r0, k + 1, h0), P(r1, k + 1, h1), P(r1, k, h1)], [Math.cos(((k + 0.5) / N) * 6.283) * 0.3, -1, Math.sin(((k + 0.5) / N) * 6.283) * 0.3], { tom: k % 2 ? 1.1 : 0.8 });
 }
+/** O desenho de teto de cada sala: NUNCA repetir (REGRAS.md). O mezanino guarda o clássico, a rotunda tem a cúpula. */
+export const TETO_DA_SALA: Partial<Record<SalaNogueira, Desenho>> = { colunata: "octogonos", nichosluz: "fundas", jardim: "losangos", plenario: "central", arquivo: "gavetas", crepusculo: "sois" };
+const tetoDa = (m: Marcenaria, f: SalaNogueira, ...rs: Ret[]) => { for (const r of rs) tetoDeCaixas(m, T0, TETO_DA_SALA[f]!, r, (x, y, z, e) => roseta(m, x, y, z, e)); };
 /** Teto de caixotões numa grade de vãos; tem(i, j) diz se a casa existe (planta em L). */
 function teto(m: Marcenaria, y: number, x0: number, nx: number, nz: number, lx = B, tem: (i: number, j: number) => boolean = () => true) {
   for (let i = 0; i < nx; i++) for (let j = 0; j < nz; j++) if (tem(i, j)) { m.fila.push(() => caixotao(m, y, x0 + i * lx, x0 + (i + 1) * lx, -(j + 1) * B, -j * B)); if (i && j && tem(i - 1, j) && tem(i, j - 1)) roseta(m, x0 + i * lx, y, -j * B); }
@@ -326,7 +330,7 @@ export async function construirNogueira(g: THREE.Group, f: SalaNogueira, mats: M
   const rep = (t: Vao, n: number): Vao[] => Array.from({ length: n }, () => t);
   let m = new Marcenaria(luzDaSala(ret, A)), fora: Promise<unknown> | undefined; fora?.catch(() => {});
   const caixa = (lat: Vao, dir: Vao[], fundo: Vao[]) => { // sala de planta retangular, 3 vãos de largura
-    parede(m, paredeReta(-L / 2, 0, 0, -1), [...rep(lat, nz - 1), saida], NIVEL); parede(m, paredeReta(-L / 2, -C, 1, 0), fundo, NIVEL); parede(m, paredeReta(L / 2, -C, 0, 1), dir, NIVEL); parede(m, paredeReta(L / 2, 0, -1, 0), [lat === "nicho" ? "nicho" : "painel", entrada, lat === "nicho" ? "nicho" : "painel"], NIVEL); teto(m, T0, -L / 2, 3, nz); };
+    parede(m, paredeReta(-L / 2, 0, 0, -1), [...rep(lat, nz - 1), saida], NIVEL); parede(m, paredeReta(-L / 2, -C, 1, 0), fundo, NIVEL); parede(m, paredeReta(L / 2, -C, 0, 1), dir, NIVEL); parede(m, paredeReta(L / 2, 0, -1, 0), [lat === "nicho" ? "nicho" : "painel", entrada, lat === "nicho" ? "nicho" : "painel"], NIVEL); tetoDa(m, f, [-L / 2, L / 2, -C, 0]); };
   if (f === "nichosluz") { caixa("nicho", ["fechada", ...rep("nicho", nz - 1)], rep("nicho", 3)); piso(m, -L / 2, L / 2, -C, 0, 0, ret); }
   else if (f === "crepusculo") {
     caixa("painel", ["fechada", ...rep("painel", nz - 1)], rep("janela", 3)); piso(m, -L / 2, L / 2, -C, 0, 0, ret, (x, z) => 1 + 0.3 * Math.exp(-((z + C) / 2.5)) * (0.7 + 0.3 * Math.cos((x * Math.PI * 2) / B)));
@@ -351,11 +355,11 @@ export async function construirNogueira(g: THREE.Group, f: SalaNogueira, mats: M
     parede(m, paredeReta(-Lx, 0, 0, -1), [...rep("painel", nz - 1), saida], NIVEL); parede(m, paredeReta(Lx, -C, 0, 1), ["fechada", ...rep("painel", nz - 1)], NIVEL);
     parede(m, paredeReta(-X, -C, 1, 0), rep("painel", 3), NIVEL); parede(m, paredeReta(X, 0, -1, 0), ["painel", entrada, "painel"], NIVEL);
     for (const M of [paredeReta(-Lx, -C, 1, 0), paredeReta(Lx - corr, -C, 1, 0), paredeReta(Lx, 0, -1, 0), paredeReta(-Lx + corr, 0, -1, 0)]) parede(m, M, curta, NIVEL, { b: corr });
-    teto(m, T0, -X, 3, nz); teto(m, T0, -Lx, 1, nz, corr); teto(m, T0, Lx - corr, 1, nz, corr); piso(m, -Lx, Lx, -C, 0, 0, dist);
+    tetoDa(m, f, [-X, X, -C, 0], [-Lx, -Lx + corr, -C, 0], [Lx - corr, Lx, -C, 0]); piso(m, -Lx, Lx, -C, 0, 0, dist);
   } else if (f === "arquivo") {
     const dist = (x: number, z: number) => { const seg: [number, number, number, number][] = [[-7, 0, -7, -14], [-7, -14, 7, -14], [7, -14, 7, -5.6], [7, -5.6, 1.4, -5.6], [1.4, -5.6, 1.4, 0], [1.4, 0, -7, 0]]; let d = 9; for (const [a, b, c, e] of seg) { const dx = c - a, dz = e - b, t = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz))); d = Math.min(d, Math.hypot(x - a - t * dx, z - b - t * dz)); } const q = BLOCO; return Math.min(d, Math.hypot(Math.max(0, Math.abs(x - q.x) - q.m), Math.max(0, Math.abs(z - q.z) - q.m))); }; m = new Marcenaria(luzDaSala(dist, A));
     parede(m, paredeReta(-7, 0, 0, -1), [...rep("painel", 4), saida], NIVEL); parede(m, paredeReta(-7, -14, 1, 0), rep("painel", 5), NIVEL); parede(m, paredeReta(7, -14, 0, 1), rep("painel", 3), NIVEL); parede(m, paredeReta(7, -5.6, -1, 0), rep("painel", 2), NIVEL, { e1: 1 }); parede(m, paredeReta(1.4, -5.6, 0, 1), rep("painel", 2), NIVEL, { e0: 1 }); parede(m, paredeReta(1.4, 0, -1, 0), [entrada, "painel", "painel"], NIVEL);
-    teto(m, T0, -7, 5, 5, B, (i, j) => !(i >= 3 && j < 2)); piso(m, -7, 1.4, -14, 0, 0, dist); piso(m, 1.4, 7, -14, -5.6, 0, dist);
+    tetoDa(m, f, [-7, 1.4, -14, 0], [1.4, 7, -14, -5.6]); piso(m, -7, 1.4, -14, 0, 0, dist); piso(m, 1.4, 7, -14, -5.6, 0, dist);
     const { x, z, m: q } = BLOCO, faces: [number, number, number, number][] = [[x - q, z + q, 1, 0], [x + q, z + q, 0, -1], [x + q, z - q, -1, 0], [x - q, z - q, 0, 1]], pe = 0.07; // bloco central: quatro faces de exposição, base acesa
     for (const [a, b, dx, dz] of faces) { const M = paredeReta(a, b, dx, dz), S: Mapa = (u, v, w) => M(u, v + pe, w); parede(m, S, ["painel"], { ...NIVEL, A: A - 0.16 }, { b: 2 * q, e0: 1, e1: 1, sanca: false }); m.faixa(M, 0, 2 * q, [[-0.06, 0.0], [-0.06, pe]], { mat: "luz", tom: 1.25 });
       m.placa(((u: number, v: number, w: number) => M(u, 0.004 + w, v)) as Mapa, -0.1, 2 * q + 0.1, 0, 0.001, 0); }
