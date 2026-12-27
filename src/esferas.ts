@@ -9,7 +9,7 @@ import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -293,6 +293,37 @@ async function dama(): Promise<Animado> {
 }
 const FRENTE_DA_DAMA = 0.08;
 
+/** Letras gravadas numa placa (largura l, altura h). */
+const gravado = (texto: string, l: number, h: number, cor: string) => { const c = document.createElement("canvas"), k = 700; c.width = Math.round(l * k); c.height = Math.round(h * k); const x = c.getContext("2d")!; let px = c.height * 0.72; const f = () => { x.font = `700 ${px}px "Newsreader Variable", Georgia, serif`; x.letterSpacing = `${px * 0.06}px`; }; f(); const w = x.measureText(texto).width; if (w > c.width) { px *= c.width / w; f(); } x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = cor; x.fillText(texto, c.width / 2, c.height * 0.55);
+  const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; return peca(new THREE.PlaneGeometry(l, h), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false }), 3); };
+/** Efeitos no tempo: a placa de três setas (ideia do modelo do usuário) e, embaixo, a linha do tempo com a decisão no meio. 0 ex tunc: só a seta para trás é de ouro, e a luz volta ao passado;
+    1 ex nunc: só a da frente, e a luz segue daqui em diante; null modulação: TODAS são de ouro, uma de cada vez, mas o destaque é o FUTURO: a linha vai mais longe e a luz salta até uma data lá na frente; só dali em diante há efeitos. */
+async function efeitos(qual: 0 | 1 | null): Promise<Animado> {
+  await document.fonts.load('700 40px "Newsreader Variable"').catch(() => {});
+  const g = new THREE.Group(), o = ouro({ roughness: 0.22 }), cristal = vidro(0xffe9c4, 0.16, 0.8, { emissive: 0xffd99a, emissiveIntensity: 0.25 }), ANTES = 0.52, DEPOIS = qual === null ? 0.74 : 0.52, MARCO = 0.47, Y = -0.37, Z = 0.1;
+  const seta = (d: number) => [[-0.42 + d, 0.09 - d], [0.26 + d, 0.09 - d], [0.26 + d, 0.155 - 2 * d], [0.47 - 1.7 * d, 0], [0.26 + d, -0.155 + 2 * d], [0.26 + d, -0.09 + d], [-0.42 + d, -0.09 + d]].map(([x, y]) => new THREE.Vector2(x, y));
+  const talha = (s: THREE.Shape, f: number, bis: number) => new THREE.ExtrudeGeometry(s, { depth: f, bevelEnabled: true, bevelSize: bis, bevelThickness: bis, bevelSegments: 3, curveSegments: 4 }).translate(0, 0, -f / 2);
+  const chapa = talha(new THREE.Shape(seta(0.012)), 0.03, 0.003), aro = new THREE.Shape(seta(0)); aro.holes.push(new THREE.Path(seta(0.016))); const moldura = talha(aro, 0.046, 0.004);
+  // o poste, com pé e remate
+  const quina = (l: number, h: number) => new RoundedBoxGeometry(l, h, l, 4, 0.012); g.add(peca(quina(0.085, 1.38).translate(0, 0.01, 0), o), peca(quina(0.13, 0.035).translate(0, 0.71, 0), o), peca(new THREE.SphereGeometry(0.038, 28, 18).translate(0, 0.762, 0), o), peca(quina(0.3, 0.05).translate(0, -0.705, 0), o), peca(quina(0.2, 0.045).translate(0, -0.66, 0), o));
+  const placas = (["EX TUNC", "EX NUNC", "PRO FUTURO"] as const).map((nome, i) => { const p = new THREE.Group(), lado = i ? 1 : -1, meu = qual === null || qual === i, m = meu ? ouro({ roughness: 0.3 }) : cristal; if (meu) (m as THREE.MeshStandardMaterial).emissive.set(0xffb43a);
+    const corpo = new THREE.Group(); corpo.add(peca(chapa, m, meu ? 0 : 1), peca(moldura, o)); if (lado < 0) corpo.rotation.y = Math.PI; for (const x of [-0.385, 0.33]) for (const z of [-0.024, 0.024]) corpo.add(peca(new THREE.SphereGeometry(0.011, 14, 10).translate(x, 0, z), o)); p.add(corpo);
+    const t = gravado(nome, 0.56, 0.13, meu ? "#4a2c08" : "rgba(255,240,205,0.85)"); t.position.set(-lado * 0.05, 0, 0.0215); p.add(t); p.position.set(0, [0.53, 0.265, -0.005][i], 0.085); p.rotation.y = [0.1, -0.1, 0.2][i]; p.scale.setScalar(qual === null && i === 2 ? 0.98 : 0.86); g.add(p); return { p, m: m as THREE.MeshStandardMaterial, meu, lado }; });
+  // a linha do tempo: a decisão no meio; o marco do momento fixado, só na modulação
+  const linha = peca(new THREE.CylinderGeometry(0.011, 0.011, ANTES + DEPOIS, 14).rotateZ(Math.PI / 2), o); linha.position.set((DEPOIS - ANTES) / 2, Y, Z); g.add(linha); for (const x of [-ANTES, DEPOIS]) { const b = peca(new THREE.SphereGeometry(0.024, 18, 12), o); b.position.set(x, Y, Z); g.add(b); }
+  const no = peca(new THREE.SphereGeometry(0.058, 32, 20), o); no.position.set(0, Y, Z); g.add(no); for (const [nome, x, y] of [["PASSADO", -0.37, Y + 0.085], ["DECISÃO", 0, Y - 0.105], ["FUTURO", DEPOIS - 0.14, Y + (qual === null ? 0.125 : 0.085)]] as const) { const t = gravado(nome, 0.27, 0.075, "#fff3d2"); t.position.set(x, y, Z + 0.012); g.add(t); }
+  const marco = peca(new THREE.TorusGeometry(0.05, 0.011, 14, 48).rotateY(1.05), ouro()), onda = peca(new THREE.TorusGeometry(1, 0.05, 10, 56), new THREE.MeshBasicMaterial({ color: 0xfff0b8, transparent: true, opacity: 0, depthWrite: false, toneMapped: false }), 2); for (const m of [marco, onda]) { m.position.set(MARCO, Y, Z); m.visible = qual === null; g.add(m); }
+  const luz = new THREE.MeshBasicMaterial({ color: 0xfff0b8, transparent: true, opacity: 0, depthWrite: false, toneMapped: false }), rastro = peca(new THREE.CylinderGeometry(0.0165, 0.0165, 1, 16).rotateZ(Math.PI / 2), luz, 2), conta = peca(new THREE.SphereGeometry(0.031, 24, 16), new THREE.MeshBasicMaterial({ color: 0xfffbe6, toneMapped: false }), 2); g.add(rastro, conta);
+  const anda = (t: number) => { // na modulação, os dois primeiros passam depressa e mais discretos; o do futuro leva o dobro do tempo
+    const c = qual === null ? t % 14 : t % 5.2, i = qual ?? (c < 3.3 ? 0 : c < 6.6 ? 1 : 2), k = qual === null ? (i === 2 ? (c - 6.6) / 7.4 : (c % 3.3) / 3.3) : c / 5.2, longe = i === 2, forte = qual === null && !longe ? 0.5 : 1, s = i ? 1 : -1, de = longe ? MARCO : 0, ate = i ? (longe ? DEPOIS : 0.36) : ANTES;
+    const alcance = qual === null ? ate : 0.52, salto = longe ? suave(0.08, 0.4, k) : 1, vai = longe ? suave(0.44, 0.7, k) : suave(0.06, 0.62, k), some = 1 - suave(0.88, 0.98, k), acende = suave(0, 0.1, k) * some;
+    conta.position.set(salto < 1 ? MARCO * salto : s * (de + (alcance - de) * vai), Y + (longe ? 0.2 * 4 * salto * (1 - salto) : 0), Z); conta.scale.setScalar(Math.max(1e-4, acende * (longe ? 1.25 : 1)));
+    const L = Math.max(1e-4, (alcance - de) * vai); rastro.scale.set(L, longe ? 1.35 : 1, longe ? 1.35 : 1); rastro.position.set(s * (de + L / 2), Y, Z); luz.opacity = 0.95 * forte * some * Math.min(1, vai * 8);
+    if (qual === null) { const b = longe ? suave(0.38, 0.6, k) : 0; onda.scale.setScalar(0.05 + 0.14 * b); (onda.material as THREE.MeshBasicMaterial).opacity = b > 0 && b < 1 ? 1 - b : 0; } // chegou a data fixada
+    placas.forEach((q, j) => { const a = q.meu && j === i ? acende * forte : 0; if (q.meu) q.m.emissiveIntensity = (qual === null && j === 2 ? 0.12 : 0.04) + 0.34 * a; q.p.position.x = q.lado * 0.04 * a * (0.7 + 0.3 * Math.sin(t * 3)); }); };
+  return { g, anda };
+}
+
 const QUICA = 1.2, QUIQUES_ATE = 16; // segundos de cada quique; quiques até recomeçar
 /** Os três planos do negócio jurídico: a mesma escada de três degraus em três esferas; em cada uma, o SEU degrau é de ouro maciço e a esferinha SOBE até ele: quica duas vezes em cada degrau por onde passa e fica quicando no seu (ideia da "Ball Bouncing Down Stairs" do usuário).
     0 existência: aros se fecham nela (passa a existir); 1 validade: leva o aro do selo; 2 eficácia: no 3º, cada batida irradia ondas (produz efeitos). */
@@ -342,7 +373,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
+  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null) } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);

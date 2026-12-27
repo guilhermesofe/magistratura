@@ -80,3 +80,5 @@ Créditos dos modelos 3D
 Fundo de pedras das águas (Direito Constitucional) — "Puddled Wet Rocks - PBR Seamless", de -Arthur- (https://sketchfab.com/.arthur), CC-BY 4.0. https://sketchfab.com/3d-models/puddled-wet-rocks-pbr-seamless-407f5e39952c4d1484a886d575c2b9ca — adaptado: reduzido, com o relevo aplicado na cor.
 
 Dama da Justiça (esfera "Jurisprudência") — "Lady Justice", escultura feita no Nomad, enviada pelo usuário em 26/12; original em ferramentas/galeria/conceitos/dama-da-justica.zip. Uso permitido, conferido pelo usuário em 27/12; falta só o nome do autor.
+
+Efeitos (ex tunc, ex nunc, modulação): ideia de "Wooden Signpost / Direction Sign - Low Poly", wallstreetgoat (https://sketchfab.com/wallstreetgoat), https://sketchfab.com/3d-models/wooden-signpost-direction-sign-low-poly-670131fbf770479187b6ebb15488ee72 — CC-BY 4.0; a placa de ouro, a linha do tempo e o movimento são do app.
