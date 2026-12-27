@@ -2,7 +2,7 @@
  *  O lago é medido na própria sala: só conta a água vista de cima, sem pedra, planta nem ponte no caminho. */
 import * as THREE from "three";
 import { formaDe } from "./bichoForma";
-import { pele } from "./companheiro";
+import { cabecaDe, pele } from "./companheiro";
 /** Pontos de água livre em grade de PASSO metros, no sistema da sala. */
 export const PASSO = 0.3;
 export type Lago = { y: number; casas: Set<string>; pontos: [number, number][] };
@@ -47,7 +47,7 @@ export type Patos = { anda: (dt: number, olho: THREE.Vector3) => void; nados: Na
 /** olho: em qualquer sistema do mundo; os patos vivem no da sala. */
 export async function porPatos(g: THREE.Object3D, l: Lago, luz: THREE.Color, semente: number): Promise<Patos> {
   let s = semente * 7919 + 13; const ac = () => { s = (s * 16807) % 2147483647; return s / 2147483647; }, f = await formaDe("pato"), n = Math.max(1, Math.min(3, Math.round(l.pontos.length / 26))), bando: Nado[] = [], chao = new THREE.PlaneGeometry(2.6, 1.9).rotateX(-Math.PI / 2), E = new THREE.Vector3();
-  const todos = Array.from({ length: n }, (_, k) => { const m = pele(f, { nuca: [0.2, 0.5], rabo: -0.4 }), c = new THREE.Mesh(f.geo, m), e = new THREE.Mesh(chao, esteira()), o = new THREE.Group(), tam = TAM * (1 - 0.09 * k); c.scale.setScalar(tam); c.position.y = -CALADO * tam; c.frustumCulled = false; e.scale.setScalar(tam); e.position.y = 0.006; e.renderOrder = 3; for (const x of [c, e]) x.raycast = () => {}; m.uniforms.luz.value.copy(luz); (e.material.uniforms.luz.value as THREE.Color).copy(luz); m.uniforms.pes.value.set(0.12, -0.12, -9, 1e-3); o.add(c, e); o.name = "pato"; g.add(o); return { c, e, o, m, nado: new Nado(l, ac, bando), fase: ac() * 9, olha: new THREE.Vector2() }; });
+  const todos = Array.from({ length: n }, (_, k) => { const jeito = { nuca: [0.22, 0.5, 0.2, 0.98, 0.07] as [number, number, number, number, number], rabo: -0.4 }, m = (cabecaDe(f, jeito.nuca), pele(f, jeito)), c = new THREE.Mesh(f.geo, m), e = new THREE.Mesh(chao, esteira()), o = new THREE.Group(), tam = TAM * (1 - 0.09 * k); c.scale.setScalar(tam); c.position.y = -CALADO * tam; c.frustumCulled = false; e.scale.setScalar(tam); e.position.y = 0.006; e.renderOrder = 3; for (const x of [c, e]) x.raycast = () => {}; m.uniforms.luz.value.copy(luz); (e.material.uniforms.luz.value as THREE.Color).copy(luz); m.uniforms.pes.value.set(0.12, -0.12, -9, 1e-3); o.add(c, e); o.name = "pato"; g.add(o); return { c, e, o, m, nado: new Nado(l, ac, bando), fase: ac() * 9, olha: new THREE.Vector2() }; });
   let tempo = 0; return { nados: bando, anda: (dt, olho) => { tempo += dt; g.worldToLocal(E.copy(olho));
     for (const q of todos) { const p = q.nado, u = q.m.uniforms, t = tempo + q.fase; p.anda(dt, E); q.o.position.set(p.x, l.y + 0.006 * Math.sin(t * 1.9), p.z); q.o.rotation.y = p.rumo; q.c.rotation.x = 0.03 * Math.sin(t * 1.3) + 0.04 * Math.sin(p.remada * 12) * Math.min(1, p.v * 4);
       const a = f.trechos.anda!, k = (p.remada * a[1]) % a[1], i = Math.floor(k), dx = E.x - p.x, dz = E.z - p.z, c = Math.cos(p.rumo), s_ = Math.sin(p.rumo), lado = Math.atan2(-(s_ * dx + c * dz), c * dx - s_ * dz), vê = Math.hypot(dx, dz) < 6 && Math.abs(lado) < 2 && Math.sin(t * 0.4) > -0.5; u.a.value.set(a[0] + i, a[0] + ((i + 1) % a[1]), k - i);

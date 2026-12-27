@@ -479,3 +479,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **Desvio natural**: vê a obra antes, abre a curva, gira devagar, a cabeça vira primeiro. Nunca atravessa parede, obra nem quem visita.
 - **Manias**: cão senta, deita, se espreguiça, se sacode, cheira; gato senta, se lambe, deita, se espreguiça, se enrosca e ronrona.
 - **Gato sobe** sozinho em escada, banco, base, moldura larga e escultura, PULANDO; só onde o apoio plano medido cabe o corpo. Nunca pata no ar.
+- **Gato em moldura grande e escultura** (vale mais que a regra antiga de não subir em obra): em coisa fina fica SENTADINHO, patas juntas, rabo caindo macio; em coisa larga também deita. Só com apoio plano medido (`apoioFirme`); nunca tapa a pintura.
+- **Corpo**: a cabeça gira inteira (`cabecaDe`), sem deformar; sentado o bicho não encolhe; rabo nunca passa do chão nem da parede; a beirada das coisas barra do focinho ao rabo. Pelo com fios finos. Conferir de vários ângulos antes de publicar.
+- **Vasinho no capitel** de cada estátua do Constitucional, com pedra e flores diferentes (`vasinho`).
