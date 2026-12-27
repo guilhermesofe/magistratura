@@ -7,3 +7,4 @@ Sketchfab, CC-BY 4.0; créditos completos em `public/modelos/CREDITOS.txt`. `fun
 `placa-de-setas.glb` (wallstreetgoat, CC-BY 4.0): efeitos ex tunc, ex nunc e modulação.
 
 - `paradox.glb`: "Paradox Abstract Art of Python", daydev, CC-BY 4.0, https://sketchfab.com/3d-models/paradox-abstract-art-of-python-e738d9649db5468f8ab25fa1e602b4f8. Símbolo de ABSTRATO. 99 quadrados de fio; o app refaz a mesma torção em ouro, sem usar o arquivo.
+- `bloco-de-concreto.glb`, `bloco-de-concreto-topo.glb` e `bloco-de-concreto-w.glb` (este ainda SEM USO, guardado para outro): FisherAssociates, CC-BY 4.0, https://sketchfab.com/FisherAssociatesPrecast. Símbolo de CONCRETO.

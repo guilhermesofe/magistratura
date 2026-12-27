@@ -87,3 +87,5 @@ Atos discricionário e vinculado: `galerias/salas/homem-que-escolhe.glb`, feito 
 
 Sentido material: "Abstract Core", deslancer, CC-BY 4.0, https://sketchfab.com/3d-models/abstract-core-9f8584b1917d47f2ad14d65469b48f44 (uma casca enxuta em `galerias/salas/nucleo.glb`, por scripts/nucleo.mjs).
 Abstrato: refeito no app a partir de "Paradox Abstract Art of Python", daydev, CC-BY 4.0, https://sketchfab.com/3d-models/paradox-abstract-art-of-python-e738d9649db5468f8ab25fa1e602b4f8.
+
+Concreto: forma dos blocos (`galerias/salas/blocos.glb`, por scripts/blocos.py) de "BetonBlock (Standard 2.5' x 2.5' x 5' block)" e "Standard Top Cap block", FisherAssociates, CC-BY 4.0, https://sketchfab.com/FisherAssociatesPrecast; o concreto (`concreto.webp` e `concreto-relevo.webp`) é "Concrete Wall 009", Poly Haven, CC0. Enviados pelo usuário.

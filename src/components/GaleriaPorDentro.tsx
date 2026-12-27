@@ -28,7 +28,8 @@ import { ouro } from "../ouro";
 import { guardaDaEscada, naCurvaDoVidro, vidroCurvo } from "../guardaDaEscada";
 import { alturaDaEscada, construirForma, dentroDaPlanta, DOMO, domoDeCeu, ehForma, ESCADA, FORMAS, MEDIDAS_FORMA, esculturaNoLugar, luzNoTeto, pisoComEscadas, planta, quadroNaParede, type FormaSala } from "../salasForma";
 import { fazerEsfera, lerEsferas, lugarDaEsfera } from "../esferas";
-import { CATEGORIAS, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
+import { MenuDeCategorias } from "./MenuDeCategorias";
+import { type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -157,7 +158,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   useEffect(() => { if (!marcando) { setAviso(""); return; } const t = (e: KeyboardEvent) => { if (e.key === "Escape") { e.preventDefault(); e.stopImmediatePropagation(); setMarcando(null); } }; window.addEventListener("keydown", t, true); return () => window.removeEventListener("keydown", t, true); }, [marcando]);
   // esferas das categorias: a lista do botão e a esfera clicada (com o painel dela)
   const [escolhendo, setEscolhendo] = useState(false), [esferaAberta, setEsferaAberta] = useState<{ sala: string; id: string } | null>(null), painelEsfera = useRef<HTMLDivElement>(null);
-  const esferasRef = useRef(esferas), esferaCb = useRef(onEsfera), porEsferas = useRef(() => {}), novaEsfera = useRef<(c: (typeof CATEGORIAS)[number]) => void>(() => {}), acharEsfera = useRef<(id: string) => EsferaSolta | undefined>(() => undefined); esferasRef.current = esferas; esferaCb.current = onEsfera;
+  const esferasRef = useRef(esferas), esferaCb = useRef(onEsfera), porEsferas = useRef(() => {}), novaEsfera = useRef<(c: Categoria) => void>(() => {}), acharEsfera = useRef<(id: string) => EsferaSolta | undefined>(() => undefined); esferasRef.current = esferas; esferaCb.current = onEsfera;
   const esferaAbertaRef = useRef(esferaAberta); esferaAbertaRef.current = esferaAberta;
   useEffect(() => { porEsferas.current(); }, [esferas]);
   useEffect(() => { if (marcando || mapaAberto || afixar) { setEscolhendo(false); setEsferaAberta(null); } }, [marcando, mapaAberto, afixar]);
@@ -1623,8 +1624,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           className="absolute left-[88px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} /></button>}
         {onEsfera && !mapaAberto && !marcando && <button onClick={() => { setEsferaAberta(null); setEscolhendo(!escolhendo); }} aria-expanded={escolhendo} aria-label="Categorias" title="Pôr uma categoria na sala: prazo, sentido objetivo, interpretação…"
           className={`absolute left-[128px] top-2 z-10 grid h-[31px] w-[35px] place-items-center rounded hover:bg-black/65 ${escolhendo ? "bg-black/70" : "bg-black/45"}`}><Bolinha /></button>}
-        {onEsfera && escolhendo && !mapaAberto && !marcando && <div role="menu" className="absolute left-[128px] top-12 z-20 grid max-h-[calc(100%-64px)] w-72 gap-0.5 overflow-y-auto rounded-md border border-[#d9b45f]/60 bg-[#2b2118]/90 p-1.5 text-white shadow-lg">
-          {CATEGORIAS.map((c) => <button key={c.s} role="menuitem" onClick={() => { setEscolhendo(false); novaEsfera.current(c); }} className="flex items-center gap-2.5 rounded px-1.5 py-1 text-left text-[13.5px] hover:bg-white/15"><img src={`/galerias/esferas/${c.s}.webp`} alt="" width={38} height={38} className="rounded-full" />{c.nome}</button>)}</div>}
+        {onEsfera && escolhendo && !mapaAberto && !marcando && <MenuDeCategorias onEscolher={(c) => { setEscolhendo(false); novaEsfera.current(c); }} />}
         <div ref={painelEsfera} className="pointer-events-none absolute left-0 top-0 z-30">{esferaAberta && onEsfera && (() => { const { sala, id } = esferaAberta, d = esferas?.[sala]?.find((x) => x.id === id) ?? acharEsfera.current(id); return d && !d.x && <PainelDaEsfera key={id} esfera={d} onFechar={() => setEsferaAberta(null)}
           onMudar={(e) => onEsfera(sala, id, { ...e, p: acharEsfera.current(id)?.p ?? e.p })} onTirar={async () => { const n = numerosDasEsferas?.[chaveDaEsfera(id)]?.length ?? 0; if (await perguntar(n ? `Tirar esta esfera? ${n === 1 ? "O número preso nela também sai." : `Os ${n} números presos nela também saem.`}` : "Tirar esta esfera da sala?", "Tirar")) { setEsferaAberta(null); onEsfera(sala, id, null); } }} />; })()}</div>
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"

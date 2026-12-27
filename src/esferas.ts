@@ -9,7 +9,7 @@ import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
-export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "vinculado", "abstrato", "balanca", "escada", "escudo"] as const;
+export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "vinculado", "abstrato", "concreto", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
@@ -196,15 +196,15 @@ async function interpretacao() {
 }
 
 let cascaDele: Promise<GLTF> | null = null;
-/** Sentido material (27/12, "Abstract Core" do usuário; antes eram as bolinhas): camadas de ouro, uma dentro da outra, abertas para quem olha, girando cada uma no seu tempo; no fundo de todas, aceso, o núcleo: o CONTEÚDO, a substância.
+/** Sentido material (27/12, "Abstract Core" do usuário; antes eram as bolinhas): camadas de ouro, uma dentro da outra, abertas para quem olha, girando cada uma no seu tempo; no fundo de todas, aceso, o núcleo de prata: o CONTEÚDO, a substância.
     A luz sai do núcleo e corre pelas camadas. Uma casca só (scripts/nucleo.mjs), repetida em tamanhos diferentes. */
 async function materia(): Promise<Animado> {
   cascaDele ??= new GLTFLoader().loadAsync("/galerias/salas/nucleo.glb"); cascaDele.catch(() => { cascaDele = null; });
   let forma!: THREE.BufferGeometry; (await cascaDele).scene.traverse((x) => { if ((x as THREE.Mesh).isMesh) forma = (x as THREE.Mesh).geometry; });
   const g = new THREE.Group(), todo = new THREE.Group(), QUANTAS = 14, FORA = 0.8, DENTRO = 0.27; g.add(todo); todo.rotation.set(0.2, Math.PI + 0.42, 0, "YXZ");
   const camadas = Array.from({ length: QUANTAS }, (_, i) => { const m = ouro({ roughness: 0.26, emissive: 0xffa62e, emissiveIntensity: 0 }), c = peca(forma, m), k = i / (QUANTAS - 1); c.scale.setScalar(FORA + (DENTRO - FORA) * k); todo.add(c); return { c, m, k }; });
-  const miolo = new THREE.MeshStandardMaterial({ color: 0xffc56b, roughness: 0.45, emissive: 0xffb04a, emissiveIntensity: 0.42 }), nucleo = peca(new THREE.SphereGeometry(0.17, 40, 28), miolo), halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: clarao(), color: 0xffa648, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.raycast = () => {}; halo.renderOrder = 2; todo.add(nucleo, halo);
-  const anda = (t: number) => { const pulso = 0.5 + 0.5 * Math.sin(t * 1.1); nucleo.scale.setScalar(1 + 0.06 * pulso); halo.scale.setScalar(0.72 + 0.08 * pulso); (halo.material as THREE.SpriteMaterial).opacity = 0.2 + 0.1 * pulso; // luz suave: "o núcleo brilha muito" (usuário)
+  const miolo = prateado({ roughness: 0.2, emissive: 0xdfeaff, emissiveIntensity: 0.4 }), nucleo = peca(new THREE.SphereGeometry(0.17, 40, 28), miolo), halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: clarao(), color: 0xe6efff, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.raycast = () => {}; halo.renderOrder = 2; todo.add(nucleo, halo);
+  const anda = (t: number) => { const pulso = 0.5 + 0.5 * Math.sin(t * 1.1); nucleo.scale.setScalar(1 + 0.06 * pulso); halo.scale.setScalar(0.72 + 0.08 * pulso); (halo.material as THREE.SpriteMaterial).opacity = 0.42 + 0.2 * pulso; miolo.emissiveIntensity = 0.34 + 0.16 * pulso; // núcleo de PRATA que brilha, sem estourar (usuário)
     for (const { c, m, k } of camadas) { const o = t * 0.35 - (1 - k) * 2.6; c.rotation.set(0.1 * k * Math.sin(o), 0.1 * k * Math.cos(o * 0.8), k * (4.6 + t * 0.42)); // as de dentro giram mais, como no modelo
       m.emissiveIntensity = 0.02 + 0.12 * k * k + 0.08 * Math.max(0, Math.sin(t * 1.1 - (1 - k) * 3.2)) ** 3; } };
   return { g, anda };
@@ -219,6 +219,24 @@ async function abstrato(): Promise<Animado> {
   const anda = (t: number) => { const f = (t % 26) / 26, torce = 0.04 + 0.96 * suave(0.03, 0.42, f) * (1 - suave(0.72, 0.99, f)); g.rotation.y = 0.35 * Math.sin(t * 0.16);
     for (let i = 0; i < N; i++) { const k = (i + 1) / N, h = LADO * k; plano.makeRotationY(torce * k * 8.64 + 0.05 * Math.sin(t * 0.5 - k * 4)).multiply(giro.makeRotationZ(-torce * k * 7.08));
       for (let b = 0; b < 4; b++) { barra.makeScale(1, 2 * (h + FIO), 1).setPosition(h, 0, 0).premultiply(q[b]).premultiply(plano); fios.setMatrixAt(i * 4 + b, barra); } } fios.instanceMatrix.needsUpdate = true; };
+  return { g, anda };
+}
+
+let blocosDele: Promise<[GLTF, THREE.Texture, THREE.Texture]> | null = null;
+/** Concreto (27/12, os blocos de concreto do usuário): primeiro só o contorno de ouro, a ideia; então o bloco de verdade CAI, assenta com peso e encaixa nos pinos do outro, até ficar de pé uma parede, com o contorno virando friso de ouro (ele pediu para deixar). Par do abstrato. */
+async function concreto(): Promise<Animado> {
+  blocosDele ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/blocos.glb"), ...["", "-relevo"].map((n) => new THREE.TextureLoader().loadAsync(`/galerias/salas/concreto${n}.webp`))] as [Promise<GLTF>, Promise<THREE.Texture>, Promise<THREE.Texture>]); blocosDele.catch(() => { blocosDele = null; });
+  const [{ scene }, foto, poros] = await blocosDele, pecas: Record<string, THREE.Mesh> = {}; for (const x of [foto, poros]) { x.wrapS = THREE.RepeatWrapping; x.wrapT = THREE.MirroredRepeatWrapping; x.anisotropy = 8; x.flipY = false; } foto.colorSpace = THREE.SRGBColorSpace; scene.traverse((x) => { const m = x as THREE.Mesh; if (m.isMesh) pecas[m.name] = m; });
+  const g = new THREE.Group(), tudo = new THREE.Group(), K = 0.335, VOLTA = 24; g.add(tudo); tudo.scale.setScalar(K); g.rotation.x = 0.2; tudo.position.y = -0.5;
+  g.add(peca(new THREE.CylinderGeometry(0.72, 0.74, 0.03, 80).translate(0, -0.516, 0), ouro({ roughness: 0.24 })));
+  const caixa = (() => { const c = (l: number, x: number, y: number, z: number, e: number) => { const t = new THREE.CylinderGeometry(0.019, 0.019, l, 12); if (e === 0) t.rotateZ(Math.PI / 2); if (e === 2) t.rotateX(Math.PI / 2); return t.translate(x, y, z); }, l: THREE.BufferGeometry[] = []; for (const a of [-1, 1]) for (const b of [-1, 1]) l.push(c(2, 0, 0.5 + a / 2, b / 2, 0), c(1, a, 0.5, b / 2, 1), c(1, a, 0.5 + b / 2, 0, 2)); for (const a of [-1, 1]) for (const b of [0, 1]) for (const d of [-0.5, 0.5]) l.push(new THREE.SphereGeometry(0.026, 14, 10).translate(a, b, d)); return mergeGeometries(l)!; })();
+  const blocos = ([["bloco", -1.004, 0, 0], ["bloco", 1.004, 0, 0], ["bloco", 0, 1, 0], ["topo", 0, 2, 0]] as const).map(([nome, x, y], i) => { const m = pedraCom(foto, 0xffffff, 0.62, { bumpMap: poros, bumpScale: 2.2, roughness: 0.95, transparent: true }), b = peca(pecas[nome].geometry, m), fio = peca(caixa, ouro({ transparent: true, opacity: 0, roughness: 0.2, emissive: 0xffc860, emissiveIntensity: 0 }), 1), po = new THREE.Group(); b.rotation.y = i === 1 ? Math.PI : 0; fio.position.set(x, y, 0);
+    const nuvens = Array.from({ length: 10 }, (_, k) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: clarao(), color: 0xd9d2c4, transparent: true, opacity: 0, depthWrite: false })), a = (k / 10) * Math.PI * 2; s.raycast = () => {}; s.renderOrder = 1.5; po.add(s); return { s, dx: Math.cos(a), dz: Math.sin(a) }; }); po.position.set(x, y, 0); tudo.add(b, fio, po); return { b, m, fio: fio.material as THREE.MeshStandardMaterial, nuvens, x, y, bate: 2.6 + i * 2.7 }; });
+  const anda = (t: number) => { const c = t % VOLTA, fim = 1 - suave(VOLTA - 2.2, VOLTA - 0.6, c); let treme = 0;
+    for (const q of blocos) { const d = c - q.bate, cai = Math.min(1, Math.max(0, (d + 0.62) / 0.62)), h = 1.15 * (1 - cai * cai), quica = d > 0 && d < 0.22 ? 0.035 * Math.sin((d / 0.22) * Math.PI) : 0; // cai acelerando, bate, um repique mínimo de coisa pesada
+      q.b.position.set(q.x, q.y + h + quica, 0); q.m.opacity = suave(-0.62, -0.42, d) * fim; q.b.visible = q.m.opacity > 0.01; q.m.depthWrite = q.m.opacity > 0.9; q.fio.opacity = suave(-2.3, -1.4, d) * fim; q.fio.depthWrite = q.fio.opacity > 0.9; q.fio.emissiveIntensity = 0.5 * (1 - suave(0, 0.9, d)) + 0.6 * (d > 0 ? Math.exp(-d * 3) : 0) + 0.06; // o contorno fica, como friso de ouro; aceso até o bloco chegar if (d > 0) treme += Math.exp(-d * 9) * Math.sin(d * 60) * 0.012;
+      for (const { s, dx, dz } of q.nuvens) { const e = Math.min(1, Math.max(0, d / 1.3)), r = 1 - (1 - e) ** 3; s.position.set(dx * (1.02 + 0.35 * r), 0.08 + 0.14 * r, dz * (0.52 + 0.35 * r)); s.scale.setScalar(0.25 + 0.55 * r); s.material.opacity = d > 0 ? 0.42 * (1 - e) : 0; } }
+    tudo.position.y = -0.5 + treme; };
   return { g, anda };
 }
 
@@ -339,6 +357,8 @@ async function efeitos(qual: 0 | 1 | null): Promise<Animado> {
   return { g, anda };
 }
 
+/** Pedra ou concreto com luz própria e volume: a mesma cor em qualquer sala, clara ou escura. */
+const pedraCom = (foto: THREE.Texture, cor: number, luz: number, op: THREE.MeshStandardMaterialParameters = {}) => { const m = new THREE.MeshStandardMaterial({ map: foto, ...op, color: cor, roughness: 0.9 }); m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", `totalEmissiveRadiance += diffuseColor.rgb * ${luz.toFixed(2)} * (0.45 + 0.55 * clamp(dot(normalize(normal), normalize(vec3(-0.3, 0.8, 0.5))), 0.0, 1.0));`); }; m.customProgramCacheKey = () => `pedra-do-muro${luz}`; return m; };
 let escolhe: Promise<[GLTF, THREE.Texture]> | null = null;
 /** Discricionariedade (27/12, imagem e ideia do usuário): o homem de prata no cruzamento, dois portais de ouro, os dois abertos; ele escolhe ora uma, ora outra, e entra. Em volta, um muro baixo de pedra, inteiro:
     há margem de escolha, mas ninguém pula os limites da lei.
@@ -346,8 +366,7 @@ let escolhe: Promise<[GLTF, THREE.Texture]> | null = null;
 async function discricionario(vinculado = false): Promise<Animado> {
   escolhe ??= Promise.all([new GLTFLoader().loadAsync("/galerias/salas/homem-que-escolhe.glb"), new THREE.TextureLoader().loadAsync("/galerias/salas/civica/travertino.jpg"), document.fonts.load('700 40px "Newsreader Variable"').catch(() => {})]).then(([a, b]) => [a, b] as [GLTF, THREE.Texture]); escolhe.catch(() => { escolhe = null; });
   const [{ scene }, foto] = await escolhe, g = new THREE.Group(), o = ouro({ roughness: 0.24 }), sorte = (i: number) => { const s = Math.sin(i * 91.7 + 4.1) * 43758.5453; return s - Math.floor(s); }; foto.wrapS = foto.wrapT = THREE.RepeatWrapping; foto.colorSpace = THREE.SRGBColorSpace; foto.anisotropy = 8;
-  const pedra = (cor: number, luz: number) => { const m = new THREE.MeshStandardMaterial({ map: foto, color: cor, roughness: 0.9 }); m.onBeforeCompile = (s) => { s.fragmentShader = s.fragmentShader.replace("#include <emissivemap_fragment>", `totalEmissiveRadiance += diffuseColor.rgb * ${luz.toFixed(2)} * (0.45 + 0.55 * clamp(dot(normalize(normal), normalize(vec3(-0.3, 0.8, 0.5))), 0.0, 1.0));`); }; m.customProgramCacheKey = () => `pedra-do-muro${luz}`; return m; }, // luz própria, com volume: a mesma pedra em qualquer sala
-    RM = 0.655, AM = 0.15, LONGE = 0.47, MEIO = 0.76;
+  const pedra = (cor: number, luz: number) => pedraCom(foto, cor, luz), RM = 0.655, AM = 0.15, LONGE = 0.47, MEIO = 0.76;
   // chão e os dois caminhos que se cruzam, com filete de ouro
   g.add(peca(new THREE.CylinderGeometry(RM + 0.04, RM + 0.02, 0.035, 72).translate(0, -0.0185, 0), pedra(0x8d8676, 0.4)));
   for (const s of [1, -1]) { const c = new THREE.Group(); c.rotation.y = s * MEIO; c.add(peca(new THREE.BoxGeometry(0.17, 0.012, RM * 2 - 0.04).translate(0, 0.006 - (s > 0 ? 0 : 0.0006), 0), pedra(0xfffaf0, 0.55))); for (const x of [-0.085, 0.085]) for (const z of [1, -1]) c.add(peca(new THREE.BoxGeometry(0.006, 0.016, RM - 0.13).translate(x, 0.007, z * (RM / 2 + 0.055)), o)); g.add(c); }
@@ -435,7 +454,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
-  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario, vinculado: () => discricionario(true), abstrato } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
+  const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario, vinculado: () => discricionario(true), abstrato, concreto } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];
   if (animado) { const a = await animado(); dentro = a.g; mexe = a.anda; } else dentro = { balanca, escada, escudo }[e.simbolo as "escudo"]();
   const gira = new THREE.Group(); gira.add(dentro); gira.scale.setScalar(R * 1.12); corpo.add(gira);
   const bola = new THREE.SphereGeometry(R, 56, 36); corpo.add(peca(bola, vidro(0xffffff, 0.0, 0.16, { side: THREE.BackSide, envMapIntensity: 3 }), 0)); const casca = new THREE.Group(); /* a parte que se pega, e onde os números se prendem */ casca.add(peca(bola, vidro(0xffffff, 0.02, 0.5, { emissive: 0xfff6e6, emissiveIntensity: 0.28 }), 3)); corpo.add(casca);

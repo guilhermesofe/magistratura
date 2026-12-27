@@ -1,0 +1,16 @@
+// O menu do botão da bolinha: os grupos à esquerda; passar o mouse num grupo (ou tocar, ou Tab) mostra as esferas dele ao lado, com a figura grande. Um clique põe a esfera na sala.
+import { useEffect, useRef, useState } from "react";
+import { ChevronRight } from "lucide-react";
+import { GRUPOS, type Categoria } from "../esferasSoltas";
+
+export function MenuDeCategorias({ onEscolher }: { onEscolher: (c: Categoria) => void }) {
+  const [qual, setQual] = useState<number | null>(null), espera = useRef(0), abre = (i: number, ja?: boolean) => { clearTimeout(espera.current); espera.current = window.setTimeout(() => setQual(i), ja || qual === null ? 0 : 110); }; // a pequena espera deixa ir em diagonal até as opções sem trocar de grupo
+  useEffect(() => () => clearTimeout(espera.current), []);
+  const caixa = "rounded-md border border-[#d9b45f]/60 bg-[#2b2118]/95 p-1.5 text-white shadow-lg", g = qual === null ? null : GRUPOS[qual];
+  return <div role="menu" aria-label="Categorias" className="absolute left-2 top-12 z-20 flex max-h-[calc(100%-64px)] max-w-[calc(100%-16px)] items-start gap-1">
+    <div className={`${caixa} grid w-[172px] shrink-0 gap-0.5`}>{GRUPOS.map((x, i) => <button key={x.nome} role="menuitem" aria-haspopup="menu" aria-expanded={i === qual} onMouseEnter={() => abre(i)} onFocus={() => abre(i, true)} onClick={() => abre(i, true)}
+      className={`flex items-center gap-2 rounded py-1.5 pl-2.5 pr-1.5 text-left text-[13.5px] leading-tight ${i === qual ? "bg-[#d9b45f]/25 text-[#ffe9b8]" : "hover:bg-white/10"}`}><span className="flex-1">{x.nome}</span><ChevronRight size={14} className="opacity-60" /></button>)}</div>
+    {g && <div role="menu" aria-label={g.nome} onMouseEnter={() => clearTimeout(espera.current)} className={`${caixa} grid max-h-full min-w-0 auto-rows-min overflow-y-auto`} style={{ gridTemplateColumns: `repeat(${Math.min(4, g.itens.length === 4 ? 2 : g.itens.length > 4 ? 4 : g.itens.length)}, minmax(0, 98px))` }}>
+      {g.itens.map((c) => <button key={c.s} role="menuitem" title={`Pôr na sala: ${c.nome}`} onClick={() => onEscolher(c)} className="grid justify-items-center gap-1 rounded px-1 py-2 text-center text-[12.5px] leading-tight hover:bg-white/15"><img src={`/galerias/esferas/${c.s}.webp`} alt="" width={68} height={68} className="rounded-full" />{c.curto ?? c.nome}</button>)}</div>}
+  </div>;
+}
