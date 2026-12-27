@@ -5,6 +5,7 @@ import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { clone } from "three/examples/jsm/utils/SkeletonUtils.js";
+import { F, filmeDoFunil, GRANDE, PEQUENA, QUANTAS, T } from "./funil";
 import { ouro } from "./ouro";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 
@@ -256,35 +257,26 @@ function armilar() {
 
 type Animado = { g: THREE.Group; anda: (t: number) => void };
 const suave = (a: number, b: number, x: number) => { const k = Math.min(1, Math.max(0, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
-const FUNIL = 24; // segundos: enche até a borda, a esfera grande se forma no bico, cai, e recomeça
 let funilDele: Promise<GLTF> | null = null;
 /** A queda e os quiques da "Ball fall animation" do usuário, em segundos: [começa, termina, altura]; os quiques, pela metade. */
 const QUIQUES = [[0.42, 1.64, 0.41], [1.64, 2.5, 0.23], [2.5, 3, 0.07]];
-/** Sentido estrito: esferas minúsculas enchem o funil só até a borda (nunca transborda), e dele sai UMA só, enorme, que cai (ideia, funil e queda do usuário). Todas as bolinhas numa malha só: leve. */
+/** Sentido estrito: bolas grandes de ouro enchem o funil até a borda e ficam presas; UMA só, menor e de prata, escorre entre elas e cai, do mesmo tamanho (ideia, funil e queda do usuário). */
 async function funil(): Promise<Animado> {
   funilDele ??= new GLTFLoader().loadAsync("/galerias/salas/funil.glb"); funilDele.catch(() => { funilDele = null; }); const { scene } = await funilDele;
-  const g = new THREE.Group(), o = ouro(), BOCA = 0.42, ALTO = 0.55, BICO = 0.06, FIM = 0.07, PONTA = -0.1, r = 0.021, w = new THREE.Matrix4(), v = new THREE.Vector3(); o.side = THREE.DoubleSide;
+  const g = new THREE.Group(), o = ouro(), { BOCA, ALTO, BICO, FIM, PONTA } = F, w = new THREE.Matrix4(), v = new THREE.Vector3(); o.side = THREE.DoubleSide;
   // o funil dele: o cone um pouco mais baixo e o cano mais curto, para caber a queda; cone de cristal (vê-se a pilha), cano de ouro
   scene.updateMatrixWorld(true); let malha!: THREE.Mesh; scene.traverse((x) => { if ((x as THREE.Mesh).isMesh) malha = x as THREE.Mesh; }); const forma = malha.geometry.clone().applyMatrix4(malha.matrixWorld), p = forma.attributes.position, cx = forma.boundingBox ?? (forma.computeBoundingBox(), forma.boundingBox!), alto = cx.max.y - cx.min.y, pesc = cx.min.y + alto * 0.55, esc = BOCA / cx.max.x;
   for (let i = 0; i < p.count; i++) { const y = p.getY(i); p.setXYZ(i, p.getX(i) * esc, y > pesc ? FIM + ((y - pesc) / (cx.max.y - pesc)) * (ALTO - FIM) : PONTA + ((y - cx.min.y) / (pesc - cx.min.y)) * (FIM - PONTA), p.getZ(i) * esc); }
   forma.computeVertexNormals(); const ix = [...forma.index!.array], de = (cano: boolean) => { const q = forma.clone(), l: number[] = []; for (let i = 0; i < ix.length; i += 3) if ((Math.max(p.getY(ix[i]), p.getY(ix[i + 1]), p.getY(ix[i + 2])) < FIM + 0.012) === cano) l.push(ix[i], ix[i + 1], ix[i + 2]); q.setIndex(l); return q; };
   const aro = (R: number, y: number, f: number) => peca(new THREE.TorusGeometry(R, f, 12, 96).rotateX(Math.PI / 2).translate(0, y, 0), o);
   g.add(peca(de(false), vidro(0xffe9c4, 0.13, 0.9, { side: THREE.DoubleSide, emissive: 0xffd99a, emissiveIntensity: 0.25 }), 2), peca(de(true), o), aro(BOCA, ALTO, 0.014), aro(BOCA * 0.6, FIM + (ALTO - FIM) * 0.5, 0.006), aro(BICO + 0.006, FIM + 0.01, 0.012));
-  // as bolinhas empilhadas dentro do cone, até a borda e nada para fora
-  const casas: THREE.Vector3[] = [], d = r * 2.15, sorte = (i: number) => (Math.sin(i * 127.1) * 43758.5453) % 1;
-  for (let k = 0, n = 0; k < 40; k++) for (let j = -16; j <= 16; j++) for (let i = -16; i <= 16; i++) { const x = (i + (j & 1) / 2 + (k % 2) * 0.5) * d + sorte(++n) * 0.015, z = (j * 0.866 + (k % 2) * 0.29) * d + sorte(n + 0.5) * 0.015, y = FIM + 0.03 + k * d * 0.816 + sorte(n + 0.7) * 0.016, R = Math.hypot(x, z);
-    const parede = BICO + ((y - FIM) / (ALTO - FIM)) * (BOCA - BICO) - r * 1.25, teto = ALTO + 0.02 * (1 - (R / BOCA) ** 2) - r; if (y < teto && R < Math.min(parede, BOCA - r * 0.6)) casas.push(new THREE.Vector3(x, y, z)); }
-  const N = casas.length, bolas = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(r, 2), ouro({ roughness: 0.22 }), N); bolas.frustumCulled = false; g.add(bolas);
-  const ordem = casas.map((c, i) => ({ c, q: c.y + 0.25 * Math.hypot(c.x, c.z) ** 2 + 0.02 * sorte(i + 3) })).sort((a, b) => a.q - b.q), some = w.clone().makeScale(0, 0, 0);
-  const grande = peca(new THREE.SphereGeometry(1, 56, 36), ouro({ roughness: 0.16 })), GR = 0.235, CHAO = -0.64, NASCE = PONTA + 0.03; g.add(grande);
-  const anda = (t: number) => { const f = (t % FUNIL) / FUNIL, desce = suave(0.6, 0.77, f), s = 1 - 0.86 * desce;
-    ordem.forEach(({ c }, i) => { const chega = 0.02 + 0.5 * (i / N), k = (f - chega + 0.03) / 0.03; if (k <= 0 || desce >= 1) return bolas.setMatrixAt(i, some);
-      const q = Math.min(1, k), z = f > 0.53 && f < 0.62 ? 0.0025 * Math.sin(t * 7 + i * 1.7) : 0; v.set(c.x * (0.12 + 0.88 * q * q), 0.8 + (c.y - 0.8) * q * q + z, c.z * (0.12 + 0.88 * q * q)); if (s < 1) v.set(v.x * s, FIM + (v.y - FIM) * s, v.z * s);
-      const e = Math.min(1, k * 4) * Math.sqrt(s) * (1 - suave(0.9, 1, desce)); bolas.setMatrixAt(i, w.makeScale(e, e, e).setPosition(v)); });
-    bolas.instanceMatrix.needsUpdate = true;
-    // a única: cresce no bico, solta-se, cai, quica de leve e descansa até a próxima começar a nascer
-    const nova = f > 0.46, cresce = nova ? suave(0.46, 0.76, f) : 1 - suave(0.38, 0.45, f), R = Math.max(0.0001, GR * cresce), q = Math.max(0, (f - 0.775) * FUNIL), quica = QUIQUES.find(([a, b]) => q >= a && q < b), pendura = NASCE - R * 0.92;
-    grande.scale.setScalar(R); grande.position.y = !nova ? CHAO - (GR - R) : q <= 0 ? pendura : Math.max(CHAO, pendura + (CHAO - pendura) * Math.min(1, q / QUIQUES[0][0]) ** 2) + (quica ? 4 * quica[2] * (pendura - CHAO) * ((q - quica[0]) / (quica[1] - quica[0])) * (1 - (q - quica[0]) / (quica[1] - quica[0])) : 0); };
+  // as grandes, de ouro, ficam presas; a pequena, de prata, escorre entre elas (movimento em src/funil.ts) e cai, do mesmo tamanho
+  const { p: onde, quadros } = filmeDoFunil(), n = QUANTAS + 1, bolas = new THREE.InstancedMesh(new THREE.SphereGeometry(GRANDE, 36, 24), ouro({ roughness: 0.2 }), QUANTAS); bolas.frustumCulled = false; g.add(bolas);
+  const prata = peca(new THREE.SphereGeometry(PEQUENA, 40, 26), ouro({ color: 0xdde8f8, roughness: 0.14, envMapIntensity: 1.7, emissive: 0x9fb4d0, emissiveIntensity: 0.22 })), CHAO = -0.835; g.add(prata);
+  const anda = (t: number) => { const s = t % T.fim, q = Math.min(s * 30, quadros - 1.001), a = Math.floor(q), k = q - a, vive = 1 - suave(T.some, T.fim - 0.2, s), lugar = (i: number) => { const A = (a * n + i) * 3, B = A + n * 3; return v.set(onde[A] + (onde[B] - onde[A]) * k, onde[A + 1] + (onde[B + 1] - onde[A + 1]) * k, onde[A + 2] + (onde[B + 2] - onde[A + 2]) * k); };
+    for (let i = 0; i < QUANTAS; i++) { const e = Math.max(1e-4, suave(0, 0.2, s - 0.15 - i * 0.27) * vive); bolas.setMatrixAt(i, w.makeScale(e, e, e).setPosition(lugar(i))); } bolas.instanceMatrix.needsUpdate = true;
+    prata.position.copy(lugar(QUANTAS)); prata.scale.setScalar(Math.max(1e-4, suave(T.nasce - 0.5, T.nasce, s) * vive));
+    const c = s - T.sai; if (c > 0) { const alto = PONTA - CHAO, x = QUIQUES.find(([a, b]) => c >= a && c < b); prata.position.y = c < QUIQUES[0][0] ? PONTA - alto * (c / QUIQUES[0][0]) ** 2 : CHAO + (x ? 4 * x[2] * alto * ((c - x[0]) / (x[1] - x[0])) * (1 - (c - x[0]) / (x[1] - x[0])) : 0); } };
   return { g, anda };
 }
 
