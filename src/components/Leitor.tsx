@@ -1,7 +1,7 @@
 import { avisar, perguntar } from "../perguntar";
 import { BarraDeDividir, BotoesPaineis, Quadro, alternar, grade, lugar, type IdPainel } from "./TelaDividida";
 import { arrastarBarra, lerDivisoes, partesIguais, variaveis, type Barra, type Divisoes } from "../divisoes";
-import { Fragment, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import * as pdfjs from "pdfjs-dist";
 import type { PDFDocumentProxy } from "pdfjs-dist";
@@ -21,8 +21,8 @@ import { SALAS_TRIBUTARIO, salaTributario, TITULO_TRIBUTARIO } from "../salasTri
 import { ARVORES_CONSTITUCIONAL, escrevendo, galeriaContinua, mouseNaApostila, salaEmpresarial, temGaleria, type EstiloSala, type ObraNoCorredor } from "./GaleriaPorDentro";
 import { mandarSala, salasNoDrive } from "../syncDb";
 import type { NumeroNaObra } from "./ObraEm3D";
-import { CHAVE_ADESIVOS, CHAVE_ESFERAS, CHAVE_SETAS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, corDaObra, proximoNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
-import type { MapaMental, MapasPorSala } from "../mapaMental";
+import { CHAVE_ADESIVOS, CHAVE_ESFERAS, CHAVE_SETAS, CHAVE_MAPAS, CHAVE_FIOS, CHAVE_TITULOS, limparTextoNumero, tomDoNumero, caminhoDoFio, chaveObra, baseDaChave, corDaObra, fiosComLugar, seguinteNumero, comPontos, comTrechos, pontosDoNumero, semItem, trechosDoNumero, trocar, type FioObra, type FiosPorObra, cabecalho, cartoesDasObras, pavilhoesDaAula, type NumeroObra, type PavilhaoNaApostila } from "../obrasApostila";
+import { acharNo, type MapaMental, type MapasPorSala } from "../mapaMental";
 import type { Adesivo, AdesivosPorObra } from "../adesivos";
 import { chaveDaEsfera, comEsfera, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { comSetaLivre, type SetaLivre, type SetasPorSala } from "../setasLivres";
@@ -254,11 +254,12 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     setMapas((m) => troca(m ?? {}));
     filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_MAPAS); await salvarPreferencia(CHAVE_MAPAS, JSON.stringify(troca(v ? JSON.parse(v) : {}))); }).catch((e) => { avisar(`O mapa mental não foi salvo: ${e}`); });
   };
+  const fiosVistos = useMemo(() => { if (!mapas) return fios; const m = new Map(Object.values(mapas).flat().map((x) => [x.id, x])); return fiosComLugar(fios, (id, no) => { const x = m.get(id); return !!x && !!acharNo(x.raiz, no); }); }, [fios, mapas]);
   // esferas das categorias (mesma fila); tirar uma esfera tira também os números presos nela
   const [esferas, setEsferas] = useState<EsferasPorSala | null>(null);
   useEffect(() => { let vivo = true; filaAdesivos.then(() => lerPreferencia(CHAVE_ESFERAS)).then((v) => { if (vivo) setEsferas(v ? JSON.parse(v) : {}); }).catch(() => {}); return () => { vivo = false; }; }, []);
   const mudarEsfera = (sala: string, id: string, e: EsferaSolta | null) => {
-    setEsferas((m) => comEsfera(m ?? {}, sala, id, e)); const ch = chaveDaEsfera(id); if (!e && fios[ch]) mudarFios((f) => { const { [ch]: _t, ...r } = f; return r; });
+    setEsferas((m) => comEsfera(m ?? {}, sala, id, e)); const ch = chaveDaEsfera(id); if (!e) mudarFios((f) => Object.fromEntries(Object.entries(f).filter(([c]) => baseDaChave(c) !== ch)));
     filaAdesivos = filaAdesivos.then(async () => { const v = await lerPreferencia(CHAVE_ESFERAS); await salvarPreferencia(CHAVE_ESFERAS, JSON.stringify(comEsfera(v ? JSON.parse(v) : {}, sala, id, e))); }).catch((x) => { avisar(`A esfera não foi salva: ${x}`); });
   };
   // setas que saem de uma obra ou de uma esfera (mesma fila)
@@ -283,15 +284,15 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
     if (!afixando) return;
     const { de } = afixando;
     if (de) { // mais um ponto para o mesmo número; continua escolhido, para marcar outros em seguida
-      if (de.chave !== chave) { setAfixando({ ...afixando, aviso: `O número ${de.n} é de outra obra. Clique na obra dele.` }); return; }
+      if (de.chave !== chave) { setAfixando({ ...afixando, aviso: `O número ${de.n} é de outro lugar. Clique na obra, na categoria ou no balão dele.` }); return; }
       noNumero(chave, de.n, (v) => comPontos(v, [...pontosDoNumero(v), p])); setAfixando({ ...afixando, aviso: `Pronto. Clique em mais um ponto para o número ${de.n}, ou escolha outro trecho da apostila.` }); return;
     }
-    const n = proximoNumero(fios[chave]);
+    const n = seguinteNumero(fios, chave);
     mudarFios((f) => ({ ...f, [chave]: [...(f[chave] ?? []), { n, p, arquivo: arquivo.arquivo, pagina: afixando.pagina, x: afixando.x, y: afixando.y, texto: "" }] }));
     setAfixando(null); setFocarNumero(`${chave}|${n}`);
   };
   const afixarNoNumero = (chave: string, n: number) => { // o trecho clicado na apostila passa a ser mais um conceito deste número
-    if (!afixando) return; if (afixando.de) { setAfixando({ ...afixando, aviso: "Clique num ponto livre da obra." }); return; }
+    if (!afixando) return; if (afixando.de) { setAfixando({ ...afixando, aviso: "Clique num ponto livre." }); return; }
     const t = { arquivo: arquivo.arquivo, pagina: afixando.pagina, x: afixando.x, y: afixando.y };
     noNumero(chave, n, (v) => comTrechos(v, [...trechosDoNumero(v), t])); setAfixando(null);
   };
@@ -502,7 +503,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       : [{ id: arquivo.item_id ?? undefined, titulo, aula: rotuloDaAula([{ curso, aula: aulaAtual }]), obras: corredor, atual: true, estilo: /empresarial/i.test(materia ?? "") ? salaEmpresarial(curso, aulaAtual) : /direito administrativo/i.test(materia ?? "") ? salaAdministrativo(curso, titulo) : /direito tribut/i.test(materia ?? "") ? salaTributario(curso, aulaAtual) : /direito civil/i.test(materia ?? "") ? salaCivil(curso, aulaAtual) : undefined }];
     else if (a) salas = a.salas.map((x) => ({ ...x, obras: comNumeros(x.obras) })); else return;
     casa.por({ salas, afixar: ferramenta.tipo === "numero" && !!afixando, onAfixar: afixar, onMudarNumero: mudarNumero, onTirarNumero: tirarFio, onMoverNumero: moverNumero, onTirarPonto: tirarPonto, onAfixarNoNumero: afixarNoNumero, focar: focarNumero,
-      esferas: igual(esferas, a?.esferas), onEsfera: esferas ? mudarEsfera : undefined, setas: igual(setasLivres, a?.setas), onSeta: setasLivres ? mudarSeta : undefined, numerosDasEsferas: igual(Object.fromEntries(Object.entries(fios).filter(([ch, l]) => ch.startsWith(chaveDaEsfera("")) && l.length)), a?.numerosDasEsferas),
+      esferas: igual(esferas, a?.esferas), onEsfera: esferas ? mudarEsfera : undefined, setas: igual(setasLivres, a?.setas), onSeta: setasLivres ? mudarSeta : undefined, numerosDasEsferas: igual(Object.fromEntries(Object.entries(fiosVistos).filter(([ch, l]) => (ch.startsWith(chaveDaEsfera("")) || ch.startsWith("mapa#")) && l.length)), a?.numerosDasEsferas),
       mapas: igual(mapas, a?.mapas), onMapa: mapas ? mudarMapa : undefined, adesivos: igual(adesivos, a?.adesivos), onAdesivos: adesivos ? mudarAdesivos : undefined, titulos: igual(titulos, a?.titulos), onTitulo: titulos ? mudarTitulo : undefined,
       celular: { salas: salasNoDrive, mandar: (s) => mandarSala({ ...s, sala: { ...s.sala, materia: [materia, s.sala.materia].filter(Boolean).join(" · ") } }) },
       onEntrarSala: (sa) => { if (sa.id != null) apostilaDaAula(sa.id).then((id) => { if (id != null) onTrocar(id); }).catch(() => {}); } });
@@ -649,7 +650,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       {ferramenta.tipo === "numero" && (
         <div className="flex items-center gap-3 border-b border-line bg-[#fff8dc] px-4 py-2 text-[13px] text-[#2b2520]">
           <span className="grid h-5 w-5 place-items-center rounded-full bg-[#2b2520] text-[11px] font-bold text-white">{afixando?.de?.n ?? 1}</span>
-          {afixando?.aviso ?? (afixando?.de ? `Agora clique em outro ponto da obra: ele também será o número ${afixando.de.n}.` : afixando ? "Agora clique no ponto da obra onde o número fica, ou num número que já existe (para ligar este trecho a ele)." : "Clique no trecho que o número vai explicar, ou num número da apostila para dar a ele mais um ponto na obra.")}
+          {afixando?.aviso ?? (afixando?.de ? `Agora clique em outro ponto: ele também será o número ${afixando.de.n}.` : afixando ? "Agora clique onde o número fica: obra, categoria, balão ou item de mapa. Ou num número que já existe, para ligar este trecho a ele." : "Clique no trecho que o número vai explicar, ou num número da apostila para dar a ele mais um ponto na obra.")}
           <button onClick={() => { setAfixando(null); setFerramenta({ tipo: "nenhuma" }); }} className="ml-auto shrink-0 text-[#2b2520]/70 hover:text-[#2b2520]">Fechar (Esc)</button>
         </div>
       )}
@@ -664,7 +665,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
               <Pagina key={i} doc={doc} numero={i + 1} escala={escala} raiz={rolagem} onVisivel={setPagina}
                 marcas={marcas.filter((m) => m.pagina === i + 1)} ferramenta={ferramenta} onMarcar={marcar} onApagar={apagar} setaEscolhida={setaEscolhida} onEscolherSeta={escolherSeta}
                 notas={notas.filter((n) => n.pagina === i + 1)} onNota={gravarNota} onApagarNota={apagarNota}
-                obras3d={obras3d} fios={fios} arquivoNome={arquivo.arquivo} onTirarFio={(ch, n, i) => (i === null ? tirarFio(ch, n) : tirarTrecho(ch, n, i))} onMoverFio={moverFio} numeroEscolhido={afixando?.de} onEscolherNumero={(chave, n, x, y) => setAfixando({ pagina: i + 1, x, y, de: { chave, n } })}
+                obras3d={obras3d} fios={fiosVistos} arquivoNome={arquivo.arquivo} onTirarFio={(ch, n, i) => (i === null ? tirarFio(ch, n) : tirarTrecho(ch, n, i))} onMoverFio={moverFio} numeroEscolhido={afixando?.de} onEscolherNumero={(chave, n, x, y) => setAfixando({ pagina: i + 1, x, y, de: { chave, n } })}
                 pontoNumero={afixando?.pagina === i + 1 ? afixando : null} onPontoNumero={(x, y) => setAfixando({ pagina: i + 1, x, y })}
                 notasVisiveis={notasVisiveis} onCitar={(inserir) => setEscolhendo({ modo: "citar", inserir })} onAbrirCitacao={onAbrir} />
             ))}
@@ -675,7 +676,7 @@ function LeitorPdf({ aoFim, casa, vade, arquivo, titulo, carregar, paginaInicial
       {/* A galeria fica fora da rolagem: o zoom aumenta só a apostila, e a maquete continua do mesmo tamanho, sempre à vista. */}
       {temVaga && <BarraDeDividir {...daBarra("galeria")} className="hidden w-2 lg:grid" />}
       {temVaga && <div ref={vaga} className="relative hidden shrink-0 lg:block" style={{ width: "calc((100% - 8px) * var(--galeria))" }} />}
-      {doc && <Fios raiz={area} fios={fios} arquivo={arquivo.arquivo} />}
+      {doc && <Fios raiz={area} fios={fiosVistos} arquivo={arquivo.arquivo} />}
       </div>
       </div>
       {partes > 2 && <BarraDeDividir deitada {...daBarra("linha")} style={{ gridRow: 2, gridColumn: partes === 3 ? 3 : "1 / -1" }} />}

@@ -2,7 +2,7 @@
 // Visual da imagem de referência (sala cinza clara, spots no teto, piso claro com reflexo); anda-se nela em 1ª pessoa.
 // Regras (public/galerias/REGRAS.md): obras voltadas para a linha do meio; nas quinas, para o centro da sala;
 // peças planas rentes à parede; peças pequenas em vitrine; nada voando.
-import { corDaObra, limparTextoNumero, tomDoNumero } from "../obrasApostila";
+import { baseDaChave, chaveDoItem, corDaObra, itemDaChave, limparTextoNumero, tomDoNumero } from "../obrasApostila";
 import { perguntar } from "../perguntar";
 import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
@@ -191,6 +191,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const nums = useRef(numeros); nums.current = numeros;
   const rotulos = useRef(new Map<string, HTMLDivElement>());
   const svg = useRef<SVGSVGElement>(null), ativo = useRef<string | null>(null); // número sob o mouse: destaca a parte contornada dele
+  useEffect(() => { if (afixar) mao.current?.fechar(); }, [afixar]); // o número vai no balão: quem estava escrevendo nele termina (e salva)
   const afixarRef = useRef(afixar); afixarRef.current = afixar;
   const afixarCb = useRef(onAfixar); afixarCb.current = onAfixar;
   // arrastar um número para outro ponto da obra (salva sozinho ao soltar)
@@ -252,7 +253,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     RectAreaLightUniformsLib.init();
     const fotosTrib = new Map<string, THREE.Texture>(), pedras = (sala: SalaMineral | "passagem" | "fora") => materiaisTributario(sala, fotosTrib); // Tributário: as salas dividem as mesmas fotos
     // esferas das categorias: as que vêm com a obra (daObra) e as que o usuário põe; cada uma é refeita só quando muda o símbolo, o nome ou o tamanho
-    type Posta = { json: string; i: number; d: EsferaSolta; g?: THREE.Group; casca?: THREE.Group; baloes?: THREE.Mesh[]; chao?: THREE.Object3D; alt: number; anda?: (t: number, olho: THREE.Vector3) => void; bloco: [number, number, number, number] };
+    type Posta = { json: string; i: number; d: EsferaSolta; g?: THREE.Group; casca?: THREE.Group; baloes?: THREE.Mesh[]; itens?: THREE.Mesh[]; baixo?: number; chao?: THREE.Object3D; alt: number; anda?: (t: number, olho: THREE.Vector3) => void; bloco: [number, number, number, number] };
     const postas = new Map<string, Posta>(), daObra = new Map<number, EsferaSolta[]>(); let pega: { x: Posta; dist: number; off: THREE.Vector3; ini: { x: number; y: number }; e: PointerEvent; andou: boolean; mexeu: boolean; max: number; quando: number } | null = null;
     const relogiosTrib: { value: number }[] = []; // a água da Nascente
     const PORTA_L = 2.4; // vão de passagem entre as salas: só um buraco, DO CHÃO AO TETO (sem verga, batente ou folha)
@@ -1201,7 +1202,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (x?.json === json) { if (pega?.x !== x && JSON.stringify(x.d) !== JSON.stringify(d)) { x.d = d; porNoLugar(x); mudou = true; } continue; }
         if (!x) { postas.set(id, (x = { json, i, d, alt: 0, bloco: [0, 0, -9, -9] })); blocos.get(salas[i].g)?.push(x.bloco); } x.json = json; x.d = d; porNoLugar(x); const q = x, semente = 1 + [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 9;
         prontas.push(fazerEsfera({ simbolo: d.s, titulo: d.t, itens: d.itens, baloes: d.b, d: 0, y: d.alt ?? 0, r: d.r }, semente).then(async (f) => { if (!vivo) return; if (aberta1) await r.compileAsync(f.g, cam, cena); if (!vivo || postas.get(id) !== q || q.json !== json) return;
-          q.g?.removeFromParent(); q.g = f.g; q.casca = f.casca; q.baloes = f.baloes; q.chao = f.chao; q.alt = d.alt ?? 0; q.anda = f.anda; porNoLugar(q); salas[q.i].g.add(f.g); grupos.set(chaveDaEsfera(id), { grupo: f.casca, sala: salas[q.i].g }); q.anda(performance.now() / 1000, pos); fazerSetas(); }).catch((e) => console.error("esfera", e))); }
+          q.g?.removeFromParent(); q.g = f.g; q.casca = f.casca; q.baloes = f.baloes; q.itens = f.itens; q.baixo = f.baixo; q.chao = f.chao; q.alt = d.alt ?? 0; q.anda = f.anda; porNoLugar(q); salas[q.i].g.add(f.g); grupos.set(chaveDaEsfera(id), { grupo: f.casca, sala: salas[q.i].g }); q.anda(performance.now() / 1000, pos); fazerSetas(); }).catch((e) => console.error("esfera", e))); }
       if (mudou) fazerSetas(); await Promise.all(prontas);
     };
     porEsferas.current = () => { fazerEsferas(); }; acharEsfera.current = (id) => postas.get(id)?.d;
@@ -1436,6 +1437,21 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (ehBalao(de)) { const d = donoDoMapa(de.m); if (!d) return; const antes = d.mapa.setas ?? [], todas = ehBalao(para) ? comSeta(antes, de.no, para.no, para.m === de.m ? undefined : para.m) : comAlvo(antes, de.no, para), nova = todas.length > antes.length ? todas[todas.length - 1] : null;
         mapaCb.current?.(d.sala, d.mapa.id, { ...d.mapa, setas: nova && cor ? [...todas.slice(0, -1), { ...nova, cor }] : todas }); return; }
       const id = novoId(); setaCb.current?.(sala, id, { id, a: de, b: para, ...(cor ? { cor } : {}) }); setSetaAberta({ sala, id }); };
+    /** Onde o número está preso: obra, esfera (ou uma legenda, ou um balão dela) ou item de mapa. No item, as medidas são de −0,5 a 0,5 da caixa: o número acompanha o balão que anda, cresce ou muda de lado. */
+    const itens3D = new Map<string, { grupo: THREE.Object3D; sala: THREE.Group }>(), eixo = new THREE.Matrix4();
+    const ondePrende = (chave: string): { grupo: THREE.Object3D; sala: THREE.Group } | undefined => {
+      const k = itemDaChave(chave); if (!k) { const [, id, t, i] = /^esfera#(.+)~([ib])(\d+)$/.exec(chave) ?? []; if (!id) return grupos.get(chave); const x = postas.get(id), m = (t === "i" ? x?.itens : x?.baloes)?.[Number(i)]; return x && m && { grupo: m, sala: salas[x.i].g }; }
+      const x = papeis.get(k.mapa), c = x?.papel.trilha && x.papel.caixas.find((q) => q.no.id === k.no); if (!x || !c) return undefined;
+      let o = itens3D.get(chave); if (!o) itens3D.set(chave, (o = { grupo: new THREE.Object3D(), sala: salas[x.i].g })); o.sala = salas[x.i].g;
+      const pp = x.papel, lado = pp.noMundo(c.x + 10, c.y).sub(pp.noMundo(c.x - 10, c.y)).normalize(), cima = new THREE.Vector3(0, 1, 0);
+      o.grupo.position.copy(pp.noMundo(c.x, c.y)); o.grupo.quaternion.setFromRotationMatrix(eixo.makeBasis(lado, cima, lado.clone().cross(cima))); o.grupo.scale.set(c.w * pp.metros, c.h * pp.metros, 1); o.grupo.updateMatrixWorld(true); return o; };
+    /** O balão, item de mapa, legenda ou esfera sob o mouse, à frente do que está a "ate" metros. */
+    const prenderEm = (e: PointerEvent, ate: number): { chave: string; p: [number, number, number] } | null => {
+      ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let m: { chave: string; h: THREE.Intersection } | null = null;
+      for (const [id, x] of postas) if (x.g && salas[x.i].g.visible) for (const [t, l] of [["i", x.itens], ["b", x.baloes]] as const) l?.forEach((o, i) => { const h = ray.intersectObject(o, false)[0]; if (h && h.distance < (m?.h.distance ?? ate)) m = { chave: `${chaveDaEsfera(id)}~${t}${i}`, h }; });
+      const k = m as { chave: string; h: THREE.Intersection } | null, { a } = ideiaNoMouse(e);
+      if (a && a.ponto.distanceTo(cam.position) < (k?.h.distance ?? ate)) return { chave: chaveDoItem(a.id, a.c.no.id), p: [+((a.x - a.c.x) / a.c.w).toFixed(4), +((a.c.y - a.y) / a.c.h).toFixed(4), 0] };
+      return k && { chave: k.chave, p: k.h.object.worldToLocal(k.h.point.clone()).toArray() as [number, number, number] }; };
     const pup = (e: PointerEvent) => {
       if (pega) { const k = pega, sala = chaveDaSala(lista.current[k.x.i]); if (k.andou) { k.e = e; levar(true); pega = null; esferaCb.current?.(sala, k.x.d.id, k.x.d); fazerSetas(); } else { pega = null; setEsferaAberta({ sala, id: k.x.d.id }); } return; }
       if (peguei?.abriu) { segura = null; mao.current?.solta(); const { antes } = peguei; setTimeout(() => { peguei = null; if (mao.current) mao.current.fechar(); else setMapaAberto(null); if (antes) setTimeout(() => { if (vivo) setVoltar(antes); }, 60); }, 60); return; } // espera o último passo entrar e salva
@@ -1458,7 +1474,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       }
       if (afixarRef.current) { // prende o número no ponto clicado da peça (só a peça conta: vitrine e pedestal não)
         const lista = [...grupos.entries()];
-        const hit = ray.intersectObjects(lista.map(([, x]) => x.grupo), true)[0]; if (!hit) return;
+        const hit = ray.intersectObjects(lista.map(([, x]) => x.grupo), true)[0], item = prenderEm(e, hit?.distance ?? Infinity);
+        if (item) { afixarCb.current?.(item.chave, item.p); return; } if (!hit) return;
         const dono = lista.find(([, x]) => { for (let o: THREE.Object3D | null = hit.object; o; o = o.parent) if (o === x.grupo) return true; return false; });
         if (!dono) return;
         const l = dono[1].grupo.worldToLocal(hit.point.clone());
@@ -1480,9 +1497,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     let solto: [number, number, number] | null = null;
     const narrasta = (e: PointerEvent) => {
       const a = arrasta.current; if (!a) return; if (!a.andou && Math.hypot(e.clientX - a.x, e.clientY - a.y) < 4) return; a.andou = true;
-      const gi = grupos.get(a.chave); if (!gi) return;
+      const gi = ondePrende(a.chave); if (!gi) return;
       const b = r.domElement.getBoundingClientRect();
       ray.setFromCamera(new THREE.Vector2(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1), cam);
+      if (itemDaChave(a.chave)) { const o = gi.grupo.worldToLocal(ray.ray.origin.clone()), d = gi.grupo.worldToLocal(ray.ray.at(1, new THREE.Vector3())).sub(o), k = -o.z / d.z, lim = (v: number) => Math.min(0.5, Math.max(-0.5, v)); if (!(k > 0)) return; solto = [lim(o.x + d.x * k), lim(o.y + d.y * k), 0]; const nn = nums.current.find((x) => x.id === a.id) as { p: [number, number, number] } | undefined; if (nn) nn.p = solto; return; } // no item de mapa: anda dentro da caixa dele
       const hit = ray.intersectObject(gi.grupo, true)[0]; if (!hit) return;
       const l = gi.grupo.worldToLocal(hit.point.clone()); solto = [l.x, l.y, l.z];
       const nn = nums.current.find((x) => x.id === a.id) as { p: [number, number, number] } | undefined; if (nn) nn.p = solto;
@@ -1603,7 +1621,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       if (pega?.andou && (pega.mexeu || f || l)) { pega.mexeu = false; cam.updateMatrixWorld(); levar(); }
-      { const d = painelEsfera.current, x = esferaAbertaRef.current && postas.get(esferaAbertaRef.current.id); if (d) { let ver = false; if (x) { const w = el.clientWidth, h = el.clientHeight; cam.updateMatrixWorld(); const v = salas[x.i].g.localToWorld(new THREE.Vector3(...x.d.p)); v.y -= x.d.r * 1.12 + (x.d.itens?.length ? 0.38 : 0); /* embaixo das legendas */ v.project(cam); ver = v.z < 1 && Math.abs(v.x) < 1.2; d.style.transform = `translate(${Math.min(w - 205, Math.max(205, (v.x * 0.5 + 0.5) * w))}px, ${Math.min(h - 60 - 34 * (x.d.itens?.length ?? 0) - 74 * (x.d.b?.length ?? 0), Math.max(60, (0.5 - v.y * 0.5) * h + 6))}px)`; } d.style.visibility = ver ? "visible" : "hidden"; } }
+      { const d = painelEsfera.current, x = esferaAbertaRef.current && postas.get(esferaAbertaRef.current.id); if (d) { let ver = false; if (x) { const w = el.clientWidth, h = el.clientHeight; cam.updateMatrixWorld(); const v = salas[x.i].g.localToWorld(new THREE.Vector3(...x.d.p)); v.y -= x.d.r * 1.12 + (x.baixo ?? 0); /* embaixo das legendas */ v.project(cam); ver = v.z < 1 && Math.abs(v.x) < 1.2; d.style.transform = `translate(${Math.min(w - 205, Math.max(205, (v.x * 0.5 + 0.5) * w))}px, ${Math.min(h - 60 - 34 * (x.d.itens?.length ?? 0) - 74 * (x.d.b?.length ?? 0), Math.max(60, (0.5 - v.y * 0.5) * h + 6))}px)`; } d.style.visibility = ver ? "visible" : "hidden"; } }
       abrirPortas(dt); soDoLado();
       r.render(cena, cam);
       r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : mao.current ? cursor : pega ? "grabbing" : sobreEsfera ? "grab" : "";
@@ -1612,11 +1630,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const w = el.clientWidth, hh = el.clientHeight;
       const foco = ativo.current ?? el.closest<HTMLElement>("[data-foco]")?.dataset.foco; // mouse no número da obra, ou no mesmo número da apostila (Fios, no Leitor)
       const na = nums.current.find((x) => x.id === foco), da = na && rotulos.current.get(na.id);
-      pintarDestaque(svg.current, da?.style.display === "block" && na ? na.contornos : [], (na && grupos.get(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
+      pintarDestaque(svg.current, da?.style.display === "block" && na ? na.contornos : [], (na && ondePrende(na.chave)?.grupo) ?? null, cam, w, hh, na?.cor ?? "#fff");
       const quadros: { c: HTMLElement; x: number; y: number }[] = [];
       for (const nn of nums.current) {
         const d = rotulos.current.get(nn.id); if (!d) continue;
-        const gi = grupos.get(nn.chave);
+        const gi = ondePrende(nn.chave);
         const editando = d.contains(document.activeElement);
         let ver = false;
         if (gi && gi.sala.visible && (aqui < 0 || salas[aqui]?.g === gi.sala || editando)) {
@@ -1670,7 +1688,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           {CORES_DA_SETA.map(([q, nome]) => <button key={nome} onClick={() => { localStorage.setItem("mapa.corSeta", q); const { cor: _c, ...r } = s; onSeta(sala, id, q ? { ...r, cor: q } : r); }} title={`Seta ${nome}`} aria-label={`Seta ${nome}`} aria-pressed={(s.cor ?? "") === q} className={`mx-[3px] h-[18px] w-[18px] rounded-full border border-black/20 ${(s.cor ?? "") === q ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`} style={{ background: q || "#2b2520" }} />)}
           <button onClick={() => { onSeta(sala, id, null); setSetaAberta(null); }} title="Apagar esta seta" aria-label="Apagar esta seta" className="ml-1.5 rounded p-1 hover:bg-black/8 hover:text-[#a33]"><Trash2 size={15} /></button></div>; })()}
         <div ref={painelEsfera} className="pointer-events-none absolute left-0 top-0 z-30">{esferaAberta && onEsfera && (() => { const { sala, id } = esferaAberta, d = esferas?.[sala]?.find((x) => x.id === id) ?? acharEsfera.current(id); return d && !d.x && <PainelDaEsfera key={id} esfera={d} onFechar={() => setEsferaAberta(null)}
-          onMudar={(e) => onEsfera(sala, id, { ...e, p: acharEsfera.current(id)?.p ?? e.p })} onTirar={async () => { const n = numerosDasEsferas?.[chaveDaEsfera(id)]?.length ?? 0; if (await perguntar(n ? `Tirar esta esfera? ${n === 1 ? "O número preso nela também sai." : `Os ${n} números presos nela também saem.`}` : "Tirar esta esfera da sala?", "Tirar")) { setEsferaAberta(null); onEsfera(sala, id, null); } }} />; })()}</div>
+          onMudar={(e) => onEsfera(sala, id, { ...e, p: acharEsfera.current(id)?.p ?? e.p })} onTirar={async () => { const n = Object.entries(numerosDasEsferas ?? {}).reduce((s, [c, l]) => s + (baseDaChave(c) === chaveDaEsfera(id) ? l.length : 0), 0); if (await perguntar(n ? `Tirar esta esfera? ${n === 1 ? "O número preso nela também sai." : `Os ${n} números presos nela também saem.`}` : "Tirar esta esfera da sala?", "Tirar")) { setEsferaAberta(null); onEsfera(sala, id, null); } }} />; })()}</div>
         {voltar && !mapaAberto && !marcando && <button onClick={() => { onMapa?.(voltar.sala, voltar.mapa.id, voltar.mapa); setVoltar(null); }} title="Pôr o mapa mental de volta onde estava antes de arrastar"
           className="absolute left-2 top-12 z-10 flex items-center gap-1.5 rounded bg-black/55 px-2.5 py-1.5 text-[12.5px] text-white/95 hover:bg-black/75">↶ Desfazer: voltar o mapa ao lugar</button>}
         {mapaAberto && <EditorDoMapa key={mapaAberto.mapa.id} sala={mapaAberto.sala} mapa={mapaAberto.mapa} setaInicial={mapaAberto.seta} parede={parede3D} mao={mao}
