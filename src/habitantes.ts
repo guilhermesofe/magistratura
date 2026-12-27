@@ -1,0 +1,35 @@
+/** Quem mora em cada sala, com que luz e com que vaso (regras em public/galerias/REGRAS.md). */
+import * as THREE from "three";
+import { porBando, porBichos, type Especie, type Pouso, type Recanto, type Vivos } from "./bichos";
+export type Materia = "constitucional" | "administrativo" | "tributario" | "civil" | "empresarial";
+const BORBOLETAS: Especie[] = ["azul", "monarca", "preta"];
+/** Coruja só à noite; martim-pescador só com água; beija-flor só com jardim; nas salas sérias, uma borboleta e, sala sim, sala não, um pisco. */
+export function quemMora(m: Materia, est: string, i: number, agua: boolean): Especie[] {
+  const b = BORBOLETAS[i % 3], c = BORBOLETAS[(i + 1) % 3];
+  if (est === "noturna") return ["coruja", "preta"]; if (est === "crepusculo") return ["preta"];
+  if (m === "civil") return ["beija", b, c, "pisco"];
+  if (m === "constitucional") return agua ? ["martim", b] : [b, "pisco"];
+  return i % 2 || m === "tributario" ? [b, "pisco"] : [b];
+}
+export const luzDosBichos = (m: Materia, est: string) => new THREE.Color(...(est === "noturna" ? [0.5, 0.55, 0.68] : est === "crepusculo" ? [0.95, 0.72, 0.54] : est === "nichosluz" ? [0.85, 0.76, 0.66] : m === "administrativo" ? [1.02, 0.93, 0.82] : [1.12, 1.08, 1.02]) as [number, number, number]);
+/** O vaso que combina: urna de rosas nas salas clássicas e brancas; a de pedra cinza, com violetas, no concreto. Civil já tem jardim dentro. */
+export const vasoDaSala = (m: Materia, est: string): ["urna-rosas" | "urna-violeta", number] | null => (m === "civil" || est === "noturna" ? null : m === "tributario" ? ["urna-violeta", 1.35] : ["urna-rosas", 1.02]);
+/** Até dois cantos livres para vaso: rente à parede, longe das obras, das portas e um do outro. ocupado: onde ninguém pode pôr nada na frente. */
+export function cantosLivres(x0: number, x1: number, z0: number, z1: number, livre: (x: number, z: number, m: number) => boolean, ocupado: { x: number; z: number; r: number }[], /** a sala sem contar o que está no chão dela */ dentro = livre, plano: (x: number, z: number) => boolean = () => true, quantos = 2) {
+  const l: { x: number; z: number; n: number }[] = []; for (let x = x0; x <= x1; x += 0.2) for (let z = z0; z <= z1; z += 0.2) { if (!livre(x, z, 0.42)) continue; const g = [0, 1, 2, 3, 4, 5, 6, 7].filter((k) => !dentro(x + Math.cos((k * Math.PI) / 4) * 0.85, z + Math.sin((k * Math.PI) / 4) * 0.85, 0.05)).length; if (g < 3 || !plano(x, z)) continue; // rente à parede
+    const d = Math.min(9, ...ocupado.map((o) => Math.hypot(o.x - x, o.z - z) - o.r)); if (d < 0) continue; l.push({ x, z, n: Math.min(g, 5) * 0.5 + Math.min(d, 1.5) - 0.05 * Math.abs(z - (z0 * 0.7 + z1 * 0.3)) }); }
+  l.sort((a, b) => b.n - a.n); const r: { x: number; z: number }[] = []; for (const c of l) { if (r.length >= quantos) break; if (r.every((q) => Math.hypot(q.x - c.x, q.z - c.z) > 3)) r.push(c); } return r;
+}
+/** Pousos no chão, espalhados. */
+export function pousosNoChao(x0: number, x1: number, z0: number, z1: number, livre: (x: number, z: number, m: number) => boolean, altura: (x: number, z: number) => number | null, semente: number): Pouso[] {
+  let s = semente * 997 + 11; const ac = () => (s = (s * 16807) % 2147483647) / 2147483647, r: Pouso[] = []; for (let k = 0; k < 160 && r.length < 9; k++) { const x = x0 + ac() * (x1 - x0), z = z0 + ac() * (z1 - z0); if (!livre(x, z, 0.5) || r.some((q) => Math.hypot(q.x - x, q.z - z) < 1.4)) continue; const y = altura(x, z); if (y !== null) r.push({ x, y, z, t: "chao" }); } return r;
+}
+/** O jardim lá fora (Administrativo, Sala 5): o mais povoado de todos. x0: a face de fora da parede; zc: o eixo. */
+export async function povoarJardim(g: THREE.Object3D, x0: number, zc: number, C: number): Promise<Vivos> {
+  const Y = -0.05, p = (u: number, y: number, z: number, t: Pouso["t"]): Pouso => ({ x: x0 + u, y: Y + y, z, t }), luz = new THREE.Color(1.3, 1.26, 1.16), livre = (x: number, z: number) => x > x0 + 0.45 && x < x0 + 18 && z < -1.3 && z > -C - 10;
+  const flores = [5.2, 9.4, -6.4, -10.4].map((d) => p(3.55, 1.0, zc - d, "flor")), canteiros = [5.4, 12.2].flatMap((a) => [-8.5, -5.6, -2.9, 2.9, 5.6].flatMap((d) => [p(a + 0.7, 0.68, zc + d, "flor"), p(a + 1.85, 1.0, zc + d - 0.4, "flor")])), urnas = [-3.4, 3.4, -9.9].map((d) => p(10.6, 1.52, zc + d, "flor"));
+  const agua = [0, 1.1, 2.3, 3.4, 4.6, 5.6].map((a) => p(10.6 + Math.cos(a) * 1.38, 0.44, zc + Math.sin(a) * 1.38, "agua")), alto = [...[-8, -5, -2.6, 2.6, 4.4, 6.5].map((d) => p(4.2, 0.925, zc + d, "alto")), p(4.05, 1.12, zc + 2, "alto"), p(4.05, 1.12, zc - 2, "alto"), ...[-7, -4, 4, 7].map((d) => p(5.6, 0.5, zc + d, "alto"))], chao = [[1.2, -9], [2.2, -5.5], [1.4, -2], [2.6, 0.5], [1.3, 3.4], [2.4, 6.5], [1.6, 8.6]].map(([u, d]) => p(u, 0.0, zc + d, "chao"));
+  const tudo: Recanto = { pousos: [...flores, ...canteiros, ...urnas, ...agua, ...alto, ...chao, ...[[8, 0.7], [12.9, -0.8], [6.2, -0.6]].map(([u, d]) => p(u, 0.01, zc + d, "chao"))], livre, teto: 4.5, chao: (x) => (x < x0 + 3.1 ? Y : null) }, patio: Recanto = { pousos: chao, livre: (x) => x > x0 + 0.7 && x < x0 + 3.05, teto: 1, chao: () => Y };
+  const [a, b, c] = await Promise.all([porBichos(g, tudo, ["pisco", "pisco", "pisco", "martim", "beija", "azul", "monarca", "preta", "monarca"], luz, 5), porBichos(g, patio, ["dodo"], luz, 3), porBando(g, new THREE.Vector3(x0, 0, zc), 46, 19, new THREE.Color(0.34, 0.36, 0.4), 4, 9)]);
+  return { vidas: [...a.vidas, ...b.vidas], anda: (dt, olho) => { a.anda(dt, olho); b.anda(dt, olho); c(dt); } };
+}

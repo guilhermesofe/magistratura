@@ -450,3 +450,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - NÚMEROS EM TUDO (27/12, usuário): o número da apostila se prende em obra, categoria, balão, item de mapa mental, legenda e balão de categoria. Acompanha o balão que anda ou cresce. Num mapa, a contagem segue pelo mapa inteiro, com uma cor só.
 - LEGENDAS PENDURADAS NUMA CATEGORIA nunca se tapam: mais de três, ou compridas, ficam uma embaixo da outra, na ordem (27/12).
 - JARDIM DOS BENS PÚBLICOS (27/12, usuário: "agora você já tem outras texturas"): madeira pintada de verde-sálvia claro sobre o cedro dele, terraço em lajes grandes de pedra, balaustrada inteira da mesma pedra. Nada de tapete de seixos.
+
+## Bichos e vasos (27/12, usuário: "amo pássaro")
+- TODO JARDIM, NATUREZA OU PAISAGEM TEM PÁSSAROS: pousados, andando e voando. Onde há água, também. Pássaro de horizonte (`porBando`) só ao longe, no céu da paisagem.
+- QUEM VAI ONDE (`src/habitantes.ts`): pisco e borboletas junto de flores; martim-pescador onde há água; beija-flor em jardim; CORUJA SÓ EM AMBIENTE NOTURNO; dodô no terraço do Jardim dos Bens Públicos, sempre andando no chão.
+- SALA SÉRIA OU FECHADA também tem: uma borboleta, um pássaro, aos poucos e ao acaso. Com passagem aberta, entram e saem POR ELA. Sala completamente fechada: não entram nem saem, já estão lá quando se entra.
+- ELES CHEGAM PERTO de quem visita, e levantam voo se a pessoa avança demais. Nunca atravessam parede (há teste) nem atrapalham o clique em número, obra ou mapa.
+- URNA DE ROSAS nas salas sérias; no concreto do Tributário, a urna de pedra com violetas. Sempre no canto, sem tapar obra, mapa, porta nem degrau. As flores são pouso de borboleta.
+- JARDIM CLÁSSICO (`src/jardimClassico.ts`): canteiros de buxo, lavanda e rosas, fonte de três taças no eixo de uma janela, leões na saída do terraço, estátua no nicho de cerca viva. Planta de recorte sem borda branca.

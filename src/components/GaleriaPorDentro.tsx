@@ -32,6 +32,9 @@ import { MenuDeCategorias } from "./MenuDeCategorias";
 import { curvaPeloAr, ehBalao, mesmaPonta, type Ponta, type PontaNoMundo, type SetaLivre, type SetasPorSala } from "../setasLivres";
 import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
+import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
+import { cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
+import { eixoDoJardim } from "../jardimClassico";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
@@ -1274,7 +1277,33 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const montarFora = async (i: number) => { const c = corredores.find((x) => x.para === i && x.fora); if (!c) return;
       if (civil) { const mt = pedras("passagem"); c.g.updateWorldMatrix(true, false); mt.paraSala.value.copy(c.g.matrixWorld).invert(); construirPassagem(c.g, mt); c.fora!.pronta = true; return; }
       try { const mt = pedras("fora"), sombra = await construirFora(c.g, mt, Math.floor((i - 1) / 2), c.fora!.sobe); relogiosTrib.push(mt.rio.tempo); await noQuadro(() => sombra(r)); c.fora!.pronta = true; } catch (e) { console.error("escada na rocha", e); } };
-    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), montarFora(i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g), montarPeixes(salas[i].g)]))); } return p; };
+    /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
+    const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
+    (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
+    const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda);
+      const materia: Materia = ehNogueira(est) ? "administrativo" : ehCivil(est) ? "civil" : ehTributario(est) ? "tributario" : ehForma(est) || est === "onda" ? "empresarial" : "constitucional", luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
+      const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
+      const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
+      const dentro = (x: number, z: number, m: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, m) !== null : pl ? dentroDaPlanta(pl, x, z, m) : Math.abs(x) < L / 2 - m && z < -m && z > -C + m) && !(sa.esc?.fundo && Math.abs(x) < ESCADA.W / 2 + m && z < -C + ESCADA.RUN + m) && !(sa.esc?.frente && Math.abs(x) < ESCADA.W / 2 + m && z > -ESCADA.RUN - m) && !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < (sa.canteiro ?? 0.5) + m) && !(est === "divisoria" && Math.abs(z + C / 2) < 0.3 + m && Math.abs(x) > DIV_VAO / 2 - m);
+      const bate = (l: [number, number, number, number][], x: number, z: number, m: number) => l.some(([a, b, w, d]) => Math.abs(x - a) < w + m && Math.abs(z - b) < d + m), livre = (x: number, z: number, m: number) => dentro(x, z, m) && !bate(blocos.get(g) ?? bl, x, z, m);
+      // vasos: nos cantos, sem tapar obra, mapa nem passagem
+      const v = V(), local = (o: THREE.Object3D) => { o.getWorldPosition(v); g.worldToLocal(v); return { x: v.x, z: v.z }; }, frente = [...frentes.values()].filter((f) => f.suporte.parent === g), chave = chaveDaSala(lista.current[i]);
+      const ocupado = [...(ehPropria(est) ? Array.from({ length: 24 }, (_, k) => ({ ...lugarProprio(est, k), r: 0.95 })) : []), ...frente.map((f) => { const b = new THREE.Box3().setFromObject(f.suporte), t = b.getSize(V()); return { ...local(f.suporte), r: 0.35 + Math.max(t.x, t.z) / 2 }; }), ...(mapasRef.current?.[chave] ?? []).map((m) => ({ x: m.p[0], z: m.p[2], r: 1.6 })), ...(esferasRef.current?.[chave] ?? []).map((m) => ({ x: m.p[0], z: m.p[2], r: 1 })), { x: 0, z: 0, r: 2.2 }, ...(est === "cupula" ? [{ x: 0, z: -7, r: 3 }] : []), ...(pe === null ? [] : [{ x: ehPropria(est) ? (saidaPropria(est) as { x?: number }).x ?? -L / 2 : -L / 2, z: pe, r: 1.9 }])];
+      const pousos: Pouso[] = [], vaso = vasoDaSala(materia, est); if (vaso) for (const c of cantosLivres(-L / 2, L / 2, -C, 0, livre, ocupado, dentro, (x, z) => [[0, 0], [0.4, 0], [-0.4, 0], [0, 0.4], [0, -0.4]].every(([a, b]) => Math.abs(altura(x + a, z + b) ?? 0) < 0.02) /* nunca em degrau */)) { pousos.push(...await porUrna(g, vaso[0], c.x, altura(c.x, c.z) ?? 0, c.z, vaso[1], luz, i * 1.3 + c.x)); blocos.get(g)?.push([c.x, c.z, 0.22, 0.22]); }
+      if (!vivo) return;
+      for (const a of aguas) { if (a.t === "taca") for (const k of [0.4, 2, 3.7, 5.2]) pousos.push({ x: a.x + Math.cos(k) * a.R * 0.93, y: a.tres ? 0.49 : 0.45, z: a.z + Math.sin(k) * a.R * 0.93, t: "agua" }); else if (!a.livre) for (const [p, q] of [[1, 0.5], [1, -0.4], [-1, 0.2], [-1, -0.7], [0.3, 1]]) pousos.push({ x: a.x + (Math.abs(q) === 1 ? p * a.w * 0.4 : p * (a.w / 2 - 0.1)), y: (a.y ?? 0) + a.h, z: a.z + q * (a.d / 2 - (q === 1 ? 0.1 : 0)), t: "agua" }); }
+      const dentroDe = pousos.filter((q) => q.t !== "agua" || dentro(q.x, q.z, 0.1)); dentroDe.push(...pousosNoChao(-L / 2, L / 2, -C, 0, livre, altura, i + 1));
+      for (const f of frente) if (f.suporte.userData.rente) { const b = new THREE.Box3().setFromObject(f.suporte), t = b.getCenter(V()); t.y = b.max.y; g.worldToLocal(t); if (t.y > 1.4 && t.y < 3.2) dentroDe.push({ x: t.x, y: t.y, z: t.z, t: "alto" }); } // em cima da moldura
+      if (est === "noturna") for (const [a, b] of [[-1, 0.2], [1, 0.35], [1, 0.75], [-1, 0.65], [0, 0.9], [0, 0.12]]) dentroDe.push({ x: a * (L / 2 - 1.5), y: 2.3 + 0.5 * b, z: -C * b, t: "alto" }); // a ronda da coruja
+      const alto = ALT - 0.9, r: Recanto = { pousos: dentroDe, livre: (x, z) => dentro(x, z, 0.25) && !bate(semAgua, x, z, 0.05), teto: materia === "constitucional" || materia === "empresarial" ? alto : 2.9, chao: (x, z) => (livre(x, z, 0.4) ? altura(x, z) : null) };
+      // a passagem: aberta, eles entram e saem por ela; fechada, ficam os que já estavam
+      if (i + 1 < lista.current.length) { if (sa.esc?.fundo) r.porta = { dentro: V().set(0, 1.9, -C + ESCADA.RUN + 0.7), fora: V().set(0, 0.2, -C - 0.6), aberta: () => !!corredorDe(i + 1) }; else if (pe !== null) { const s = propria ? (saidaPropria(est) as { y: number; x?: number; rumo?: number }) : { y: 0 } as { y: number; x?: number; rumo?: number }, a = s.rumo ?? Math.PI / 2, x = s.x ?? -L / 2 - 0.1, em = (d: number, h: number) => V().set(x - Math.sin(a) * d, s.y + h, pe - Math.cos(a) * d);
+        r.porta = { dentro: em(-1.1, 1.9), fora: em(1.9, 1.75), aberta: () => { const c = corredorDe(i + 1); return !!c && (!c.fora || c.fora.a > 0.8); } }; } }
+      const corredorDe = (k: number) => (salas[k]?.g.visible ? corredores.find((c) => c.para === k) ?? { fora: undefined } : undefined);
+      const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, quemMora(materia, est, i, aguas.length > 0), luz, i + 1));
+      const bd = BANDO[est]; if (bd) anda.push(await porBando(g, V().set(0, 0, -C / 2), bd[0], bd[1], new THREE.Color(...(est === "oceano" ? [1.2, 1.2, 1.22] : [0.3, 0.3, 0.34]) as [number, number, number]), i + 1));
+      if (est === "jardim") entram(await povoarJardim(g, L / 2 + 0.35, eixoDoJardim(C), C)); };
+    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), montarFora(i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g), montarPeixes(salas[i].g)]).then((x) => habitar(i).catch((e) => console.error("bichos", e)).then(() => x)))); } return p; };
     const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
     const carregarFoto = async (t: THREE.Texture) => { // baixa e descomprime fora da vez do desenho
       const url = t.userData.url as string | undefined;
@@ -1590,6 +1619,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (civ) civ.agua.tempo.value = civ.aguaNoite.tempo.value = (agora / 1000) % 3600; // a água corre
       for (const t of relogiosTrib) t.value = (agora / 1000) % 3600;
       for (const e of postas.values()) if (salas[e.i].g.visible) e.anda?.(agora / 1000, pos);
+      for (const [k, l] of vivos) if (salas[k].g.visible) for (const f of l) f(dt, pos); // pássaros e borboletas
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
