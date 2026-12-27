@@ -501,3 +501,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **Dorme de olho fechado** e pisca acordado; a sombra acompanha o corpo deitado.
 - **Olham para trás** de vez em quando, para o lado em que você está (cão e gato), com o pescoço girando macio, sem torcer.
 - **LINGUAGEM DO GATO** (guias que o usuário mandou): rabo em pé com gancho na ponta quando vem até você ou recebe carinho; piscada lenta, o "beijo de olhos"; amassa pãozinho (`amassa`); abaixado e de rabo balançando quando vai brincar; rabo baixo passeando. Sinais de medo e raiva (orelha para trás, pelo eriçado, lombo arqueado) ficam de fora: eles são carinhosos.
+- **Gato anda com passada longa, baixa e macia** (fotos do usuário, 27/12): a pata de trás entra debaixo da barriga, o pulso da frente dobra ao subir, a cabeça vai na linha das costas; passeando, o rabo varia: baixo, no ar ou em pé.
+- **Gato CORRE como gato** (folhas do usuário: Tezuka School, Rusty Animator e outras): encolhe com as costas arqueadas e as patas de trás debaixo do corpo, empurra, voa esticado; peito e quadril alternados, cabeça firme. Pata nunca em gancho, costas sem vinco.
+- **Só o rabo é rabo** (`rabosDe`): o que levanta ou balança se acha pela pele, a partir da ponta; perna esticada para trás nunca é puxada junto.
