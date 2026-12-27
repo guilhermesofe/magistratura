@@ -34,7 +34,8 @@ import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
 import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
-import { porCompanheiro, type Companheiro } from "../companheiro";
+import { aguaLivre, LAGOS, lagosDe, PASSO, porPatos, type Lago as Lago_ } from "../patos";
+import { porCompanheiro, type Beira, type Companheiro } from "../companheiro";
 import { eixoDoJardim } from "../jardimClassico";
 import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peixes";
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
@@ -1284,12 +1285,29 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const comAltura = <T,>(y: number, f: () => T) => { const a = andar, p = pos.y; andar = temProprias || lista.current.some((x) => x.estilo && ehPropria(x.estilo)) ? y : 0; pos.y = olho + y; const r = f(); andar = a; pos.y = p; return r; };
     const degrauEm = (x: number, z: number, y: number) => { const k = `${Math.round(x / 0.05)},${Math.round(z / 0.05)},${Math.round(y / 0.5)}`; let h = degraus.get(k); if (h === undefined) { h = y; const perto: THREE.Object3D[] = []; for (const g of [...salas.map((q) => q.g), ...corredores.map((q) => q.g)]) if (g.visible) g.traverseVisible((o) => { const e = o as THREE.Mesh; if (!e.isMesh || (e as unknown as THREE.InstancedMesh).isInstancedMesh || (e.material as THREE.Material).transparent) return; let b = caixas.get(e); if (!b) caixas.set(e, (b = new THREE.Box3().setFromObject(e))); if (x > b.min.x && x < b.max.x && z > b.min.z && z < b.max.z && b.max.y > y - 0.25 && b.min.y < y + 0.25) perto.push(e); });
         raio.set(V().set(x, y + 0.22, z), V().set(0, -1, 0)); raio.far = 0.44; const t = raio.intersectObjects(perto, false).find((q) => q.face && Math.abs(q.face.normal.y) > 0.6); if (t) h = t.point.y; if (degraus.size > 6000) degraus.clear(); degraus.set(k, h); } return h; };
-    const chamarAmigo = async () => { pediuAmigo = true; const c = await porCompanheiro(cena, materiaDe(salas[0].est), { piso: (x, z, y) => comAltura(y, () => chao(x, z)), pode: (x, z, y) => comAltura(y, () => pode(x, z)), degrau: degrauEm }); if (!vivo) return c.solta(); amigo = c; (window as unknown as { __amigo?: Companheiro }).__amigo = c; /* só para testes */ };
+    // as beiras d'água da sala: de onde ele alcança a água sem entrar nela. Procura aos pouquinhos (0,6 ms por quadro), uma vez por sala
+    const beiras = new Map<number, Beira[]>(), procuras = new Map<number, Generator<void>>(), beirasDaSala = () => beiras.get(aquiE) ?? [];
+    const procurar = () => { const i = aquiE; if (!vidasDe.has(i) || !salas[i]) return; let q = procuras.get(i); if (!q) { const l: Beira[] = []; beiras.set(i, l); procuras.set(i, (q = acharBeiras(salas[i].g, l))); } const t0 = performance.now(); while (performance.now() - t0 < 0.6 && !q.next().done); };
+    const soltarPatos = (i: number, lago: Lago_, k: number) => { const { g, est } = salas[i]; porPatos(g, lago, luzDosBichos("civil", est), i * 5 + k).then((q) => { vivos.get(i)?.push(q.anda); ((window as unknown as { __patos?: unknown[] }).__patos ??= []).push({ g, lago, ...q }); /* só para testes */ }, (e) => console.error("patos", e)); };
+    const molha = (o: THREE.Object3D) => { const h: THREE.Intersection[] = []; THREE.Mesh.prototype.raycast.call(o as THREE.Mesh, raio, h); return h.length > 0; }; // a água das fontes deixa o clique passar: aqui ela conta
+    function* acharBeiras(g: THREE.Object3D, l: Beira[]): Generator<void> { const laminas: THREE.Object3D[] = [], y0 = alturaDe(g), de = V(), baixo = V().set(0, -1, 0); g.traverse((o) => { if (o.name === "agua") laminas.push(o); });
+      for (const o of laminas) { const b = new THREE.Box3().setFromObject(o), agua = b.max.y, cabe: Beira[] = [];
+        for (let x = b.min.x - 0.9; x < b.max.x + 0.9; x += 0.3) for (let z = b.min.z - 0.9; z < b.max.z + 0.9; z += 0.6) { yield; const y = comAltura(y0, () => (pode(x, z) ? chao(x, z) : null)); if (y === null || agua - y > 0.55 || agua - y < -0.5) continue; let m: Beira | null = null;
+          for (let k = 0; k < 8; k++) { const a = (k * Math.PI) / 4; for (let s = 0.2; s < (m?.s ?? 0.95); s += 0.05) { const X = x + Math.cos(a) * s, Z = z - Math.sin(a) * s; if (X < b.min.x || X > b.max.x || Z < b.min.z || Z > b.max.z) continue; raio.set(de.set(X, agua + 0.3, Z), baixo); raio.far = 0.6;
+            if (molha(o) && (agua > y || !comAltura(y, () => pode(X, Z)))) { m = { x, z, rumo: a, s, r: agua - y }; break; } } } // não a água que corre por baixo do piso
+          if (m) cabe.push(m); }
+        for (let k = 0; k < cabe.length; k += Math.max(1, Math.ceil(cabe.length / 14))) l.push(cabe[k]); }
+      // os patos do Civil: a água vista de cima, um ponto por quadro
+      const i = salas.findIndex((s) => s.g === g); if (ehCivil(salas[i].est) && !LAGOS[salas[i].est]) for (const o of laminas) { const b = new THREE.Box3().setFromObject(o), p = V(), molhado: [number, number][] = []; g.worldToLocal(b.min); g.worldToLocal(b.max); const b2 = new THREE.Box3().setFromPoints([b.min, b.max]); if ((b2.max.x - b2.min.x) * (b2.max.z - b2.min.z) < 6) continue;
+        for (let x = Math.ceil(b2.min.x / PASSO); x * PASSO < b2.max.x; x++) for (let z = Math.ceil(b2.min.z / PASSO); z * PASSO < b2.max.z; z++) { raio.set(g.localToWorld(p.set(x * PASSO, b2.max.y + 1, z * PASSO)), baixo); raio.far = 1.15; if (raio.intersectObject(g, true).find((q) => q.object.visible)?.object.name === "agua") molhado.push([x, z]); yield; }
+        const lago = aguaLivre(b2.max.y, molhado); if (lago) soltarPatos(i, lago, laminas.indexOf(o) + 1); } }
+    (window as unknown as { __procura?: () => void }).__procura = () => { for (const q of procuras.values()) while (!q.next().done); }; /* só para testes: mede a água de uma vez */
+    const chamarAmigo = async () => { pediuAmigo = true; const c = await porCompanheiro(cena, materiaDe(salas[0].est), { piso: (x, z, y) => comAltura(y, () => chao(x, z)), pode: (x, z, y) => comAltura(y, () => pode(x, z)), degrau: degrauEm, beiras: beirasDaSala }); if (!vivo) return c.solta(); amigo = c; (window as unknown as { __amigo?: Companheiro }).__amigo = c; /* só para testes */ };
     const canionVivo: { g: THREE.Group; f: Vivos["anda"] }[] = [];
     /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
-    const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda);
+    const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda); lagosDe(est).forEach((l, k) => soltarPatos(i, l, k + 1));
       const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
       const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
       const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
@@ -1634,7 +1652,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
       if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
       pos.y = olho + chao(pos.x, pos.z); // desce e sobe as escadas
-      if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw }, pos, luzDoAmigo);
+      if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); procurar(); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw }, pos, luzDoAmigo);
       // entrou no vão da saída (o começo do corredor): só então a sala seguinte começa a carregar
       const ult = salas[salas.length - 1];
       if (ult && ult.pe !== null && salas.length < lista.current.length) {

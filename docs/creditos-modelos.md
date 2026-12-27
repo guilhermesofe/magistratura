@@ -36,7 +36,8 @@ Vistos e não usados: bird_fly.glb (domayor; chega com partes soltas), eastern-b
 | laranjinha | bicolor-cat.zip | kenchoo, "Bicolor Cat", sobre modelo de guillaume bolis | CC-BY |
 | gato | cat-walk.zip | provável: ayvlasov, "Cat Walk Animation (Blender)" (**conferir com o usuário**) | CC-BY-NC |
 | lebre | rabbit_-_realistic_3d_model_demo_free.glb | WildMesh 3D | CC-BY-NC |
-| pato | duck_walk_free.glb | Nyilonelycompany | CC-BY |
+| labrador (Civil) | labrador-dog.zip | kenchoo, "Labrador Dog" (Sketchfab) | CC-BY |
+| pato (lagos do Civil) | duck_walk_free.glb | Nyilonelycompany | CC-BY |
 
 O passo e o trote do filhote e do gato laranja foram feitos aqui (`scripts/passo.py`; o gato com `conserta`, que refaz as amarrações das pernas da frente).
-Guardados para depois: pavão (royal_peafowl, Arif, CC-BY), esquilo, cisne, águias, libélulas, labrador adulto, caracal, sphynx e o pacote de 100 animais.
+Guardados para depois: pavão (royal_peafowl, Arif, CC-BY), esquilo, cisne, águias, libélulas, caracal, sphynx e o pacote de 100 animais.
