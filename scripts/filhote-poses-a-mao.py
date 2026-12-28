@@ -35,11 +35,11 @@ pernas_da_frente(0.11, 0.065); assenta(); res['esfinge'] = foto(); P_esf = pele(
 # ---- cochilo: de lado, o corpo rola e a cabeça descansa no chão
 clipe('A_PuppyALL_IdleLayDown', 200)
 eixo = V((onde('Bip01_Pelvis_03').x, onde('Bip01_Spine1_020').y, 0.06))
-gira('RL_BoneRoot_00', 1.45, (1, 0, 0), eixo)
+ROLA, DESVIRA = 1.1, -0.55 # o corpo rola menos (o dorso aparece pouco) e a cabeça desvira: bochecha no chão, focinho reto
+gira('RL_BoneRoot_00', ROLA, (1, 0, 0), eixo)
+for o_ in ('Bip01_Neck_021', 'Bip01_Neck1_034', 'Bip01_Head_035'): gira(o_, DESVIRA / 3, (1, 0, 0))
 # de lado, as patas descansam na horizontal, no flanco: as da frente esticadas à frente, as de trás dobradas
-for l, k in (('R', '023'), ('L', '029')):
-    s = onde(N(l, 'UpperArm_' + k)); c = V((s.x + 0.06, s.y, s.z)); mira(N(l, 'UpperArm_' + k), N(l, 'Forearm_%03d' % (int(k) + 1)), c)
-    h = V((c.x + 0.07, c.y, c.z)); mira(N(l, 'Forearm_%03d' % (int(k) + 1)), N(l, 'Hand_%03d' % (int(k) + 2)), h); mira(N(l, 'Hand_%03d' % (int(k) + 2)), N(l, 'Finger0_%03d' % (int(k) + 3)), V((h.x + 0.045, h.y, h.z)))
+# (as patas da frente ficam como o corpo rolou: puxá-las deformava o ombro)
 osso = lambda l, p: next(b.name for b in B if b.name.startswith(f'Bip01_{l}_{p}_') and 'scaleCompensation' not in b.name)
 for l in 'RL':
     s = onde(osso(l, 'Thigh')); c = V((s.x + 0.075, s.y, s.z)); mira(osso(l, 'Thigh'), osso(l, 'Calf'), c)

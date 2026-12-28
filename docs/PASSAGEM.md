@@ -741,3 +741,4 @@ Uso pessoal de estudo.
 ## Esfinge e cochilo do filhote feitos à mão (28/12)
 - `scripts/filhote-poses-a-mao.py` gira os ossos a partir da pose deitada do arquivo: esfinge (peito erguido, patas esticadas, cabeça alta) e delado (corpo rolado de lado, patas no flanco, cabeça descansando). Entram como ações novas `A_novo_esfinge` e `A_novo_delado`; clipes do arquivo intocados.
 - Cuidado aprendido: ossos que o clipe não anima guardam o que foi mexido antes; o script zera todos antes de ler cada clipe e antes de salvar (senão a conversão sai deslocada/afundada). Altura mínima de todas as poses = 0 (nada entra no piso).
+- Cochilo de lado refeito: corpo rola 63° (não 83°), a cabeça desvira (bochecha no chão, focinho reto) e as patas da frente ficam como o corpo rolou (puxá-las deformava o ombro).
