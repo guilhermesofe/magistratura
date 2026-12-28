@@ -761,3 +761,4 @@ Uso pessoal de estudo.
 - Os clipes de escada (`sobe`/`desce`, scripts/escada-gato.py) seguem fora do modelo; refazer sobre o andar novo.
 - Correção (28/12): o lado (x) das patas fica como era no laranja; só o movimento para frente e para cima vem do preto (antes as patas de trás saíam todas para o mesmo lado, vistas por trás). Andar: altura mínima 0.
 - Coxa (28/12): `scripts/gato-coxa.py ENTRADA.blend SAIDA.blend [coxa=1.5] [pata=1.25]` engrossa a coxa (osso Hip) e a pata (Ball) de trás do laranja na malha, depois `bichos.py` de novo. Altura do andar refeita para mínimo 0.
+- Calcanhar (28/12): `gato-coxa.py` agora mede só o afastamento do eixo e a pata (Ball) não cresce na parte do calcanhar; usar `pata=1.2`.

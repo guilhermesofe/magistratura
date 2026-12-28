@@ -14,8 +14,8 @@ for l in 'lr':
         for v in m.data.vertices:
             w = next((g.weight for g in v.groups if g.group == gi), 0)
             if w <= 0: continue
-            t = (v.co - p0).dot(d) / L2; q = p0 + d * max(0, min(1, t)); rad = v.co - q
-            k = (min(1, t / 0.25, (1 - t) / 0.25) if afunila else 1) if afunila else 1   # a coxa afina nas pontas (junta do quadril e joelho)
+            t = (v.co - p0).dot(d) / L2; q = p0 + d * t; rad = v.co - q   # só o afastamento do eixo (sem a parte ao longo do osso)
+            k = min(1, t / 0.25, (1 - t) / 0.25) if afunila else min(1, max(0, (t - 0.25) / 0.35))   # coxa: afina nas pontas; pata: o calcanhar (início do osso) não cresce
             desl[v.index] += rad * (fator - 1) * w * max(0, k)
 for i, v in enumerate(m.data.vertices): v.co += desl[i]
 if m.data.shape_keys:
