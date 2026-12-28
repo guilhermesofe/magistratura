@@ -754,3 +754,8 @@ Uso pessoal de estudo.
 - App: trechos `sobe`/`desce` em `bichoForma.ts`; em `companheiro.ts` o andar se mistura com o clipe conforme a inclinação da escada.
 - Só o gato laranja por enquanto. Falta: gato preto, cachorros. Altura mínima dos clipes: −0,001 (ok). Subida ainda não conferida em foto na escada.
 - Revertido: o laranjinha.bicho voltou à versão sem `sobe`/`desce` (as patas saíram esticadas e deslocadas no app). O código do app e scripts/escada-gato.py ficam, inertes, para refazer o clipe com as patas certas.
+
+## Gato laranja: andar copiado do preto (28/12)
+- As quatro patas do laranja, no passo, viravam palito com gancho ao levantar. `scripts/gato-andar-do-preto.py PRETO-p.blend LARANJA-p.blend SAIDA.blend` copia o desenho das pernas do preto (ação `passo2`), com a altura acertada para nada descer do chão (mínimo +0,001). Converter com `anda=passo2:0:24:1`; trote e galope do laranja continuam os velhos.
+- `passo` do laranjinha: 0,457 → 0,571 (medido no clipe novo). `scripts/gato-tornozelo.py` foi um teste que não resolveu; fica só de registro.
+- Os clipes de escada (`sobe`/`desce`, scripts/escada-gato.py) seguem fora do modelo; refazer sobre o andar novo.
