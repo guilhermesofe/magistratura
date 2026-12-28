@@ -723,3 +723,8 @@ Uso pessoal de estudo.
 - Falta (vão sendo acrescentados): poses apoio, esfinge, delado, barriga, rosca, convite, coca (usar os clipes do arquivo + o que aprendemos em `scripts/poses.py`); boca/língua/pálpebras por osso (Jaw, Tongue, UpperEyeLid…); `nuca`/`rabo` só estimados; galopa sem medir; foto do rosto de perto.
 - Em `sonos()` entrou a cadeia só `["leao"]`, e o teste das cadeias de lado/barriga só vale para quem tem a pose `delado`.
 - Só existe a branch `main` (o usuário apagou as outras).
+
+## Filhote novo (28/12) — `filhote.bicho` (o antigo foi apagado)
+- Modelo: `puppy_-_stylized_3d_model.glb` (1155 pontos, 82 ossos). Clipes do arquivo intocados; `scripts/filhote-novo.py` ACRESCENTA `novo_senta` (IdleEnergetic) e `novo_leao` (IdleLayDown, quadro 200).
+- Trechos: pousa=Walk quadro 40 (rabo no meio, patas no chão), anda e corre=Walk (o clipe Run é galope: patas de trás sem chão, por isso o teste das patas não aceita como corrida), galopa=Run, senta, leao. `poses: ["senta","leao"]`, `corre: 0.612`.
+- Falta: poses apoio/esfinge/delado/barriga/rosca/convite/coca (acrescentar), boca/língua por osso, `nuca`/`abana` estimados.
