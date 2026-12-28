@@ -717,9 +717,9 @@ Uso pessoal de estudo.
 - O `labrador.bicho` do app foi restaurado (git); nada disso foi publicado.
 
 
-## Labrador novo no lugar do adulto (28/12) — `labrador2.bicho`
+## Labrador novo no lugar do adulto (28/12) — agora `labrador.bicho` (o antigo foi apagado a pedido do usuário)
 - Modelo: `labrador-dog-no-description-serioulsy.zip` (= `other dog.zip`, iguais): "labrador dog from cotw game", 21.040 pontos, 115 ossos, 107 animações, textura 1024. Os clipes NÃO são alterados; só ganham o prefixo `A_` numa cópia de trabalho (`scripts/labrador-novo.py`).
-- Trechos usados: pousa=idle_to_idle_lay_01 (quadro 0, de pé), anda=walk_fwd_01, corre=trot_fwd_01, galopa=canter_fwd_01, senta=idle_to_idle_sit_01, leao=idle_to_idle_lay_01. `COMPANHEIRO.civil` usa `nome: "labrador2"`, sem boca/olhos por código (o rosto já vem pronto na malha), `poses: ["senta","leao"]`, `corre: 1.008` (passo medido).
+- Trechos usados: pousa=idle_to_idle_lay_01 (quadro 0, de pé), anda=walk_fwd_01, corre=trot_fwd_01, galopa=canter_fwd_01, senta=idle_to_idle_sit_01, leao=idle_to_idle_lay_01. `COMPANHEIRO.civil` usa `nome: "labrador"`, sem boca/olhos por código (o rosto já vem pronto na malha), `poses: ["senta","leao"]`, `corre: 1.008` (passo medido).
 - Falta (vão sendo acrescentados): poses apoio, esfinge, delado, barriga, rosca, convite, coca (usar os clipes do arquivo + o que aprendemos em `scripts/poses.py`); boca/língua/pálpebras por osso (Jaw, Tongue, UpperEyeLid…); `nuca`/`rabo` só estimados; galopa sem medir; foto do rosto de perto.
-- O `labrador.bicho` antigo continua no repositório (não é mais usado). Em `sonos()` entrou a cadeia só `["leao"]`, e o teste das cadeias de lado/barriga só vale para quem tem a pose `delado`.
+- Em `sonos()` entrou a cadeia só `["leao"]`, e o teste das cadeias de lado/barriga só vale para quem tem a pose `delado`.
 - Só existe a branch `main` (o usuário apagou as outras).
