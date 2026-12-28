@@ -707,3 +707,11 @@ Uso pessoal de estudo.
 - (22/12) Regra dos números (reinicia por obra; cor diferente da anterior) conferida nas 12 obras e travada em `obrasApostila.test.ts`.
 - (22/12) Peças de madeira enviadas: usada só a flor "Wood Carving 015", virou `salas/nogueira/entalhe.jpg` nas portas fechadas, na mesma cor da porta (pedido do usuário). As outras (painéis Hogwarts/Victorian, porta branca, paredes modulares, moldura de carvalho) não entraram: pesadas ou fora do estilo.
 - (22/12) Quadro da parede do fundo: `galerias/empresarial-2-fundo#200` ("Amor Sacro e Amor Profano"), lista `NO_FUNDO` em GaleriaPorDentro; moldura `molduraDourada` em `src/molduras.ts` (serve a qualquer formato comprido). O cartão na apostila fica em "Regência subsidiária" (escolha minha; muda em `obras-apostila.json`). Teste: `fundos-teste.html?salas=1&obras=1&estilo=onda&galeria=empresarial-2&fundo=empresarial-2-fundo%23200`.
+
+
+## Enxerto do focinho do filhote no labrador (em andamento, NÃO está no app)
+- Pedido do usuário: pegar o focinho/boca/queixo INTEIRO do filhote e pôr no adulto, sem mexer na cor.
+- `scripts/enxerto-focinho-a.py` (roda em dog-puppy.blend): exporta a frente da cabeça do filhote (1233 pontos, 2260 triângulos, corte 0,2 atrás do olho).
+- `scripts/enxerto-focinho-b.py` (roda em labP.blend): apaga a frente do labrador (corte y=-2,21), escala o pedaço do filhote (x 7,2, y 8,3, z 9,9) e cola, tudo no osso Head. Gera labG.blend; depois o mesmo `bichos.py`/`bichos.mjs` do `convL.sh`.
+- Resultado do 1º teste: a forma entrou (focinho 7 cm mais curto), mas faltam: UV/cor (ficou bege liso, sem nariz preto), parâmetros `boca` do `civil` (canto/ponta) para a nova forma, e a costura atrás do olho.
+- O `labrador.bicho` do app foi restaurado (git); nada disso foi publicado.
