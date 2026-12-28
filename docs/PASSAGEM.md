@@ -728,3 +728,6 @@ Uso pessoal de estudo.
 - Modelo: `puppy_-_stylized_3d_model.glb` (1155 pontos, 82 ossos). Clipes do arquivo intocados; `scripts/filhote-novo.py` ACRESCENTA `novo_senta` (IdleEnergetic) e `novo_leao` (IdleLayDown, quadro 200).
 - Trechos: pousa=Walk quadro 40 (rabo no meio, patas no chão), anda e corre=Walk (o clipe Run é galope: patas de trás sem chão, por isso o teste das patas não aceita como corrida), galopa=Run, senta, leao. `poses: ["senta","leao"]`, `corre: 0.612`.
 - Falta: poses apoio/esfinge/delado/barriga/rosca/convite/coca (acrescentar), boca/língua por osso, `nuca`/`abana` estimados.
+
+## Dodô: pescoço de lado (28/12)
+- Causa: a cabeça girava até 63° em volta de um pivô no peito (x 0.17), atrás do pescoço, e o pescoço entortava. Agora o pivô fica no eixo do pescoço (`nuca: [0.31, 0.74, 0.1, 1, 0.12]`) e, nas aves (`bipede`), a virada da cabeça vale 40%.
