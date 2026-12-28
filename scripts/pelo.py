@@ -1,7 +1,7 @@
 # PELO DO LABRADOR (guia e texturas do usuário, 27/12): pinta a foto do modelo com pelo de verdade, fio a fio, na direção certa em cada parte.
 #   python3 scripts/pelo.py labrador.blend SAIDA.blend      (antes do poses.py / bichos.py; converter com foto=2048)
 # Retalhos do pelo (scripts/pelo/*.webp) são colados no CORPO em 3D, virados para o lado em que o pelo cresce: o tamanho do fio é igual em todo lugar, nada estica.
-# Tom: orelhas, testa e lombo dourados; peito, barriga e trás das coxas creme. Nariz, boca, olhos, unhas e almofadas ficam como eram.
+# Tom: orelhas, testa e lombo dourados; peito, barriga e trás das coxas creme. Boca, olhos, unhas e almofadas ficam como eram.
 import bpy, sys, os, numpy as np; AQUI = os.path.dirname(os.path.abspath(__file__))
 from PIL import Image
 from scipy.ndimage import gaussian_filter, distance_transform_edt
@@ -59,6 +59,18 @@ ve = np.asarray(Image.fromarray((np.clip(velho[..., :3], 0, 1) * 255).astype('u1
 dobra = np.clip(fino / np.maximum(amplo, 0.05), 0.55, 1.25) ** 0.45 # rugas e dobras do modelo, de leve
 pelo = (mapa[..., 10] > 0.5) | (lum > 0.28) & (ve[..., 0] - ve[..., 2] > 0.09) & (ve[..., 0] - ve[..., 1] < 0.2); masc = np.clip(gaussian_filter((gaussian_filter(pelo.astype('f4'), 2.5) > 0.6).astype('f4'), 3) * 1.6 - 0.5, 0, 1)
 novo = ve.copy(); m = masc[iy, ix][:, None]; cor = np.clip(base * (1 + 0.7 * (det - 1)) * dobra[iy, ix][:, None], 0, 1); novo[iy, ix] = ve[iy, ix] * (1 - m) + cor * m
+# O NARIZ (fotos e couro do usuário, 27/12): couro preto em gominhos só na ponta, narinas em vírgula (furo redondo e o rasgo que foge para o lado), a risquinha no meio; entre o nariz e a boca volta o pelo claro
+macio = lambda a, b, x: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
+dono = np.where(corpo)[0]; ponta = P[dono[P[dono, 1].argmin()]]; meio = np.median(P[dono, 0]); rec, alt, la = pos[:, 1] - ponta[1], pos[:, 2] - ponta[2], np.abs(pos[:, 0] - meio); print('ponta', ponta, 'meio', meio, 'pontos no nariz', int((rec < 0.03).sum()))
+foc = macio(0.075, 0.05, rec) * macio(-0.075, -0.06, alt) * (cor.mean(1) >= 0) # o focinho inteiro ganha pelo; o nariz vem por cima
+clarinho = np.clip((lin(224, 194, 152)) * (1 + 0.55 * (det - 1)), 0, 1); novo[iy, ix] = novo[iy, ix] * (1 - (1 - m) * foc[:, None]) + clarinho * (1 - m) * foc[:, None]
+av, af = ve[iy, ix, 0], ve[iy, ix, 1]; ceu = (av > 1.42 * af) & (av < 0.45) & (rec < 0.06) & (alt < -0.02); novo[iy[ceu], ix[ceu]] = lin(26, 15, 15) # o avesso do lábio, no meio, é escuro
+c_h = np.where(alt > -0.009, 0.0155, 0.0165); larg = 0.0195 * np.where(alt < -0.009, 1 - 0.28 * np.clip((-0.009 - alt) / 0.0165, 0, 1) ** 1.5, 1); fora = ((la / larg) ** 2.5 + (np.abs(alt + 0.009) / c_h) ** 2.5) ** 0.4; nz = macio(1.05, 0.95, fora) * macio(0.034, 0.026, rec)
+couro = np.asarray(Image.open(f'{AQUI}/pelo/couro.webp').convert('L'), 'f4') / 255; couro = couro / np.maximum(gaussian_filter(couro, 40), 0.03); lado_ = nor[:, 1] < -0.55; u_ = pos[:, 0] * 9000; v_ = np.where(lado_, pos[:, 2], pos[:, 1]) * 9000; gomo = couro[v_.astype(int) % 1024, u_.astype(int) % 1024]
+furo = np.hypot((la - 0.0082) / 0.0040, (alt + 0.0085) / 0.0046); tt_ = np.clip((la - 0.009) / 0.0095, 0, 1); rasgo = np.abs(alt - (-0.0118 - 0.0022 * tt_ + 0.0035 * tt_ ** 3)) / (0.0017 * (1 - 0.6 * tt_)) + 9 * ((la < 0.0085) | (la > 0.0188)); buraco = np.minimum(furo, rasgo); sulco = np.exp(-(la / 0.0007) ** 2) * macio(0.0, -0.008, alt)
+tinta = 0.25 * gomo ** 1.2 * (0.8 + 0.5 * macio(-0.012, 0.004, alt)) * (1 + 0.5 * np.exp(-((buraco - 1.7) / 0.45) ** 2) * (alt > -0.009)); tinta = tinta * (0.1 + 0.9 * macio(0.85, 1.35, buraco)) * (1 - 0.6 * sulco) + 0.004
+nzc = tinta[:, None] * np.array([1.06, 0.98, 0.97]); novo[iy, ix] = novo[iy, ix] * (1 - nz[:, None]) + nzc * nz[:, None]
+risca = np.exp(-(la / 0.0009) ** 2) * macio(-0.018, -0.023, alt) * macio(0.05, 0.035, rec) * (1 - nz); novo[iy, ix] *= (1 - 0.72 * risca)[:, None]
 longe, pt = distance_transform_edt(~tem, return_indices=True); b = (longe > 0) & (longe < 7); novo[b] = novo[pt[0][b], pt[1][b]] # sangra para fora da emenda
 fim = np.ones((T, T, 4), 'f4'); fim[..., :3] = novo; Image.fromarray((novo * 255).astype('u1')).save(sai.replace('.blend', '.png'))
 if tuple(img.size) != (T, T): img.scale(T, T)
