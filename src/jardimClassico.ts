@@ -30,7 +30,7 @@ class Buxo {
   /** Bola (ou cone, com alto > 1) de buxo. y: o chão. */
   bola(x: number, z: number, y: number, r: number, alto = 1) { const n = Math.max(8, Math.round(r * 22)); this.face(n, Math.round(n * 0.6), (i, j) => { const a = -i * Math.PI * 2, t = Math.PI * (0.86 - 0.86 * j), s = Math.sin(t), v = new THREE.Vector3(Math.cos(a) * s, Math.cos(t), Math.sin(a) * s); return [new THREE.Vector3(x + v.x * r, y + (v.y + 0.86) * r * alto, z + v.z * r), v]; }, Math.PI * 2 * r, Math.PI * r, y, y + 1.6 * r * alto); }
   montar(g: THREE.Group, folha: THREE.Texture) { for (const [b, corte] of [[this.dentro, 0], [this.fora, 0.45]] as const) { const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(b.p, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(b.u, 2)); geo.setAttribute("color", new THREE.Float32BufferAttribute(b.c, 3));
-    const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: folha, vertexColors: true, alphaTest: corte, side: corte ? THREE.DoubleSide : THREE.FrontSide, fog: false })); m.raycast = () => {}; g.add(m); } }
+    const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: folha, vertexColors: true, alphaTest: corte, alphaToCoverage: corte > 0, side: corte ? THREE.DoubleSide : THREE.FrontSide, fog: false })); m.raycast = () => {}; g.add(m); } }
 }
 /** O meio do jardim: no centro de uma janela (vãos de 2,8 m), não atrás de uma pilastra. */
 export const eixoDoJardim = (C: number) => -(Math.floor(C / 5.6) + 0.5) * 2.8;
