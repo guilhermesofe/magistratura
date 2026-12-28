@@ -737,3 +737,7 @@ Uso pessoal de estudo.
 - Labrador: apoio = idle_to_idle_lay_01 (0–50), esfinge = (0–80), delado = (0–85) + idle_lay_one_off_02 quadro 100 (cabeça baixa, cochilando). Filhote: apoio/esfinge/delado = de pé (Walk 40) → IdleLayDown (quadros 45–75 / 60–120 / 90–300).
 - Ainda sem clipe no arquivo (ficam de fora): barriga (de barriga para cima), rosca, convite (reverência de brincar), coca (coçar a orelha). Dormem só em leão / apoio→esfinge→delado.
 
+
+## Esfinge e cochilo do filhote feitos à mão (28/12)
+- `scripts/filhote-poses-a-mao.py` gira os ossos a partir da pose deitada do arquivo: esfinge (peito erguido, patas esticadas, cabeça alta) e delado (corpo rolado de lado, patas no flanco, cabeça descansando). Entram como ações novas `A_novo_esfinge` e `A_novo_delado`; clipes do arquivo intocados.
+- Cuidado aprendido: ossos que o clipe não anima guardam o que foi mexido antes; o script zera todos antes de ler cada clipe e antes de salvar (senão a conversão sai deslocada/afundada). Altura mínima de todas as poses = 0 (nada entra no piso).
