@@ -2,6 +2,7 @@
  *  Sala fechada: já estão lá dentro. Cada bicho é uma malha leve com os quadros da animação do modelo do usuário (bichoForma.ts). Regras em public/galerias/REGRAS.md. */
 import * as THREE from "three";
 import { ASAS, asaDe, formaDe, paradaDe, pele, type Forma, type Trecho } from "./bichoForma";
+import { plantarBuque } from "./buque";
 export type Especie = "pisco" | "martim" | "coruja" | "beija" | "azul" | "monarca" | "preta" | "dodo" | "laranja" | (typeof ASAS)[number] | /** a borboleta azul que acende no escuro */ "luzente";
 type Jeito = { /** comprimento (m) */ tam: number; /** m/s */ v: number; /** quadros por segundo batendo asa e parado */ bate: number; quieto: number; borboleta?: boolean; /** nunca pousa */ noAr?: boolean; /** nunca voa: fica no seu canto, olha em volta e se vira (o modelo só veio pousado) */ fica?: boolean; gosta: Pouso["t"][] };
 const PINTADA = (tam: number, v: number, bate: number): Jeito => ({ tam, v, bate, quieto: 9, borboleta: true, gosta: ["flor", "alto"] });
@@ -95,7 +96,7 @@ export async function porBando(g: THREE.Object3D, centro: THREE.Vector3, raio: n
 }
 const pedras = new Map<string, THREE.Texture>();
 const pedraDe = (url: string) => { let t = pedras.get(url); if (!t) { t = new THREE.TextureLoader().load(`/galerias/salas/${url}`); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; pedras.set(url, t); } return t; };
-export type Arranjo = { nome: "urna-rosas" | "urna-violeta"; h: number; /** a pedra do vaso: foto em public/galerias/salas e a cor dela */ pedra: readonly [string, readonly [number, number, number]]; /** as cores das flores: uma só, ou várias no mesmo vaso */ flores: string[] };
+export type Arranjo = { nome: "urna-rosas" | "urna-campo"; h: number; /** a pedra do vaso: foto em public/galerias/salas e a cor dela */ pedra: readonly [string, readonly [number, number, number]]; /** as cores das flores: uma só, ou várias no mesmo vaso */ flores: string[] };
 const donos = new Map<string, Float32Array>();
 /** A que flor pertence cada ponto da malha (um número de 0 a 1 por flor). Rosa: o alto de cada botão é um centro, e a divisa cai no vão entre os botões. Flor do campo: cada pétala solta é uma. */
 export function florDeCada(nome: string, P: { count: number; getX(k: number): number; getY(k: number): number; getZ(k: number): number }, ix: ArrayLike<number> | null) {
@@ -112,9 +113,10 @@ export async function porUrna(g: THREE.Object3D, { nome, h, pedra, flores }: Arr
   mat.onBeforeCompile = (s) => { Object.assign(s.uniforms, u); s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute vec3 corFlor; varying vec3 vO, vNo, flor;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvO = position; vNo = normal; flor = corFlor;");
     s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vO, vNo, flor; uniform sampler2D pedra; uniform vec3 tinta;").replace("#include <map_fragment>", `#include <map_fragment>
   { vec3 t = diffuseColor.rgb; float m = max(max(t.r, t.g), max(t.b, 1e-4)), viva = ${rosa ? "smoothstep(0.55, 0.75, (t.r - t.g) / m)" : "smoothstep(0.3, 0.5, (t.b - t.g) / m)"}; // pétala
-    float eVaso = (1.0 - viva) * (1.0 - smoothstep(0.02, 0.12, (t.g - t.r) / m)) * ${rosa ? "smoothstep(0.74, 0.66, vO.y) * smoothstep(0.03, 0.09, m)" : "smoothstep(0.35, 0.2, (m - min(t.r, min(t.g, t.b))) / m) * smoothstep(0.86, 0.82, vO.y)"};
+    float eVaso = (1.0 - viva) * (1.0 - smoothstep(0.02, 0.12, (t.g - t.r) / m)) * ${rosa ? "smoothstep(0.74, 0.66, vO.y) * smoothstep(0.03, 0.09, m)" : "smoothstep(0.35, 0.2, (m - min(t.r, min(t.g, t.b))) / m)"};
     vec3 n = pow(abs(normalize(vNo)), vec3(6.0)); n /= n.x + n.y + n.z; vec3 q = vO * 1.9, pd = texture2D(pedra, q.zy).rgb * n.x + texture2D(pedra, q.xz).rgb * n.y + texture2D(pedra, q.xy).rgb * n.z;
     float relevo = clamp(dot(t, vec3(0.333)) / ${rosa ? "0.33" : "0.17"}, 0.12, 1.5); // as caneluras e as sombras do vaso ficam
     vec3 petala = flor * pow(m, ${rosa ? "0.8" : "0.9"}) * 1.55 + vec3(${rosa ? "t.g" : "t.g * 0.6"}); diffuseColor.rgb = mix(mix(t, petala, viva), pd * tinta * relevo * 0.95, eVaso); }`); };
   mat.customProgramCacheKey = () => nome; const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.scale.setScalar(h); m.rotation.y = giro; m.raycast = () => {}; const s = sombraDele(); s.position.set(x, y + 0.005, z); s.scale.set(h * 0.95, 1, h * 1.25); g.add(m, s);
+  if (!rosa) { const topo = await plantarBuque(g, h, x, y, z, flores, luz, giro + x * 0.37 + z * 0.61); return topo.slice(0, 5).map((p) => ({ x: p.x, y: p.y, z: p.z, t: "flor" as const })); }
   return [[0, 0], [0.16, 0.05], [-0.1, 0.14]].map(([a, b]) => ({ x: x + a * h, y: y + h * (0.985 - Math.hypot(a, b) * 0.35), z: z + b * h, t: "flor" as const })); }
