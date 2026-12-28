@@ -731,3 +731,9 @@ Uso pessoal de estudo.
 
 ## Dodô: pescoço de lado (28/12)
 - Causa: a cabeça girava até 63° em volta de um pivô no peito (x 0.17), atrás do pescoço, e o pescoço entortava. Agora o pivô fica no eixo do pescoço (`nuca: [0.31, 0.74, 0.1, 1, 0.12]`) e, nas aves (`bipede`), a virada da cabeça vale 40%.
+
+## Poses acrescentadas nos cachorros novos (28/12)
+- `scripts/poses-novas.py` ACRESCENTA ações `A_novo_<pose>` montadas com quadros de clipes que já existem (os clipes do arquivo não mudam). `bichos.py` agora ignora poses que o bicho não tem.
+- Labrador: apoio = idle_to_idle_lay_01 (0–50), esfinge = (0–80), delado = (0–85) + idle_lay_one_off_02 quadro 100 (cabeça baixa, cochilando). Filhote: apoio/esfinge/delado = de pé (Walk 40) → IdleLayDown (quadros 45–75 / 60–120 / 90–300).
+- Ainda sem clipe no arquivo (ficam de fora): barriga (de barriga para cima), rosca, convite (reverência de brincar), coca (coçar a orelha). Dormem só em leão / apoio→esfinge→delado.
+

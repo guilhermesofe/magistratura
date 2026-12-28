@@ -105,7 +105,7 @@ if 'apoio' in conta: # cachorro deitado: a pele das juntas se refaz sem pregas e
     def eixos(P): # normal e tangente de cada ponto da pele alisada
         n = np.zeros_like(P); c = np.cross(P[T_[:, 1]] - P[T_[:, 0]], P[T_[:, 2]] - P[T_[:, 0]]); [np.add.at(n, T_[:, q], c) for q in range(3)]; n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-12; t = P[viz] - P; t -= n * (t * n).sum(1, keepdims=True); t /= np.linalg.norm(t, axis=1, keepdims=True) + 1e-12; return np.stack([n, t, np.cross(n, t)], 1)
     L0 = liso(rr); relevo = np.einsum('nij,nj->ni', eixos(L0), rr - L0); alt = r[:, 1].max(); suave = lambda x: np.clip(x, 0, 1) ** 2 * (3 - 2 * np.clip(x, 0, 1)); tronco = suave((rr[:, 1] - 0.42 * alt) / (0.12 * alt)) * suave((rr[:, 0] + 0.44) / 0.1) * suave((0.27 - rr[:, 0]) / 0.1)
-    for n in ('coca', 'apoio', 'esfinge', 'delado', 'barriga', 'rosca'):
+    for n in [x for x in ('coca', 'apoio', 'esfinge', 'delado', 'barriga', 'rosca') if x in conta]:
         a, k = conta[n]
         for g in range(k):
             X = Q[a + g][pr]; L = liso(X); D = L + np.einsum('nij,ni->nj', eixos(L), relevo); f = np.linalg.norm(D - X, axis=1); X = np.where((f < 0.08)[:, None], D, X)
