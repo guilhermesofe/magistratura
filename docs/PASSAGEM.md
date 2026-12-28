@@ -743,3 +743,7 @@ Uso pessoal de estudo.
 - Cuidado aprendido: ossos que o clipe não anima guardam o que foi mexido antes; o script zera todos antes de ler cada clipe e antes de salvar (senão a conversão sai deslocada/afundada). Altura mínima de todas as poses = 0 (nada entra no piso).
 - Cochilo de lado refeito: corpo rola 63° (não 83°), a cabeça desvira (bochecha no chão, focinho reto) e as patas da frente ficam como o corpo rolou (puxá-las deformava o ombro).
 - O filhote NÃO usa a pose `delado` (cochilo de lado): sem foto real de referência, a pedido do usuário. Fica fora de `poses`; a ação segue no .bicho, sem uso. Cadeia de dormir dele: leão, ou apoio → esfinge. Só voltar com foto de referência.
+
+## Escada: esforço do corpo (28/12)
+- Em `companheiro.ts` (variável `esf`): na escada, cachorros e gatos (quatro patas, sem os saltadores e a ave) ganham (1) balanço do peito maior, (2) sobe-e-desce do corpo no ritmo da passada (sobe no impulso das patas de trás, desce ao pousar) e (3) ao descer, o peito afunda e a garupa segura o peso. Já existiam: pata por degrau, inclinação do corpo, cabeça para cima/baixo e rabo de contrapeso.
+- Não mexi na velocidade na escada (os testes de acompanhar o dono dependem dela) nem no pulo de degrau do gato.
