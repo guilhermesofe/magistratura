@@ -270,14 +270,17 @@ export const petEscolhido = (): Pet | null => { try { const q = localStorage.get
 export const escolherPet = (q: Pet | null) => { try { if (q) localStorage.setItem(GUARDA, q); else localStorage.removeItem(GUARDA); } catch { /* sem memória: vale até fechar */ } };
 export const bichoDe = (m: Materia): Bicho => { const q = petEscolhido(); return q ? PETS[q][1] : COMPANHEIRO[m]; };
 export type Companheiro = { g: THREE.Group; passeio: Passeio; anda: (dt: number, d: Dono, olho: THREE.Vector3, luz: THREE.Color) => void; solta: () => void };
+/** Deixa a tela andar entre um cálculo e outro: o bicho é montado aos poucos, sem tranco. */
+const respira = () => new Promise<void>((ok) => setTimeout(ok, 20));
 export async function porCompanheiro(cena: THREE.Object3D, b: Bicho, t: Terreno, lado = 1): Promise<Companheiro> {
-  const f = await formaDe(b.nome), D = f.quadros.image.data as Int16Array, n = f.quadros.image.width, lin = (cabecaDe(f, b.nuca), b.boca ? comLingua(f, b.boca) : null), F_ = lin?.forma ?? f, mat = pele(F_, b), malha = new THREE.Mesh(F_.geo, mat), sombra = sombraDele(), g = new THREE.Group(), p = new Passeio(b, t, Math.random, lado), u = mat.uniforms;
-  malha.frustumCulled = false; malha.raycast = () => {}; g.add(malha, sombra); g.name = "companheiro"; cena.add(g);
+  const f = await formaDe(b.nome), D = f.quadros.image.data as Int16Array, n = f.quadros.image.width, lin = (cabecaDe(f, b.nuca), await respira(), b.boca ? comLingua(f, b.boca) : null), F_ = lin?.forma ?? f, mat = pele(F_, b), malha = new THREE.Mesh(F_.geo, mat), sombra = sombraDele(), g = new THREE.Group(), p = new Passeio(b, t, Math.random, lado), u = mat.uniforms;
+  malha.frustumCulled = false; malha.raycast = () => {}; g.add(malha, sombra); g.name = "companheiro"; await respira();
   const deitados = (Object.keys(OSSOS) as Trecho[]).flatMap((q) => { const c = f.trechos[q]; return c ? Array.from({ length: c[1] }, (_, k) => c[0] + k) : []; }), camada = new Map(deitados.map((q, k) => [q, k])), contato = deitados.length ? sombraDeContato(contatoDe(D, n, deitados, f.geo.index!.array) as Uint8Array, deitados.length) : null; if (contato) { contato.scale.setScalar(b.tam); g.add(contato); }
+  await respira();
   // onde ficam os pés, medido no modelo parado
   const r0 = f.trechos.pousa![0], pe: number[][] = [[], []]; let alto = 0; for (let k = 0; k < n; k++) { const x = D[(r0 * n + k) * 4] / 8192, y = D[(r0 * n + k) * 4 + 1] / 8192; alto = Math.max(alto, y); if (y < 0.06) pe[x > 0 ? 0 : 1].push(x); } const med = (l: number[]) => l.reduce((s, x) => s + x, 0) / (l.length || 1), px = [Math.max(0.16, med(pe[0])), Math.min(-0.16, med(pe[1]))]; u.pes.value.set(px[0], px[1], (px[0] + px[1]) / 2, b.salta ? 1e-3 : b.cotovelo ?? alto * 0.4);
   { let q = 0, sx = 0; const w = u.pes.value.w; for (let k = 0; k < n; k++) { const x = D[(r0 * n + k) * 4] / 8192, y = D[(r0 * n + k) * 4 + 1] / 8192; if (x > 0.02 && y > w * 0.35 && y < w * 0.75 && Math.abs(x - px[0]) < 0.12) { sx += x; q++; } } u.braco0.value = q ? sx / q : px[0]; } // o meio da perna da frente, na altura da canela
-  porRabo(f, F_.geo, b.rabo, b.bipede);
+  porRabo(f, F_.geo, b.rabo, b.bipede); await respira(); cena.add(g);
   // onde fica o meio do corpo em cada pose de ossos: a sombra vai junto (enroscado, ele não fica debaixo de si mesmo)
   const meio = new Map<number, [number, number, number, number]>(); for (const t_ of Object.keys(OSSOS) as Trecho[]) { const c = f.trechos[t_]; if (c) for (let q = c[0]; q < c[0] + c[1]; q++) { let x0 = 9, x1 = -9, z0 = 9, z1 = -9; for (let k = 0; k < n; k += 3) { const x = D[(q * n + k) * 4] / 8192, y = D[(q * n + k) * 4 + 1] / 8192, z = D[(q * n + k) * 4 + 2] / 8192; if (y < 0.16) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); z0 = Math.min(z0, z); z1 = Math.max(z1, z); } } meio.set(q, [(x0 + x1) / 2, (z0 + z1) / 2, x1 - x0, z1 - z0]); } }
   // o rabo: raiz, para onde aponta e comprimento, medidos no modelo parado

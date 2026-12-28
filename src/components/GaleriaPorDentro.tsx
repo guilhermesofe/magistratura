@@ -36,6 +36,7 @@ import { curvaPeloAr, ehBalao, mesmaPonta, type Ponta, type PontaNoMundo, type S
 import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
+import { alturaNaMalha, ehPesada } from "../chaoRapido";
 import { aberturasDe, vaosDe } from "../aberturas";
 import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, visitas, vasoDaSala, type Materia } from "../habitantes";
 import { aguaLivre, LAGOS, lagosDe, PASSO, porPatos, type Lago as Lago_ } from "../patos";
@@ -251,6 +252,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     if (mouseNaGaleria && Date.now() - saiuEm < 20_000) pegaTeclado(); // refeita ao mudar de sala: continua com o teclado
 
     const cena = new THREE.Scene();
+    (window as unknown as { __cena?: unknown }).__cena = cena; /* só para testes */
     // CONSTITUCIONAL: pedra clara, latão fosco e luz quente. Empresarial e Administrativo têm os materiais deles
     const civ = lista.current.some((x) => x.estilo && (ehForma(x.estilo) || x.estilo === "onda" || ehPropria(x.estilo))) ? null : materiaisCivicos();
     const civil = ehCivil(lista.current[0]?.estilo ?? ""), caminho = civil ? CAMINHO.reto : CAMINHO.rocha, pisoDoCaminho = civil ? pisoPassagem : pisoDeFora, fortaleza = ehTributario(lista.current[0]?.estilo ?? ""); // Tributário: a luz da sala está nos materiais dela (a geral só chega às obras)
@@ -386,7 +388,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const figuras = new Map<THREE.Object3D, { est: string; C: number }>();
     // um vasinho de flores no capitel da estátua (usuário, 27/12): o topo é medido na peça; onde não é plano ou não há altura livre, não vai
     const vasinho = async (g: THREE.Object3D, fig: THREE.Object3D, est: string) => { g.updateMatrixWorld(true); const ra = new THREE.Raycaster(), b = new THREE.Box3().setFromObject(fig), P = 0.03, baixo = new THREE.Vector3(0, -1, 0), p = new THREE.Vector3(), o = g.worldToLocal(b.getCenter(new THREE.Vector3())), y1 = b.max.y + 0.1, y0 = alturaDe(g), H: (number | null)[][] = [];
-      for (let i = 0; i < 16; i++) { H.push([]); for (let j = 0; j < 16; j++) { ra.set(g.localToWorld(p.set(o.x * 0 + (i - 7.5) * P, 0, fig.position.z + 0.02 + j * P)).setY(y1), baixo); ra.far = 0.8; const h = ra.intersectObject(fig, true)[0]; H[i].push(h ? h.point.y - y0 : null); } await noQuadro(() => {}); }
+      for (let i = 0; i < 16; i++) { H.push([]); for (let j = 0; j < 16; j++) { ra.set(g.localToWorld(p.set(o.x * 0 + (i - 7.5) * P, 0, fig.position.z + 0.02 + j * P)).setY(y1), baixo); ra.far = 0.8; const h = ra.intersectObject(fig, true)[0]; H[i].push(h ? h.point.y - y0 : null); if (j % 2) await noQuadro(() => {}); /* a estátua é pesada: dois raios por quadro */ if (!vivo) return; } }
       const f = apoioFirme(H, P, 1.2, 9, { meio: 0.055, lado: 0.055, desnivel: 0.035 }); if (!f || !vivo) return;
       const vai = (di: number, dj: number) => { let n = 0; for (let h = H[f.i + di]?.[f.j + dj]; h !== null && h !== undefined && Math.abs(h - f.y) < 0.07; n++) h = H[f.i + di * (n + 2)]?.[f.j + dj * (n + 2)]; return n; }, e = vai(-1, 0), d = vai(1, 0), fr = vai(0, 1), at = vai(0, -1), largo = (e + d + 1) * P, fundo = (fr + at + 1) * P; // o tampo inteiro onde ele pousa: o vaso fica no meio e do tamanho dele
       const x = (f.i + (d - e) / 2 - 7.5) * P, z = fig.position.z + 0.02 + (f.j + (fr - at) / 2) * P, k = Object.keys(FIGURAS).indexOf(est), teto = (ra.set(g.localToWorld(p.set(x, 0, z)).setY(y0 + f.y + 0.05), new THREE.Vector3(0, 1, 0)), (ra.far = 1), ra.intersectObject(g, true).find((q) => q.object.visible && !(q.object as THREE.Mesh).userData.vidro)), alto = Math.min(Math.max(0.2, Math.min(0.46, 1.15 * Math.min(largo, fundo * 1.5))), teto ? teto.distance - 0.03 : 1); if (alto < 0.19) return;
@@ -850,8 +852,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     };
     // piso que reflete: um espelho nunca redesenha a sala dentro do outro, e o da sala vizinha se atualiza a cada 3 quadros
     let refletindo = false, conta = 0, aquiE = -1;
+    const semReflexo: THREE.Object3D[] = []; // o jardim lá fora (900 mil triângulos) não é desenhado de novo no brilho do piso
     const espelhoLeve = (e: Reflector, i: number) => { const f = e.onBeforeRender; let fez = false;
-      e.onBeforeRender = function (...a) { if (refletindo || (fez && i !== aquiE && (conta + i) % 3)) return; refletindo = fez = true; try { f.apply(this, a); } finally { refletindo = false; } }; };
+      e.onBeforeRender = function (...a) { if (refletindo || (fez && i !== aquiE && (conta + i) % 3)) return; refletindo = fez = true; const fora = semReflexo.filter((o) => o.visible); for (const o of fora) o.visible = false; try { f.apply(this, a); } finally { refletindo = false; for (const o of fora) o.visible = true; } }; };
     const ocupadas: THREE.Box3[] = [];
     const construirCorredor = (g: THREE.Group, len: number, clara = false) => {
       // corredor: entra em z = 0, segue até -len; a saída fica na lateral direita, no fim
@@ -1299,7 +1302,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const comAltura = <T,>(y: number, f: () => T) => { const a = andar, p = pos.y; andar = temProprias || lista.current.some((x) => x.estilo && ehPropria(x.estilo)) ? y : 0; pos.y = olho + y; const r = f(); andar = a; pos.y = p; return r; };
     const pertoDe = new Map<string, THREE.Object3D[]>(), degrauEm = (x: number, z: number, y: number) => { x = Math.round(x / 0.025) * 0.025; z = Math.round(z / 0.05) * 0.05; const k = `${Math.round(x * 40)},${Math.round(z * 20)},${Math.round(y / 0.12)}`; let h = degraus.get(k); if (h === undefined) { h = y; /* mede sempre no meio da casinha: perto da quina, a resposta é a mesma para todas as patas */
         const c = `${Math.floor(x)},${Math.floor(z)},${Math.floor(y / 0.5)}`; let perto = pertoDe.get(c); if (!perto) { perto = []; const X0 = Math.floor(x), Z0 = Math.floor(z), Y0 = Math.floor(y / 0.5) * 0.5; for (const g of [...salas.map((q) => q.g), ...corredores.map((q) => q.g)]) if (g.visible) g.traverseVisible((o) => { const e = o as THREE.Mesh; if (!e.isMesh || (e as unknown as THREE.InstancedMesh).isInstancedMesh || (e.material as THREE.Material).transparent) return; let b = caixas.get(e); if (!b) caixas.set(e, (b = new THREE.Box3().setFromObject(e))); if (b.max.x > X0 - 0.02 && b.min.x < X0 + 1.02 && b.max.z > Z0 - 0.03 && b.min.z < Z0 + 1.03 && b.max.y > Y0 - 0.25 && b.min.y < Y0 + 0.75) perto!.push(e); }); if (pertoDe.size > 60) pertoDe.clear(); pertoDe.set(c, perto); }
-        raio.set(V().set(x, y + 0.22, z), V().set(0, -1, 0)); raio.far = 0.44; const t = raio.intersectObjects(perto, false).find((q) => q.face && Math.abs(q.face.normal.y) > 0.6); if (t) h = t.point.y; if (degraus.size > 12000) degraus.clear(); degraus.set(k, h); } return h; };
+        raio.set(V().set(x, y + 0.22, z), V().set(0, -1, 0)); raio.far = 0.44; const t = raio.intersectObjects(perto.filter((o) => !ehPesada(o as THREE.Mesh)), false).find((q) => q.face && Math.abs(q.face.normal.y) > 0.6); let achou = t ? t.point.y : null; for (const o of perto) if (ehPesada(o as THREE.Mesh)) { const a = alturaNaMalha(o as THREE.Mesh, x, z, y + 0.22, y - 0.22); if (a !== null && (achou === null || a > achou)) achou = a; } if (achou !== null) h = achou; if (degraus.size > 12000) degraus.clear(); degraus.set(k, h); } return h; };
     // as beiras d'água da sala: de onde ele alcança a água sem entrar nela. Procura aos pouquinhos (0,6 ms por quadro), uma vez por sala
     const beiras = new Map<number, Beira[]>(), procuras = new Map<number, Generator<void>>(), beirasDaSala = () => beiras.get(aquiE) ?? [];
     const procurar = () => { const i = aquiE; if (!vidasDe.has(i) || !salas[i]) return; let q = procuras.get(i); if (!q) { const l: Beira[] = []; beiras.set(i, l); procuras.set(i, (q = acharBeiras(salas[i].g, l))); } const t0 = performance.now(); while (performance.now() - t0 < 0.6 && !q.next().done); };
@@ -1368,11 +1371,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       const corredorDe = (k: number) => (salas[k]?.g.visible ? corredores.find((c) => c.para === k) ?? { fora: undefined } : undefined);
       if (est !== "noturna") { const raioV = new THREE.Raycaster(), passa = (a: THREE.Vector3, b: THREE.Vector3) => { const A = g.localToWorld(a.clone()), d = g.localToWorld(b.clone()).sub(A); raioV.far = d.length(); raioV.set(A, d.normalize()); return !raioV.intersectObject(g, true).some(({ object: o }) => o.visible && (o as THREE.Mesh).isMesh && ![(o as THREE.Mesh).material].flat().every((m) => m.blending === THREE.AdditiveBlending)); }; g.updateWorldMatrix(true, true);
         r.vaos = vaosDe(aberturasDe(est, L, C), r.livre, (x, z) => altura(x, z) ?? 0, passa); r.alto = materia === "tributario" ? 4.6 : materia === "civil" ? 3.4 : Math.min(3.1, r.teto); r.teto = Math.max(r.teto, r.alto); (((window as unknown as { __vaos?: unknown[] }).__vaos ??= []).push({ est, vaos: r.vaos, g })); /* só para testes */ } // as aberturas para fora (src/aberturas.ts)
-      const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, [...quemMora(materia, est, i, aguas.length > 0), ...(r.vaos?.length ? visitas(i) : [])], luz, i + 1));
+      const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, [...quemMora(materia, est, i, aguas.length > 0), ...(r.vaos?.length ? visitas(materia, i) : [])], luz, i + 1));
       const bd = BANDO[est]; if (bd) anda.push(await porBando(g, V().set(0, 0, -C / 2), bd[0], bd[1], new THREE.Color(...(est === "oceano" ? [1.2, 1.2, 1.22] : [0.3, 0.3, 0.34]) as [number, number, number]), i + 1));
       if (VIDRO_DO_CANION[est]) anda.push(await bandoDaJanela(g, C, VIDRO_DO_CANION[est], i + 1));
       if (est === "jardim") entram(await povoarJardim(g, L / 2 + 0.35, eixoDoJardim(C), C)); };
-    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), montarFora(i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g), montarPeixes(salas[i].g)]).then((x) => habitar(i).catch((e) => console.error("bichos", e)).then(() => x)))); } return p; };
+    const encher = (i: number) => { let p = chegadas.get(i); if (!p) { const arv = lista.current[i]?.arvore; chegadas.set(i, (p = Promise.all([montarNogueira(i), carregarObras(salas[i], i), montarFora(i), arv ? plantarArvore(salas[i], arv) : null, montarLeoes(salas[i].g), montarColunas(salas[i].g), montarFontes(salas[i].g), montarFigura(salas[i].g), montarPeixes(salas[i].g)]).then((x) => { if (salas[i].est === "jardim") salas[i].g.traverse((o) => { const e = o as THREE.InstancedMesh; if (e.isMesh && (e.geometry.index?.count ?? 0) * (e.isInstancedMesh ? e.count : 1) > 24_000) semReflexo.push(e); }); return x; }).then((x) => habitar(i).catch((e) => console.error("bichos", e)).then(() => x)))); } return p; };
     const fotos = new Map<string, Promise<HTMLImageElement | null>>(), prontas = new WeakSet<THREE.Texture>();
     const carregarFoto = async (t: THREE.Texture) => { // baixa e descomprime fora da vez do desenho
       const url = t.userData.url as string | undefined;
@@ -1673,13 +1676,17 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const vigia = window.setInterval(() => { if (mandando || Date.now() < esperaAte || !parado(5000)) return; mandando = true;
       mandarAoCelular().catch((e) => { if ((e as Error).message !== "fechou") { console.warn("celular", e); esperaAte = Date.now() + 600_000; } /* sem internet: tenta de novo em 10 min */ }).finally(() => { mandando = false; }); }, 4000);
     const pv = new THREE.Vector3();
+    let contados = 0, lentos = 0, nitidez = Math.min(devicePixelRatio, 2); const MENOR_NITIDEZ = Math.min(nitidez, 1);
     const passo = () => {
       quadro = requestAnimationFrame(passo);
       if (mudouTamanho) { mudouTamanho = false; ajustar(); }
       if (espiar) { const f = espiar; espiar = null; f(); }
       if (pausada.current || !aberta1) { son.pausa(); antes = performance.now(); return; }
       conta++;
-      const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000); antes = agora;
+      const agora = performance.now(), dt = Math.min(0.05, (agora - antes) / 1000);
+      // computador apertado: menos pontos na tela em vez de travar. Só desce com lentidão seguida (não por um tranco de carregamento) e nunca fica borrado
+      if (agora - antes < 200) { contados++; if (agora - antes > 23) lentos++; if (contados >= 90) { if (lentos > 60 && nitidez > MENOR_NITIDEZ) { nitidez = Math.max(MENOR_NITIDEZ, nitidez * 0.85); r.setPixelRatio(nitidez); } contados = lentos = 0; } }
+      antes = agora;
       const f = (teclas.has("w") ? 1 : 0) - (teclas.has("s") ? 1 : 0);
       const l = (teclas.has("d") ? 1 : 0) - (teclas.has("a") ? 1 : 0);
       yaw += ((teclas.has("arrowleft") ? 1 : 0) - (teclas.has("arrowright") ? 1 : 0)) * 1.6 * dt;

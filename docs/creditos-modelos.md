@@ -11,6 +11,7 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | bando | bird.glb | Blender Artist | CC-BY |
 | dodo | dodo__extinct_bird.glb | BlueMesh | CC-BY |
 | azul | animated_butterfly.glb | Artistic_side | CC-BY |
+| borboleta (12 asas pintadas, `asas/`) | 12_animated_butterflies.glb | bestgamekits | CC-BY |
 | monarca | butter_flying.glb | TPackard | CC-BY |
 | preta | orchard_swallowtail.glb | eb78 | CC-BY-SA |
 | urna-violeta | garden_urn.glb | Lyskilde | CC-BY |

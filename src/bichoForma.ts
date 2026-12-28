@@ -14,6 +14,9 @@ const baixar = async (nome: string): Promise<Forma> => {
 export const paradaDe = async (nome: string) => { const f = await formaDe(nome); if (!f.geo.hasAttribute("normal")) { const D = f.quadros.image.data as Int16Array, n = D.length / 4, P = f.geo.getAttribute("position"), N = new Float32Array(n * 3), v = new THREE.Vector3();
     for (let k = 0; k < n; k++) { P.setXYZ(k, D[k * 4] / 8192, D[k * 4 + 1] / 8192, D[k * 4 + 2] / 8192); const w = D[k * 4 + 3] + 32768; let x = ((w >> 8) / 255) * 2 - 1, y = ((w & 255) / 255) * 2 - 1; const z = 1 - Math.abs(x) - Math.abs(y); if (z < 0) [x, y] = [(1 - Math.abs(y)) * (x < 0 ? -1 : 1), (1 - Math.abs(x)) * (y < 0 ? -1 : 1)]; v.set(x, y, z).normalize().toArray(N, k * 3); }
     f.geo.setAttribute("normal", new THREE.BufferAttribute(N, 3)); f.quadros.dispose(); } return f; };
+/** As 12 borboletas de asa pintada (scripts/borboletas.py): uma malha só para todas; de cada uma só se baixa a pintura (20 KB). */
+export const ASAS = ["safira", "tartaruga", "limao", "almirante", "branca", "pavao", "aurora", "olhos", "cauda", "laranjinha", "creme", "dourada"] as const;
+const pintada = async (nome: string): Promise<Forma> => { const [f, img] = await Promise.all([formaDe("borboleta"), fetch(`/galerias/salas/bichos/asas/${nome}.webp`).then((r) => { if (!r.ok) throw new Error(`asas ${nome}: ${r.status}`); return r.blob(); }).then((b) => createImageBitmap(b, { premultiplyAlpha: "none" }))]), foto = new THREE.Texture(img); foto.flipY = false; foto.colorSpace = THREE.SRGBColorSpace; foto.anisotropy = 4; foto.needsUpdate = true; return { ...f, foto }; };
 /** Baixa cada espécie uma vez só. */
 export const formaDe = (nome: string) => { let p = prontas.get(nome); if (!p) { p = baixar(nome); prontas.set(nome, p); p.catch(() => prontas.delete(nome)); } return p; };
 /** Material: mistura dois quadros (x, y: linhas da foto dos quadros; z: quanto) e, na troca de jeito, mais dois. luz: cor da luz do lugar. */
@@ -27,3 +30,5 @@ void main(){ vec4 q = texture2D(foto, vU); if (q.a < 0.45) discard; vec3 n = nor
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
 }` });
+const pintadas = new Map<string, Promise<Forma>>();
+export const asaDe = (nome: string) => { let p = pintadas.get(nome); if (!p) { p = pintada(nome); pintadas.set(nome, p); p.catch(() => pintadas.delete(nome)); } return p; };
