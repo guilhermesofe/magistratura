@@ -747,3 +747,4 @@ Uso pessoal de estudo.
 ## Escada: esforço do corpo (28/12)
 - Em `companheiro.ts` (variável `esf`): na escada, cachorros e gatos (quatro patas, sem os saltadores e a ave) ganham (1) balanço do peito maior, (2) sobe-e-desce do corpo no ritmo da passada (sobe no impulso das patas de trás, desce ao pousar) e (3) ao descer, o peito afunda e a garupa segura o peso. Já existiam: pata por degrau, inclinação do corpo, cabeça para cima/baixo e rabo de contrapeso.
 - Não mexi na velocidade na escada (os testes de acompanhar o dono dependem dela) nem no pulo de degrau do gato.
+- Piso: no .bicho dos cachorros novos, andar/trote/galope foram erguidos para a altura mínima ser 0 (o galope do labrador descia 2 cm abaixo do chão). Conferido: todos os trechos dos dois cachorros e dos gatos têm altura mínima ≥ −0,003 (comprimentos de corpo).
