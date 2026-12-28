@@ -36,7 +36,8 @@ import { curvaPeloAr, ehBalao, mesmaPonta, type Ponta, type PontaNoMundo, type S
 import { DA_SALA, type Categoria, chaveDaEsfera, esferasDaSala, type EsferaSolta, type EsferasPorSala } from "../esferasSoltas";
 import { PainelDaEsfera } from "./PainelDaEsfera";
 import { porBando, porBichos, porUrna, type Pouso, type Recanto, type Vivos } from "../bichos";
-import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, vasoDaSala, type Materia } from "../habitantes";
+import { aberturasDe, vaosDe } from "../aberturas";
+import { bandoDaJanela, povoarCanion, VIDRO_DO_CANION, cantosLivres, luzDosBichos, povoarJardim, pousosNoChao, quemMora, visitas, vasoDaSala, type Materia } from "../habitantes";
 import { aguaLivre, LAGOS, lagosDe, PASSO, porPatos, type Lago as Lago_ } from "../patos";
 import { apoioFirme, bichoDe, DODO, escolherPet, type Pet, PETS, petEscolhido, type Terreno, porCompanheiro, SENTADINHO, type Amiguinho, type Beira, type Companheiro, type Poleiro } from "../companheiro";
 import { eixoDoJardim } from "../jardimClassico";
@@ -762,7 +763,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const ceu = new THREE.Mesh(new THREE.PlaneGeometry(CL, C), vistaCeu);
         ceu.rotation.x = Math.PI / 2; ceu.position.set(0, ALT + PO, -C / 2); g.add(ceu);
       }
-      if (est !== "noturna" && est !== "shed" && est !== "zenital" && est !== "oculo" && est !== "onda" && !forma) bx(L, 0.1, C, 0, ALT + SANCA_ALT + 0.05, -C / 2, est === "vidro" ? new THREE.MeshStandardMaterial({ color: K(0xa8a39b, 0xd9cfbd), roughness: 0.95, emissive: K(0x504c46, 0x7d7465) }) : est !== "sanca" && est !== "claraboia" ? new THREE.MeshStandardMaterial({ color: K(0xe4e6e8, 0xece6da), emissive: K(0x9a9c9e, 0xb8b1a3), roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
+      if (est !== "noturna" && est !== "shed" && est !== "zenital" && est !== "oculo" && est !== "onda" && !forma) for (const [w, x] of est === "claraboia" ? [[L / 2 - 1.36, -(L / 4 + 0.68)], [L / 2 - 1.36, L / 4 + 0.68]] : [[L, 0]]) /* na claraboia, o poço fica livre até o céu */ bx(w, 0.1, C, x, ALT + SANCA_ALT + 0.05, -C / 2, est === "vidro" ? new THREE.MeshStandardMaterial({ color: K(0xa8a39b, 0xd9cfbd), roughness: 0.95, emissive: K(0x504c46, 0x7d7465) }) : est !== "sanca" && est !== "claraboia" ? new THREE.MeshStandardMaterial({ color: K(0xe4e6e8, 0xece6da), emissive: K(0x9a9c9e, 0xb8b1a3), roughness: 0.9 }) : tetoM); // fundo da sanca (na lisa: teto branco)
       const H = ALT + SANCA_ALT;
       if (!forma) { // salas de planta própria (Empresarial) fazem as paredes delas
       // parede direita inteira; esquerda com vão (se houver)
@@ -1342,6 +1343,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const canionVivo: { g: THREE.Group; f: Vivos["anda"] }[] = [];
     /** Pássaros, borboletas e vasos da sala i: só depois das obras, para não pousar nem pôr vaso na frente delas. */
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
+    (window as unknown as { __vidas?: unknown }).__vidas = vidasDe; /* só para testes */
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
     const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda); lagosDe(est).forEach((l, k) => soltarPatos(i, l, k + 1));
       const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
@@ -1364,7 +1366,9 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (i + 1 < lista.current.length) { if (sa.esc?.fundo) r.porta = { dentro: V().set(0, 1.9, -C + ESCADA.RUN + 0.7), fora: V().set(0, 0.2, -C - 0.6), aberta: () => !!corredorDe(i + 1) }; else if (pe !== null) { const s = propria ? (saidaPropria(est) as { y: number; x?: number; rumo?: number }) : { y: 0 } as { y: number; x?: number; rumo?: number }, a = s.rumo ?? Math.PI / 2, x = s.x ?? -L / 2 - 0.1, em = (d: number, h: number) => V().set(x - Math.sin(a) * d, s.y + h, pe - Math.cos(a) * d);
         r.porta = { dentro: em(-1.1, 1.9), fora: em(1.9, 1.75), aberta: () => { const c = corredorDe(i + 1); return !!c && (!c.fora || c.fora.a > 0.8); } }; } }
       const corredorDe = (k: number) => (salas[k]?.g.visible ? corredores.find((c) => c.para === k) ?? { fora: undefined } : undefined);
-      const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, quemMora(materia, est, i, aguas.length > 0), luz, i + 1));
+      if (est !== "noturna") { const raioV = new THREE.Raycaster(), passa = (a: THREE.Vector3, b: THREE.Vector3) => { const A = g.localToWorld(a.clone()), d = g.localToWorld(b.clone()).sub(A); raioV.far = d.length(); raioV.set(A, d.normalize()); return !raioV.intersectObject(g, true).some(({ object: o }) => o.visible && (o as THREE.Mesh).isMesh && ![(o as THREE.Mesh).material].flat().every((m) => m.blending === THREE.AdditiveBlending)); }; g.updateWorldMatrix(true, true);
+        r.vaos = vaosDe(aberturasDe(est, L, C), r.livre, (x, z) => altura(x, z) ?? 0, passa); r.alto = materia === "tributario" ? 4.6 : materia === "civil" ? 3.4 : Math.min(3.1, r.teto); r.teto = Math.max(r.teto, r.alto); (((window as unknown as { __vaos?: unknown[] }).__vaos ??= []).push({ est, vaos: r.vaos, g })); /* só para testes */ } // as aberturas para fora (src/aberturas.ts)
+      const entram = (x: Vivos) => { anda.push(x.anda); vidasDe.set(i, [...(vidasDe.get(i) ?? []), ...x.vidas]); }; if (dentroDe.length) entram(await porBichos(g, r, [...quemMora(materia, est, i, aguas.length > 0), ...(r.vaos?.length ? visitas(i) : [])], luz, i + 1));
       const bd = BANDO[est]; if (bd) anda.push(await porBando(g, V().set(0, 0, -C / 2), bd[0], bd[1], new THREE.Color(...(est === "oceano" ? [1.2, 1.2, 1.22] : [0.3, 0.3, 0.34]) as [number, number, number]), i + 1));
       if (VIDRO_DO_CANION[est]) anda.push(await bandoDaJanela(g, C, VIDRO_DO_CANION[est], i + 1));
       if (est === "jardim") entram(await povoarJardim(g, L / 2 + 0.35, eixoDoJardim(C), C)); };

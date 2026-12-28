@@ -81,7 +81,7 @@ export function planta(f: FormaSala): P[] {
 }
 
 /** Claraboia de cada sala (contorno do vidro no forro). */
-function claraboia(f: FormaSala): { furo: P[]; barras: [P, P][]; poco: number } {
+export function claraboia(f: FormaSala): { furo: P[]; barras: [P, P][]; poco: number } {
   const { L, C } = MEDIDAS_FORMA[f];
   const corta = (furo: P[], z: number): [P, P] | null => { const xs: number[] = []; furo.forEach((a, i) => { const b = furo[(i + 1) % furo.length];
     if ((a[1] - z) * (b[1] - z) < 0) xs.push(a[0] + ((z - a[1]) / (b[1] - a[1])) * (b[0] - a[0])); }); xs.sort((p, q) => p - q);

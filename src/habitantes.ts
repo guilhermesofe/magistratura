@@ -12,6 +12,8 @@ export function quemMora(m: Materia, est: string, i: number, agua: boolean): Esp
   if (m === "constitucional") return agua ? ["martim", b] : [b, "pisco"];
   return i % 2 || m === "tributario" ? [b, "pisco"] : [b];
 }
+/** Sala aberta para fora recebe mais gente: duas borboletas e um passarinho que entram e saem (usuário, 28/12). */
+export const visitas = (i: number): Especie[] => [BORBOLETAS[(i + 2) % 3], "pisco", BORBOLETAS[i % 3]];
 export const luzDosBichos = (m: Materia, est: string) => new THREE.Color(...(est === "noturna" ? [0.5, 0.55, 0.68] : est === "crepusculo" ? [0.95, 0.72, 0.54] : est === "nichosluz" ? [0.85, 0.76, 0.66] : m === "administrativo" ? [1.02, 0.93, 0.82] : [1.12, 1.08, 1.02]) as [number, number, number]);
 /** Cores das rosas (usuário, 27/12: "cores diferentes destas rosas e texturas diferentes desses vasos"). */
 export const ROSAS = { vermelha: "#c41018", branca: "#f4eee0", cha: "#efc08a", rosa: "#ee8fa6", amarela: "#f0b428", vinho: "#6e0a26", coral: "#f0603c", lilas: "#a878cc", violeta: "#5a34b4", azul: "#3c62c8" };

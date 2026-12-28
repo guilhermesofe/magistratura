@@ -6,6 +6,9 @@ import { Vida, type Especie, type Pouso, type Recanto } from "./bichos";
 import { pisoDeFora, sobeAte, ANDAR } from "./escadaNaRocha";
 import { pousosDaVaranda, cantosLivres, quemMora, vasoDaSala, type Materia } from "./habitantes";
 // sala de 8 × 20 com uma parede no meio (vão de 2 m no centro)
+import { aberturasDe, vaosDe } from "./aberturas";
+import { MEDIDAS_TRIBUTARIO, SALAS_TRIBUTARIO } from "./salasTributario";
+import { FORMAS, MEDIDAS_FORMA } from "./salasForma";
 const livre = (x: number, z: number, m = 0.25) => Math.abs(x) < 4 - m && z < -m && z > -20 + m && !(Math.abs(z + 10) < 0.2 + m && Math.abs(x) > 1);
 const pousos: Pouso[] = [[-2, -3, "flor"], [2, -6, "chao"], [0, -8, "alto"], [0, -12, "chao"], [-3, -17, "flor"], [2, -15, "agua"]].map(([x, z, t]) => ({ x: x as number, y: t === "flor" ? 1 : 0, z: z as number, t: t as Pouso["t"] }));
 const base: Recanto = { pousos, livre: (x, z) => livre(x, z, 0.1), teto: 3, chao: () => 0 };
@@ -24,4 +27,12 @@ describe("pássaros e borboletas", () => {
     for (const [m, l] of [["administrativo", SALAS_ADMINISTRATIVO], ["constitucional", Array(20).fill("x")], ["empresarial", Array(9).fill("x")], ["tributario", Array(10).fill("x")]] as [Materia, string[]][]) { const v = c(m, l); expect(v.length).toBe(l.length); expect(new Set(v).size).toBe(v.length); } });
   it("vaso fica no canto, longe das obras", () => { const c = cantosLivres(-4, 4, -20, 0, livre, [{ x: -3.5, z: -3, r: 1 }, { x: 0, z: 0, r: 2.2 }]); expect(c.length).toBe(2); for (const q of c) { expect(livre(q.x, q.z, 0.4)).toBe(true); expect(Math.hypot(q.x + 3.5, q.z + 3)).toBeGreaterThan(1); } });
   it("cânion: pousa-se no piso de verdade da varanda, nos dois andares", () => { expect(sobeAte(2)).toBe(true); for (const y of [0, ANDAR]) for (const q of pousosDaVaranda(y)) if (q.t === "chao") expect(pisoDeFora(q.x, q.z, q.y)).toBe(y); });
+  it("aberturas para fora: entram e saem pelo teto e pela parede, sempre por dentro do vão, e voam alto e baixo", () => {
+    const teto = aberturasDe("zenital", 8, 20), parede = aberturasDe("janelas", 8, 20), vaos = [...vaosDe(teto, base.livre, () => 0), ...vaosDe(parede, base.livre, () => 0)]; expect(vaos.length).toBeGreaterThan(6);
+    let sobe = 0, lado = 0, entrou = 0, alto = 0, baixo = 9; const o = new THREE.Vector3(2, 1.6, -16), ruins: unknown[] = [];
+    for (const e of ["pisco", "azul", "monarca", "beija"] as Especie[]) for (let s = 1; s < 7; s++) vive(e, { ...base, vaos, alto: 3 }, s, o, 240, (v, a) => { const { x, y, z } = v.p; if (a === "fora" && v.estado === "voa") entrou++; if (v.estado === "fora") { if (a !== "fora") y > 4.8 ? sobe++ : lado++; return; }
+      if (y > 4.3 && !(teto[0].t === "teto" && Math.abs(x) < 1.75 && Math.abs(z + 10) < 1.75) || Math.abs(x) > 4.05 && Math.abs(x) < 4.6 && !(parede as { z: number }[]).some((w) => Math.hypot(z - w.z, y - 2.1) < 0.8)) ruins.push([e, s, x, y, z]); if (v.estado === "voa" && y < 3.1) { alto = Math.max(alto, y); baixo = Math.min(baixo, y); } });
+    expect(ruins.slice(0, 3)).toEqual([]); expect(sobe).toBeGreaterThan(3); expect(lado).toBeGreaterThan(3); expect(entrou).toBeGreaterThan(8); expect(alto).toBeGreaterThan(2.6); expect(baixo).toBeLessThan(0.6); });
+  it("toda sala de Tributário tem por onde entrar; vidro nunca é passagem", () => { for (const e of SALAS_TRIBUTARIO) { const { L, C } = MEDIDAS_TRIBUTARIO[e]; expect(vaosDe(aberturasDe(e, L, C), () => true, () => 0).length).toBeGreaterThan(0); }
+    for (const f of FORMAS) if (f !== "crescente") expect(vaosDe(aberturasDe(f, MEDIDAS_FORMA[f].L, MEDIDAS_FORMA[f].C), () => true, () => 0).length).toBeGreaterThan(0); for (const e of ["vidro", "noturna", "shed", "sanca", "crescente"]) expect(aberturasDe(e, 8, 20)).toEqual([]); });
 });
