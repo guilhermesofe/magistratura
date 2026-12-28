@@ -759,3 +759,4 @@ Uso pessoal de estudo.
 - As quatro patas do laranja, no passo, viravam palito com gancho ao levantar. `scripts/gato-andar-do-preto.py PRETO-p.blend LARANJA-p.blend SAIDA.blend` copia o desenho das pernas do preto (ação `passo2`), com a altura acertada para nada descer do chão (mínimo +0,001). Converter com `anda=passo2:0:24:1`; trote e galope do laranja continuam os velhos.
 - `passo` do laranjinha: 0,457 → 0,571 (medido no clipe novo). `scripts/gato-tornozelo.py` foi um teste que não resolveu; fica só de registro.
 - Os clipes de escada (`sobe`/`desce`, scripts/escada-gato.py) seguem fora do modelo; refazer sobre o andar novo.
+- Correção (28/12): o lado (x) das patas fica como era no laranja; só o movimento para frente e para cima vem do preto (antes as patas de trás saíam todas para o mesmo lado, vistas por trás). Andar: altura mínima 0.

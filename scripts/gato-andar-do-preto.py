@@ -48,7 +48,8 @@ for f in range(25):
     a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]; cena.frame_set(f); bpy.context.view_layer.update()
     for k in CH:
         h = onde(H[k][0]); P = amostra(k, f / 25 + off[k]); s = Lo[k]; z = V((0, 0, ZN[k]))
-        j1, j2, j3, dedo = [h + V(p) * s + z for p in P]
+        lat = [onde(H[k][i + 1]).x - h.x for i in range(4)]   # o LADO (x) fica como era no laranja: o do preto, de corpo mais largo, jogava as patas para o mesmo lado
+        j1, j2, j3, dedo = [V((h.x + lat[i], h.y + P[i][1] * s, h.z + P[i][2] * s)) + z for i in range(4)]
         mira(H[k][0], H[k][1], j1); mira(H[k][1], H[k][2], j2); mira(H[k][2], H[k][3], j3)
         mira(H[k][3], H[k][4], j3 + (dedo - j3).normalized() * (onde(H[k][4]) - onde(H[k][3])).length)
     a.animation_data.action = ac
