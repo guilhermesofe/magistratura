@@ -753,3 +753,4 @@ Uso pessoal de estudo.
 - `scripts/escada-gato.py ENTRADA-p.blend SAIDA.blend`: parte do `passo` (mesmos 25 quadros), mexe no corpo (sobe: garupa afunda e patas de trás dobram; desce: peito afunda, patas da frente esticam, cabeça baixa) e refaz as pernas com as patas no mesmo lugar. Converter com `sobe=sobe:0:24:1 desce=desce:0:24:1`.
 - App: trechos `sobe`/`desce` em `bichoForma.ts`; em `companheiro.ts` o andar se mistura com o clipe conforme a inclinação da escada.
 - Só o gato laranja por enquanto. Falta: gato preto, cachorros. Altura mínima dos clipes: −0,001 (ok). Subida ainda não conferida em foto na escada.
+- Revertido: o laranjinha.bicho voltou à versão sem `sobe`/`desce` (as patas saíram esticadas e deslocadas no app). O código do app e scripts/escada-gato.py ficam, inertes, para refazer o clipe com as patas certas.
