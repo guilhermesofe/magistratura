@@ -91,13 +91,13 @@ export class Jardineiro {
   musgoEm(x: number, z: number) { return Math.max(-1e9, ...this.terra.map((h) => h(x, z))); }
   /** Dentro de uma ilha a samambaia nasce sempre do musgo: na altura dele, ou num montinho só dela onde haveria água. */
   samambaia([x, y, z]: V3, R: number, n = 13) { this.ocupa(x, z, R * 0.42);
-    if (this.ilha) { const e = naBorda(this.ilha, x, -z), r = Math.min(0.62, 0.2 + R * 0.24); if (this.musgoEm(x, z) < this.nivel + 0.07) this.monte([x, this.nivel, z], r, r * this.r(0.8, 1.1), 0.12 + R * 0.05, 18, 5); y = Math.max(this.nivel, Math.min(this.musgoEm(x, z), this.nivel + 0.02 + e.d * 0.9)) - 0.045; }
+    if (this.ilha) { const e = naBorda(this.ilha, x, -z), r = Math.min(0.62, 0.2 + R * 0.24); if (this.musgoEm(x, z) < this.nivel + 0.07) this.monte([x, this.nivel, z], r, r * this.r(0.8, 1.1), 0.12 + R * 0.05, 18, 5); y = Math.max(this.nivel, Math.min(this.musgoEm(x, z), this.nivel + 0.02 + e.d * 0.9)) - 0.07; }
     this.frondes(x, y, z, R, n); }
-  private frondes(x: number, y: number, z: number, R: number, n: number, m = 4) {
+  private frondes(x: number, y: number, z: number, R: number, n: number, m = 7) {
     for (let i = 0; i < n; i++) { const b = i * 2.4 + this.r(-0.3, 0.3), L = R * this.r(0.75, 1.1), up = this.r(0.55, 1.05), d = new THREE.Vector3(Math.cos(b), 0, Math.sin(b)), s = new THREE.Vector3(-d.z, 0, d.x).multiplyScalar(L * 0.161), l = this.r(0.72, 1.1), a = this.planta;
       const em = (t: number) => new THREE.Vector3(x, y, z).addScaledVector(d, L * t).add(new THREE.Vector3(0, L * (up * t * 1.25 - t * t * up * 1.05), 0)); // a folha se dobra em arco
       const [x0, x1, z0, z1] = this.cerca, fim = em(1); if (fim.x < x0 || fim.x > x1 || fim.z < z0 || fim.z > z1) continue;
-      for (let k = 0; k < m; k++) { const A = em(k / m), B = em((k + 1) / m), q = [A.clone().sub(s), A.clone().add(s), B.clone().add(s), B.clone().sub(s)]; for (const j of [0, 1, 2, 0, 2, 3]) { const t = (k + (j > 1 ? 1 : 0)) / m; a.p.push(...q[j].toArray()); a.u.push(j === 1 || j === 2 ? 0.352 : 0.148, 0.003 + 0.494 * t); const c = l * (0.8 + 0.75 * t); a.c.push(c, c, c); } } }
+      for (let k = 0; k < m; k++) { const A = em(k / m), B = em((k + 1) / m), q = [A.clone().sub(s), A.clone().add(s), B.clone().add(s), B.clone().sub(s)]; for (const j of [0, 1, 2, 0, 2, 3]) { const t = (k + (j > 1 ? 1 : 0)) / m; a.p.push(...q[j].toArray()); a.u.push(j === 1 || j === 2 ? 0.352 : 0.148, 0.003 + 0.494 * t); const c = l * (0.8 + 0.75 * t) * (0.45 + 0.55 * Math.min(1, t * 5)); /* a raiz fica na sombra */ a.c.push(c, c, c); } } }
   }
   pes: Pe[] = []; private cheio: P3[] = []; /** lugar tomado: ali não nasce moita */ ocupa(x: number, z: number, r: number) { this.cheio.push([x, z, r]); }
   private livre(x: number, z: number, r: number) { return this.cheio.every(([a, b, q]) => Math.hypot(x - a, z - b) > q + r); }
@@ -150,15 +150,16 @@ export class Jardineiro {
       if (falta) continue; const lado = pts[6].clone().sub(pts[0]).setY(0).normalize(), s = new THREE.Vector3(-lado.z, 0, lado.x).multiplyScalar(larg);
       for (let k = 0; k < 6; k++) { const A = pts[k], B = pts[k + 1]; this.retalho([A.clone().sub(s), A.clone().add(s), B.clone().add(s), B.clone().sub(s)], [0.357, 0.497 - (0.494 * k) / 6, 0.499, 0.497 - (0.494 * (k + 1)) / 6], l * (k ? 1 : 0.7)); } } }
   montar(g: THREE.Object3D, mats: Record<string, unknown>) { this.forrar();
+    { const { p, c } = this.musgo; for (let k = 0; k < p.length; k += 3) { let s = 1; for (const [x, z, r] of this.cheio) { const d2 = (p[k] - x) ** 2 + (p[k + 2] - z) ** 2, q = r * r * 0.5; if (d2 < q * 5) s = Math.min(s, 1 - 0.5 * Math.exp(-d2 / q)); } c[k] *= s; c[k + 1] *= s; c[k + 2] *= s; } } // sombra na terra em volta de cada raiz
     if (this.pes.length) { const m = new THREE.Group(); void plantarPes(m, this.pes, sorteio(this.pes.length * 7 + 3), this.terraEm).then(() => g.add(m)); g.userData.mudas = m.userData.mudas; }
     if (this.rochas.length) { const l = this.rochas, m = new THREE.Group(), verde = (mats.musgo as THREE.MeshBasicMaterial | undefined)?.map ?? null, planta = (q: THREE.Object3D) => void plantarRochas(q, l, verde); g.add(m); planta(m); g.userData.rochasEm = (q: THREE.Object3D) => void plantarRochas(q, l.filter((r) => r.e[0] === "r"), verde); /* o espelho d'água planta as mesmas */ g.userData.rochas = this.rochas.reduce((s, r) => s + ROCHAS[r.e].tri, 0); }
     for (const [nome, a] of [["planta", this.planta], ["pedraDoJardim", this.pedra], ["musgo", this.musgo]] as const) { if (!a.p.length) continue; const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.Float32BufferAttribute(a.p, 3)); geo.setAttribute("uv", new THREE.Float32BufferAttribute(a.u, 2)); geo.setAttribute("color", new THREE.Float32BufferAttribute(a.c, 3)); if ("n" in a) geo.setAttribute("lado", new THREE.Float32BufferAttribute(a.n, 3)); const m = new THREE.Mesh(geo, mats[nome] as THREE.Material); m.name = `jardim-${nome}`; g.add(m); }
   }
 }
 /** O cartão de folhas visto quase de lado vira uma risca de pontinhos soltos: ali ele se desfaz (só as folhas da árvore, canto de cima, à direita, do desenho). E a brisa: folha e ramo se mexem de leve; tronco e folha caída, não. */
-export function folhaDeLado(m: THREE.MeshBasicMaterial) {
+export function folhaDeLado(m: THREE.MeshBasicMaterial) { m.alphaToCoverage = true; // borda da folha macia, sem escadinha
   m.onBeforeCompile = (s) => { s.uniforms.vento = VENTO; s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nuniform float vento; varying vec3 vDaVista;").replace("#include <begin_vertex>", "#include <begin_vertex>\nif (!(uv.x > 0.5 && uv.y < 0.5) && !(uv.x < 0.145 && uv.y < 0.5)) { float q = uv.y < 0.5 ? (uv.x > 0.353 ? 0.2 : uv.y * 2.0) : 1.0; transformed += q * vec3(0.014, 0.006, 0.011) * sin(vento * vec3(1.3, 1.9, 1.1) + position.zxy * vec3(1.7, 2.3, 1.9)); }").replace("#include <project_vertex>", "#include <project_vertex>\nvDaVista = mvPosition.xyz;");
-    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vDaVista;").replace("#include <alphatest_fragment>", "if (vMapUv.x > 0.5 && vMapUv.y > 0.5) diffuseColor.a *= smoothstep(0.1, 0.32, abs(dot(normalize(cross(dFdx(vDaVista), dFdy(vDaVista))), normalize(vDaVista))));\n#include <alphatest_fragment>"); }; m.customProgramCacheKey = () => "folhaDeLado2"; return m;
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec3 vDaVista;").replace("#include <alphatest_fragment>", "if (vMapUv.x > 0.5 && vMapUv.y > 0.5) diffuseColor.a *= smoothstep(0.1, 0.32, abs(dot(normalize(cross(dFdx(vDaVista), dFdy(vDaVista))), normalize(vDaVista))));\ndiffuseColor.a = clamp((diffuseColor.a - 0.5) / max(fwidth(diffuseColor.a), 1e-4) + 0.5, 0.0, 1.0);\n#include <alphatest_fragment>"); }; m.customProgramCacheKey = () => "folhaDeLado2"; return m;
 }
 /** O chão do jardim: terra úmida com casca e gravetos, e o musgo em manchas de beirada irregular por cima. */
 export function terraComMusgo(m: THREE.MeshBasicMaterial, terra: THREE.Texture) {

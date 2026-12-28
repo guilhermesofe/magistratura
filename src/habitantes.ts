@@ -31,7 +31,7 @@ const CORES: Partial<Record<Materia, Cor[][]>> = { constitucional: [["rosa"], ["
 /** O vaso da sala: urna de rosas nas clássicas e brancas; a de pedra, com flores do campo, no concreto. Civil já tem jardim dentro. Pedra e flor mudam a cada sala. */
 export function vasoDaSala(m: Materia, est: string, i: number): Arranjo | null {
   if (m === "civil" || est === "noturna") return null; const [pedra, cor] = NA_MADEIRA[est] ?? [PEDRAS[m]![i % PEDRAS[m]!.length], CORES[m]![i % CORES[m]!.length]];
-  return m === "tributario" ? { nome: "urna-violeta", h: 1.35, pedra: PEDRA[pedra], flores: cor.map((c) => ROSAS[c]) } : { nome: "urna-rosas", h: 1.02, pedra: PEDRA[pedra], flores: cor.map((c) => ROSAS[c]) }; }
+  return m === "tributario" ? { nome: "urna-campo", h: 1.35, pedra: PEDRA[pedra], flores: cor.map((c) => ROSAS[c]) } : { nome: "urna-rosas", h: 1.02, pedra: PEDRA[pedra], flores: cor.map((c) => ROSAS[c]) }; }
 /** Até dois cantos livres para vaso: rente à parede, longe das obras, das portas e um do outro. ocupado: onde ninguém pode pôr nada na frente. */
 export function cantosLivres(x0: number, x1: number, z0: number, z1: number, livre: (x: number, z: number, m: number) => boolean, ocupado: { x: number; z: number; r: number }[], /** a sala sem contar o que está no chão dela */ dentro = livre, plano: (x: number, z: number) => boolean = () => true, quantos = 2) {
   const l: { x: number; z: number; n: number }[] = []; for (let x = x0; x <= x1; x += 0.2) for (let z = z0; z <= z1; z += 0.2) { if (!livre(x, z, 0.42)) continue; const g = [0, 1, 2, 3, 4, 5, 6, 7].filter((k) => !dentro(x + Math.cos((k * Math.PI) / 4) * 0.85, z + Math.sin((k * Math.PI) / 4) * 0.85, 0.05)).length; if (g < 3 || !plano(x, z)) continue; // rente à parede

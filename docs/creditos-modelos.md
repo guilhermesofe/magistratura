@@ -14,7 +14,8 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | borboleta (12 asas pintadas, `asas/`) | 12_animated_butterflies.glb | bestgamekits | CC-BY |
 | monarca | butter_flying.glb | TPackard | CC-BY |
 | preta | orchard_swallowtail.glb | eb78 | CC-BY-SA |
-| urna-violeta | garden_urn.glb | Lyskilde | CC-BY |
+| urna-campo (só a pedra) | garden_urn.glb | Lyskilde | CC-BY |
+| nigela, astrancia, espora, espiga, eucalipto | flowers.glb ("Flowers") | rahumbarger27 | CC-BY |
 | roseira | rose_bush.glb | RosticOstafi | CC-BY |
 | roseira-rosa | sm__rose_bush_cao.glb | Chi.Cao | CC-BY-NC |
 | lavanda | flower.glb | PropShop™ | CC-BY |

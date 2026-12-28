@@ -22,7 +22,7 @@ export interface SalaNova {
   /** os veios do travertino seguem de uma pedra para a outra (paredes mais uniformes) */
   veioCorrido?: boolean;
   /** tem janela para o cânion: para que lado ela olha (rad), a altura do meio dela (m) e quanto a vista se abre por metro de vidro */
-  janela?: { olha: number; meio: number; abre: [number, number] };
+  janela?: { olha: number; meio: number; abre: [number, number]; /** janela na parede do lado direito: o z do meio dela */ z?: number };
   /** água da sala (canaletas, espelhos): material feito com as fotos do usuário */
   agua?(paraSala: { value: THREE.Matrix4 }, seixo: THREE.Texture, ceu: THREE.Texture, ondas: THREE.Texture): THREE.ShaderMaterial;
   /** placas da ardósia de veios soltos: largura e altura */
@@ -83,12 +83,12 @@ export function janela(p: Pedreiro, x0: number, x1: number, y0: number, y1: numb
   for (let k = 0; k <= folhas; k++) { const x = x0 + ((x1 - x0) * k) / folhas; p.caixa("bronze", Math.max(x0, x - e), Math.min(x1, x + e), y0, y1, z + 0.02, z + 0.08); } for (const y of [y0, y1 - 2 * e]) p.caixa("bronze", x0, x1, y, y + 2 * e, z + 0.02, z + 0.08);
 }
 /** A vista das janelas: o cânion do rio, fotografado em volta inteira, 360 x 180 graus (horizonte.jpg, feito por scripts/horizonte-canion.html), e lido pela DIREÇÃO do olhar, como coisa muito longe. Não há nada fora da sala: não vaza na escada.  Na largura do vidro a vista se abre um pouco mais que a de verdade: de longe já se vê o rio. */
-export function vistaDoCanion(paraSala: { value: THREE.Matrix4 }, horizonte: THREE.Texture, { olha, meio, abre }: NonNullable<SalaNova["janela"]>) {
+export function vistaDoCanion(paraSala: { value: THREE.Matrix4 }, horizonte: THREE.Texture, { olha, meio, abre, z }: NonNullable<SalaNova["janela"]>) {
   const m = new THREE.ShaderMaterial({ uniforms: { paraSala, horizonte: { value: horizonte } },
     vertexShader: `uniform mat4 paraSala; varying vec3 olhar, vidro; void main() { vec4 w = modelMatrix * vec4(position, 1.0); vidro = (paraSala * w).xyz; olhar = mat3(paraSala) * (w.xyz - cameraPosition); gl_Position = projectionMatrix * viewMatrix * w; }`,
     fragmentShader: `uniform sampler2D horizonte; varying vec3 olhar, vidro;
 void main() { float t = olhar.y / max(length(olhar.xz), 1e-3) + (vidro.y - ${n3(meio)}) * ${n3(abre[1])};
-  float u = 0.5 + (atan(olhar.x, -olhar.z) + vidro.x * ${n3(abre[0])} + ${n3(olha)}) / 6.28319, v = 0.5 + atan(t) / 3.14159; vec3 c = textureGrad(horizonte, vec2(u, v), dFdx(vec2(u, v)) * 0.7, dFdy(vec2(u, v)) * 0.7).rgb;
+  float u = 0.5 + (atan(olhar.x, -olhar.z) + ${z === undefined ? "vidro.x" : `(vidro.z - ${n3(z)})`} * ${n3(abre[0])} + ${n3(olha)}) / 6.28319, v = 0.5 + atan(t) / 3.14159; vec3 c = textureGrad(horizonte, vec2(u, v), dFdx(vec2(u, v)) * 0.7, dFdy(vec2(u, v)) * 0.7).rgb;
   gl_FragColor = vec4(c, 1.0);
   #include <colorspace_fragment>
 }` });

@@ -58,7 +58,7 @@ void main() { float anda = (${f(X)} - p.x) / S.x, alto = p.y - 2.45 + anda * 0.0
 }` });
 }
 export const FENDA: SalaNova = {
-  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 1.26, veioCorrido: true, travertino: [2.4, 2.1, 0], raio,
+  L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 1.26, veioCorrido: true, travertino: [2.4, 2.1, 0], raio, janela: { olha: -0.8, meio: 1.6, abre: [0.16, 0.12], z: RZ }, // o rasgo é aberto: por ele se vê o cânion, com o sol que atravessa a fenda (usuário)
   piso(x, z, m = 0.42) {
     if (noVao(x, z, X, PORTA.z, m)) return 0;
     if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || perto(x, z, { x: 0, z: BL.z, w: 2 * BL.m, d: 2 * BL.m })) return null; return 0;
@@ -81,7 +81,7 @@ export const FENDA: SalaNova = {
     p.caixa("corten", -X + 0.1, -X + 0.15, PORTA.y + VAO.H + 0.04, PORTA.y + VAO.H + 0.2, PORTA.z - 1.2, PORTA.z + 3.1); // o trilho da porta de correr
     // direita: travertino, com o rasgo do sol
     const r0 = RZ + RASGO.m, r1 = RZ - RASGO.m, F = X + RASGO.fundo; trecho(p, "travertino", 1, X, 0, r0, 0, TETO, RASGO.fundo, undefined, 1); trecho(p, "travertino", 1, X, r1, -C, 0, TETO, RASGO.fundo, undefined, 4); fita(1, 0, r0); fita(1, r1, -C);
-    p.poly("travertino", [[F, 0, r0], [F, 0, r1], [F, TETO, r1], [F, TETO, r0]], [-1, 0, 0]); p.poly("claro", [[F - 0.01, RASGO.y0, r0], [F - 0.01, RASGO.y0, r1], [F - 0.01, RASGO.y1, r1], [F - 0.01, RASGO.y1, r0]], [-1, 0, 0]);
+    p.poly("travertino", [[F, 0, r0], [F, 0, r1], [F, TETO, r1], [F, TETO, r0]], [-1, 0, 0]); p.poly("vista", [[F - 0.01, RASGO.y0, r0], [F - 0.01, RASGO.y0, r1], [F - 0.01, RASGO.y1, r1], [F - 0.01, RASGO.y1, r0]], [-1, 0, 0]);
     p.caixa("tabuas", -X - 0.1, X + 0.1, 0, TETO, -C - 0.3, -C, 3); p.caixa("fita", -X, X, 0.004, 0.035, -C + 0.01, -C + 0.05);
     for (const z of [zb + m + 0.1, -4.2]) p.caixa("latao", -X, X, 0, 0.005, z - 0.026, z + 0.026); // o filete cruza a sala e liga os dois lados
     for (const s of [-1, 1]) p.caixa("latao", s > 0 ? m : -X, s > 0 ? X : -m, 0, 0.005, zb - 0.018, zb + 0.018); // e passa por baixo do bloco
