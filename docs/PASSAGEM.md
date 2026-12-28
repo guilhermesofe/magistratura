@@ -748,3 +748,8 @@ Uso pessoal de estudo.
 - Em `companheiro.ts` (variável `esf`): na escada, cachorros e gatos (quatro patas, sem os saltadores e a ave) ganham (1) balanço do peito maior, (2) sobe-e-desce do corpo no ritmo da passada (sobe no impulso das patas de trás, desce ao pousar) e (3) ao descer, o peito afunda e a garupa segura o peso. Já existiam: pata por degrau, inclinação do corpo, cabeça para cima/baixo e rabo de contrapeso.
 - Não mexi na velocidade na escada (os testes de acompanhar o dono dependem dela) nem no pulo de degrau do gato.
 - Piso: no .bicho dos cachorros novos, andar/trote/galope foram erguidos para a altura mínima ser 0 (o galope do labrador descia 2 cm abaixo do chão). Conferido: todos os trechos dos dois cachorros e dos gatos têm altura mínima ≥ −0,003 (comprimentos de corpo).
+
+## Escada: clipes `sobe` e `desce` do gato laranja (28/12)
+- `scripts/escada-gato.py ENTRADA-p.blend SAIDA.blend`: parte do `passo` (mesmos 25 quadros), mexe no corpo (sobe: garupa afunda e patas de trás dobram; desce: peito afunda, patas da frente esticam, cabeça baixa) e refaz as pernas com as patas no mesmo lugar. Converter com `sobe=sobe:0:24:1 desce=desce:0:24:1`.
+- App: trechos `sobe`/`desce` em `bichoForma.ts`; em `companheiro.ts` o andar se mistura com o clipe conforme a inclinação da escada.
+- Só o gato laranja por enquanto. Falta: gato preto, cachorros. Altura mínima dos clipes: −0,001 (ok). Subida ainda não conferida em foto na escada.
