@@ -11,15 +11,17 @@ def cadeia(B, l, t, preto):
     g, ns = CAD[t]; ns = list(ns)
     if preto and t == 'T': ns[4] = 'Toe'
     return [next(b for b in B if b.name.endswith(l + '_' + g + '_' + n) or (l + '_' + g + '_' + n + 'SHJnt') in b.name) for n in ns]
+RECUO = float(sys.argv[4]) if len(sys.argv) > 4 else 0.7   # quanto da passada para trás se mantém (a malha da coxa do laranja estica demais quando a perna vai toda para trás)
 CH = [(l, t) for t in 'TF' for l in 'lr']
 # 1. preto
 bpy.ops.wm.open_mainfile(filepath=pre); cena = bpy.context.scene; a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); M = a.matrix_world.copy(); B = a.pose.bones
 src = bpy.data.actions['passo']; a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]; N = int(src.frame_range[1] - src.frame_range[0]) + 1
-C = {k: cadeia(B, k[0], k[1], True) for k in CH}; Lb = {k: sum(((M @ C[k][i + 1].head) - (M @ C[k][i].head)).length for i in range(3)) for k in CH}; D = {k: [] for k in CH}
+ALT = {k: [] for k in CH}; C = {k: cadeia(B, k[0], k[1], True) for k in CH}; Lb = {k: sum(((M @ C[k][i + 1].head) - (M @ C[k][i].head)).length for i in range(3)) for k in CH}; D = {k: [] for k in CH}
 for f in range(N):
     cena.frame_set(int(src.frame_range[0]) + f); bpy.context.view_layer.update()
-    for k in CH: P = [M @ b.head for b in C[k]]; D[k].append([list((p - P[0]) / Lb[k]) for p in P[1:]])   # joelho, calcanhar, pé, dedo
+    for k in CH: P = [M @ b.head for b in C[k]]; D[k].append([list((p - P[0]) / Lb[k]) for p in P[1:]]); ALT[k].append([p.z for p in P])   # joelho, calcanhar, pé, dedo; e alturas absolutas
 hx = {k: (M @ C[k][0].head).x for k in CH}
+CHAO_B = min(z for k in CH if k[1] == 'T' for fr in ALT[k] for z in fr[3:]); HB = {k: sum(fr[0] for fr in ALT[k]) / len(ALT[k]) - CHAO_B for k in CH}   # chão do preto = ponto mais baixo (pé/dedo) das patas de trás
 # 2. laranja
 bpy.ops.wm.open_mainfile(filepath=lar); cena = bpy.context.scene; a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); M = a.matrix_world.copy(); Mi = M.inverted(); B = a.pose.bones
 src = bpy.data.actions['passo']; a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]
@@ -38,18 +40,23 @@ def amostra(k, t):
 off = {}
 for k in CH:
     fo = max(range(25), key=lambda i: O[k][i].y) / 25; fb = max(range(len(D[lado[k]])), key=lambda i: D[lado[k]][i][2][1]) / len(D[lado[k]]); off[k] = fb - fo
-ZN = {}
+# altura: o preto tem a perna mais longa em relação ao quadril; em vez de levantar o pé todo (o que erguia também o pé que vai para trás),
+# comprime a parte vertical das juntas para o pé mais baixo do clipe novo pisar onde pisava o do velho: o pé de trás continua descendo em diagonal, como no preto
+AL = {}   # altura, quadro a quadro, de cada junta acima do chão, vinda do preto: o pé de trás desce até o chão em diagonal e sobe só quando levanta (sem fita de malha nem pé suspenso)
 for k in CH:
-    zs = [onde(H[k][0]).z for _ in [0]]; z = []
-    for f in range(25): cena.frame_set(f); bpy.context.view_layer.update(); z.append(onde(H[k][0]).z + amostra(k, f / 25 + off[k])[2][2] * Lo[k])
-    ZN[k] = min(p.z for p in O[k]) - min(z)
+    zs = []
+    for f in range(25): cena.frame_set(f); bpy.context.view_layer.update(); zs.append(onde(H[k][0]).z)
+    CHAO_O = min(p.z for p in O[k]); HO = sum(zs) / len(zs) - CHAO_O; kb = lado[k]; n = len(ALT[kb])
+    def alt(fr, i, kb=kb, n=n, HO=HO, CHAO_O=CHAO_O, HB=HB):
+        x = (fr % 1.0) * n; i0 = int(x) % n; i1 = (i0 + 1) % n; w = x - int(x); z = ALT[kb][i0][i + 1] * (1 - w) + ALT[kb][i1][i + 1] * w; return CHAO_O + (z - CHAO_B) / HB[kb] * HO
+    AL[k] = alt
 ac = bpy.data.actions.new('passo2'); ac.use_fake_user = True
 for f in range(25):
     a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]; cena.frame_set(f); bpy.context.view_layer.update()
     for k in CH:
-        h = onde(H[k][0]); P = amostra(k, f / 25 + off[k]); s = Lo[k]; z = V((0, 0, ZN[k]))
+        h = onde(H[k][0]); P = amostra(k, f / 25 + off[k]); s = Lo[k]; 
         lat = [onde(H[k][i + 1]).x - h.x for i in range(4)]   # o LADO (x) fica como era no laranja: o do preto, de corpo mais largo, jogava as patas para o mesmo lado
-        j1, j2, j3, dedo = [V((h.x + lat[i], h.y + P[i][1] * s, h.z + P[i][2] * s)) + z for i in range(4)]
+        j1, j2, j3, dedo = [V((h.x + lat[i], h.y + (P[i][1] * RECUO if P[i][1] > 0 else P[i][1]) * s, AL[k](f / 25 + off[k], i))) for i in range(4)]
         mira(H[k][0], H[k][1], j1); mira(H[k][1], H[k][2], j2); mira(H[k][2], H[k][3], j3)
         mira(H[k][3], H[k][4], j3 + (dedo - j3).normalized() * (onde(H[k][4]) - onde(H[k][3])).length)
     a.animation_data.action = ac

@@ -762,3 +762,9 @@ Uso pessoal de estudo.
 - Correção (28/12): o lado (x) das patas fica como era no laranja; só o movimento para frente e para cima vem do preto (antes as patas de trás saíam todas para o mesmo lado, vistas por trás). Andar: altura mínima 0.
 - Coxa (28/12): `scripts/gato-coxa.py ENTRADA.blend SAIDA.blend [coxa=1.5] [pata=1.25]` engrossa a coxa (osso Hip) e a pata (Ball) de trás do laranja na malha, depois `bichos.py` de novo. Altura do andar refeita para mínimo 0.
 - Calcanhar (28/12): `gato-coxa.py` agora mede só o afastamento do eixo e a pata (Ball) não cresce na parte do calcanhar; usar `pata=1.2`.
+
+## Gato laranja: pele esticada (28/12)
+- Medida: o laranja tinha ~190 arestas esticadas (>2,2x) por quadro do andar (fitas de malha entre coxa e canela, no quadril e na axila); o preto, 14. `gato-coxa.py` agora suaviza os pesos da pele (`suave=0.5 rep=3`) antes de engrossar: máx 55, média 14.
+- `gato-andar-do-preto.py`: a altura das juntas vem da altura do preto acima do chão (pé de trás desce em diagonal, não fica suspenso) e o recuo da perna é limitado (`RECUO`, 4º argumento, 0,7).
+- `passo` do laranjinha: 0,756. Mínimos de altura: 0 em pousa/anda/corre/galopa.
+- Para comparar gatos: desenho próprio a partir do .bicho, mesma fase e mesma pata (não é foto do app).

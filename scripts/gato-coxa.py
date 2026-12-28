@@ -1,11 +1,15 @@
 # GATO LARANJA: engrossa a COXA e a PATA de trás na malha (usuário, 28/12: a coxa era fina; a do preto é larga e se funde com a garupa).
-#   python3 scripts/gato-coxa.py ENTRADA.blend SAIDA.blend [coxa=1.5] [pata=1.25]
+#   python3 scripts/gato-coxa.py ENTRADA.blend SAIDA.blend [coxa=1.5] [pata=1.25] [suave=0.5] [rep=3]
 # Cada ponto da pele afasta-se do eixo do osso, na pose de repouso, proporcional ao peso no osso (coxa = osso Hip; pata = Ball). Vale também para as formas-chave. Depois: bichos.py de novo.
 import bpy, sys
 from mathutils import Vector as V
-arq, saida, *r = sys.argv[1:]; kv = dict(x.split('=') for x in r); coxa = float(kv.get('coxa', 1.5)); pata = float(kv.get('pata', 1.25))
+arq, saida, *r = sys.argv[1:]; kv = dict(x.split('=') for x in r); coxa = float(kv.get('coxa', 1.5)); pata = float(kv.get('pata', 1.25)); SUAVE = float(kv.get('suave', 0.5)); SREP = int(kv.get('rep', 3))
 bpy.ops.wm.open_mainfile(filepath=arq)
 a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); m = bpy.data.objects['Ginger.002']; Mi = m.matrix_world.inverted(); AW = a.matrix_world
+# 1. suaviza os pesos da pele: o encaixe áspero coxa/barriga/axila esticava a malha em fitas (190 arestas esticadas contra 14 no gato preto)
+bpy.context.view_layer.objects.active = m; [o.select_set(o == m) for o in bpy.data.objects]
+if SUAVE > 0:
+    bpy.ops.object.mode_set(mode='WEIGHT_PAINT'); bpy.ops.object.vertex_group_smooth(group_select_mode='ALL', factor=SUAVE, repeat=SREP, expand=0.0); bpy.ops.object.mode_set(mode='OBJECT')
 n = len(m.data.vertices); desl = [V((0, 0, 0)) for _ in range(n)]
 def eixo(osso, fim): b = a.data.bones[osso]; f = a.data.bones[fim] if fim else b; return Mi @ (AW @ b.head_local), Mi @ (AW @ (f.tail_local if fim else b.tail_local))
 for l in 'lr':
