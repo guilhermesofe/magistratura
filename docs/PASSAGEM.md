@@ -923,3 +923,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Usei o segundo zip do usuário (`poly.glb`, com normal e rugosidade); o primeiro era o mesmo modelo só com cor.
 - Fotos na página de teste: `fundos-teste.html?tributario=1&de=8&salas=1`.
 - **Base da estela e vaso (29/12):** a base do modelo (chão do museu) era rasgada e branca: cortei o modelo acima do plinto (o .glb agora só tem a estela, com vértices recompactados) e pus uma base limpa de pedra escura (caixa 0,12 m) em `pôrEstela`. O vaso automático que ficava ao lado da estela foi para a quina marcada pelo usuário (`VASO_DA_QUINA`, canto da parede esquerda com a da entrada).
+
+## Escultura = quadro = obra (29/12)
+- A estela agora é obra de verdade: chave `estela#hammurabi` (`CHAVE_DA_ESTELA`), registrada em `grupos` e `alvos`; aceita NÚMERO (modo afixar; `Leitor.tsx` e `testeFundos.tsx` deixam passar o prefixo `estela#`), e o CLIQUE abre no cenário (`ObraTelaCheia`: holofote, giro, zoom, adesivos, título). O nó do .glb se chama `sculpture.hammurabi`, com a frente para +Z (a sala gira 90° para olhar para +x). Testado em foto: número preso, caixa de texto, e tela cheia.

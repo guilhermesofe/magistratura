@@ -11,6 +11,8 @@ const PORTA = { z: -20.9, y: 0 };
 /** A Estela de Hammurabi (modelo de pmanuelian, CC-BY-NC-SA 4.0): de pé no fundo, à direita, de frente para a sala. (x, z): onde o usuário marcou, no chão, na frente da parede esquerda, ao lado da primeira faixa preta, virada para o centro da sala. `luz`: altura do foco. */
 /** O vaso que ficava ao lado da estela foi para a quina marcada pelo usuário (29/12): canto da parede esquerda com a da entrada. */
 export const VASO_DA_QUINA = { x: -6.9, z: -0.7 };
+/** A estela é uma obra: o número (fio da apostila) se prende nela como no quadro. */
+export const CHAVE_DA_ESTELA = "estela#hammurabi";
 export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6 };
 const RASGO = { m: 0.6, y0: 0.9, y1: 4.7, fundo: 0.75 }, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
 const PEDESTAIS: Expositor[] = [{ x: -2.3, z: -4.75, w: 2, d: 1.3, h: 0.42 }, { x: 2.75, z: -5.9, w: 2.05, d: 1.3, h: 0.42 }, { x: 4.2, z: -19.6, w: 1.5, d: 1.2, h: 0.42 }];
