@@ -821,3 +821,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - **Estado (29/12):** a trava da fase no degrau (gato) passou em tipos, testes e build, mas NÃO foi vista em foto: o teste do ambiente teletransporta o gato para o topo. O usuário confere no app; se piorar, remover o bloco "na escada, o passo mede DOIS degraus" em `companheiro.ts`.
 - **Teste de altura (29/12):** na escada o gato fica 15 cm mais alto (`ESC_SOBE` em `companheiro.ts`, suave), a pedido do usuário para ver se o corpo está afundando no degrau. Se não ajudar, é só zerar `ESC_SOBE`.
 - **Decisão do usuário (29/12):** na escada externa o bicho pode sumir e reaparecer de uma vez perto dele quando ele olha para outro lado ou está de costas. Ele prefere assim. NÃO trocar por subida lenta nem esconder isso.
+
+## Dentro das salas o bicho nunca some (29/12)
+- Pedido do usuário: o sumir e reaparecer de uma vez só vale na escada de FORA (cânion do Tributário). Nas salas ele sempre volta andando, subindo e descendo. `Terreno.externa` (GaleriaPorDentro: parte de fora visível) liga as regras antigas (>9 m longe, 8 s preso); nas salas os limites sobem para 30 m e 45 s, só como último recurso (`limiteSumir` em `companheiro.ts`). Teste em `companheiro.test.ts` cobre TODOS os bichos (gato, filhote, labrador, lebre, dodô). Sem `externa` no terreno (testes), vale a regra antiga.
