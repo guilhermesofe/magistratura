@@ -207,7 +207,7 @@ void main(){ vU = uv; vec3 p, n; ler(base, vP, n); par(a, p, n); if (troca > 0.0
   float cab = cabeca, pescoco = 1.0 - cab, perna = pescoco * (1.0 - smoothstep(pes.w * 0.15, pes.w * 1.2, p.y)), dir = smoothstep(-0.02, 0.02, vP.z), fr = smoothstep(pes.z - 0.06, pes.z + 0.06, vP.x); /* de quem é a pata vem do corpo parado: no trote, a da frente e a de trás se cruzam no meio */
   float hp = mix(mix(patas.z, patas.w, dir), mix(patas.x, patas.y, dir), fr);
   p.y += ar * smoothstep(pes.w * folego, pes.w * folego * 1.6, p.y) * p.y; p.z *= 1.0 + ar * 2.0 * smoothstep(pes.w * 0.8 * folego, pes.w * 1.4 * folego, p.y);
-  p.xy += encurta * cab; /* pescoço mais curto: a cabeça chega para trás e para cima, o pescoço encolhe no meio */
+  p.x += encurta.x * cab * (1.0 + 0.8 * min(1.0, abs(olha.x) / 1.3)); p.y += encurta.y * cab * (1.0 - 0.6 * min(1.0, abs(olha.x) / 1.3)); /* cabeça virada: o pescoço encolhe mais (a pele gira em volta do pescoço, e ele parecia comprido) */ /* pescoço mais curto: a cabeça chega para trás e para cima, o pescoço encolhe no meio */
   if (cab > 0.0) { mat3 R = eixo(vec3(0.0, 1.0, 0.0), olha.x * cab) * eixo(vec3(0.0, 0.0, 1.0), olha.y * cab) * eixo(vec3(1.0, 0.0, 0.0), olha.z * cab); R = vira * R * transpose(vira); p = pivo + R * (p - pivo); n = R * n; }
   float ra = caudal * max(0.0, comeca - vP.x); /* caudal: só a pele do rabo (rabosDe); a perna esticada para trás nunca vai junto */ p.z += (rabo * cos(5.0 * ra) - onda.x * sin(5.0 * ra)) * ra; p.y += onda.y * ra * ra; /* o balanço corre da raiz até a ponta, e o rabo faz uma curva para cima: nunca um palito (usuário) */
   if (ergue.x != 0.0 && ra > 0.0) { // gato contente: o rabo sobe inteiro e a ponta faz um gancho, como um ponto de interrogação

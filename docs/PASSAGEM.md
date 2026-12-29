@@ -893,3 +893,4 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Seta liga onde o usuário toca na categoria (29/12)
 - Antes: a ponta de uma seta numa esfera de categoria era sempre o meio dela (`p:[0,0,0]`). Agora é o **ponto tocado** (balão ou casca), guardado em relação ao meio da esfera (acompanha se ela mudar de lugar). Setas antigas (`[0,0,0]`) seguem saindo do meio. `mesmaPonta` na esfera compara o ponto (< 6 cm = mesma ponta). Não vi em foto (só tipos/testes): conferir no app.
+- **Pescoço com a cabeça virada** (29/12, depois do aviso do usuário): com `olha.x` grande a cabeça gira em volta do pescoço e ele parecia comprido; o shader agora encolhe mais o recuo (x, até +80%) e sobe menos a cabeça (y, até −60%) conforme vira. Conferido antes/depois em 4 ângulos.
