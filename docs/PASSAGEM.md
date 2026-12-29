@@ -784,3 +784,6 @@ Uso pessoal de estudo.
 - Teste novo com uma escada de 16 degraus como a do app (tread 0,2875 m, subida 0,172 m): sobe até 2,75 m e desce até 0, com mais de 12 pulos em cada sentido.
 - Não conferido em foto: o roteiro de fotos manda o bicho andar sozinho e a câmera não o acompanha.
 - Ajuste (29/12): na escada real o chão é uma rampa lisa com os degraus por cima; a quina agora se mede pela altura do degrau (`terreno.degrau`), não pela rampa (antes o pulo saía com 16 cm). Pulos mais altos (arco x2,6), mais rápidos (0,3 s) e quase sem pausa quando você está longe: desce a escada real em ~6 s (eram 14 s e ele ficava para trás e reaparecia). Simulação na escada real do app: dodô em cima, você embaixo.
+
+## Dodô: cabeça parada no andar (29/12)
+- Pedido: cabecinha paradinha, no máximo como uma galinha, bem suave. `scripts/dodo-cabeca.py dodo.bicho 0.85` troca o balanço da cabeça e do pescoço pela média do ciclo (vai e vem da cabeça: 0,122 → 0,018 do comprimento do corpo). Roda UMA vez só (cópia antes: guardar o arquivo do git).
