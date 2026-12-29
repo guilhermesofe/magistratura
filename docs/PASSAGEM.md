@@ -794,3 +794,6 @@ Uso pessoal de estudo.
 
 ## Companheiro preso debaixo da escada (29/12)
 - O app tem chão debaixo da escada. Se o bicho fica nesse chão enquanto você está em cima (andar diferente > 0,6 m, a menos de 3 m no plano, sem mudar de altura por 8 s), ele reaparece perto de você com a entrada suave (`preso` em `companheiro.ts`). Simulado na escada real do app e coberto por teste.
+
+## Porta de correr espera o bicho (29/12)
+- `abrirPortas` (GaleriaPorDentro): a porta abre se VOCÊ ou o bicho (gato/cachorro/dodô visível) estiver a menos de 2,5 m dela, no mesmo andar; só fecha depois que o bicho passou e se afastou. Não conferido em foto.
