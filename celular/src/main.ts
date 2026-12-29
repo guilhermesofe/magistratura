@@ -214,9 +214,9 @@ function casaHtml(pc: sync.ResumoPc) {
 const textoRev = (r: { id: number; texto: string } | string) => (typeof r === "string" ? r : r.texto);
 /** Tela de hoje: aula, revisões e rotina. Tarefas, compromissos e contas só aparecem quando existem. */
 function painelPc() {
-  const pc = sync.resumo(), feitas = new Set(sync.feitas());
+  const pc = sync.resumo();
   if (!pc) return `<p class="vazio">${sync.linkValido(sync.link()) ? "Buscando o dia no PC…" : "Falta ligar com o PC: menu → Ligação com o PC."}</p>`;
-  const tarefas = pc.tarefas.filter((t) => !feitas.has(t.id)), compromissos = pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4), contas = (pc.contas ?? []).slice(0, 4);
+  const tarefas = pc.tarefas.filter((t) => !sync.tarefaFeita(t.id)), compromissos = pc.compromissos.filter((c) => !SESSAO.test(c.titulo)).slice(0, 4), contas = (pc.contas ?? []).slice(0, 4);
   const revs = pc.revisoes.filter((r) => typeof r === "string" || !sync.revisaoFeita(r.id));
   const comData = (data: string, nome: string, extra: string) => `<li class="item"><div class="hora">${DATA_CURTA(data)}</div><div class="corpo"><div class="nome">${esc(nome)}</div>${extra ? `<div class="extra">${esc(extra)}</div>` : ""}</div></li>`;
   const bloco = (titulo: string, linhas: string[]) => (linhas.length ? `<section class="periodo"><h2>${titulo}</h2><ul>${linhas.join("")}</ul></section>` : "");
@@ -226,7 +226,8 @@ function painelPc() {
     ${casaHtml(pc)}
     ${bloco("Tarefas", tarefas.map((t) => `<li class="item"><button class="marcar" data-t="${t.id}" aria-label="Feita"></button><div class="corpo"><div class="nome">${esc(t.titulo)}</div><div class="extra">${t.minutos} min${t.data ? ` · ${DATA_CURTA(t.data)}` : ""}</div></div></li>`))}
     ${bloco("Compromissos", compromissos.map((c) => comData(c.data, c.titulo, [c.hora, c.local].filter(Boolean).join(" · "))))}
-    ${bloco("Contas", contas.map((c) => comData(c.vencimento, c.nome, c.valor ?? "")))}`;
+    ${bloco("Contas", contas.map((c) => comData(c.vencimento, c.nome, c.valor ?? "")))}
+    ${bloco("Feito agora", sync.recentes().map((r) => `<li class="item feita"><div class="corpo"><div class="nome">${esc(r.titulo)}</div></div><button class="refazer" data-refazer="${r.k}" data-id="${r.id}">Refazer</button></li>`))}`;
 }
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -287,9 +288,9 @@ function desenhar() {
         <input class="hora-ed" type="time" value="${r.hora}" data-i="${i}" data-c="hora"/>
         <div class="corpo">
           <div class="nome">${esc(nome)}</div>${extra ? `<div class="extra">${esc(extra)}</div>` : ""}
-          <div class="dias">${DIAS.map((d, k) => `<button class="dia ${r.dias.includes(k) ? "sim" : ""}" data-i="${i}" data-d="${k}" aria-label="${DIAS_LONGOS[k]}">${d}</button>`).join("")}</div>
         </div>
         <label class="chave"><input type="checkbox" data-i="${i}" data-c="ativo" ${r.ativo ? "checked" : ""}/><span></span></label>
+          <div class="dias">${DIAS.map((d, k) => `<button class="dia ${r.dias.includes(k) ? "sim" : ""}" data-i="${i}" data-d="${k}" aria-label="${DIAS_LONGOS[k]}">${d}</button>`).join("")}</div>
       </li>`;
   };
 
@@ -346,13 +347,16 @@ function desenhar() {
   });
   document.getElementById("bloco")?.addEventListener("click", () => {
     const id = sync.resumo()?.aula?.id;
-    if (id) { sync.registrar({ tipo: "bloco", id }); vibrar("medium"); desenhar(); sincronizar(); }
+    if (id) { const pc = sync.resumo(); sync.concluirBloco(id, `${pc?.aula?.materia ?? "Aula"} · ${sync.PASSOS[sync.passosFeitos(pc!)] ?? "passo"}`); vibrar("medium"); desenhar(); sincronizar(); }
   });
   document.querySelectorAll<HTMLButtonElement>("button[data-r]").forEach((el) => {
     el.onclick = () => { sync.registrar({ tipo: "revisao", id: Number(el.dataset.r), lembrou: el.dataset.l === "1" }); vibrar(); desenhar(); sincronizar(); };
   });
   document.querySelectorAll<HTMLButtonElement>("button[data-t]").forEach((el) => {
-    el.onclick = () => { sync.marcarFeita(Number(el.dataset.t)); vibrar(); desenhar(); sincronizar(); };
+    el.onclick = () => { const id = Number(el.dataset.t); sync.concluirTarefa(id, sync.resumo()?.tarefas.find((x) => x.id === id)?.titulo ?? "Tarefa"); vibrar(); desenhar(); sincronizar(); };
+  });
+  document.querySelectorAll<HTMLButtonElement>("button[data-refazer]").forEach((el) => {
+    el.onclick = () => { const id = Number(el.dataset.id); if (el.dataset.refazer === "bloco") sync.refazerBloco(id); else sync.refazerTarefa(id); vibrar(); desenhar(); sincronizar(); };
   });
   document.getElementById("sincronizar")?.addEventListener("click", () => {
     const v = (document.getElementById("link") as HTMLInputElement).value;

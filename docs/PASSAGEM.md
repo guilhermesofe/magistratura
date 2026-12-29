@@ -875,3 +875,9 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Vale para TODAS as matérias (Constitucional, Tributário, Civil, Administrativo, Empresarial), mas só sobe a sala VISITADA com o usuário parado 5 s. Sala nunca visitada não vai.
 - Ainda não feito (pedidos do usuário): pet na foto/sala do celular; porta aberta + ponto na escada com botão de subir/mudar de galeria.
 - **Regra (29/12):** tudo da galeria do celular deve ser automático (ver `public/galerias/REGRAS.md`). Pendentes: passeio automático por todas as salas; pet na foto; porta aberta + ponto na escada com botão de subir/mudar de galeria (exige APK novo).
+
+## Celular elegante + galeria por matéria + refazer (29/12)
+- **Avisos**: as bolinhas dos dias (D S T Q Q S S) são círculos de 32 px, em linha própria, espalhadas na largura do cartão.
+- **Galeria no celular**: lista em 2 níveis (Matéria → Salas da matéria → entrar). Dentro da sala há uma barra embaixo com os pontos agrupados: Entrada · Obras · Mapas mentais · Pela sala (toque troca de ponto). Cada ponto agora traz `tipo` (`PontoDaSala.tipo`); salas antigas são classificadas pelo nome. `VERSAO_DAS_FOTOS = 7` (o PC reenvia as salas já visitadas).
+- **Refazer**: tarefas e passos da aula marcados no celular entram em "Feito agora" (só do dia) com botão **Refazer**. Novas ações no Drive: `tarefa {id, feita}` e `desfazBloco {id}`; o PC aplica em `src/syncDb.ts` (`concluirTarefa(id, feita)`; `desfazBloco` desce o contador da aula). Revisões (Lembrei/Esqueci) ainda não desfazem.
+- **Passeio automático** (PC): com a galeria aberta e o usuário parado há 90 s, fotografa a próxima sala ainda não enviada e volta ao lugar. Testado: sala enviada, posição restaurada.

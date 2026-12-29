@@ -111,6 +111,12 @@ async function aplicar(a: Acao) {
     const feita = (await casaDoDia(hoje)).find((t) => t.id === a.chave)?.feito;
     if ((a.op === "fiz" && !feita) || (a.op === "desfiz" && feita)) await marcarCasa(a.chave, hoje);
     else if (a.op === "adiar" && !feita) await adiarCasa(a.chave, hoje);
+  } else if (a.tipo === "tarefa") {
+    await concluirTarefa(a.id, a.feita); // marcar ou refazer, na ordem em que o celular mandou
+  } else if (a.tipo === "desfazBloco") {
+    const chave = `aula.leitura.item.${a.id}`, n = Math.max(0, (Number(await lerPreferencia(chave)) || 0) - 1);
+    await salvarPreferencia(chave, String(n));
+    if (n < 2) await db().then((d) => d.execute("UPDATE itens SET data_zero = NULL WHERE id = $1 AND data_zero IS NOT NULL", [a.id]));
   } else if (a.tipo === "cartao") {
     await responderCartao(a.id, a.acertou);
   } else {

@@ -1642,38 +1642,38 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo), V = () => new THREE.Vector3();
     /** De onde se fotografa: a entrada e a frente de cada obra, em chão livre da própria sala. */
     const pontosDeFoto = (sa: Sala, nomes: Map<string, string>, info: SalaDaGaleria) => {
-      const andarAntes = andar, ondes: { chave?: string; nome: string; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number }[] = [];
+      const andarAntes = andar, ondes: { chave?: string; nome: string; tipo: NonNullable<PontoDaSala["tipo"]>; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number }[] = [];
       const [ex, ez] = [0, 0.5, -0.5, 1, -1, 2, -2, 3, -3].flatMap((x) => [-1.4, -2.2, -3, -4.2, -5.5].map((z) => [x, z])).find(([x, z]) => { andar = alturaDe(sa.g); const p = sa.g.localToWorld(V().set(x, 0, z)); return pode(p.x, p.z); }) ?? [0, -1.4];
       andar = alturaDe(sa.g); const e = sa.g.localToWorld(V().set(ex, 0, ez));
-      ondes.push({ nome: "Entrada", olho: V().set(e.x, OLHO + chao(e.x, e.z), e.z), yaw: +new THREE.Euler().setFromQuaternion(sa.g.getWorldQuaternion(new THREE.Quaternion()), "YXZ").y.toFixed(4), pitch: 0 });
+      ondes.push({ nome: "Entrada", tipo: "entrada", olho: V().set(e.x, OLHO + chao(e.x, e.z), e.z), yaw: +new THREE.Euler().setFromQuaternion(sa.g.getWorldQuaternion(new THREE.Quaternion()), "YXZ").y.toFixed(4), pitch: 0 });
       for (const chave of nomes.keys()) { const f = frentes.get(chave); if (!f || !grupos.has(chave)) continue;
         const bb = meio(chave), c = bb.getCenter(V()), t = bb.getSize(V()), dir = V().set(-f.lado, 0, 0).transformDirection(f.suporte.matrixWorld).setY(0).normalize();
         for (const [d, giro] of [0, 0.35, -0.35, 0.7, -0.7].flatMap((g) => distancias(Math.max(t.x, t.y, t.z)).map((d) => [d, g]))) {
           const v = dir.clone().applyAxisAngle(V().set(0, 1, 0), giro), x = c.x + v.x * d, z = c.z + v.z * d; andar = alturaDe(sa.g) + f.piso; sa.g.worldToLocal(tmp.set(x, 0, z));
           if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue;
           const olho = V().set(x, OLHO + chao(x, z), z), larg = +(2 * Math.atan(Math.hypot(t.x * v.z, t.z * v.x) / 2 / Math.max(0.6, d - Math.hypot(t.x * v.x, t.z * v.z) / 2))).toFixed(3);
-          ondes.push({ chave, nome: nomes.get(chave)!, olho, ...olharPara(direcao(olho, c)), larg }); break; } }
+          ondes.push({ chave, nome: nomes.get(chave)!, tipo: "obra", olho, ...olharPara(direcao(olho, c)), larg }); break; } }
       // mapas mentais: um ponto de frente para cada um (a 2,4 / 3,2 / 4,2 m dele, olhando para ele)
       for (const [k, mp] of (mapasRef.current?.[chaveDaSala(info)] ?? []).slice(0, 6).entries()) { const alvo = sa.g.localToWorld(V().set(mp.p[0], 0, mp.p[2])), n = sa.g.localToWorld(V().set(mp.p[0] + mp.n[0], 0, mp.p[2] + mp.n[2])).sub(alvo).setY(0), cen = sa.g.localToWorld(V().set(0, 0, -sa.C / 2)).sub(alvo).setY(0); if (n.lengthSq() < 0.09) n.copy(cen); if (n.lengthSq() < 1e-4) continue; n.normalize();
         for (const d of [3.2, 2.4, 4.2, 5.2]) { const x = alvo.x + n.x * d, z = alvo.z + n.z * d; andar = alturaDe(sa.g); sa.g.worldToLocal(tmp.set(x, 0, z)); if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue;
-          const olho = V().set(x, OLHO + chao(x, z), z); ondes.push({ nome: `Mapa mental ${k + 1}: ${(mp.raiz.t || "").replace(/\s+/g, " ").slice(0, 30)}`.trim(), olho, ...olharPara(direcao(olho, V().set(alvo.x, olho.y - 0.2, alvo.z))) }); break; } }
+          const olho = V().set(x, OLHO + chao(x, z), z); ondes.push({ tipo: "mapa", nome: `Mapa mental ${k + 1}: ${(mp.raiz.t || "").replace(/\s+/g, " ").slice(0, 30)}`.trim(), olho, ...olharPara(direcao(olho, V().set(alvo.x, olho.y - 0.2, alvo.z))) }); break; } }
       // pontos livres, fora das obras: a sala toda coberta, a uns 4,5 m um do outro (no máximo 6)
       { const yaw = ondes[0].yaw, livres: THREE.Vector3[] = [], cand: [number, number][] = []; andar = alturaDe(sa.g);
         for (let z = -0.9; z > -sa.C + 0.9; z -= 1.5) for (let x = -sa.L / 2 + 1; x <= sa.L / 2 - 1 + 1e-6; x += 1.5) { const q = sa.g.localToWorld(V().set(x, 0, z)); if (pode(q.x, q.z)) cand.push([q.x, q.z]); }
         const dist = (x: number, z: number) => Math.min(9, ...ondes.map((o) => Math.hypot(o.olho.x - x, o.olho.z - z)), ...livres.map((o) => Math.hypot(o.x - x, o.z - z)));
-        for (let k = 0; k < 6; k++) { let melhor: [number, number] | null = null, m = 4.5; for (const [x, z] of cand) { const d = dist(x, z); if (d > m) { m = d; melhor = [x, z]; } } if (!melhor) break; livres.push(V().set(melhor[0], 0, melhor[1])); const olho = V().set(melhor[0], OLHO + chao(melhor[0], melhor[1]), melhor[1]); ondes.push({ nome: `Sala, ponto ${k + 1}`, olho, yaw, pitch: 0 }); } }
+        for (let k = 0; k < 6; k++) { let melhor: [number, number] | null = null, m = 4.5; for (const [x, z] of cand) { const d = dist(x, z); if (d > m) { m = d; melhor = [x, z]; } } if (!melhor) break; livres.push(V().set(melhor[0], 0, melhor[1])); const olho = V().set(melhor[0], OLHO + chao(melhor[0], melhor[1]), melhor[1]); ondes.push({ nome: `Sala, ponto ${k + 1}`, tipo: "livre", olho, yaw, pitch: 0 }); } }
       andar = andarAntes; return ondes;
     };
     const mandarAoCelular = async () => {
       const i = naSala, sa = salas[i], info = lista.current[i], cel = celularRef.current; if (!cel || !sa || !info || !aberta1 || !vista.sombras.has(i)) return; /* sala sem obra também vai (usuário, 29/12): tem pontos livres e mapas */
       const la = await cel.salas(); if (!la || !vivo) return void (esperaAte = Date.now() + 600_000);
-      const id = nomeDaSala(chaveDaSala(info)), marcas = marcasDaSala(info), antiga = la.get(id), que = oQueMandar(marcas, antiga); if (!que) return;
+      const id = nomeDaSala(chaveDaSala(info)), marcas = marcasDaSala(info), antiga = la.get(id), que = oQueMandar(marcas, antiga); if (!que) return "em dia" as const;
       await chegadas.get(i); await quadroSeguinte(); if (!vivo || naSala !== i) return;
       const nomes = new Map<string, string>(); for (const o of sa.ordem) { const c = `${o.galeria}#${o.obra}`; nomes.set(c, titulosRef.current?.[c] || (await nomeDaObra(c)) || o.texto.split("\n")[0]); }
       const ondes = pontosDeFoto(sa, nomes, info), fotos: SalaFotografada["fotos"] = [];
       const pontos = ondes.map((w, k): PontoDaSala => {
         const g = w.chave ? grupos.get(w.chave)!.grupo : null, obra = w.chave ? info.obras.find((o) => `${o.galeria}#${o.obra}` === w.chave) : undefined, para = (p: [number, number, number]): Dir => direcao(w.olho, g!.localToWorld(V().set(...p)));
-        return { nome: w.nome, foto: `${id}-${k}`, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
+        return { nome: w.nome, tipo: w.tipo, foto: `${id}-${k}`, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
           saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ j, o: Math.hypot(x.olho.x - w.olho.x, x.olho.z - w.olho.z), x }])).sort((p, q) => p.o - q.o).slice(0, 8).map(({ j, x }) => ({ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) })),
           nums: (obra?.numeros ?? []).map((nn) => ({ n: nn.n, cor: tomDoNumero(obra!.cor, nn.n), texto: limparTextoNumero(nn.texto ?? ""), d: [nn.p, ...(nn.mais ?? [])].map(para), contornos: contornosDe(nn).map((l) => l.map(para)) })) };
       });
@@ -1682,8 +1682,18 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           const aqui = pos.clone(), viam = salas.map((x) => x.g.visible); pos.copy(w.olho); soDoLado(); for (const e of postas.values()) if (salas[e.i].g.visible) e.anda?.(0, pos); foto(); pos.copy(aqui); salas.forEach((x, j) => { x.g.visible = viam[j]; }); }) }); } finally { m.guardar(); } }
       await cel.mandar({ fotos, sala: { id, titulo: info.titulo, materia: info.aula ?? "" /* o Leitor põe a matéria na frente */, em: new Date().toISOString(), ...marcas, pontos } });
     };
+    /** PASSEIO AUTOMÁTICO (usuário, 29/12: "tudo automático", "fotografar quando eu estiver parado depois de algum tempo, para não pesar"): parado há 90 s e a sala de agora já está no celular, leva a câmera até a próxima sala que falta, fotografa, e volta. Tocou em qualquer coisa: volta na hora. Não troca a apostila ao lado. */
+    let passeio: { toque: number } | null = null; const feitas = new Set<number>();
+    const entradaDe = (k: number) => { const sa = salas[k]; pos.copy(sa.g.localToWorld(new THREE.Vector3(sa.est === "bloco" ? 1.6 : sa.est === "arquivo" ? -3.4 : sa.est === "cubo" ? -5.3 : sa.est === "fortaleza" ? 0.6 : sa.est === "nascente" ? 0.9 : 0, OLHO, ehPropria(sa.est) ? -0.6 : sa.esc?.frente ? -ESCADA.RUN - (sa.est === "bloco" ? 0.4 : 0.8) : -1))); if (ehPropria(sa.est)) andar = alturaDe(sa.g); yaw = new THREE.Euler().setFromQuaternion(sa.g.getWorldQuaternion(new THREE.Quaternion()), "YXZ").y; pitch = 0; };
+    const passear = async () => { const cel = celularRef.current; if (!cel || !aberta1) return; const la = await cel.salas(); if (!la || !vivo) return;
+      for (let d = 1; d < salas.length; d++) { const k = (naSala + d) % salas.length, info = lista.current[k]; if (!info || !salas[k] || feitas.has(k)) continue; feitas.add(k); if (!oQueMandar(marcasDaSala(info), la.get(nomeDaSala(chaveDaSala(info))))) continue;
+        const ant = { x: pos.x, y: pos.y, z: pos.z, yaw, pitch, olho, andar, sala: naSala }, tinha = mexeu; passeio = { toque: tinha };
+        try { entradaDe(k); const t0 = Date.now(); while (vivo && !(naSala === k && vista.sombras.has(k)) && Date.now() - t0 < 90_000) { await new Promise((ok) => setTimeout(ok, 250)); if (mexeu !== tinha) throw new Error("fechou"); } if (naSala !== k || mexeu !== tinha) throw new Error("fechou"); await mandarAoCelular(); }
+        finally { pos.set(ant.x, ant.y, ant.z); yaw = ant.yaw; pitch = ant.pitch; olho = ant.olho; andar = ant.andar; const t1 = Date.now(); while (vivo && naSala !== ant.sala && Date.now() - t1 < 8000) await new Promise((ok) => setTimeout(ok, 100)); passeio = null; }
+        return; } };
+    (window as unknown as { __passear?: () => Promise<void> }).__passear = passear; /* só para testes */
     const vigia = window.setInterval(() => { if (mandando || Date.now() < esperaAte || !parado(5000)) return; mandando = true;
-      mandarAoCelular().catch((e) => { if ((e as Error).message !== "fechou") { console.warn("celular", e); esperaAte = Date.now() + 600_000; } /* sem internet: tenta de novo em 10 min */ }).finally(() => { mandando = false; }); }, 4000);
+      mandarAoCelular().then(async (r) => { if (r === "em dia" && parado(90_000)) await passear(); }).catch((e) => { if ((e as Error).message !== "fechou") { console.warn("celular", e); esperaAte = Date.now() + 600_000; } /* sem internet: tenta de novo em 10 min */ }).finally(() => { mandando = false; }); }, 4000);
     const pv = new THREE.Vector3();
     let contados = 0, lentos = 0, nitidez = Math.min(devicePixelRatio, 2); const MENOR_NITIDEZ = Math.min(nitidez, 1);
     const passo = () => {
@@ -1734,8 +1744,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           naSala = aqui; preparar(aqui).catch((e) => console.error("sala", e));
         }
       }
-      if (naSala !== nomeada && lista.current[naSala]) { nomeada = naSala; const s = lista.current[naSala]; const semAula = (t: string) => (s.aula && t.replace(/^aula\s*\d+\s*·\s*/i, "")) || t; /* o número da aula já está na linha de ouro */ setNome({ n: s.numero ?? naSala + 1, titulo: semAula(s.titulo), tema: s.tema && semAula(s.tema), aula: s.aula }); }
-      if (naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
+      if (!passeio && naSala !== nomeada && lista.current[naSala]) { nomeada = naSala; const s = lista.current[naSala]; const semAula = (t: string) => (s.aula && t.replace(/^aula\s*\d+\s*·\s*/i, "")) || t; /* o número da aula já está na linha de ouro */ setNome({ n: s.numero ?? naSala + 1, titulo: semAula(s.titulo), tema: s.tema && semAula(s.tema), aula: s.aula }); }
+      if (!passeio && naSala !== pedida && lista.current[naSala]) { pedida = naSala; const sa = lista.current[naSala]; aCaminho.current.clear(); if (!sa.atual) { aCaminho.current.add(naSala); entrarCb.current?.(sa); } }
       cam.position.copy(pos); cam.rotation.set(pitch, yaw, 0, "YXZ");
       if (pega?.andou && (pega.mexeu || f || l)) { pega.mexeu = false; cam.updateMatrixWorld(); levar(); }
       { const d = painelEsfera.current, x = esferaAbertaRef.current && postas.get(esferaAbertaRef.current.id); if (d) { let ver = false; if (x) { const w = el.clientWidth, h = el.clientHeight; cam.updateMatrixWorld(); const v = salas[x.i].g.localToWorld(new THREE.Vector3(...x.d.p)); v.y -= x.d.r * 1.12 + (x.baixo ?? 0); /* embaixo das legendas */ v.project(cam); ver = v.z < 1 && Math.abs(v.x) < 1.2; d.style.transform = `translate(${Math.min(w - 205, Math.max(205, (v.x * 0.5 + 0.5) * w))}px, ${Math.min(h - 60 - 34 * (x.d.itens?.length ?? 0) - 74 * (x.d.b?.length ?? 0), Math.max(60, (0.5 - v.y * 0.5) * h + 6))}px)`; } d.style.visibility = ver ? "visible" : "hidden"; } }

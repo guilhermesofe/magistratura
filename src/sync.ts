@@ -22,7 +22,9 @@ export interface ResumoPc {
 /** Ações feitas no celular: bloco da aula assistido, revisão feita (lembrou bem ou não). */
 export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean }
   | { uid: string; tipo: "cartao"; id: number; acertou: boolean }
-  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" };
+  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" }
+  | { uid: string; tipo: "tarefa"; id: number; feita: boolean }
+  | { uid: string; tipo: "desfazBloco"; id: number };
 export interface ParteCelular { entradas?: { uid: string; texto: string; em: string }[]; feitas?: number[]; acoes?: Acao[] }
 export interface ArquivoSync { pc?: ResumoPc & { em?: string }; celular?: ParteCelular & { em?: string }; erro?: string }
 
@@ -32,7 +34,7 @@ export function novidadesDoCelular(c: ParteCelular | undefined, recebidos: strin
   const entradas = (c?.entradas ?? []).filter((e) => e.uid && e.texto?.trim() && !ja.has(e.uid));
   const feitas = [...new Set(c?.feitas ?? [])].filter((id) => Number.isInteger(id) && !jaF.has(id));
   const acoes = (c?.acoes ?? []).filter((a) => a.uid && !ja.has(a.uid) &&
-    (a.tipo === "casa" ? typeof a.chave === "string" : ["bloco", "revisao", "cartao"].includes(a.tipo) && Number.isInteger(a.id)));
+    (a.tipo === "casa" ? typeof a.chave === "string" : ["bloco", "revisao", "cartao", "tarefa", "desfazBloco"].includes(a.tipo) && Number.isInteger(a.id)));
   return {
     entradas, feitas, acoes,
     recebidos: [...recebidos, ...entradas.map((e) => e.uid), ...acoes.map((a) => a.uid)].slice(-300),

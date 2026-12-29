@@ -4,8 +4,13 @@ import { link, linkValido } from "./sync";
 
 type Dir = [number, number, number];
 interface Numero { n: number; cor: string; texto: string; d: Dir[]; contornos?: Dir[][] }
-interface Ponto { nome: string; foto: string; yaw: number; pitch: number; larg?: number; saltos: { i: number; d: Dir }[]; nums: Numero[] }
+interface Ponto { nome: string; tipo?: "entrada" | "obra" | "mapa" | "livre"; foto: string; yaw: number; pitch: number; larg?: number; saltos: { i: number; d: Dir }[]; nums: Numero[] }
 export interface Sala { id: string; titulo: string; materia: string; em: string; pontos: Ponto[] }
+/** De que tipo é o ponto (salas mandadas antes do `tipo` existir: pelo nome). */
+const tipoDe = (p: Ponto, i: number) => p.tipo ?? (i === 0 ? "entrada" : /^Mapa mental/.test(p.nome) ? "mapa" : /^Sala, ponto/.test(p.nome) ? "livre" : "obra");
+const GRUPOS: ["entrada" | "obra" | "mapa" | "livre", string][] = [["entrada", "Entrada"], ["obra", "Obras"], ["mapa", "Mapas mentais"], ["livre", "Pela sala"]];
+/** "3 obras · 2 mapas · 5 pontos" */
+const resumo = (s: Sala) => { const c = { obra: 0, mapa: 0, livre: 0, entrada: 0 }; s.pontos.forEach((p, i) => { c[tipoDe(p, i)]++; }); return [c.obra && `${c.obra} ${c.obra > 1 ? "obras" : "obra"}`, c.mapa && `${c.mapa} ${c.mapa > 1 ? "mapas" : "mapa"}`, c.livre && `${c.livre} ${c.livre > 1 ? "pontos" : "ponto"} livres`].filter(Boolean).join(" · ") || "só a entrada"; };
 /** Mesma ordem do PC (src/fotosDaSala.ts): frente, esquerda, trás, direita, cima, baixo. */
 const LADOS: [number, number][] = [[0, 0], [Math.PI / 2, 0], [Math.PI, 0], [-Math.PI / 2, 0], [0, Math.PI / 2], [0, -Math.PI / 2]];
 const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -24,19 +29,29 @@ async function pegar<T>(q: string): Promise<T> {
   let r; try { r = await (await fetch(`${u.trim()}&${q}`)).json(); } catch { throw new Error("Sem internet agora."); }
   if (r?.erro) throw new Error(r.erro); return r as T;
 }
-let salas: Sala[] | null = null, erro = "", buscando = false;
+let salas: Sala[] | null = null, erro = "", buscando = false, materiaAberta: string | null = null;
+/** A matéria da sala: o que vem antes do primeiro "·" no nome (o resto é curso e aula). */
+const materiaDe = (s: Sala) => s.materia.split("·")[0].trim() || "Outras";
+const restoDe = (s: Sala) => s.materia.split("·").slice(1).map((x) => x.trim()).filter(Boolean).join(" · ");
 /** Tela com a lista de salas; avisa quando chega. */
 export function telaGaleria(mudou: () => void): string {
   if (!salas && !buscando && !erro) { buscando = true; buscarSalas().catch((e) => { erro = e.message; }).finally(() => { buscando = false; mudou(); }); }
-  const lista = salas?.length ? `<div class="gal-lista">${salas.map((s, i) => `<button class="gal-sala" data-sala="${i}"><span class="gal-mat">${esc(s.materia)}</span><span class="gal-nome">${esc(s.titulo)}</span><span class="gal-qt">${s.pontos.length - 1} obras</span></button>`).join("")}</div>`
-    : `<p class="vazio">${erro ? esc(erro) : salas ? "Nenhuma sala ainda. Abra a galeria no PC: a sala vem sozinha." : "Buscando as salas…"}</p>`;
-  return `<section class="intro"><h1>Galeria</h1></section>${lista}${erro ? `<button id="gal-denovo" class="restaurar">Tentar de novo</button>` : ""}`;
+  const vazio = `<p class="vazio">${erro ? esc(erro) : salas ? "Nenhuma sala ainda. Abra a galeria no PC: a sala vem sozinha." : "Buscando as salas…"}</p>`;
+  const denovo = erro ? `<button id="gal-denovo" class="restaurar">Tentar de novo</button>` : "";
+  if (!salas?.length) return `<section class="intro"><h1>Galeria</h1></section>${vazio}${denovo}`;
+  // 1º nível: as matérias; 2º: as salas da matéria escolhida; depois, entrar na sala
+  const materias = [...new Set(salas.map(materiaDe))];
+  if (materiaAberta && !materias.includes(materiaAberta)) materiaAberta = null;
+  if (!materiaAberta) return `<section class="intro"><h1>Galeria</h1></section><div class="gal-lista">${materias.map((m, k) => { const l = salas!.filter((s) => materiaDe(s) === m); return `<button class="gal-sala gal-materia" data-mat="${k}"><span class="gal-mat">Matéria</span><span class="gal-nome">${esc(m)}</span><span class="gal-qt">${l.length} ${l.length > 1 ? "salas" : "sala"}</span></button>`; }).join("")}</div>`;
+  return `<button id="gal-voltar" class="gal-voltar">‹ Matérias</button><section class="intro"><h1>${esc(materiaAberta)}</h1></section><div class="gal-lista">${salas.map((s, i) => [s, i] as const).filter(([s]) => materiaDe(s) === materiaAberta).map(([s, i]) => `<button class="gal-sala" data-sala="${i}"><span class="gal-mat">${esc(restoDe(s) || "Sala")}</span><span class="gal-nome">${esc(s.titulo)}</span><span class="gal-qt">${resumo(s)}</span></button>`).join("")}</div>`;
 }
 async function buscarSalas() { const r = await pegar<{ salas?: Sala[] }>("galeria=1"); if (!r.salas) throw new Error("Falta atualizar o script do Drive (uma vez só)."); salas = r.salas.sort((a, b) => a.materia.localeCompare(b.materia) || a.titulo.localeCompare(b.titulo, "pt", { numeric: true })); }
 /** Ao entrar na tela: busca de novo (o PC pode ter mandado outra sala). */
-export const recomecar = () => { salas = null; erro = ""; };
+export const recomecar = () => { salas = null; erro = ""; materiaAberta = null; };
 export function ligarTelaGaleria(mudou: () => void) {
   document.querySelectorAll<HTMLElement>("[data-sala]").forEach((b) => { b.onclick = () => abrirSala(salas![Number(b.dataset.sala)]); });
+  document.querySelectorAll<HTMLElement>("[data-mat]").forEach((b) => { b.onclick = () => { materiaAberta = [...new Set(salas!.map(materiaDe))][Number(b.dataset.mat)]; mudou(); window.scrollTo(0, 0); }; });
+  document.getElementById("gal-voltar")?.addEventListener("click", () => { materiaAberta = null; mudou(); });
   document.getElementById("gal-denovo")?.addEventListener("click", () => { recomecar(); mudou(); });
 }
 
@@ -67,10 +82,16 @@ function cuboDeFotos(tela: HTMLCanvasElement) {
 export function abrirSala(sala: Sala) {
   const el = document.createElement("div"); el.className = "gal";
   el.innerHTML = `<canvas class="gal-cena"></canvas><svg class="gal-svg"><path fill="none" stroke-width="3" stroke-linejoin="round"/></svg><div class="gal-marcas"></div>
-    <div class="gal-topo"><button class="gal-x" aria-label="Fechar">✕</button><span class="gal-tit"></span></div><div class="gal-espera" role="status"></div><div class="gal-texto"></div>`;
+    <div class="gal-topo"><button class="gal-x" aria-label="Fechar">✕</button><span class="gal-tit"></span></div><nav class="gal-pontos"></nav><div class="gal-espera" role="status"></div><div class="gal-texto"></div>`;
   document.body.append(el);
   const $ = <T extends Element>(q: string) => el.querySelector<T>(q)!, marcas = $<HTMLElement>(".gal-marcas"), espera = $<HTMLElement>(".gal-espera"), painel = $<HTMLElement>(".gal-texto"), traco = $<SVGPathElement>(".gal-svg path");
   let cubo: ReturnType<typeof cuboDeFotos>; try { cubo = cuboDeFotos($<HTMLCanvasElement>(".gal-cena")); } catch (e) { espera.textContent = (e as Error).message; espera.classList.add("sim"); $<HTMLElement>(".gal-x").onclick = () => el.remove(); return; }
+  // escolher o ponto: agrupado em Entrada, Obras, Mapas mentais e Pela sala (antes só dava para ir pelas bolinhas das obras)
+  const barra = $<HTMLElement>(".gal-pontos"), curto = (p: Ponto, i: number) => { const k = tipoDe(p, i); return k === "livre" ? p.nome.replace(/^Sala, ponto /, "") : k === "mapa" ? p.nome.replace(/^Mapa mental /, "").replace(/^(\d+):\s*/, "$1 · ") : p.nome; };
+  for (const [tipo, rotulo] of GRUPOS) { const ids = sala.pontos.map((p, i) => i).filter((i) => tipoDe(sala.pontos[i], i) === tipo); if (!ids.length || (tipo === "entrada" && sala.pontos.length < 2)) continue;
+    const g = document.createElement("div"); g.className = "gal-grupo"; g.innerHTML = `<span class="gal-rotulo">${rotulo}</span>`;
+    for (const i of ids) { const b = document.createElement("button"); b.dataset.p = String(i); b.textContent = curto(sala.pontos[i], i); b.onclick = () => ir(i); g.append(b); }
+    barra.append(g); }
   const fotos = new Map<number, Promise<string[]>>(); let aqui = -1, vez = 0, yaw = 0, pitch = 0, campo = 70, aberto: Numero | null = null, itens: { e: HTMLElement; d: Dir; nome?: HTMLElement; lw?: number; lh?: number }[] = [], pedido = 0;
   // guarda só as 4 últimas fotos na memória (nada fica no aparelho)
   const foto = (i: number) => { let p = fotos.get(i); if (p) fotos.delete(i); else { p = pegar<string[]>(`foto=${encodeURIComponent(sala.pontos[i].foto)}`); p.catch(() => fotos.delete(i)); } fotos.set(i, p); while (fotos.size > 4) fotos.delete(fotos.keys().next().value!); return p; };
@@ -94,6 +115,7 @@ export function abrirSala(sala: Sala) {
     try { const l = await foto(i); // já abertas antes de mostrar: troca sem piscar
       const imgs = await Promise.all(l.map(async (src) => { return createImageBitmap(await (await fetch(src)).blob()); })); if (minha !== vez || !el.isConnected) return;
       cubo.por(imgs);
+      barra.querySelectorAll<HTMLElement>("button[data-p]").forEach((b) => { const so = Number(b.dataset.p) === i; b.classList.toggle("sim", so); if (so) b.scrollIntoView({ inline: "center", block: "nearest" }); });
       aqui = i; yaw = p.yaw; pitch = p.pitch; campo = inteira(p); $(".gal-tit").textContent = i ? p.nome : sala.titulo; espera.classList.remove("sim");
       itens = []; marcas.replaceChildren();
       const por = (d: Dir, classe: string, html: string, toque: () => void) => { const b = document.createElement("button"); b.className = classe; b.innerHTML = html; b.onclick = toque; marcas.append(b); const nome = b.querySelector<HTMLElement>("span") ?? undefined; itens.push({ e: b, d, nome, lw: nome?.offsetWidth, lh: nome?.offsetHeight }); return b; };

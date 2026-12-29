@@ -5,12 +5,12 @@ import * as THREE from "three";
 
 export type Dir = [number, number, number];
 export interface NumeroDaFoto { n: number; cor: string; texto: string; d: Dir[]; contornos?: Dir[][] }
-export interface PontoDaSala { nome: string; foto: string; yaw: number; pitch: number; /** largura da obra vista dali (radianos): o celular abre com ela inteira na tela */ larg?: number; saltos: { i: number; d: Dir }[]; nums: NumeroDaFoto[] }
+export interface PontoDaSala { nome: string; /** de que tipo é o ponto: o celular agrupa a escolha por aqui */ tipo?: "entrada" | "obra" | "mapa" | "livre"; foto: string; yaw: number; pitch: number; /** largura da obra vista dali (radianos): o celular abre com ela inteira na tela */ larg?: number; saltos: { i: number; d: Dir }[]; nums: NumeroDaFoto[] }
 export interface SalaNoCelular { id: string; titulo: string; materia: string; em: string; /** como estava a sala nas fotos e nos números: diferente do PC = manda de novo */ marca?: string; marcaNums?: string; pontos: PontoDaSala[] }
 export interface SalaFotografada { sala: SalaNoCelular; /** nome → os 6 lados, em JSON */ fotos: { nome: string; dados: string }[] }
 
 /** Mudou o visual de alguma sala (luz, piso, forma) ou o modelo de uma obra? Suba este número: as salas são fotografadas de novo ao serem visitadas. */
-export const VERSAO_DAS_FOTOS = 6;
+export const VERSAO_DAS_FOTOS = 7;
 /** Resumo curto de um conteúdo, para saber se mudou. */
 export const marcaDe = (x: unknown) => { let a = 5381, b = 52711; for (const c of JSON.stringify(x) ?? "") { const k = c.charCodeAt(0); a = (a * 33) ^ k; b = (b * 31 + k) | 0; } return `${(a >>> 0).toString(36)}${(b >>> 0).toString(36)}`; };
 /** O que mandar: tudo, só os números (as fotos continuam valendo) ou nada. */

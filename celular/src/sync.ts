@@ -14,7 +14,9 @@ export interface ResumoPc {
 export interface Entrada { uid: string; texto: string; em: string }
 export type Acao = { uid: string; tipo: "bloco"; id: number } | { uid: string; tipo: "revisao"; id: number; lembrou: boolean }
   | { uid: string; tipo: "cartao"; id: number; acertou: boolean }
-  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" };
+  | { uid: string; tipo: "casa"; chave: string; op: "fiz" | "desfiz" | "adiar" }
+  | { uid: string; tipo: "tarefa"; id: number; feita: boolean }
+  | { uid: string; tipo: "desfazBloco"; id: number };
 const uid = () => `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 
 const L = localStorage;
@@ -33,9 +35,20 @@ export function registrar(a: SemUid<Acao>) {
 /** Passos da aula, como no PC: leitura da apostila e questões. */
 export const PASSOS = ["Leitura da apostila", "Questões da apostila"];
 /** Passos já feitos, contando os marcados no celular que o PC ainda não recebeu. */
-export const passosFeitos = (pc: ResumoPc) => Math.min(PASSOS.length, (pc.aula?.blocos ?? 0) + acoes().filter((a) => a.tipo === "bloco" && a.id === pc.aula?.id).length);
+export const passosFeitos = (pc: ResumoPc) => Math.max(0, Math.min(PASSOS.length, (pc.aula?.blocos ?? 0) + acoes().filter((a) => a.tipo === "bloco" && a.id === pc.aula?.id).length - acoes().filter((a) => a.tipo === "desfazBloco" && a.id === pc.aula?.id).length));
 export const revisaoFeita = (id: number) => acoes().some((a) => a.tipo === "revisao" && a.id === id);
 
+/** A tarefa está feita (pela última ação mandada do celular, ou pelo jeito antigo)? */
+export const tarefaFeita = (id: number) => { const u = acoes().filter((a) => a.tipo === "tarefa" && a.id === id).pop(); return u ? (u as Extract<Acao, { tipo: "tarefa" }>).feita : feitas().includes(id); };
+/** O que foi marcado hoje fica aqui para dar para refazer ("Feito agora"). */
+export interface Recente { k: "tarefa" | "bloco"; id: number; titulo: string; dia: string }
+const hojeStr = () => new Date().toLocaleDateString("sv");
+export const recentes = () => ler<Recente[]>("prumo.recentes", []).filter((r) => r.dia === hojeStr());
+const guardarRecentes = (l: Recente[]) => L.setItem("prumo.recentes", JSON.stringify(l.slice(-30)));
+export function concluirTarefa(id: number, titulo: string) { registrar({ tipo: "tarefa", id, feita: true }); guardarRecentes([...recentes().filter((r) => !(r.k === "tarefa" && r.id === id)), { k: "tarefa", id, titulo, dia: hojeStr() }]); }
+export function refazerTarefa(id: number) { registrar({ tipo: "tarefa", id, feita: false }); guardarRecentes(recentes().filter((r) => !(r.k === "tarefa" && r.id === id))); }
+export function concluirBloco(id: number, titulo: string) { registrar({ tipo: "bloco", id }); guardarRecentes([...recentes(), { k: "bloco", id, titulo, dia: hojeStr() }]); }
+export function refazerBloco(id: number) { registrar({ tipo: "desfazBloco", id }); const l = recentes(), i = l.map((r) => r.k === "bloco" && r.id === id).lastIndexOf(true); if (i >= 0) l.splice(i, 1); guardarRecentes(l); }
 export function marcarFeita(id: number) { L.setItem("prumo.feitas", JSON.stringify([...new Set([...feitas(), id])])); }
 
 /** O que o PC já recebeu sai da fila do celular. */

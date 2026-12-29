@@ -73,8 +73,10 @@ h1, h2, .logo{ font-family: "Newsreader Variable", Georgia, serif; }
 
 /* Edição */
 .hora-ed { flex: none; width: 92px; font: inherit; font-weight: 600; font-size: 15px; color: var(--tinta); background: var(--afundado); border: 0; border-radius: 10px; padding: 6px 8px; font-variant-numeric: tabular-nums; }
-.dias { display: flex; gap: 5px; margin-top: 9px; }
-.dia { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--linha); background: transparent; font-size: 12px; font-weight: 600; color: var(--tinta-3); padding: 0; }
+.item { flex-wrap: wrap; }
+/* os dias vão numa linha só deles, na largura toda: na coluna do texto os botões eram espremidos e viravam ovais */
+.dias { display: flex; flex: 0 0 100%; justify-content: space-between; padding: 0 6px 2px; margin-top: 2px; }
+.dia { flex: none; width: 32px; height: 32px; min-width: 32px; aspect-ratio: 1; box-sizing: border-box; border-radius: 50%; border: 1px solid var(--linha); background: transparent; font-size: 12px; font-weight: 600; color: var(--tinta-3); padding: 0; }
 .dia.sim { background: var(--latao); border-color: var(--latao); color: #fff; }
 .chave { position: relative; flex: none; width: 46px; height: 28px; margin-top: 2px; }
 .chave input { position: absolute; opacity: 0; inset: 0; margin: 0; }
@@ -208,3 +210,16 @@ html { transition: background .4s; }
 .gal-texto.sim { transform: none; opacity: 1; visibility: visible; }
 .gal-texto b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 14px; }
 .gal-texto mark { color: inherit; border-radius: 2px; } .m-amarelo { background: #fde68a; } .m-verde { background: #bbf7d0; } .m-rosa { background: #fbcfe8; } .m-azul { background: #bfdbfe; }
+
+/* barra de pontos da sala: Entrada · Obras · Mapas mentais · Pela sala (rola de lado) */
+.gal-pontos { position: absolute; left: 0; right: 0; bottom: calc(10px + env(safe-area-inset-bottom)); display: flex; gap: 14px; padding: 0 14px; overflow-x: auto; scrollbar-width: none; touch-action: pan-x; z-index: 3; }
+.gal-pontos::-webkit-scrollbar { display: none; }
+.gal-grupo { flex: none; display: flex; align-items: center; gap: 6px; padding: 6px 8px 6px 12px; border-radius: 999px; background: rgba(21, 23, 27, .62); backdrop-filter: blur(6px); }
+.gal-rotulo { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .6); margin-right: 2px; white-space: nowrap; }
+.gal-pontos button { flex: none; max-width: 150px; padding: 6px 12px; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; background: transparent; color: #fff; font: inherit; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gal-pontos button.sim { background: #fffdf8; border-color: #fffdf8; color: #1b1f29; font-weight: 600; }
+.gal-texto { bottom: calc(66px + env(safe-area-inset-bottom)); }
+.gal-voltar { margin: 0 0 -4px; padding: 6px 2px; border: 0; background: none; color: var(--latao); font: inherit; font-size: 14px; letter-spacing: .02em; }
+.gal-materia .gal-nome { font-size: 23px; }
+.item.feita .nome { color: var(--tinta-3); text-decoration: line-through; text-decoration-thickness: 1px; }
+.refazer { flex: none; padding: 7px 14px; border: 1px solid var(--latao); border-radius: 999px; background: transparent; color: var(--latao); font: inherit; font-size: 13px; font-weight: 500; }
