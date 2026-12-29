@@ -819,3 +819,4 @@ Uso pessoal de estudo.
 | dodô | 0,416 × 0,62 = **0,258** | 0,2875 (1 degrau/ciclo, é ave de 2 pés) | ×1,11 | já sobe aos pulinhos (`pula`), um degrau por pulo |
 Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta && !pula`; a conta usa `apoioF` (fase do meio do apoio da pata da frente, medida no clipe `anda`) e `peF` (onde essa pata pisa à frente do centro). Para o cachorro, conferir que `chao.anda[0]` é mesmo a pata da frente.
 - **Estado (29/12):** a trava da fase no degrau (gato) passou em tipos, testes e build, mas NÃO foi vista em foto: o teste do ambiente teletransporta o gato para o topo. O usuário confere no app; se piorar, remover o bloco "na escada, o passo mede DOIS degraus" em `companheiro.ts`.
+- **Teste de altura (29/12):** na escada o gato fica 15 cm mais alto (`ESC_SOBE` em `companheiro.ts`, suave), a pedido do usuário para ver se o corpo está afundando no degrau. Se não ajudar, é só zerar `ESC_SOBE`.
