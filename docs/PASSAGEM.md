@@ -857,3 +857,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Usuário (print da Sala 10): "o vaso está no meio da porta". Em `GaleriaPorDentro` (bloco dos vasos) a área proibida em volta da entrada e da saída subiu de 2,2/1,9 m para 3,4 m nas salas do Tributário/Civil (`ehTributario`). Não conferido em foto; o vaso vai para outro canto livre. Se ainda tapar a porta, dizer qual (entrada ou saída).
 
 - **Corrimão da porta da torre VOLTOU (29/12):** o usuário mandou voltar ("volta com a barra que tirou"). `escada.glb` restaurado ao original (idêntico ao do git). A "mureta" que ele vê não é esse corrimão; continua por achar (pedir a posição). `solidoDe` segue ignorando triângulo colapsado (inofensivo).
+
+## Sombra do bicho: sol só lá fora (29/12)
+- Usuário: "o labrador está flutuando". A sombra do sol (comprida, fraca) valia sempre que a porta de fora estava visível, mesmo com o bicho dentro da sala ou no túnel; ficava deslocada e quase sumia. Agora `luz` só usa o sol quando o bicho está além da porta (z local do corredor < -1,85); antes disso vale a sombra comum / do foco do teto. Não conferido em foto.
