@@ -824,3 +824,4 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Dentro das salas o bicho nunca some (29/12)
 - Pedido do usuário: o sumir e reaparecer de uma vez só vale na escada de FORA (cânion do Tributário). Nas salas ele sempre volta andando, subindo e descendo. `Terreno.externa` (GaleriaPorDentro: parte de fora visível) liga as regras antigas (>9 m longe, 8 s preso); nas salas os limites sobem para 30 m e 45 s, só como último recurso (`limiteSumir` em `companheiro.ts`). Teste em `companheiro.test.ts` cobre TODOS os bichos (gato, filhote, labrador, lebre, dodô). Sem `externa` no terreno (testes), vale a regra antiga.
+- **Os 15 cm de teste foram tirados (29/12):** `ESC_SOBE = 0`. A altura extra ligava e desligava a cada degrau e dava 'coices' no gato subindo.
