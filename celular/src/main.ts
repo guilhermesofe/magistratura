@@ -139,7 +139,7 @@ function sessoesPadrao() {
 }
 const hhmm = (d: Date) => `${String(d.getHours()).padStart(2, "0")}h${String(d.getMinutes()).padStart(2, "0")}`;
 /** Sessões do Arthur que ainda não acabaram (início e fim como datas). */
-function sessoesDoArthur(pc: sync.ResumoPc | null) {
+function sessoesDoArthur(pc: sync.ResumoPc | null, folga = 0) {
   const agora = new Date();
   // Sem as sessões vindas do PC (PC ainda não atualizado), usa o horário fixo da semana
   let lista = (pc?.compromissos ?? []).filter((c) => SESSAO.test(c.titulo) && c.hora);
@@ -148,12 +148,14 @@ function sessoesDoArthur(pc: sync.ResumoPc | null) {
     const [a, mm, d] = c.data.split("-").map(Number); const [h, m] = c.hora!.split(":").map(Number);
     const ini = new Date(a, mm - 1, d, h, m);
     return { ini, fim: new Date(ini.getTime() + (c.duracao ?? 60) * 60_000) };
-  }).filter((s) => s.fim > agora);
+  }).filter((s) => s.fim.getTime() + folga > agora.getTime());
 }
+/** Depois da sessão a faixa fica amarela mais 15 min (a sessão pode atrasar). */
+const FOLGA_SESSAO = 15 * 60_000;
 /** Tira da barra o aviso fixo de sessão que já acabou (o Android não o tira sozinho). */
 async function limparSessaoFixa() {
   try {
-    const emCurso = sessoesDoArthur(sync.resumo()).some((s) => s.ini <= new Date());
+    const emCurso = sessoesDoArthur(sync.resumo(), FOLGA_SESSAO).some((s) => s.ini <= new Date());
     if (emCurso) return;
     const fixos = (await active()).filter((n) => n.id >= 970000 && n.id < 980000 && (n.id - 970000) % 3 === 0);
     if (fixos.length) await removeActive(fixos.map((n) => ({ id: n.id, tag: n.tag })));
@@ -162,13 +164,13 @@ async function limparSessaoFixa() {
 /** Faixa no topo do app: vermelha durante a sessão, amarela nos 30 min antes. */
 function faixaSessao(pc: sync.ResumoPc | null) {
   const agora = new Date();
-  const s = sessoesDoArthur(pc).filter((x) => x.ini.getTime() - 5 * 60_000 <= agora.getTime()).sort((x, y) => x.ini.getTime() - y.ini.getTime())[0];
+  const s = sessoesDoArthur(pc, FOLGA_SESSAO).filter((x) => x.ini.getTime() - 5 * 60_000 <= agora.getTime()).sort((x, y) => x.ini.getTime() - y.ini.getTime())[0];
   if (!s) return "";
+  if (agora >= s.fim) return `<div class="faixa-sessao logo">⚠️ Sessão do Arthur terminou às ${hhmm(s.fim)} — pode ter atrasado: confira antes de entrar no quarto</div>`;
   return s.ini <= agora
     ? `<div class="faixa-sessao agora">🚪 Sessão do Arthur até ${hhmm(s.fim)} — NÃO ENTRE NO QUARTO</div>`
     : `<div class="faixa-sessao logo">Sessão do Arthur às ${hhmm(s.ini)} — pegue o que precisa do quarto agora</div>`;
 }
-
 /** A faixa da sessão fica FIXA no alto, por cima de qualquer tela (inclusive a galeria), fora do desenho do app: nunca some enquanto o Arthur está em sessão. */
 function faixaFixa() {
   let el = document.getElementById("faixa-fixa");
