@@ -4,6 +4,7 @@
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { Pedreiro, type V3 } from "./pedreiro";
+import { solidoDe } from "./solidos";
 
 /* ============ MEDIDAS (metros), as mesmas do script ============ */
 export const ANDAR = 4.814; // quanto se sobe de uma sala para a outra
@@ -158,7 +159,7 @@ export async function construirFora(g: THREE.Group, mats: MateriaisDeFora, nivel
   g.updateWorldMatrix(true, false); mats.paraSala.value.copy(g.matrixWorld).invert();
   const [esc, can, rio, plantas, altura] = await Promise.all([traz("escada.glb"), traz("canion.glb"), traz("rio.glb"), traz("plantas.glb"), lerAltura()]);
   const p = new Pedreiro(); vaos(p, sobe); mats.sol.degrau.value = sobe ? ANDAR : 0; p.montar(g, mats as unknown as Record<string, unknown>);
-  const n = ABAIXO + ACIMA + 1, torre = new THREE.InstancedMesh(esc.andar, mats.aco, n), m = new THREE.Matrix4(); torre.name = "escada"; torre.frustumCulled = false;
+  const n = ABAIXO + ACIMA + 1, torre = new THREE.InstancedMesh(esc.andar, mats.aco, n), m = new THREE.Matrix4(); torre.name = "escada"; torre.frustumCulled = false; { const sol = solidoDe([esc.andar], 0.12, 1); g.userData.metal = (x: number, y: number, z: number) => { const k = Math.round(y / ANDAR); for (const q of [k - 1, k, k + 1]) if (q >= -ABAIXO && q <= ACIMA && sol(x, y - q * ANDAR, z + D)) return true; return false; }; } // o metal da torre: bichos que voam desviam dele
   for (let i = 0; i < n; i++) torre.setMatrixAt(i, m.makeTranslation(0, (i - ABAIXO) * ANDAR, -D)); g.add(torre);
   for (const [nome, k] of [["fecha-desce", 0], ["fecha-sobe", sobe ? 1 : 0]] as const) { const q = new THREE.Mesh(esc[nome], mats.aco); q.position.set(0, k * ANDAR, -D); q.name = nome; g.add(q); } // a escada continua, mas o passeio é só entre as duas salas
   const r = new THREE.Mesh(rocha(altura), mats.penhasco); r.name = "penhasco"; g.add(r);

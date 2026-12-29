@@ -38,3 +38,19 @@ describe("pássaros e borboletas", () => {
   it("toda sala de Tributário tem por onde entrar; vidro nunca é passagem", () => { for (const e of SALAS_TRIBUTARIO) { const { L, C } = MEDIDAS_TRIBUTARIO[e]; expect(vaosDe(aberturasDe(e, L, C), () => true, () => 0).length).toBeGreaterThan(0); }
     for (const f of FORMAS) if (f !== "crescente") expect(vaosDe(aberturasDe(f, MEDIDAS_FORMA[f].L, MEDIDAS_FORMA[f].C), () => true, () => 0).length).toBeGreaterThan(0); for (const e of ["vidro", "noturna", "shed", "sanca", "crescente"]) expect(aberturasDe(e, 8, 20)).toEqual([]); });
 });
+
+describe("não voam no meio do metal (pousam, mas não voam no meio; usuário, 29/12)", () => {
+  it("solidoDe marca o metal e a folga em volta, e deixa o resto livre", async () => {
+    const { solidoDe } = await import("./solidos"), geo = new THREE.BoxGeometry(0.05, 1, 6), s = solidoDe([geo], 0.1, 1);
+    expect(s(0, 0, 0)).toBe(true); expect(s(0.1, 0, 0)).toBe(true); expect(s(0.5, 0, 0)).toBe(false); expect(s(0, 0.9, 0)).toBe(false);
+  });
+  it("com uma grade de metal no caminho, borboletas e pássaros dão a volta (nunca no meio), e ainda pousam", async () => {
+    const { solidoDe } = await import("./solidos"), grade = solidoDe([new THREE.BoxGeometry(0.06, 1.2, 8).translate(6, 0.6, 0)], 0.1, 1);
+    for (const e of ["almirante", "pisco"] as Especie[]) {
+      const r: Recanto = { pousos: [{ x: 1, y: 0.2, z: 0, rumo: 0 } as never, { x: 11, y: 0.2, z: 0, rumo: 0 } as never], livre: (x, z) => x > -1 && x < 13 && z > -9 && z < 9, teto: 4, solido: grade };
+      let dentro = 0, pousou = 0, antes = "";
+      vive(e, r, 5, new THREE.Vector3(6, 1.6, 4), 240, (v, a) => { if (v.estado === "voa" && grade(v.p.x, v.p.y, v.p.z)) dentro++; if (v.estado === "pousado" && a === "voa") pousou++; antes = a; });
+      expect(antes).toBeTruthy(); expect(dentro, e).toBeLessThan(3); expect(pousou, e).toBeGreaterThan(0);
+    }
+  });
+});
