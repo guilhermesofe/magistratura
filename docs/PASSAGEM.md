@@ -769,3 +769,7 @@ Uso pessoal de estudo.
 - `passo` do laranjinha: 0,756. Mínimos de altura: 0 em pousa/anda/corre/galopa.
 - Para comparar gatos: desenho próprio a partir do .bicho, mesma fase e mesma pata (não é foto do app).
 - Preenchimento da coxa (`enche=` em gato-coxa.py): testado com bola (1.0, enorme) e 0.42 (quase invisível); não resolve a faixa fina, que é a canela/pé de trás esticados. Desligado por padrão; o modelo do laranjinha não o usa.
+
+## Bengal (em teste, NÃO está no app)
+- Modelo do usuário (Sketchfab, CC-BY-NC-4.0, autor Nyilonelycompany: só uso não comercial, precisa de crédito). Só tem uma animação em CÍRCULO (ciclo de passo de 32 quadros, início no quadro 91 depois de tirar a deriva do osso raiz).
+- `scripts/bengal-reto.py`: tenta endireitar a coluna curva do trecho anda no .pos. Ainda não presta: o ombro e o pescoço saem esticados. Falta refazer e decidir a licença antes de pôr o .bicho no repositório.
