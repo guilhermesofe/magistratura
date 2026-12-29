@@ -881,3 +881,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - **Galeria no celular**: lista em 2 níveis (Matéria → Salas da matéria → entrar). Dentro da sala há uma barra embaixo com os pontos agrupados: Entrada · Obras · Mapas mentais · Pela sala (toque troca de ponto). Cada ponto agora traz `tipo` (`PontoDaSala.tipo`); salas antigas são classificadas pelo nome. `VERSAO_DAS_FOTOS = 7` (o PC reenvia as salas já visitadas).
 - **Refazer**: tarefas e passos da aula marcados no celular entram em "Feito agora" (só do dia) com botão **Refazer**. Novas ações no Drive: `tarefa {id, feita}` e `desfazBloco {id}`; o PC aplica em `src/syncDb.ts` (`concluirTarefa(id, feita)`; `desfazBloco` desce o contador da aula). Revisões (Lembrei/Esqueci) ainda não desfazem.
 - **Passeio automático** (PC): com a galeria aberta e o usuário parado há 90 s, fotografa a próxima sala ainda não enviada e volta ao lugar. Testado: sala enviada, posição restaurada.
+
+## Celular: "Salvar e sincronizar" mostra o resultado (29/12)
+- Antes: ao tocar, a tela trocava para Hoje e, sem dados do PC, só aparecia "Buscando o dia…". Agora fica na tela Ligação, o botão vira "Sincronizando…" e aparece um cartão: verde (dia do PC recebido), vermelho (sem internet / senha errada / **Drive conectou mas o PC ainda não mandou o dia**).

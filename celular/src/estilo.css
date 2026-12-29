@@ -223,3 +223,7 @@ html { transition: background .4s; }
 .gal-materia .gal-nome { font-size: 23px; }
 .item.feita .nome { color: var(--tinta-3); text-decoration: line-through; text-decoration-thickness: 1px; }
 .refazer { flex: none; padding: 7px 14px; border: 1px solid var(--latao); border-radius: 999px; background: transparent; color: var(--latao); font: inherit; font-size: 13px; font-weight: 500; }
+.bt-ligar { display: block; width: 100%; margin: 14px 0 0; padding: 14px 18px; border: 0; border-radius: 14px; background: var(--latao); color: #fffdf8; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: .01em; }
+.bt-ligar:disabled { opacity: .6; }
+.estado-pc { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; font-size: 14px; line-height: 1.45; background: var(--afundado); color: var(--tinta-2); }
+.estado-pc.ok { background: #e8f0e1; color: #3b5a2a; } .estado-pc.erro { background: #f6e3df; color: #9a3f33; }

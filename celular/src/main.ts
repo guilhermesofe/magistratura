@@ -170,6 +170,8 @@ function faixaSessao(pc: sync.ResumoPc | null) {
 }
 
 let sincronizando = false;
+/** O que aparece na tela "Ligação com o PC" depois de tocar em Salvar e sincronizar. */
+let estadoPc: { tipo: "ok" | "erro" | "espera"; texto: string } | null = null;
 async function sincronizar(silencioso = true) {
   if (!sync.linkValido(sync.link()) || sincronizando) return;
   sincronizando = true;
@@ -178,8 +180,10 @@ async function sincronizar(silencioso = true) {
     // Aula, compromissos ou contas mudaram no PC: reagenda os avisos com os nomes novos
     if (pc && localStorage.getItem("prumo.ativado") && localStorage.getItem("prumo.aviso.assin") !== assinaturaAvisos(pc)) await ativar(true);
     atualizarWidget();
-    if (!silencioso) aviso = { tipo: "ok", texto: "Sincronizado com o PC." }; }
-  catch (e) { if (!silencioso) aviso = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; }
+    if (!silencioso) { aviso = { tipo: "ok", texto: "Sincronizado com o PC." };
+      estadoPc = pc ? { tipo: "ok", texto: `Pronto. Dia do PC recebido${pc.em ? ` (atualizado ${new Date(pc.em).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })})` : ""}. Veja em Hoje.` }
+        : { tipo: "erro", texto: "Conectou ao Drive, mas o PC ainda não mandou o dia. Abra o Prumo no PC (versão nova) e espere um minuto; depois toque de novo." }; } }
+  catch (e) { if (!silencioso) { aviso = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; estadoPc = { tipo: "erro", texto: `Não sincronizou: ${e instanceof Error ? e.message : e}` }; } }
   sincronizando = false;
   atualizarWidget();
   if (!editando && (document.activeElement === document.body || !silencioso)) desenhar();
@@ -238,7 +242,8 @@ function telaPc() {
   return `
       <section class="intro"><h1>Ligação com o PC</h1></section>
       <section class="periodo"><input id="link" class="link" value="${esc(sync.link())}" placeholder="Link da ponte do Drive (…/exec?k=…)"/>
-        <button id="sincronizar" class="restaurar">Salvar e sincronizar</button>
+        <button id="sincronizar" class="bt-ligar" ${sincronizando ? "disabled" : ""}>${sincronizando ? "Sincronizando…" : "Salvar e sincronizar"}</button>
+        ${estadoPc ? `<p class="estado-pc ${estadoPc.tipo}" role="status">${esc(estadoPc.texto)}</p>` : ""}
         <p class="fila">${sync.ultimo() ? `Última sincronização: ${new Date(sync.ultimo()!).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" })}` : "Ainda não sincronizou."}${sync.offline() ? " · sem internet agora" : ""}</p></section>`;
 }
 function telaCartoes() {
@@ -328,7 +333,7 @@ function desenhar() {
     el.onclick = () => {
       const ir = el.dataset.ir;
       if (editando && ir !== "rotina" && alterado) ativar(true); // saiu da edição: reagenda os avisos sozinho
-      editando = ir === "rotina"; ligacao = ir === "pc"; cartoesAberto = ir === "cartoes"; galeriaAberta = ir === "galeria"; if (galeriaAberta) recomecar(); menuAberto = false; aviso = null;
+      estadoPc = null; editando = ir === "rotina"; ligacao = ir === "pc"; cartoesAberto = ir === "cartoes"; galeriaAberta = ir === "galeria"; if (galeriaAberta) recomecar(); menuAberto = false; aviso = null;
       if (cartoesAberto) { cartaoI = 0; virado = false; respondidos.clear(); }
       vibrar();
       desenhar(); window.scrollTo({ top: 0 });
@@ -361,7 +366,7 @@ function desenhar() {
   document.getElementById("sincronizar")?.addEventListener("click", () => {
     const v = (document.getElementById("link") as HTMLInputElement).value;
     if (!sync.linkValido(v)) { aviso = { tipo: "erro", texto: "Link inválido: ele termina em /exec?k=sua-senha." }; return desenhar(); }
-    sync.salvarLink(v); ligacao = false; sincronizar(false);
+    sync.salvarLink(v); estadoPc = { tipo: "espera", texto: "Falando com o Drive…" }; desenhar(); sincronizar(false);
   });
   document.getElementById("restaurar")?.addEventListener("click", () => { rotina = structuredClone(ROTINA_PADRAO); salvar(); aviso = { tipo: "ok", texto: "Avisos padrão de volta." }; desenhar(); });
   document.querySelectorAll<HTMLInputElement>("input[data-c]").forEach((el) => {
