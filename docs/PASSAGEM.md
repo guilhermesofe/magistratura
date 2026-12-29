@@ -852,3 +852,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Um pouso, um bicho (29/12)
 - Usuário: duas borboletas ficavam uma sobre a outra, se misturando. `Vida` agora tem grupo por `Recanto` (`GRUPOS`); `tomado(q)` recusa pouso a menos de 35 cm (e 60 cm de altura) de outro bicho pousado ou a caminho; vale em `sorteiaPouso`, `maisPerto` e `voar` (se o lugar já tem dono, segue voando). Teste: 5 bichos, 6 flores, 600 s, nunca juntos. Em testes, `vive` usa recanto próprio.
+
+## Vaso fora do vão das portas (29/12)
+- Usuário (print da Sala 10): "o vaso está no meio da porta". Em `GaleriaPorDentro` (bloco dos vasos) a área proibida em volta da entrada e da saída subiu de 2,2/1,9 m para 3,4 m nas salas do Tributário/Civil (`ehTributario`). Não conferido em foto; o vaso vai para outro canto livre. Se ainda tapar a porta, dizer qual (entrada ou saída).
