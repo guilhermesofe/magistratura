@@ -874,3 +874,4 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Teste (envio simulado): sala de Empresarial sem obra → 6 pontos, 3,3 MB. Mapa mental ainda não testado em foto.
 - Vale para TODAS as matérias (Constitucional, Tributário, Civil, Administrativo, Empresarial), mas só sobe a sala VISITADA com o usuário parado 5 s. Sala nunca visitada não vai.
 - Ainda não feito (pedidos do usuário): pet na foto/sala do celular; porta aberta + ponto na escada com botão de subir/mudar de galeria.
+- **Regra (29/12):** tudo da galeria do celular deve ser automático (ver `public/galerias/REGRAS.md`). Pendentes: passeio automático por todas as salas; pet na foto; porta aberta + ponto na escada com botão de subir/mudar de galeria (exige APK novo).
