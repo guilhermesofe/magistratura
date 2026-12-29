@@ -15,7 +15,7 @@ const ACIMA = 5, ABAIXO = 5; // andares desenhados para cima e para baixo de que
 const FORA = "/galerias/salas/tributario/fora/";
 /** De que ponto do cânion se olha: ponto (nas medidas do arquivo), rumo do vazio (rad) e tamanho. */
 const SITIO = { p: [-5, -13.6, -86] as V3, rumo: 0.25, k: 4 };
-const SOL = new THREE.Vector3(0.62, 0.6, -0.5).normalize();
+export const SOL = new THREE.Vector3(0.62, 0.6, -0.5).normalize(); // de onde vem o sol (nas coordenadas do corredor de fora); a sombra dos bichos cai para o lado oposto
 
 /** Altura do piso em (x, z) para quem está na altura y; null: ali não se pisa. */
 export function pisoDeFora(x: number, z: number, y: number, sobe = true): number | null {
