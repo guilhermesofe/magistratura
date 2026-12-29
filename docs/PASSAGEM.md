@@ -914,3 +914,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 ## Pescoço do labrador, de novo (29/12)
 - `encurta` do labrador: -0,075 → -0,2 (e a cabeça 5 cm mais baixa, y -0,05); com a cabeça virada o encolhimento sobe de 1,8× para 2×. Foto de lado e com a cabeça virada para trás: pescoço curto.
 - Fotos nas escadas: Empresarial sala 1 tem escada (z −12,8 a −17, desce 16 degraus). Corpo acompanha o degrau (±1,6 cm). Script de foto em teste usa `window.__THREE` (só na página de teste).
+
+## Labrador: volta ao pescoço original (29/12)
+- Tirei o `encurta` do labrador (remendo). O modelo original tem pescoço normal (45% das costas). Em vez disso, a virada da cabeça (`olha.x`) é limitada a ±0,6 só no labrador. Funções (poses, passos, fase) intactas. O `encurta` continua existindo no shader para outros bichos.
