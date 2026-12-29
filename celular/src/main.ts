@@ -106,7 +106,7 @@ function eventos(pc: sync.ResumoPc | null) {
   // Sessões do Arthur: aviso 30 min antes, aviso FIXO (não sai da barra) durante, e "terminou" no fim
   sessoesDoArthur(pc).forEach((s, k) => {
     const id = 970000 + k * 3;
-    if (s.ini > agora) out.push({ id: id + 1, titulo: "Sessão do Arthur em 30 min", corpo: "Pegue agora o que precisa do quarto.", quando: new Date(s.ini.getTime() - 30 * 60_000) });
+    if (s.ini > agora) out.push({ id: id + 1, titulo: "Sessão do Arthur em 30 min", corpo: "Pegue agora o que precisa do quarto.", quando: new Date(s.ini.getTime() - 5 * 60_000) });
     // O aviso fixo e a faixa por cima dos apps vêm do serviço Android (PrumoSessao.kt)
     out.push({ id: id + 2, titulo: "Sessão do Arthur terminou", corpo: "Já pode entrar no quarto.", quando: s.fim });
   });
@@ -162,7 +162,7 @@ async function limparSessaoFixa() {
 /** Faixa no topo do app: vermelha durante a sessão, amarela nos 30 min antes. */
 function faixaSessao(pc: sync.ResumoPc | null) {
   const agora = new Date();
-  const s = sessoesDoArthur(pc).find((x) => x.ini.getTime() - 30 * 60_000 <= agora.getTime());
+  const s = sessoesDoArthur(pc).find((x) => x.ini.getTime() - 5 * 60_000 <= agora.getTime());
   if (!s) return "";
   return s.ini <= agora
     ? `<div class="faixa-sessao agora">🚪 Sessão do Arthur até ${hhmm(s.fim)} — NÃO ENTRE NO QUARTO</div>`
@@ -392,7 +392,7 @@ setTimeout(() => { const a = document.getElementById("abertura"); if (a) { a.cla
 // Liga os avisos sozinho na primeira vez (o Android pede a permissão uma vez)
 if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
-setInterval(() => sincronizar(), 30 * 60_000); // de 30 em 30 minutos com o app aberto (ao abrir, ao voltar e ao marcar algo, sincroniza na hora)
+setInterval(() => sincronizar(), 5 * 60_000); // de 5 em 5 minutos com o app aberto (ao abrir, ao voltar e ao marcar algo, sincroniza na hora)
 setInterval(limparSessaoFixa, 60_000);
 limparSessaoFixa();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
