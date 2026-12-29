@@ -1,4 +1,4 @@
-# CLIPES DE ESCADA DO GATO (28/12): `sobe` e `desce`, feitos a partir do `passo` (mesmos 25 quadros, mesmo ritmo das patas).
+# CLIPES DE ESCADA DO GATO (28/12): `sobe` e `desce`, feitos a partir do `passo` (mesmos quadros do passo, mesmo ritmo das patas).
 #   python3 scripts/escada-gato.py ENTRADA-p.blend SAIDA.blend [fotos-prefixo]     (o .blend que poses.py gravou)
 # Em cada quadro do passo: guarda onde cada PATA pisa, muda o CORPO e refaz as pernas (duas juntas por perna) para as patas ficarem onde estavam. Assim os joelhos dobram de verdade.
 #   sobe : garupa afunda e as patas de trás dobram (empurram), peito sobe, pescoço estica para cima.
@@ -8,7 +8,7 @@ from mathutils import Matrix, Vector as V
 arq, saida, *fotos = sys.argv[1:]; bpy.ops.wm.open_mainfile(filepath=arq); cena = bpy.context.scene
 a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); M = a.matrix_world.copy(); Mi = M.inverted(); B = a.pose.bones
 acha = lambda *p: next((b for b in B if all(k in b.name for k in p)), None); onde = lambda b: M @ b.head
-src = bpy.data.actions['passo']; a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]
+src = bpy.data.actions['passo']; N = int(round(src.frame_range[1])) + 1; a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]
 RAIZ = acha('ROOTSH'); esp = []; b = acha('Neck_Top')
 while b != RAIZ: esp.insert(0, b); b = b.parent
 costas, pescoco = [b for b in esp if 'Neck' not in b.name], [b for b in esp if 'Neck' in b.name]
@@ -29,7 +29,7 @@ MODOS = {'sobe': dict(garupa=-0.20, peito=0.02, coluna=-10, pescoco=-14), 'desce
 U = O0['lT'][0].z
 for nome, m in MODOS.items():
     ac = bpy.data.actions.new(nome); ac.use_fake_user = True
-    for f in range(25):
+    for f in range(N):
         a.animation_data.action = src; a.animation_data.action_slot = src.slots[0]; src_f(f)
         alvo = {}
         for k, j in J.items(): h, k1, k2, p = [onde(b) for b in j]; meio = h + (k2 - h) * 0.5; alvo[k] = (p, k2 - p, (k1 - meio))

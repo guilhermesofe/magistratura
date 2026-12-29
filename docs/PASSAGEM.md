@@ -801,3 +801,7 @@ Uso pessoal de estudo.
 ## Corpo na escada: degrau a degrau (29/12)
 - Queixas do usuário: um degrau passa pelo corpo do gato; ele sobe e desce como se a escada fosse uma rampa. Causa: a altura do corpo era a média das 4 patas, que trocam de degrau uma de cada vez (vira rampa) e a quina podia ficar na altura da barriga. Agora, com `terreno.degrau`, a altura da metade da frente e da metade de trás do corpo é a do MAIOR degrau debaixo de cada metade (em `companheiro.ts`, bloco `metade`), nunca abaixo da altura das patas. No plano nada muda.
 - Não conferido em foto (o roteiro de fotos não enquadrou o gato nessa escada): o usuário confere no app.
+
+## Gato preto: clipes de escada `sobe` e `desce` (29/12)
+- `scripts/escada-gato.py` (agora lê o nº de quadros do `passo`) rodado no `gatopreto-p.blend`; convertido com `sobe=sobe:0:19:1 desce=desce:0:19:1` além dos outros trechos. `gato.bicho` foi de 2,9 para 4,0 MB (cópia antiga fora do repo).
+- No app o código que mistura `anda` com `sobe`/`desce` conforme a inclinação já existia (`companheiro.ts`, `f.trechos.sobe`). Subindo: garupa afunda e patas de trás dobram; descendo: peito afunda, patas da frente esticam. Não conferido em foto no app (o roteiro de fotos não enquadrou a escada): o usuário confere. Para voltar: `git checkout HEAD~1 -- public/galerias/salas/bichos/gato.bicho`.
