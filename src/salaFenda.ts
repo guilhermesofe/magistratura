@@ -8,8 +8,8 @@ const X = 7.5, C = 25, TETO = 8.6, CEU = 9.5;
 const BL = { m: 2.05, z: -11.3, y0: 1.5, y1: 2.24 }, FURO = 2.75; // os dois blocos: meia-largura, meio, topo da ardósia e pé do concreto; abertura do teto em volta
 const FAIXAS = [-9.7, -16.4, -22.9], FW = 0.95, FS = 0.09; // ardósia em pé na parede de concreto
 const PORTA = { z: -20.9, y: 0 };
-/** A Estela de Hammurabi (modelo de pmanuelian, CC-BY-NC-SA 4.0): de pé no fundo, à direita, de frente para a sala. (x, z): onde o usuário marcou, no chão, à esquerda do bloco central. `luz`: altura do foco. */
-export const ESTELA = { x: -3, z: -9.6, alto: 2.25, w: 0.9, d: 0.9, luz: 7.6 };
+/** A Estela de Hammurabi (modelo de pmanuelian, CC-BY-NC-SA 4.0): de pé no fundo, à direita, de frente para a sala. (x, z): onde o usuário marcou, no chão, na frente da parede esquerda, ao lado da primeira faixa preta, virada para o centro da sala. `luz`: altura do foco. */
+export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6 };
 const RASGO = { m: 0.6, y0: 0.9, y1: 4.7, fundo: 0.75 }, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
 const PEDESTAIS: Expositor[] = [{ x: -2.3, z: -4.75, w: 2, d: 1.3, h: 0.42 }, { x: 2.75, z: -5.9, w: 2.05, d: 1.3, h: 0.42 }, { x: 4.2, z: -19.6, w: 1.5, d: 1.2, h: 0.42 }];
 
