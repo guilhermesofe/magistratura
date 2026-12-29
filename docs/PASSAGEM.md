@@ -862,3 +862,8 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Usuário: "o labrador está flutuando". A sombra do sol (comprida, fraca) valia sempre que a porta de fora estava visível, mesmo com o bicho dentro da sala ou no túnel; ficava deslocada e quase sumia. Agora `luz` só usa o sol quando o bicho está além da porta (z local do corredor < -1,85); antes disso vale a sombra comum / do foco do teto. Não conferido em foto.
 
 - **Cache do `escada.glb` (29/12):** o usuário seguia vendo o corrimão sem os tubos (só os postes) mesmo depois de restaurar o arquivo: o app guardava o `.glb` antigo. `traz` (escadaNaRocha.ts) agora pede `nome?v=2`; **ao trocar um .glb de `tributario/fora/`, subir esse número.**
+
+## Galeria do celular: conferência de atualização (29/12)
+- Pedido: "verifique se sempre está sendo atualizada com as novas obras, salas e galerias". Conferido no código: obra/título/mapa/adesivo/esfera/seta/número novos refazem sozinhos (`marcasDaSala`); sala ou galeria nova entra na 1ª visita (só a sala visitada e com o usuário parado 5 s; o celular lista tudo que está em `Prumo/galeria`).
+- `VERSAO_DAS_FOTOS` estava em 4 desde 26/12; várias mudanças visuais depois (cânion, jardins, vasos, Sala 9, plantas, portas). Subi para 5: cada sala é refotografada na próxima visita. Regra de subir a cada mudança visual agora também em `public/galerias/REGRAS.md`.
+- Limite conhecido: sala nunca visitada não vai ao celular. Se quiser, dá para fazer uma varredura em segundo plano que visita todas.

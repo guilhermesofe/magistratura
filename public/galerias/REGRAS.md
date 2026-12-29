@@ -545,3 +545,5 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (29/12) NAS SALAS O BICHO NUNCA SOME NEM REAPARECE DE UMA VEZ: ele sempre volta andando, subindo e descendo. Só na escada de FORA (cânion do Tributário) ele pode sumir e reaparecer perto de você (o usuário prefere assim).
 - (29/12) SOMBRA DOS BICHOS SEGUE A LUZ: fora, o sol (`SOL`), sombra comprida na diagonal; dentro, o foco do teto mais perto. Nada de mancha redonda fixa.
 - (29/12) SEM MANCHA ESCURA (PENUMBRA) NO VÃO DAS PORTAS do Tributário/Civil.
+
+- (29/12) GALERIA NO CELULAR (fotos 360° no Drive): é automática, mas só manda a sala VISITADA (parado uns 5 s). Obra, título, mapa, adesivo, esfera, seta ou número novo refazem sozinhos. **Mudou o VISUAL de qualquer sala (luz, piso, planta, vaso, porta, cânion, modelo de obra)? Subir `VERSAO_DAS_FOTOS` em `src/fotosDaSala.ts`** (hoje 5), senão o celular fica com a foto velha. Sala nova ou galeria nova entra no celular na primeira visita.
