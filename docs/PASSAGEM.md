@@ -773,3 +773,7 @@ Uso pessoal de estudo.
 ## Bengal (em teste, NÃO está no app)
 - Modelo do usuário (Sketchfab, CC-BY-NC-4.0, autor Nyilonelycompany: só uso não comercial, precisa de crédito). Só tem uma animação em CÍRCULO (ciclo de passo de 32 quadros, início no quadro 91 depois de tirar a deriva do osso raiz).
 - `scripts/bengal-reto.py`: tenta endireitar a coluna curva do trecho anda no .pos. Ainda não presta: o ombro e o pescoço saem esticados. Falta refazer e decidir a licença antes de pôr o .bicho no repositório.
+
+## Gato laranja saiu (29/12)
+- Pedido do usuário: só fica o gato preto. `administrativo` passa a usar o mesmo gato preto (`GATO_PRETO`); o "Gato laranja" saiu da lista de escolha (quem tinha escolhido volta ao de cada matéria); `laranjinha.bicho` apagado (está no histórico do git, e os scripts `gato-*.py` continuam no repositório).
+- Dodô na escada: o usuário quer pulinhos, um degrau de cada vez (ainda não feito).
