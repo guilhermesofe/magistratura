@@ -777,3 +777,9 @@ Uso pessoal de estudo.
 ## Gato laranja saiu (29/12)
 - Pedido do usuário: só fica o gato preto. `administrativo` passa a usar o mesmo gato preto (`GATO_PRETO`); o "Gato laranja" saiu da lista de escolha (quem tinha escolhido volta ao de cada matéria); `laranjinha.bicho` apagado (está no histórico do git, e os scripts `gato-*.py` continuam no repositório).
 - Dodô na escada: o usuário quer pulinhos, um degrau de cada vez (ainda não feito).
+
+## Dodô: escada aos pulinhos (29/12)
+- Pedido do usuário: o dodô sobe e desce a escada pulando, um degrau de cada vez.
+- `Bicho.pula` (só o DODO): onde há degrau perto (à frente, atrás ou debaixo, diferença > 2 cm) ele usa o salto da lebre (`pula()`), mirando a quina do degrau de cima e pousando um palmo dentro dele (comprimento do pulo até 0,52 m); no plano anda como sempre. Parado entre os pulos usa a pose `pousa`; no desenho, o corpo sobe e desce como o da lebre (`hop` em `companheiro.ts`).
+- Teste novo com uma escada de 16 degraus como a do app (tread 0,2875 m, subida 0,172 m): sobe até 2,75 m e desce até 0, com mais de 12 pulos em cada sentido.
+- Não conferido em foto: o roteiro de fotos manda o bicho andar sozinho e a câmera não o acompanha.
