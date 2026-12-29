@@ -910,3 +910,7 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - `PapelDoMapa` (mapaNaParede.ts): com `a`, usa `trilhaNoAr` (linha reta no ar, sem parede) e `placaPlana`: **frente**, **verso espelhado** (o mesmo escrito lê certo por trás; clicar no verso edita igual) e **5 fatias escuras** entre os dois que seguem o contorno do balão (espessura `ESPESSURA` = 3,5 cm). Escreve na profundidade (placa de verdade, não papel colado).
 - Testado em foto: de frente, de quina, de lado (vira só uma linha fina) e por trás. Testes em `placaNoAr.test.ts`.
 - Limites: para MOVER uma placa no ar, hoje se arrasta como as outras (gruda numa parede); falta arrastar pelo ar. Setas partindo de placa no ar usam o mesmo caminho dos balões soltos: conferir no app.
+
+## Pescoço do labrador, de novo (29/12)
+- `encurta` do labrador: -0,075 → -0,16; com a cabeça virada o encolhimento sobe de 1,8× para 2×. Foto de lado e com a cabeça virada para trás: pescoço curto.
+- Fotos nas escadas: Empresarial sala 1 tem escada (z −12,8 a −17, desce 16 degraus). Corpo acompanha o degrau (±1,6 cm). Script de foto em teste usa `window.__THREE` (só na página de teste).

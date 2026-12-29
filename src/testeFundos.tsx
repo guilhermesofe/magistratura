@@ -1,7 +1,9 @@
 // Página de teste: a galeria por dentro (fundos-teste.html?obras=1 põe as obras de Constitucional).
+import * as THREE from "three";
 import { useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./index.css";
+(window as unknown as { __THREE?: unknown }).__THREE = THREE; /* só para testes */
 import { SALAS_CIVIL } from "./salasCivil";
 import { SALAS_TRIBUTARIO } from "./salasTributario";
 import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
