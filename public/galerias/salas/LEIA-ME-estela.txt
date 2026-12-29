@@ -1,0 +1,4 @@
+Estela de Hammurabi (Sala 9 do Tributário)
+This work is based on "Stela of Hammurabi (replica)" (https://sketchfab.com/3d-models/stela-of-hammurabi-replica-a92c7e46679042b1bbc33ea459e13543) by pmanuelian (https://sketchfab.com/pmanuelian) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+Alterações: texturas reduzidas para 2048 px; removidos o chão de madeira do museu e a plaquinha de exposição.
+Uso não comercial. Esta versão modificada mantém a mesma licença (CC-BY-NC-SA 4.0).

@@ -8,6 +8,8 @@ const X = 7.5, C = 25, TETO = 8.6, CEU = 9.5;
 const BL = { m: 2.05, z: -11.3, y0: 1.5, y1: 2.24 }, FURO = 2.75; // os dois blocos: meia-largura, meio, topo da ardósia e pé do concreto; abertura do teto em volta
 const FAIXAS = [-9.7, -16.4, -22.9], FW = 0.95, FS = 0.09; // ardósia em pé na parede de concreto
 const PORTA = { z: -20.9, y: 0 };
+/** A Estela de Hammurabi (modelo de pmanuelian, CC-BY-NC-SA 4.0): de pé no fundo, à direita, de frente para a sala. `recuo`: distância da parede do fundo. */
+export const ESTELA = { x: 3.9, recuo: 1.3, alto: 2.25, w: 0.9, d: 0.9 };
 const RASGO = { m: 0.6, y0: 0.9, y1: 4.7, fundo: 0.75 }, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
 const PEDESTAIS: Expositor[] = [{ x: -2.3, z: -4.75, w: 2, d: 1.3, h: 0.42 }, { x: 2.75, z: -5.9, w: 2.05, d: 1.3, h: 0.42 }, { x: 4.2, z: -19.6, w: 1.5, d: 1.2, h: 0.42 }];
 
@@ -61,7 +63,7 @@ export const FENDA: SalaNova = {
   L: 2 * X, C, saida: PORTA, luz: LUZ, gira: 1.26, veioCorrido: true, travertino: [2.4, 2.1, 0], raio, janela: { olha: -0.8, meio: 1.6, abre: [0.16, 0.12], z: RZ }, // o rasgo é aberto: por ele se vê o cânion, com o sol que atravessa a fenda (usuário)
   piso(x, z, m = 0.42) {
     if (noVao(x, z, X, PORTA.z, m)) return 0;
-    if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || perto(x, z, { x: 0, z: BL.z, w: 2 * BL.m, d: 2 * BL.m })) return null; return 0;
+    if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || perto(x, z, { x: 0, z: BL.z, w: 2 * BL.m, d: 2 * BL.m }) || perto(x, z, { x: ESTELA.x, z: -C + ESTELA.recuo, w: ESTELA.w, d: ESTELA.d })) return null; return 0;
   },
   lugares: [
     { x: X, z: -8, nx: -1 }, { x: -X, z: -6.4, nx: 1 }, { x: X, z: -12.7, nx: -1 }, { x: -X, z: -13.1, nx: 1 }, { x: 0, z: -C, nx: 0 }, { x: X, z: -3, nx: -1 }, { x: -X, z: -2.4, nx: 1 }, { x: X, z: -20.6, nx: -1 },

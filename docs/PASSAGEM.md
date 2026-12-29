@@ -917,3 +917,8 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Labrador: volta ao pescoço original (29/12)
 - Tirei o `encurta` do labrador (remendo). O modelo original tem pescoço normal (45% das costas). Em vez disso, a virada da cabeça (`olha.x`) é limitada a ±0,6 só no labrador. Funções (poses, passos, fase) intactas. O `encurta` continua existindo no shader para outros bichos.
+
+## Estela de Hammurabi na Sala 9 (29/12)
+- `pôrEstela` em GaleriaPorDentro.tsx carrega `salas/estela-de-hammurabi.glb` quando a sala é `incidencia`; 2,25 m de altura, de frente para a sala, `ESTELA` em salaFenda.ts (x 3,9; 1,3 m da parede do fundo) e bloqueio no `piso`. Licença CC-BY-NC-SA 4.0: crédito no LEIA-ME-estela.txt.
+- Usei o segundo zip do usuário (`poly.glb`, com normal e rugosidade); o primeiro era o mesmo modelo só com cor.
+- Fotos na página de teste: `fundos-teste.html?tributario=1&de=8&salas=1`.

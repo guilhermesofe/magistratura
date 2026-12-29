@@ -549,3 +549,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (29/12) GALERIA NO CELULAR (fotos 360° no Drive): é automática, mas só manda a sala VISITADA (parado uns 5 s). Obra, título, mapa, adesivo, esfera, seta ou número novo refazem sozinhos. **Mudou o VISUAL de qualquer sala (luz, piso, planta, vaso, porta, cânion, modelo de obra)? Subir `VERSAO_DAS_FOTOS` em `src/fotosDaSala.ts`** (hoje 5), senão o celular fica com a foto velha. Sala nova ou galeria nova entra no celular na primeira visita.
 
 - (29/12) GALERIA NO CELULAR = TUDO AUTOMÁTICO (usuário: "isso deve ser feito automático"): sala nova, galeria nova, obra, mapa mental, número, ponto 360°, porta aberta com escada e pet vão para o celular SOZINHOS, sem botão e sem pedir. Nada de passo manual para o usuário (só o que o Google exige, como implantar o script do Drive). Hoje o envio só roda para a sala que o usuário visita e onde fica parado 5 s; falta um passeio automático por todas as salas.
+
+## Estela de Hammurabi, Sala 9 do Tributário (29/12, usuário)
+- A Estela de Hammurabi (a lei escrita em pedra) fica de pé no fundo da Sala 9 (Tributário, Intensivo II · Aula 1), à direita, de frente para quem entra. Modelo do usuário: "Stela of Hammurabi (replica)", pmanuelian, Sketchfab, **CC-BY-NC-SA 4.0** (uso não comercial; crédito obrigatório; versão modificada mantém a mesma licença). Crédito em `public/galerias/salas/LEIA-ME-estela.txt`.
+- Arquivo `public/galerias/salas/estela-de-hammurabi.glb` (texturas 2048 px, com relevo e rugosidade; sem o chão de madeira do museu nem a plaquinha). Posição em `ESTELA` (`src/salaFenda.ts`), que também bloqueia o piso (ninguém atravessa).
+- Original completo (4096 px, com plaquinha e chão): guardar em `acervo/` no PC.
