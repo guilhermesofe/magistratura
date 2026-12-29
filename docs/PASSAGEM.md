@@ -768,3 +768,4 @@ Uso pessoal de estudo.
 - `gato-andar-do-preto.py`: a altura das juntas vem da altura do preto acima do chão (pé de trás desce em diagonal, não fica suspenso) e o recuo da perna é limitado (`RECUO`, 4º argumento, 0,7).
 - `passo` do laranjinha: 0,756. Mínimos de altura: 0 em pousa/anda/corre/galopa.
 - Para comparar gatos: desenho próprio a partir do .bicho, mesma fase e mesma pata (não é foto do app).
+- Preenchimento da coxa (`enche=` em gato-coxa.py): testado com bola (1.0, enorme) e 0.42 (quase invisível); não resolve a faixa fina, que é a canela/pé de trás esticados. Desligado por padrão; o modelo do laranjinha não o usa.
