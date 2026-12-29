@@ -66,6 +66,20 @@ export function trilhaDaParede(sala: THREE.Object3D, pl: THREE.Vector3, nl: THRE
   const vai = solto ? andarSolto : andar, esq = vai(sala, p, n, -1, ate, ignora), dir = vai(sala, p, n, 1, ate, ignora); sala.visible = acesa;
   return { p, n, pts: [...esq.reverse(), { p, n }, ...dir], e: esq.length * PASSO, d: dir.length * PASSO, y: pl.y, baixo: 0.2, alto: pl.y + (teto ? teto.dist : 2) - 0.12 };
 }
+/** Trilha de um balão NO AR: uma linha reta e horizontal pelo ponto p, virada para n (sem parede, canto nem teto por perto). */
+export function trilhaNoAr(sala: THREE.Object3D, pl: THREE.Vector3, nl: THREE.Vector3): Trilha {
+  sala.updateWorldMatrix(true, true);
+  const p = sala.localToWorld(pl.clone()), n = nl.clone().transformDirection(sala.matrixWorld).setY(0).normalize(), lado = new THREE.Vector3(0, 1, 0).cross(n), L = 12, N = Math.round(L / PASSO);
+  return { p, n, pts: Array.from({ length: 2 * N + 1 }, (_, i) => ({ p: p.clone().addScaledVector(lado, (i - N) * PASSO), n: n.clone() })), e: L, d: L, y: pl.y, baixo: pl.y - 50, alto: pl.y + 3 };
+}
+/** Espessura da placa no ar (m). */
+export const ESPESSURA = 0.035;
+/** Um retângulo reto (a placa, vista de frente ou de trás): `fora` o afasta do meio, ao longo da normal; no verso o desenho vem espelhado, para o texto ler certo de lá. */
+export function placaPlana(sala: THREE.Object3D, t: Trilha, m: ReturnType<typeof medidasDoPapel>, fora: number, verso: boolean) {
+  const v = new THREE.Vector3(), pos: number[] = [], uv: number[] = [];
+  for (const [s, y, u, w] of [[m.ini, m.topo - m.H, 0, 0], [m.ini + m.W, m.topo - m.H, 1, 0], [m.ini, m.topo, 0, 1], [m.ini + m.W, m.topo, 1, 1]] as const) { sala.worldToLocal(pontoDaTrilha(t, s, y, v, fora)); pos.push(v.x, v.y, v.z); uv.push(verso ? 1 - u : u, w); }
+  const g = new THREE.BufferGeometry(); g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(verso ? [0, 2, 1, 2, 3, 1] : [0, 1, 2, 2, 1, 3]); g.computeBoundingSphere(); return g;
+}
 /** Papel de w × h (m) nessa parede. (ax, ay): o ponto do papel, a partir do canto de cima à esquerda, que fica em p (o tema do mapa).
  *  Perto de canto, chão ou teto ele escorrega; se não couber, encolhe por igual. */
 export function medidasDoPapel(t: Trilha, w: number, h: number, ax = w / 2, ay = h / 2) {
@@ -143,6 +157,8 @@ export class PapelDoMapa {
   livre = true;
   /** solto: não desvia nem encolhe; aparece por cima do que estiver perto da parede */
   solto = false; private frente = { value: 0 };
+  /** no ar: placa 3D solta (frente, verso espelhado e fatias escuras que dão a espessura) */
+  ar = false; private arAntes = false; private verso?: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>; private fatias: THREE.Mesh<THREE.BufferGeometry, THREE.MeshBasicMaterial>[] = [];
   /** obras desta parede (metros, na trilha deste mapa) */
   obrasNaParede: Ret[] = [];
   constructor(private sala: THREE.Object3D, id: string, private ignora: () => Set<THREE.Object3D>, private obras: () => THREE.Object3D[] = () => [], private outros: () => PapelDoMapa[] = () => [], private alcance = 3) {
@@ -150,29 +166,50 @@ export class PapelDoMapa {
     const u = this.frente; this.obj.material.onBeforeCompile = (s) => { s.uniforms.uFrente = u; // o papel fica no lugar, mas a profundidade conta como mais perto: passa por cima de quadro, figura e moldura
       s.vertexShader = "uniform float uFrente;\nattribute float fora;\n" + s.vertexShader.replace("#include <project_vertex>", "#include <project_vertex>\nif (uFrente > 0.5) { float l = length(mvPosition.xyz); float puxa = fora > 0.5 ? l * 0.85 : min(PERTO, l * 0.5); vec4 q = projectionMatrix * vec4(mvPosition.xyz * (1.0 - puxa / l), 1.0); gl_Position.z = q.z / q.w * gl_Position.w; }".replace("PERTO", PERTO.toFixed(2))); };
     this.obj.material.customProgramCacheKey = () => "mapa";
-    this.obj.onBeforeRender = (_r, _c, cam) => { const q = this.sala.worldToLocal(v8.setFromMatrixPosition(cam.matrixWorld)); u.value = this.solto && Math.abs(q.x) < this.alcance + 0.3 && q.z < 0.5 && q.y > 0 ? 1 : 0; }; // só para quem está na mesma sala: não atravessa a parede vizinha
+    this.obj.onBeforeRender = (_r, _c, cam) => { const q = this.sala.worldToLocal(v8.setFromMatrixPosition(cam.matrixWorld)); u.value = !this.ar && this.solto && Math.abs(q.x) < this.alcance + 0.3 && q.z < 0.5 && q.y > 0 ? 1 : 0; }; // só para quem está na mesma sala: não atravessa a parede vizinha
     this.obj.userData.mapa = id; this.obj.renderOrder = 2; sala.add(this.obj);
   }
   pintar(m: MapaMental, figs: Map<string, HTMLImageElement>, foco?: Foco | null) {
     const cs = (this.caixas = arranjar(m.raiz, medirNaTela)), setas = (this.setas = m.setas ?? []), f = (this.f = folha(cs, setas)), lado = Math.max(f.w, f.h), menor = Math.min(...cs.map((c) => c.kl ?? c.no.k ?? 1)), q = Math.max(Math.min(2.5, 4096 / lado), Math.min(1.25 / menor, 2048 / lado)) /* balão bem pequeno: mais pontos, para a letra ficar nítida */, W = Math.ceil(f.w * q), H = Math.ceil(f.h * q), mt = this.obj.material;
-    this.solto = !!m.l; const onde = JSON.stringify([m.p, m.n, m.l]), forma = JSON.stringify([onde, f, m.m]);
-    if (onde !== this.onde) { this.onde = onde; this.trilha = trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora(), m.l ? 1 : 7, !!m.l); }
+    this.ar = !!m.a; this.solto = !!m.l || this.ar; const onde = JSON.stringify([m.p, m.n, m.l, m.a]), forma = JSON.stringify([onde, f, m.m]);
+    if (onde !== this.onde) { this.onde = onde; this.trilha = m.a ? trilhaNoAr(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n)) : trilhaDaParede(this.sala, new THREE.Vector3(...m.p), new THREE.Vector3(...m.n), this.ignora(), m.l ? 1 : 7, !!m.l); }
     if (forma !== this.forma) { this.forma = forma; this.escala = m.m;
       const e = m.m, ret = (x0: number, y0: number, x1: number, y1: number): Ret => ({ x0: Math.min(x0, x1) * e, x1: Math.max(x0, x1) * e, y0: -Math.max(y0, y1) * e, y1: -Math.min(y0, y1) * e });
       this.pecas = cs.flatMap((c) => [ret(c.x - c.w / 2 - 6, c.y - c.h / 2 - 6, c.x + c.w / 2 + 6, c.y + c.h / 2 + 6), ...(c.pai ? [ret(c.pai.x, c.pai.y, c.x, c.y)] : [])]).concat(setas.flatMap((s) => { const q = curvaDaSeta(cs, s); return q ? q.pts.slice(1).map(([x, y], i) => ret(q.pts[i][0], q.pts[i][1], x, y)) : []; }));
       this.acomodar(); }
     if (!mt.map || this.tela.width !== W || this.tela.height !== H) { mt.map?.dispose(); this.tela.width = W; this.tela.height = H; const novo = !mt.map; mt.map = new THREE.CanvasTexture(this.tela); mt.map.colorSpace = THREE.SRGBColorSpace; mt.map.anisotropy = 8; if (novo) mt.needsUpdate = true; }
-    const cx = this.tela.getContext("2d")!; cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H); cx.setTransform(q, 0, 0, q, -f.x0 * q, -f.y0 * q); desenhar(cx, cs, figs, foco, setas); mt.map.needsUpdate = true;
+    const cx = this.tela.getContext("2d")!; cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H); cx.setTransform(q, 0, 0, q, -f.x0 * q, -f.y0 * q); desenhar(cx, cs, figs, foco, setas); mt.map.needsUpdate = true; this.materiaisNoAr(mt);
   }
   /** Põe o papel no lugar, desviando das obras (e, se tiver de desviar, também dos mapas em "de"). */
   acomodar(de = this.outros()) {
     if (!this.trilha) return; this.sala.updateWorldMatrix(true, true);
+    if (this.ar) return this.acomodarNoAr();
     if (this.solto) { const f = this.f, e = this.escala, med = { k: 1, W: f.w * e, H: f.h * e, ini: f.x0 * e, topo: -f.y0 * e }; esticarTrilha(this.trilha, this.sala, this.ignora(), -med.ini, med.ini + med.W);
       this.obrasNaParede = this.obras().flatMap((o) => retDaObra(this.trilha, o, this.alcance) ?? []); this.livre = true; const lugar = JSON.stringify([med, this.onde]); if (lugar === this.lugar) return;
       this.lugar = lugar; this.med = med; this.obj.geometry.dispose(); this.obj.geometry = papelSolto(this.sala, this.trilha, med); return; }
     const f = this.f, e = this.escala, obras = this.obras().flatMap((o) => retDaObra(this.trilha, o, this.alcance) ?? []), outros = (this.obrasNaParede = obras).length ? de.flatMap((x) => (x === this ? [] : x.retsEm(this.trilha))) : [];
     const { livre, ...med } = medidasLivres(this.trilha, f.w * e, f.h * e, -f.x0 * e, -f.y0 * e, this.pecas, obras, outros), lugar = JSON.stringify([med, this.onde]); this.livre = livre;
     if (lugar === this.lugar) return; this.lugar = lugar; this.med = med; this.obj.geometry.dispose(); this.obj.geometry = papelNaParede(this.sala, this.trilha, med);
+  }
+  /** A placa no ar: frente, verso (texto espelhado, que lê certo por trás) e fatias escuras entre os dois, que seguem o contorno do balão. */
+  private acomodarNoAr() {
+    const f = this.f, e = this.escala, med = { k: 1, W: f.w * e, H: f.h * e, ini: f.x0 * e, topo: -f.y0 * e }; this.obrasNaParede = []; this.livre = true;
+    const lugar = JSON.stringify([med, this.onde]); if (lugar === this.lugar) return; this.lugar = lugar; this.med = med;
+    const T = ESPESSURA, tipo = <M extends THREE.Mesh>(m: M): M => { m.userData.mapa = this.obj.userData.mapa; m.renderOrder = 2; this.obj.add(m); return m; };
+    this.obj.geometry.dispose(); this.obj.geometry = placaPlana(this.sala, this.trilha, med, T / 2, false);
+    if (!this.verso) { this.verso = tipo(new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ transparent: true, toneMapped: false, alphaTest: 0.06 }))); }
+    this.verso!.geometry.dispose(); this.verso!.geometry = placaPlana(this.sala, this.trilha, med, -T / 2, true);
+    const N = 5; for (let k = 0; k < N; k++) {
+      let m = this.fatias[k]; if (!m) { m = this.fatias[k] = tipo(new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: 0x3b2f24, transparent: true, toneMapped: false, alphaTest: 0.5, side: THREE.DoubleSide }))); m.raycast = () => {}; /* só a frente e o verso recebem o clique */ }
+      m.geometry.dispose(); m.geometry = placaPlana(this.sala, this.trilha, med, -T / 2 + ((k + 0.5) * T) / N, false);
+    }
+    this.materiaisNoAr(this.obj.material);
+  }
+  /** A tinta da frente, do verso e das fatias é a mesma textura; a frente escreve na profundidade (placa de verdade, não papel colado). */
+  private materiaisNoAr(mt: THREE.MeshBasicMaterial) {
+    if (this.ar !== this.arAntes) { this.arAntes = this.ar; mt.depthWrite = this.ar; mt.polygonOffset = !this.ar; mt.alphaTest = this.ar ? 0.06 : 0; mt.needsUpdate = true; }
+    if (!this.ar) return; if (this.verso) this.verso.material.map = mt.map;
+    for (const f of this.fatias) f.material.map = mt.map;
   }
   /** as ideias deste mapa, na parede de outro */
   retsEm(t: Trilha, quais: (c: Caixa) => boolean = () => true): Ret[] {
@@ -197,13 +234,13 @@ export class PapelDoMapa {
   }
   /** O mapa solto só conhece a parede perto dele: estende até o ponto p (o fim da seta), se for desta parede. */
   alcancar(p: THREE.Vector3) {
-    if (!this.solto) return; const t = this.trilha, v = p.clone().sub(t.p); if (Math.abs(v.dot(t.n)) > 0.6) return;
+    if (!this.solto || this.ar) return; const t = this.trilha, v = p.clone().sub(t.p); if (Math.abs(v.dot(t.n)) > 0.6) return;
     const s = v.dot(this.noMundo(10, 0).sub(this.noMundo(-10, 0)).setY(0).normalize()), e = t.e, d = t.d; if (Math.abs(s) > 20 || (s > -t.e + 0.2 && s < t.d - 0.2)) return;
     esticarTrilha(t, this.sala, this.ignora(), Math.max(0, 0.4 - s), Math.max(0, s + 0.4)); if (t.e !== e || t.d !== d) this.obrasNaParede = this.obras().flatMap((o) => retDaObra(t, o, this.alcance) ?? []);
   }
   get normal() { return this.trilha.n; }
   get folha() { return this.f; }
-  descartar() { this.obj.removeFromParent(); this.obj.geometry.dispose(); this.obj.material.map?.dispose(); this.obj.material.dispose(); }
+  descartar() { for (const m of [this.verso, ...this.fatias]) if (m) { m.geometry.dispose(); m.material.dispose(); } this.obj.removeFromParent(); this.obj.geometry.dispose(); this.obj.material.map?.dispose(); this.obj.material.dispose(); }
 }
 
 /** Onde o ponto p (mundo) cai na trilha de uma parede: metros para o lado e para cima; null se ele não está nessa parede. */

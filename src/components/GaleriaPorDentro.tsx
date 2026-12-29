@@ -16,7 +16,7 @@ import { arrumarQuadros } from "../lugarDosQuadros";
 import { direcao, distancias, maquina, marcaDe, nomeDaSala, olharPara, oQueMandar, VERSAO_DAS_FOTOS, type Dir, type PontoDaSala, type SalaFotografada, type SalaNoCelular } from "../fotosDaSala";
 import { Destaque } from "./Destaque";
 import { contornosDe, pintarDestaque } from "../contorno";
-import { Braces, MessageCircle, MoveUpRight, Network, ChevronDown, PawPrint, Trash2, Volume2, VolumeX } from "lucide-react";
+import { Braces, Cloud, MessageCircle, MoveUpRight, Network, ChevronDown, PawPrint, Trash2, Volume2, VolumeX } from "lucide-react";
 import { Sons, somLigado, type Cena } from "../sons";
 import { adesivosDoMapa, comAlvo, comSeta, type Alvo, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, setaPeloAr, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
@@ -1475,7 +1475,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     /** A ideia de um mapa sob o mouse (se nada estiver na frente dela). */
     const ideiaNoMouse = (e: PointerEvent) => {
       ray.setFromCamera(mirar(e.clientX, e.clientY), cam); let papel: string | null = null, seta: string | null = null;
-      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), false)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y) || (id === mao.current?.id && ideiaEm(pp.caixas.filter((k) => k.no.id === mao.current!.sel), q.x, q.y, 12)) /* o escolhido pega um pouco além da borda, para mover */; papel ??= id;
+      for (const h of ray.intersectObjects([...papeis.values()].map((x) => x.papel.obj), true)) { const id = h.object.userData.mapa as string, pp = papeis.get(id)!.papel, q = pp.doUv(h.uv!), c = (id === mao.current?.id && pp.caixas.find((k) => k.no.id === mao.current!.sel && naAlca(k, q.x, q.y))) || ideiaEm(pp.caixas, q.x, q.y) || (id === mao.current?.id && ideiaEm(pp.caixas.filter((k) => k.no.id === mao.current!.sel), q.x, q.y, 12)) /* o escolhido pega um pouco além da borda, para mover */; papel ??= id;
         if (id === mao.current?.id) seta = setaEm(pp.caixas, pp.setas, q.x, q.y)?.id ?? null; if (!c) continue; const f = frenteDe(ray, cena, new Set()); if (f && f.dist < h.distance - pp.tampaAte(h.point.y)) return { papel: null, a: null, seta: null }; return { papel, seta, a: { id, c, ...q, pp, ponto: h.point } }; }
       return { papel, a: null, seta };
     };
@@ -1569,6 +1569,14 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const i = papeis.get(mao.current.id)?.i ?? -1; if (i < 0) return; const l = lugarNoMouse(i); if (l) mao.current.apontar(l.q); return; }
       if (puxandoRef.current) { puxar(e, puxandoRef.current); return; }
       const mk = marcandoRef.current;
+      if (mk && mk !== "novo" && mk.a) { // balão NO AR: fica flutuando diante de quem clicou, virado para a pessoa (placa 3D, o mesmo escrito dos dois lados)
+        const f = frenteDe(ray, cena, semObras()); let i = -1;
+        if (f) for (let o: THREE.Object3D | null = f.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
+        if (!f || i < 0) { setAviso("Aí não dá: aponte para dentro da sala."); return; }
+        const d = Math.max(0.8, Math.min(2.4, f.dist - 0.5)), ponto = ray.ray.at(d, new THREE.Vector3()), face = ray.ray.direction.clone().setY(0).normalize().negate(), l = pontoNaSala(salas[i].g, ponto, face), sala = chaveDaSala(lista.current[i]), mapa: MapaMental = { ...mk, p: l.p, n: l.n, l: 1, a: 1 };
+        l.p[1] = +ponto.clone().applyMatrix4(salas[i].g.matrixWorld.clone().invert()).y.toFixed(3); mapa.p = l.p;
+        setMarcando(null); if (ehPlaca(mk.raiz) && vazio(mk.raiz)) setMapaAberto({ sala, mapa, novo: true }); else { mapaCb.current?.(sala, mapa.id, mapa); } return;
+      }
       if (mk) { // escolher o lugar do mapa mental na parede
         const h = acharParede(ray, cena, semObras()); let i = -1;
         if (h) for (let o: THREE.Object3D | null = h.obj; o && i < 0; o = o.parent) i = salas.findIndex((s) => s.g === o);
@@ -1801,7 +1809,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           {nome.tema && nome.tema !== nome.titulo && <div className="tema-da-sala overflow-hidden text-[12.5px] text-white/75">{nome.tema}</div>}</div></div></div>}
         <div ref={barra1} className="pointer-events-none absolute bottom-16 left-1/2 z-10 grid w-64 -translate-x-1/2 gap-2 rounded-md bg-black/60 px-4 py-3 text-center text-[13px] text-white opacity-0 transition-opacity duration-300"><span>Abrindo a próxima sala… <span data-pct /></span><div className="h-1.5 overflow-hidden rounded-full bg-white/25"><div data-cheio className="h-full w-0 rounded-full bg-[#d9b45f] transition-[width] duration-200" /></div></div>
         <div hidden={!!mapaAberto} className={`pointer-events-none absolute bottom-2 left-2 z-10 rounded bg-black/45 px-2 py-1 text-[11.5px] text-white/90 transition-opacity duration-700 ${dica || marcando || afixar || puxando || setaAberta ? "" : "opacity-0"}`}>
-          {puxando ? erroSeta || (puxando.a ? "Agora clique onde a seta chega: balão, obra, categoria ou parede · Esc cancela" : "Clique de onde a seta sai: balão, obra ou categoria · Esc cancela") : setaAberta ? "Seta escolhida: troque a cor ou apague (Delete)" : marcando ? aviso || `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : marcando !== "novo" && ehPlaca(marcando.raiz) ? "o balão" : "o mapa mental"} vai ficar · Esc cancela` : afixar ? "Clique no ponto da obra onde o número fica, ou num número que já existe" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
+          {puxando ? erroSeta || (puxando.a ? "Agora clique onde a seta chega: balão, obra, categoria ou parede · Esc cancela" : "Clique de onde a seta sai: balão, obra ou categoria · Esc cancela") : setaAberta ? "Seta escolhida: troque a cor ou apague (Delete)" : marcando ? aviso || (marcando !== "novo" && marcando.a ? "Clique no ar: o balão flutua ali, de frente para você · Esc cancela" : `Clique na parede onde ${marcando !== "novo" && marcando.raiz.b === "chave" ? "a chave" : marcando !== "novo" && ehPlaca(marcando.raiz) ? "o balão" : "o mapa mental"} vai ficar · Esc cancela`) : afixar ? "Clique no ponto da obra onde o número fica, ou num número que já existe" : "W A S D para andar · setas ou arrastar para olhar · clique numa obra ou num mapa para abrir"}
         </div>
         {onMapa && !mapaAberto && <button onClick={() => setMarcando(marcando ? null : "novo")} aria-pressed={!!marcando} aria-label="Mapa mental" title="Mapa mental: fazer um na parede"
           className={`absolute left-2 top-2 z-10 flex items-center gap-1.5 rounded px-2.5 py-1.5 text-[13px] ${marcando ? "bg-[#fffbf3] text-[#2b2520]" : "bg-black/45 text-white/90 hover:bg-black/65 hover:text-white"}`}><Network size={15} />{marcando && "Cancelar"}</button>}
@@ -1809,6 +1817,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           className="absolute left-[48px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Braces size={15} /></button>}
         {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaPlaca() })} aria-label="Balão" title="Pôr um balão solto na parede: placa com entalhe na borda"
           className="absolute left-[88px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><MessageCircle size={15} /></button>}
+        {onMapa && !mapaAberto && !marcando && <button onClick={() => setMarcando({ id: novoId(), p: [0, 0, 0], n: [0, 0, 1], m: ESCALA_INICIAL, raiz: novaPlaca(), a: 1 })} aria-label="Balão no ar" title="Pôr um balão flutuando no ar: placa 3D com o mesmo escrito dos dois lados"
+          className="absolute left-[128px] top-2 z-10 flex items-center gap-1.5 rounded bg-black/45 px-2.5 py-1.5 text-[13px] text-white/90 hover:bg-black/65 hover:text-white"><Cloud size={15} /></button>}
         {onEsfera && !mapaAberto && !marcando && <button onClick={() => { setEsferaAberta(null); setPetAberto(false); setEscolhendo(!escolhendo); }} aria-expanded={escolhendo} aria-label="Categorias" title="Pôr uma categoria na sala: prazo, sentido objetivo, interpretação…"
           className={`absolute left-[128px] top-2 z-10 grid h-[31px] w-[35px] place-items-center rounded hover:bg-black/65 ${escolhendo ? "bg-black/70" : "bg-black/45"}`}><Bolinha /></button>}
         {!mapaAberto && !marcando && !puxando && <button onClick={() => chamaBicho.current()} aria-label="Assobiar" title="Assobiar: seu bichinho vem até você (tecla F)" className="absolute left-[212px] top-2 z-10 flex items-center rounded-l bg-black/45 px-2.5 py-1.5 text-white/90 hover:bg-black/65 hover:text-white"><PawPrint size={15} /></button>}

@@ -20,7 +20,7 @@ export interface Seta { id: string; de: string; para: string; cor?: string; /** 
 /** o: chave da obra (sem ela: a sala); p (ponto) e n (para onde a superfície olha) nas medidas da obra ou da sala. */
 export interface Alvo { o?: string; p: [number, number, number]; n: [number, number, number] }
 /** p: ponto na parede e n: para onde ela olha (medidas da sala); m: metros por ponto do desenho. */
-export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[]; /** 1 = solto: fica onde o usuário pôs, do tamanho que ele quis, por cima de obra, canto, porta, chão e teto */ l?: 1 }
+export interface MapaMental { id: string; p: [number, number, number]; n: [number, number, number]; m: number; raiz: No; setas?: Seta[]; /** 1 = no ar: placa 3D flutuando (com espessura), sem parede; o mesmo escrito dos dois lados */ a?: 1; /** 1 = solto: fica onde o usuário pôs, do tamanho que ele quis, por cima de obra, canto, porta, chão e teto */ l?: 1 }
 export type MapasPorSala = Record<string, MapaMental[]>;
 export const ESCALA_INICIAL = 0.0055;
 export const CORES_RAMO = ["#c0392b", "#1f5fa8", "#1f7a4d", "#d35400", "#7d3c98", "#a67c00", "#c2185b", "#37474f"];
