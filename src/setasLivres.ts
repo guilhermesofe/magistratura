@@ -7,8 +7,8 @@ export interface SetaLivre { id: string; a: Ponta; b: Ponta; cor?: string }
 /** Guardadas pelo nome fixo da sala, como os mapas e as esferas. */
 export type SetasPorSala = Record<string, SetaLivre[]>;
 export const ehBalao = (p: Ponta): p is { m: string; no: string } => "m" in p;
-/** Duas pontas na mesma coisa (o mesmo balão, a mesma esfera)? Na obra, dois pontos dela valem. */
-export const mesmaPonta = (a: Ponta, b: Ponta) => (ehBalao(a) ? ehBalao(b) && a.m === b.m && a.no === b.no : !ehBalao(b) && !!a.o && a.o === b.o && (a.o.startsWith("esfera#") || Math.hypot(...a.p.map((v, i) => v - b.p[i])) < 0.03));
+/** Duas pontas na mesma coisa (o mesmo balão)? Na obra e na esfera, dois pontos diferentes dela valem (na esfera, p é o ponto tocado, em relação ao meio dela). */
+export const mesmaPonta = (a: Ponta, b: Ponta) => (ehBalao(a) ? ehBalao(b) && a.m === b.m && a.no === b.no : !ehBalao(b) && !!a.o && a.o === b.o && Math.hypot(...a.p.map((v, i) => v - b.p[i])) < (a.o.startsWith("esfera#") ? 0.06 : 0.03));
 /** Troca (ou põe) uma seta; null tira. */
 export function comSetaLivre(m: SetasPorSala, sala: string, id: string, s: SetaLivre | null): SetasPorSala {
   const l = m[sala] ?? [], novo = l.some((x) => x.id === id) ? l.flatMap((x) => (x.id === id ? (s ? [s] : []) : [x])) : s ? [...l, s] : l, { [sala]: _s, ...r } = m;

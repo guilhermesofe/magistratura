@@ -6,7 +6,7 @@ it("põe, troca e tira a seta só da sala dela", () => {
   const t = comSetaLivre(m, "A", "1", null); expect(t.A).toBeUndefined(); expect(t.B).toEqual([s]);
 });
 it("a seta não liga uma coisa a ela mesma, mas liga dois pontos da mesma obra", () => {
-  expect(mesmaPonta(s.b, { ...s.b, p: [9, 9, 9] } as never)).toBe(true); expect(mesmaPonta(s.a, { ...s.a, p: [1, 0, 0] } as never)).toBe(false); expect(mesmaPonta({ m: "a", no: "b" }, { m: "a", no: "b" })).toBe(true); expect(mesmaPonta(s.a, { m: "a", no: "b" })).toBe(false);
+  expect(mesmaPonta(s.b, { ...s.b } as never)).toBe(true); /* na esfera, p é o ponto tocado: outro ponto da mesma categoria vale como outra ponta */ expect(mesmaPonta(s.b, { ...s.b, p: [0.3, 0.1, 0] } as never)).toBe(false); expect(mesmaPonta(s.a, { ...s.a, p: [1, 0, 0] } as never)).toBe(false); expect(mesmaPonta({ m: "a", no: "b" }, { m: "a", no: "b" })).toBe(true); expect(mesmaPonta(s.a, { m: "a", no: "b" })).toBe(false);
 });
 it("a curva fica na frente da parede; entre paredes opostas, passa acima da cabeça", () => {
   const n = new THREE.Vector3(0, 0, 1), c = curvaPeloAr({ p: new THREE.Vector3(0, 1.5, 0), n }, { p: new THREE.Vector3(2, 1.8, 0), n }); for (let t = 0; t <= 1; t += 0.05) expect(c.getPoint(t).z).toBeGreaterThanOrEqual(0);

@@ -890,3 +890,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Pescoço do labrador mais curto (29/12)
 - `Bicho.encurta` ([x, y] em comprimentos): o shader leva a cabeça para trás/cima proporcional ao peso `cabeca`, então o pescoço encolhe no meio. Labrador: `[-0.075, 0.03]`. Conferido em fotos de lado (andando e virando). Falta: curva do corpo ao virar (patas de trás se cruzam).
+
+## Seta liga onde o usuário toca na categoria (29/12)
+- Antes: a ponta de uma seta numa esfera de categoria era sempre o meio dela (`p:[0,0,0]`). Agora é o **ponto tocado** (balão ou casca), guardado em relação ao meio da esfera (acompanha se ela mudar de lugar). Setas antigas (`[0,0,0]`) seguem saindo do meio. `mesmaPonta` na esfera compara o ponto (< 6 cm = mesma ponta). Não vi em foto (só tipos/testes): conferir no app.
