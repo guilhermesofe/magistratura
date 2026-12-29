@@ -162,13 +162,20 @@ async function limparSessaoFixa() {
 /** Faixa no topo do app: vermelha durante a sessão, amarela nos 30 min antes. */
 function faixaSessao(pc: sync.ResumoPc | null) {
   const agora = new Date();
-  const s = sessoesDoArthur(pc).find((x) => x.ini.getTime() - 5 * 60_000 <= agora.getTime());
+  const s = sessoesDoArthur(pc).filter((x) => x.ini.getTime() - 5 * 60_000 <= agora.getTime()).sort((x, y) => x.ini.getTime() - y.ini.getTime())[0];
   if (!s) return "";
   return s.ini <= agora
     ? `<div class="faixa-sessao agora">🚪 Sessão do Arthur até ${hhmm(s.fim)} — NÃO ENTRE NO QUARTO</div>`
     : `<div class="faixa-sessao logo">Sessão do Arthur às ${hhmm(s.ini)} — pegue o que precisa do quarto agora</div>`;
 }
 
+/** A faixa da sessão fica FIXA no alto, por cima de qualquer tela (inclusive a galeria), fora do desenho do app: nunca some enquanto o Arthur está em sessão. */
+function faixaFixa() {
+  let el = document.getElementById("faixa-fixa");
+  if (!el) { el = document.createElement("div"); el.id = "faixa-fixa"; document.body.prepend(el); }
+  const h = faixaSessao(sync.resumo());
+  if (el.dataset.h !== h) { el.dataset.h = h; el.innerHTML = h; document.body.classList.toggle("com-faixa", !!h); }
+}
 let sincronizando = false;
 /** O que aparece na tela "Ligação com o PC" depois de tocar em Salvar e sincronizar. */
 let estadoPc: { tipo: "ok" | "erro" | "espera"; texto: string } | null = null;
@@ -300,7 +307,6 @@ function desenhar() {
   };
 
   document.getElementById("app")!.innerHTML = `
-    ${faixaSessao(pcAgora)}
     <header class="topo">
       <div class="marca">
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="15.2" y="5" width="1.6" height="12" fill="currentColor"/><path d="M12.3 17 L19.7 17 L16 26 Z" fill="currentColor"/></svg>
@@ -394,6 +400,7 @@ if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
 setInterval(() => sincronizar(), 5 * 60_000); // de 5 em 5 minutos com o app aberto (ao abrir, ao voltar e ao marcar algo, sincroniza na hora)
 setInterval(limparSessaoFixa, 60_000);
+faixaFixa(); setInterval(faixaFixa, 15_000); document.addEventListener("visibilitychange", () => { if (!document.hidden) faixaFixa(); });
 limparSessaoFixa();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });
 // Vira o dia, o tema e a faixa da sessão sozinho, sem atrapalhar quem está editando um horário
