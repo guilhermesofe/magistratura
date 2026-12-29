@@ -5,7 +5,7 @@ const ids = (l: { id: string }[]) => l.map((x) => x.id);
 describe("tarefas da casa", () => {
   it("segunda 07/12: diárias + lavar roupa; sem banheiro", () => {
     const l = ids(casaPendente("2026-12-07", {}));
-    expect(l).toEqual(expect.arrayContaining(["louca", "jimmy-racao", "lavar-roupa"]));
+    expect(l).toEqual(expect.arrayContaining(["louca", "cama", "lavar-roupa"]));
     expect(l).not.toContain("banheiro");
   });
   it("não fez: acumula para o dia seguinte, com a data de quando venceu", () => {
@@ -42,24 +42,23 @@ describe("tarefas da casa", () => {
       ...casaPendente(hoje, feitas, ad).map((p) => ({ ...p, feito: false, ultima: feitas[p.id] })),
       ...TAREFAS_CASA.filter((t) => feitas[t.id] === hoje).map((t) => ({ id: t.id, titulo: t.titulo, turno: t.turno, desde: hoje, feito: true, ultima: hoje })),
     ];
-    it("com tudo atrasado mostra só 3: Jimmy, uma diária e a mais atrasada", () => {
+    it("com tudo atrasado mostra só 3: duas diárias e a mais atrasada", () => {
       expect(casaPendente("2026-12-22", {}).length).toBeGreaterThan(20);
-      expect(ids(tresDeHoje(dia("2026-12-22", {})))).toEqual(["jimmy-racao", "cama", "lavar-roupa"]);
+      expect(ids(tresDeHoje(dia("2026-12-22", {})))).toEqual(["cama", "janelas", "lavar-roupa"]);
     });
     it("marcar não puxa outra; feitas as 3, acabou; 'Não fiz' troca", () => {
-      const f = { "jimmy-racao": "2026-12-22", cama: "2026-12-22" };
-      expect(ids(tresDeHoje(dia("2026-12-22", f))).sort()).toEqual(["cama", "jimmy-racao", "lavar-roupa"]);
+      const f = { janelas: "2026-12-22", cama: "2026-12-22" };
+      expect(ids(tresDeHoje(dia("2026-12-22", f))).sort()).toEqual(["cama", "janelas", "lavar-roupa"]);
       expect(tresDeHoje(dia("2026-12-22", { ...f, "lavar-roupa": "2026-12-22" })).every((t) => t.feito)).toBe(true);
       const troca = ids(tresDeHoje(dia("2026-12-22", {}, { cama: "2026-12-22" })));
       expect(troca).toHaveLength(3);
       expect(troca).not.toContain("cama");
     });
-    it("em um mês fazendo as 3, todas as diárias passam e o Jimmy aparece todo dia", () => {
+    it("em um mês fazendo as 3, todas as diárias passam", () => {
       const feitas: Record<string, string> = {}, vistas = new Set<string>();
       for (let d = 1; d <= 30; d++) {
         const hoje = `2027-01-${String(d).padStart(2, "0")}`, tres = tresDeHoje(dia(hoje, feitas));
         expect(tres).toHaveLength(3);
-        expect(ids(tres)).toContain("jimmy-racao");
         for (const t of tres) { vistas.add(t.id); feitas[t.id] = hoje; }
       }
       for (const t of TAREFAS_CASA.filter((x) => x.regra.t === "diaria")) expect(vistas).toContain(t.id);

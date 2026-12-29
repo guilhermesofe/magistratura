@@ -19,7 +19,7 @@ export const ROTINA_PADRAO: ItemRotina[] = [
 
 /** Rotina que já estava no celular → a de hoje: sai o que o Prumo não usa mais; os horários, dias e ligados que o usuário mudou ficam. */
 export function enxugar(antiga: ItemRotina[]): ItemRotina[] {
-  const troca = (t: string) => (/^Aula do G7 — bloco 1\b/.test(t) ? AULA_DO_DIA : /^Revisões: jogo do dia/.test(t) ? "Revisões" : /^Tarefas: Jimmy e casa/.test(t) ? "Rotina da casa" : t);
+  const troca = (t: string) => (/^Aula do G7 — bloco 1\b/.test(t) ? AULA_DO_DIA : /^Revisões: jogo do dia/.test(t) ? "Revisões" : /^Tarefas: .*casa/.test(t) ? "Rotina da casa" : t);
   const saiu = /^(Aula do G7|Anotar 3 ideias|Prova escrita|Simulado do G7|Rever as apostilas da revisão|Palácio da memória)/;
   return antiga.map((r) => ({ ...r, titulo: troca(r.titulo) })).filter((r) => !saiu.test(r.titulo));
 }

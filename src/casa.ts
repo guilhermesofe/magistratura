@@ -19,7 +19,6 @@ const TRI = { t: "primeiroSabado", meses: [0, 3, 6, 9] } as const;
 /** O plano da casa (escolhido pelo usuário em 07/12). */
 export const TAREFAS_CASA: TarefaCasa[] = [
   // Todo dia — manhã, com o café
-  { id: "jimmy-racao", titulo: "Jimmy: ração, água e limpar a sujeira", turno: "noite", regra: DIARIA },
   { id: "cama", titulo: "Arrumar a cama", turno: "noite", regra: DIARIA },
   { id: "janelas", titulo: "Abrir as janelas para arejar", turno: "noite", regra: DIARIA },
   // Todo dia — almoço
@@ -28,8 +27,6 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "louca-seca", titulo: "Guardar a louça seca", turno: "noite", regra: DIARIA },
   { id: "plantas", titulo: "Molhar as plantas", turno: "noite", regra: DIARIA },
   // Todo dia — noite
-  { id: "jimmy-passeio", titulo: "Jimmy: passeio ou brincadeira (15 min)", turno: "noite", regra: DIARIA },
-  { id: "jimmy-pelo", titulo: "Jimmy: escovar o pelo", turno: "noite", regra: DIARIA },
   { id: "bancada", titulo: "Pano na mesa e na bancada", turno: "noite", regra: DIARIA },
   { id: "recolher", titulo: "Recolher o que está fora do lugar (10 min)", turno: "noite", regra: DIARIA },
   { id: "lixo", titulo: "Tirar o lixo da cozinha", turno: "noite", regra: DIARIA },
@@ -44,7 +41,6 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "panos-prato", titulo: "Lavar os panos de prato", turno: "noite", regra: { t: "semanal", dia: 4 } },
   { id: "geladeira", titulo: "Geladeira: jogar fora o vencido", turno: "noite", regra: { t: "semanal", dia: 5 } },
   { id: "micro", titulo: "Limpar o micro-ondas por dentro", turno: "noite", regra: { t: "semanal", dia: 5 } },
-  { id: "jimmy-area", titulo: "Jimmy: limpeza pesada da área dele", turno: "noite", regra: { t: "semanal", dia: 6 } },
   { id: "compras", titulo: "Compras da semana", turno: "noite", regra: { t: "semanal", dia: 0 } },
   { id: "passar", titulo: "Passar roupa", turno: "noite", regra: { t: "semanal", dia: 0 } },
   { id: "arquivos", titulo: "Apagar arquivos do PC e do celular (10 min)", turno: "noite", regra: { t: "semanal", dia: 0 } },
@@ -54,7 +50,6 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "fogao", titulo: "Fogão completo (com as grelhas)", turno: "noite", regra: { t: "quinzenal", dia: 3 } },
   { id: "tapetes", titulo: "Lavar os tapetes", turno: "noite", regra: { t: "quinzenal", dia: 4 } },
   { id: "portas", titulo: "Limpar portas e interruptores", turno: "noite", regra: { t: "quinzenal", dia: 5 } },
-  { id: "jimmy-banho", titulo: "Jimmy: banho", turno: "noite", regra: { t: "quinzenal", dia: 6 } },
   // Todo mês, no dia 1 (as contas ficam em Contas, com o vencimento de cada uma)
   { id: "grama", titulo: "Pedir ao Zé Carlos para podar a grama", turno: "noite", regra: { t: "mensal", diaDoMes: 1 } },
   // Todo mês, no 1º sábado
@@ -62,20 +57,17 @@ export const TAREFAS_CASA: TarefaCasa[] = [
   { id: "vidros", titulo: "Janelas e vidros", turno: "noite", regra: SAB1 },
   { id: "ralos", titulo: "Ralos e caixa de gordura", turno: "noite", regra: SAB1 },
   { id: "lixeiras", titulo: "Lavar as lixeiras", turno: "noite", regra: SAB1 },
-  { id: "jimmy-pulgas", titulo: "Jimmy: antipulgas", turno: "noite", regra: SAB1 },
   { id: "forno", titulo: "Limpar o forno", turno: "noite", regra: SAB1 },
   { id: "cortinas", titulo: "Lavar as cortinas", turno: "noite", regra: SAB1 },
   { id: "gaveta", titulo: "Organizar uma gaveta ou armário", turno: "noite", regra: SAB1 },
   // A cada 3 meses (1º sábado de jan, abr, jul e out)
   { id: "colchao", titulo: "Virar o colchão e lavar os travesseiros", turno: "noite", regra: TRI },
   { id: "ventilador", titulo: "Filtro do ventilador / ar-condicionado", turno: "noite", regra: TRI },
-  { id: "jimmy-vermifugo", titulo: "Jimmy: vermífugo", turno: "noite", regra: TRI },
   { id: "armarios", titulo: "Tirar dos armários o que não usa", turno: "noite", regra: TRI },
   // A cada 6 meses e uma vez por ano
   { id: "dentista-1", titulo: "Ir ao dentista (marcar a consulta)", turno: "noite", regra: { t: "anual", mes: 0, diaDoMes: 2 } },
   { id: "dentista-2", titulo: "Ir ao dentista (marcar a consulta)", turno: "noite", regra: { t: "anual", mes: 6, diaDoMes: 2 } },
   { id: "filtro-agua", titulo: "Trocar o refil do filtro de água", turno: "noite", regra: { t: "anual", mes: 0 } },
-  { id: "jimmy-vacinas", titulo: "Jimmy: vacinas", turno: "noite", regra: { t: "anual", mes: 2, diaDoMes: 2 } },
   { id: "caixa-dagua", titulo: "Limpar a caixa d'água", turno: "noite", regra: { t: "anual", mes: 6 } },
 ];
 
@@ -129,25 +121,20 @@ export function horaDoTurno(_turno: Turno, _data: string): { rotulo: string; hor
 
 /** Quantas tarefas da casa aparecem por dia (o resto fica guardado em "Ver todas"). */
 export const POR_DIA = 3;
-/** Todo dia, sem rodízio: o Jimmy precisa comer. */
-const FIXA = "jimmy-racao";
 const DIARIAS = new Set(TAREFAS_CASA.filter((t) => t.regra.t === "diaria").map((t) => t.id));
 
 /**
- * As 3 de hoje: o Jimmy, uma diária (a que está há mais tempo sem fazer) e uma da semana ou do mês (a mais atrasada).
+ * As 3 de hoje: duas diárias (as que estão há mais tempo sem fazer) e uma da semana ou do mês (a mais atrasada).
  * As feitas hoje ocupam a vaga delas: marcar não puxa outra. "Não fiz" troca por outra.
  */
 export function tresDeHoje<T extends { id: string; desde: string; feito: boolean; ultima?: string }>(lista: T[]): T[] {
   const pend = lista.filter((t) => !t.feito), feitas = lista.filter((t) => t.feito);
-  const fixa = pend.filter((t) => t.id === FIXA);
-  const eDiaria = (t: T) => DIARIAS.has(t.id) && t.id !== FIXA;
+  const eDiaria = (t: T) => DIARIAS.has(t.id);
   const diarias = pend.filter(eDiaria).sort((a, b) => (a.ultima ?? "").localeCompare(b.ultima ?? ""));
   const outras = pend.filter((t) => !DIARIAS.has(t.id)).sort((a, b) => a.desde.localeCompare(b.desde));
-  const vez = [
-    ...(feitas.some(eDiaria) ? [] : diarias.splice(0, 1)),
-    ...(feitas.some((t) => !DIARIAS.has(t.id)) ? [] : outras.splice(0, 1)),
-  ];
-  const vagas = Math.max(POR_DIA - feitas.length, fixa.length);
-  const escolhidas = new Set([...fixa, ...vez, ...outras, ...diarias].slice(0, vagas).map((t) => t.id));
+  const fd = feitas.filter(eDiaria).length, fo = feitas.length - fd;
+  const vez = [...diarias.splice(0, Math.max(0, 2 - fd)), ...outras.splice(0, Math.max(0, 1 - fo))];
+  const vagas = Math.max(POR_DIA - feitas.length, 0);
+  const escolhidas = new Set([...vez, ...outras, ...diarias].slice(0, vagas).map((t) => t.id));
   return lista.filter((t) => t.feito || escolhidas.has(t.id));
 }

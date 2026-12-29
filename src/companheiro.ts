@@ -52,7 +52,7 @@ export class Passeio {
   get comSede() { return this.sede <= 0; }
   /** a que distância está de quem visita */ private longe_ = 0;
   /** O pulo em curso: t vai de 0 a 1 (junta as patas, voa de 0,25 a 0,7, pousa). */
-  salto: { t: number; x0: number; z0: number; x1: number; z1: number; r0: number; r1: number; len: number; dur: number; forca: number } | null = null; private folga = 0;
+  salto: { t: number; x0: number; z0: number; x1: number; z1: number; r0: number; r1: number; len: number; dur: number; forca: number } | null = null; private folga = 0; /** segundos parado num andar que não alcança */ private preso = 0; private presoEm: { y: number; dh: number } | null = null;
   /** Dodô: onde o chão tem degrau (aqui, à frente ou atrás), ele não anda: pula um degrau de cada vez; no plano, anda como sempre. */
   private pulinhos() { if (!this.b.pula) return false; if (this.salto) return true; const t = this.t; if (!t.degrau) return false; const c = Math.cos(this.rumo), s = Math.sin(this.rumo), h = (k: number) => t.piso(this.x + c * k, this.z - s * k, this.y) ?? this.y; return Math.abs(h(0.3) - this.y) > 0.02 || Math.abs(h(-0.3) - this.y) > 0.02 || Math.abs(h(0) - this.y) > 0.02; }
   /** Coelho não anda: cada deslocamento é um pulo inteiro, e entre um e outro ele para. */
@@ -123,6 +123,8 @@ export class Passeio {
   anda(dt: number, d: Dono) { if (!dt) return; const u = this.rastro[this.rastro.length - 1], mudou = this.d0 ? Math.hypot(d.x - this.d0.x, d.z - this.d0.z) : 0; if (!u || mudou > 3 || Math.abs(d.y - (this.d0?.y ?? d.y)) > 1.2) { this.chega(d); return; } // foi levado para outro lugar: ele já está lá
     this.d0 = { ...d }; this.vulto = Math.min(1, this.vulto + dt * 2.5); if (Math.hypot(d.x - u.x, d.z - u.z) > 0.2) { this.rastro.push({ x: d.x, y: d.y, z: d.z }); if (this.rastro.length > 400) { this.rastro.shift(); this.i = Math.max(0, this.i - 1); } }
     this.parado = mudou > 0.001 ? 0 : this.parado + dt; const longe = Math.hypot(d.x - this.x, d.z - this.z) + Math.abs(d.y - this.y) * 2; this.longe_ = longe;
+    // preso num andar que não alcança (ex.: no chão debaixo da escada, com você em cima): depois de uns segundos reaparece perto de você, sem pular a cena (usuário, 29/12: "o gato está abaixo da escada")
+    { const dh = Math.hypot(d.x - this.x, d.z - this.z); if (Math.abs(d.y - this.y) > 0.6 && dh < 3 && this.jeito !== "alto" && this.jeito !== "bebe" && !this.salto && !this.pulo && !this.mania) { if (!this.presoEm || Math.abs(this.y - this.presoEm.y) > 0.3 || dh < this.presoEm.dh - 1.5) { this.presoEm = { y: this.y, dh }; this.preso = 0; /* subiu ou desceu, ou chegou mais perto: está indo */ } else this.preso += dt; } else { this.preso = 0; this.presoEm = null; } if (this.preso > 8) { this.preso = 0; this.presoEm = null; this.chega(d); this.vulto = 0; return; } }
     this.sede -= dt; this.chamado -= dt; if (this.jeito === "bebe") return this.bebe(dt, longe);
     if (this.mania) { const m = this.mania; if (m.t < m.dur - (m.via ? m.via.length * TEMPO_DA_POSE : 0.7) && (this.jeito === "segue" || (this.jeito === "alto" ? Math.hypot(d.x - this.x, d.z - this.z) > 10 : longe > (this.jeito === "passeia" || this.jeito === "brinca" ? 8 : 4) || Math.abs(d.y - this.y) > 0.6) || d.sala !== this.salaDele)) this.levanta(); m.t += dt; this.v = 0; if (m.t < m.dur) return; this.mania = null; }
     if (this.jeito === "alto") return this.alto(dt, Math.hypot(d.x - this.x, d.z - this.z));

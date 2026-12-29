@@ -277,10 +277,10 @@
 - 03/12: Palácio da memória diário (30 min, 11h–11h30) com as aulas da revisão do dia: cartão PalacioDoDia em "Revisões de hoje" (abre a Cidade só com essas aulas; Arena ganhou prop `inicial`) e item na Rotina (migração 145).
 - 03/12: caminhada tirada da Rotina (migração 146). Prévias: previa-palacio-do-dia.png, previa-rotina.png.
 - 03/12: Biblioteca fora do menu; apostilas ligadas sozinhas ao abrir (1x/dia): comando Rust `listar_apostilas` (padrão %USERPROFILE%\magistratura\prumo\apostilas, ou pref `apostilas.pasta`) + src/apostilasAuto.ts (curso pelo nome do arquivo ou único curso com a aula). scripts/ao-vivo.bat: tauri dev + git pull a cada 30 s para o usuário ver as mudanças ao vivo.
-- 03/12: novo horário (migração 147): erros 9h, aula G7 9h20 (5 blocos), anotar 11h30, trabalho 12h, revisões 18h, palácio 19h (cartão PalacioDoDia 19h–19h30), tarefas Jimmy e casa 19h30, telas 22h30.
+- 03/12: novo horário (migração 147): erros 9h, aula G7 9h20 (5 blocos), anotar 11h30, trabalho 12h, revisões 18h, palácio 19h (cartão PalacioDoDia 19h–19h30), tarefas da casa 19h30, telas 22h30.
 - 03/12: tempo livre 16h–18h (leituras etc.) na Rotina (migração 148).
 - 03/12: contador de blocos da aula (BlocosAula, topo de Revisões de hoje): 5 blocos de 20 min + pausa de 5, salva por dia em pref `aula.blocos.AAAA-MM-DD`, registra 20 min de foco por bloco; mínimo de 2 em dia ruim.
-- 03/12: "Casa hoje" no Dia a dia (src/casa.ts casaDoDia + testes): Jimmy todo dia, tarefa do dia da semana, quinzenal em semanas ISO pares, no 1º sábado do mês as mensais (trimestrais em jan/abr/jul/out, anuais em jan). Marcas por dia em pref `casa.AAAA-MM-DD`.
+- 03/12: "Casa hoje" no Dia a dia (src/casa.ts casaDoDia + testes): tarefa do dia da semana, quinzenal em semanas ISO pares, no 1º sábado do mês as mensais (trimestrais em jan/abr/jul/out, anuais em jan). Marcas por dia em pref `casa.AAAA-MM-DD`.
 - 03/12: aula em 1x (migração 149): blocos de 30 min com pausa de 3 (BlocosAula), aula 9h–11h45, anotar 11h45–12h, caderno de erros junto das revisões às 18h; g7.ritmo velocidade=1.
 - 03/12: palácio sabe o que está pronto (src/palacio.ts PRONTOS: só Constitucional Int. I aula 1, 3 pavilhões). Cidade: lofts não prontos mostram "Em construção". PalacioDoDia separa prontas × a construir; MapaPalacio (topo da aba Palácio) lista prontos e a fila de construção (aulas vistas/em revisão, pela próxima revisão). Ao montar pavilhão novo: acrescentar em PRONTOS.
 - 03/12: Cidade com botões + e − de zoom (canto superior direito) e alcance maior da roda do mouse (25 a 1000).
@@ -693,7 +693,7 @@ Uso pessoal de estudo.
 - (22/12) Cartela do título: acima do quadro (ou à esquerda, sem espaço); letra encolhe para caber (letraQueCabe).
 - (22/12) UM HORÁRIO SÓ (usuário: trabalho 13h–18h): migration 183 acerta `vida.trabalho` e a rotina do Dia a dia; `ordemDoMomento` recebe o expediente de Vida → Horários (EXPEDIENTE em ordens.ts é o padrão); salvar os horários em Vida atualiza a linha do trabalho na rotina. O celular (celular/src/rotina.ts) já estava em 13h–18h, mas não acompanha mudanças feitas em Vida.
 - (22/12) Questões comentadas de volta ao menu, uma por vez (UmaPorVez.tsx; também na bateria e nas da aula aberta na aba). Abre em "Não resolvidas".
-- (22/12) Casa hoje: 3 por dia (`tresDeHoje` em casa.ts): Jimmy (ração + água + sujeira numa tarefa só, id jimmy-racao), uma diária em rodízio e a semanal/mensal mais atrasada. "Ver todas" mostra o resto. O celular recebe só as 3.
+- (22/12) Casa hoje: 3 por dia (`tresDeHoje` em casa.ts): duas diárias em rodízio e a semanal/mensal mais atrasada. "Ver todas" mostra o resto. O celular recebe só as 3.
 - (22/12) Alternativas MISTURADAS na tela (alternativas.ts; CartaoQuestao e ProvaPavilhao): 663 das 743 tinham gabarito B. `respostas.marcada` guarda a letra ORIGINAL do banco. Questão que cita letra ou ordem não é misturada.
 - (22/12) ERRADAS REESCRITAS: em 694 das 743 questões a certa era a mais comprida. As erradas são refeitas com o tamanho e a estrutura da certa e UM erro cada; o gabarito não muda. Fonte em scripts/questoes/*-erradas.txt; scripts/questoes/gerar-erradas.py gera a migration e mede. Penal = 184, Administrativo = 185, Tributário = 186, Civil = 187, Constitucional = 188 e 189, Processo Civil = 190, 191 e 192, Processo Penal = 193 e 194. TODAS as matérias feitas (22/12): a certa é a única mais comprida em 108 de 743 questões (antes, 691); gabarito, certa, enunciado e comentário intactos.
 - (22/12) Galeria ao lado da apostila: W A S D só andam; setas só viram a cabeça (← → ↑ ↓). Com o mouse na apostila, ↑ ↓ continuam rolando o texto.
@@ -787,3 +787,10 @@ Uso pessoal de estudo.
 
 ## Dodô: cabeça parada no andar (29/12)
 - Pedido: cabecinha paradinha, no máximo como uma galinha, bem suave. `scripts/dodo-cabeca.py dodo.bicho 0.85` troca o balanço da cabeça e do pescoço pela média do ciclo (vai e vem da cabeça: 0,122 → 0,018 do comprimento do corpo). Roda UMA vez só (cópia antes: guardar o arquivo do git).
+
+## Jimmy tirado do Prumo (29/12)
+- Pedido do usuário (o Jimmy faleceu): sai tudo o que fala dele. `casa.ts` sem as 8 tarefas dele; `tresDeHoje` agora mostra duas diárias + uma semanal/mensal (antes: Jimmy fixo + 1 diária + 1 outra); testes ajustados; planner impresso sem ele; celular reconhece "Tarefas: ... casa".
+- Migração 195: o horário da rotina vira só "Rotina da casa". As migrações 147 e 183 ainda trazem o nome (já aplicadas nos bancos; não se edita migração aplicada). As marcas antigas em `casa.AAAA-MM-DD` com ids `jimmy-*` são ignoradas.
+
+## Companheiro preso debaixo da escada (29/12)
+- O app tem chão debaixo da escada. Se o bicho fica nesse chão enquanto você está em cima (andar diferente > 0,6 m, a menos de 3 m no plano, sem mudar de altura por 8 s), ele reaparece perto de você com a entrada suave (`preso` em `companheiro.ts`). Simulado na escada real do app e coberto por teste.

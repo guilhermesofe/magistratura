@@ -1175,6 +1175,12 @@ fn migrations() -> Vec<Migration> {
             sql: include_str!("../migrations/194_erradas_processo_penal_2.sql"),
             kind: MigrationKind::Up,
         },
+        Migration {
+            version: 195,
+            description: "rotina da casa: só o nome",
+            sql: include_str!("../migrations/195_rotina_da_casa.sql"),
+            kind: MigrationKind::Up,
+        },
     ]
 }
 
