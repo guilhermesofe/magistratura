@@ -887,3 +887,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Sincronização de 5 em 5 minutos (29/12)
 - PC (`src/App.tsx`) e celular (`celular/src/main.ts`): rodada automática a cada **30 min** com o app aberto (era 30 s). Continua sincronizando na hora ao abrir, ao voltar para a janela e, no celular, ao marcar/refazer algo.
+
+## Pescoço do labrador mais curto (29/12)
+- `Bicho.encurta` ([x, y] em comprimentos): o shader leva a cabeça para trás/cima proporcional ao peso `cabeca`, então o pescoço encolhe no meio. Labrador: `[-0.075, 0.03]`. Conferido em fotos de lado (andando e virando). Falta: curva do corpo ao virar (patas de trás se cruzam).
