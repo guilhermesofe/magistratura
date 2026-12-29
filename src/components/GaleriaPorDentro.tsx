@@ -1641,7 +1641,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       return { marca: marcaDe([VERSAO_DAS_FOTOS, ...(daObra.get(lista.current.indexOf(info)) ?? []), ...(esferasRef.current?.[chaveDaSala(info)] ?? []) /* esfera nova: fotografa de novo */, ...(setasRef.current?.[chaveDaSala(info)] ?? []), info.titulo, info.estilo, info.arvore, ch, so(titulosRef.current), so(adesivosRef.current), mapasRef.current?.[chaveDaSala(info)] ?? []]), marcaNums: marcaDe([info.aula, info.obras.map((o) => [o.chave, o.cor, o.numeros])]) }; };
     const meio = (chave: string) => new THREE.Box3().setFromObject(grupos.get(chave)!.grupo), V = () => new THREE.Vector3();
     /** De onde se fotografa: a entrada e a frente de cada obra, em chão livre da própria sala. */
-    const pontosDeFoto = (sa: Sala, nomes: Map<string, string>) => {
+    const pontosDeFoto = (sa: Sala, nomes: Map<string, string>, info: SalaDaGaleria) => {
       const andarAntes = andar, ondes: { chave?: string; nome: string; olho: THREE.Vector3; yaw: number; pitch: number; larg?: number }[] = [];
       const [ex, ez] = [0, 0.5, -0.5, 1, -1, 2, -2, 3, -3].flatMap((x) => [-1.4, -2.2, -3, -4.2, -5.5].map((z) => [x, z])).find(([x, z]) => { andar = alturaDe(sa.g); const p = sa.g.localToWorld(V().set(x, 0, z)); return pode(p.x, p.z); }) ?? [0, -1.4];
       andar = alturaDe(sa.g); const e = sa.g.localToWorld(V().set(ex, 0, ez));
@@ -1653,19 +1653,28 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue;
           const olho = V().set(x, OLHO + chao(x, z), z), larg = +(2 * Math.atan(Math.hypot(t.x * v.z, t.z * v.x) / 2 / Math.max(0.6, d - Math.hypot(t.x * v.x, t.z * v.z) / 2))).toFixed(3);
           ondes.push({ chave, nome: nomes.get(chave)!, olho, ...olharPara(direcao(olho, c)), larg }); break; } }
+      // mapas mentais: um ponto de frente para cada um (a 2,4 / 3,2 / 4,2 m dele, olhando para ele)
+      for (const [k, mp] of (mapasRef.current?.[chaveDaSala(info)] ?? []).slice(0, 6).entries()) { const alvo = sa.g.localToWorld(V().set(mp.p[0], 0, mp.p[2])), n = sa.g.localToWorld(V().set(mp.p[0] + mp.n[0], 0, mp.p[2] + mp.n[2])).sub(alvo).setY(0), cen = sa.g.localToWorld(V().set(0, 0, -sa.C / 2)).sub(alvo).setY(0); if (n.lengthSq() < 0.09) n.copy(cen); if (n.lengthSq() < 1e-4) continue; n.normalize();
+        for (const d of [3.2, 2.4, 4.2, 5.2]) { const x = alvo.x + n.x * d, z = alvo.z + n.z * d; andar = alturaDe(sa.g); sa.g.worldToLocal(tmp.set(x, 0, z)); if (Math.abs(tmp.x) > sa.L / 2 || tmp.z > 0 || tmp.z < -sa.C || !pode(x, z)) continue;
+          const olho = V().set(x, OLHO + chao(x, z), z); ondes.push({ nome: `Mapa mental ${k + 1}: ${(mp.raiz.t || "").replace(/\s+/g, " ").slice(0, 30)}`.trim(), olho, ...olharPara(direcao(olho, V().set(alvo.x, olho.y - 0.2, alvo.z))) }); break; } }
+      // pontos livres, fora das obras: a sala toda coberta, a uns 4,5 m um do outro (no máximo 6)
+      { const yaw = ondes[0].yaw, livres: THREE.Vector3[] = [], cand: [number, number][] = []; andar = alturaDe(sa.g);
+        for (let z = -0.9; z > -sa.C + 0.9; z -= 1.5) for (let x = -sa.L / 2 + 1; x <= sa.L / 2 - 1 + 1e-6; x += 1.5) { const q = sa.g.localToWorld(V().set(x, 0, z)); if (pode(q.x, q.z)) cand.push([q.x, q.z]); }
+        const dist = (x: number, z: number) => Math.min(9, ...ondes.map((o) => Math.hypot(o.olho.x - x, o.olho.z - z)), ...livres.map((o) => Math.hypot(o.x - x, o.z - z)));
+        for (let k = 0; k < 6; k++) { let melhor: [number, number] | null = null, m = 4.5; for (const [x, z] of cand) { const d = dist(x, z); if (d > m) { m = d; melhor = [x, z]; } } if (!melhor) break; livres.push(V().set(melhor[0], 0, melhor[1])); const olho = V().set(melhor[0], OLHO + chao(melhor[0], melhor[1]), melhor[1]); ondes.push({ nome: `Sala, ponto ${k + 1}`, olho, yaw, pitch: 0 }); } }
       andar = andarAntes; return ondes;
     };
     const mandarAoCelular = async () => {
-      const i = naSala, sa = salas[i], info = lista.current[i], cel = celularRef.current; if (!cel || !sa || !info?.obras.length || !aberta1 || !vista.sombras.has(i)) return;
+      const i = naSala, sa = salas[i], info = lista.current[i], cel = celularRef.current; if (!cel || !sa || !info || !aberta1 || !vista.sombras.has(i)) return; /* sala sem obra também vai (usuário, 29/12): tem pontos livres e mapas */
       const la = await cel.salas(); if (!la || !vivo) return void (esperaAte = Date.now() + 600_000);
       const id = nomeDaSala(chaveDaSala(info)), marcas = marcasDaSala(info), antiga = la.get(id), que = oQueMandar(marcas, antiga); if (!que) return;
       await chegadas.get(i); await quadroSeguinte(); if (!vivo || naSala !== i) return;
       const nomes = new Map<string, string>(); for (const o of sa.ordem) { const c = `${o.galeria}#${o.obra}`; nomes.set(c, titulosRef.current?.[c] || (await nomeDaObra(c)) || o.texto.split("\n")[0]); }
-      const ondes = pontosDeFoto(sa, nomes), fotos: SalaFotografada["fotos"] = [];
+      const ondes = pontosDeFoto(sa, nomes, info), fotos: SalaFotografada["fotos"] = [];
       const pontos = ondes.map((w, k): PontoDaSala => {
         const g = w.chave ? grupos.get(w.chave)!.grupo : null, obra = w.chave ? info.obras.find((o) => `${o.galeria}#${o.obra}` === w.chave) : undefined, para = (p: [number, number, number]): Dir => direcao(w.olho, g!.localToWorld(V().set(...p)));
         return { nome: w.nome, foto: `${id}-${k}`, yaw: w.yaw, pitch: w.pitch, larg: w.larg,
-          saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) }])),
+          saltos: ondes.flatMap((x, j) => (j === k ? [] : [{ j, o: Math.hypot(x.olho.x - w.olho.x, x.olho.z - w.olho.z), x }])).sort((p, q) => p.o - q.o).slice(0, 8).map(({ j, x }) => ({ i: j, d: direcao(w.olho, x.chave ? meio(x.chave).getCenter(V()) : x.olho.clone().setY(x.olho.y - OLHO + 0.3)) })),
           nums: (obra?.numeros ?? []).map((nn) => ({ n: nn.n, cor: tomDoNumero(obra!.cor, nn.n), texto: limparTextoNumero(nn.texto ?? ""), d: [nn.p, ...(nn.mais ?? [])].map(para), contornos: contornosDe(nn).map((l) => l.map(para)) })) };
       });
       if (que === "tudo") { const m = maquina(r, cena);

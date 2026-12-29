@@ -867,3 +867,10 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Pedido: "verifique se sempre está sendo atualizada com as novas obras, salas e galerias". Conferido no código: obra/título/mapa/adesivo/esfera/seta/número novos refazem sozinhos (`marcasDaSala`); sala ou galeria nova entra na 1ª visita (só a sala visitada e com o usuário parado 5 s; o celular lista tudo que está em `Prumo/galeria`).
 - `VERSAO_DAS_FOTOS` estava em 4 desde 26/12; várias mudanças visuais depois (cânion, jardins, vasos, Sala 9, plantas, portas). Subi para 5: cada sala é refotografada na próxima visita. Regra de subir a cada mudança visual agora também em `public/galerias/REGRAS.md`.
 - Limite conhecido: sala nunca visitada não vai ao celular. Se quiser, dá para fazer uma varredura em segundo plano que visita todas.
+
+## Galeria do celular: mais pontos 360° e salas sem obra (29/12)
+- Pedido: 360° em todas as salas, em vários pontos (obras, fora das obras e mapas mentais); Empresarial não subia. Causa: `mandarAoCelular` exigia `info.obras.length`; sala sem obra nunca ia. Tirei a exigência.
+- `pontosDeFoto(sa, nomes, info)` agora tem: Entrada, frente de cada obra, **um ponto de frente para cada mapa mental** (até 6, "Mapa mental N: raiz") e **até 6 pontos livres** ("Sala, ponto N") a ≥4,5 m uns dos outros. Cada ponto liga aos 8 mais próximos (antes: todos). `VERSAO_DAS_FOTOS` = 6.
+- Teste (envio simulado): sala de Empresarial sem obra → 6 pontos, 3,3 MB. Mapa mental ainda não testado em foto.
+- Vale para TODAS as matérias (Constitucional, Tributário, Civil, Administrativo, Empresarial), mas só sobe a sala VISITADA com o usuário parado 5 s. Sala nunca visitada não vai.
+- Ainda não feito (pedidos do usuário): pet na foto/sala do celular; porta aberta + ponto na escada com botão de subir/mudar de galeria.
