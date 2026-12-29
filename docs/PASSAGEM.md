@@ -860,3 +860,5 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Sombra do bicho: sol só lá fora (29/12)
 - Usuário: "o labrador está flutuando". A sombra do sol (comprida, fraca) valia sempre que a porta de fora estava visível, mesmo com o bicho dentro da sala ou no túnel; ficava deslocada e quase sumia. Agora `luz` só usa o sol quando o bicho está além da porta (z local do corredor < -1,85); antes disso vale a sombra comum / do foco do teto. Não conferido em foto.
+
+- **Cache do `escada.glb` (29/12):** o usuário seguia vendo o corrimão sem os tubos (só os postes) mesmo depois de restaurar o arquivo: o app guardava o `.glb` antigo. `traz` (escadaNaRocha.ts) agora pede `nome?v=2`; **ao trocar um .glb de `tributario/fora/`, subir esse número.**
