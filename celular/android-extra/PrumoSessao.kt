@@ -27,7 +27,7 @@ import java.io.File
 import java.util.Calendar
 
 /**
- * Sessões do Arthur: uma faixa pequena e discreta por cima de todos os apps durante a sessão.
+ * Sessões do Arthur: faixa vermelha fixa por cima de todos os apps durante a sessão (mesmo com o Prumo fechado: alarme → serviço → janela).
  * As sessões vêm do prumo-widget.json ("sessoes": [{ini, fim}] em milissegundos), gravado pelo app.
  */
 object SessaoAgendador {
@@ -65,6 +65,11 @@ object SessaoAgendador {
     fun aoAbrir(context: Context) = agendar(context)
 }
 
+/** Depois de reiniciar o celular (ou atualizar o app / mudar a hora), os alarmes se perdem: aqui eles voltam, mesmo com o Prumo fechado. */
+class SessaoBoot : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) { SessaoAgendador.agendar(context) }
+}
+
 class SessaoReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         SessaoAgendador.iniciar(context, intent.getLongExtra("fim", 0))
@@ -82,7 +87,7 @@ class SessaoServico : Service() {
         val c = Calendar.getInstance().apply { timeInMillis = fim }
         val ate = String.format("%02dh%02d", c.get(Calendar.HOUR_OF_DAY), c.get(Calendar.MINUTE))
         primeiroPlano(ate)
-        mostrar("🚪  Sessão do Arthur até $ate · não entre no quarto")
+        mostrar("🚪 SESSÃO DO ARTHUR até $ate — NÃO ENTRE NO QUARTO")
         relogio.removeCallbacksAndMessages(null)
         relogio.postDelayed({ stopSelf() }, maxOf(1000L, fim - System.currentTimeMillis()))
         return START_NOT_STICKY
@@ -90,12 +95,13 @@ class SessaoServico : Service() {
 
     private fun primeiroPlano(ate: String) {
         val nm = getSystemService(NotificationManager::class.java)
-        if (Build.VERSION.SDK_INT >= 26) nm.createNotificationChannel(NotificationChannel("sessao", "Sessão do Arthur", NotificationManager.IMPORTANCE_LOW))
+        if (Build.VERSION.SDK_INT >= 26) nm.createNotificationChannel(NotificationChannel("sessao2", "Sessão do Arthur (aviso vermelho)", NotificationManager.IMPORTANCE_HIGH))
         val abrir = packageManager.getLaunchIntentForPackage(packageName)?.let { PendingIntent.getActivity(this, 0, it, PendingIntent.FLAG_IMMUTABLE) }
-        val n = (if (Build.VERSION.SDK_INT >= 26) Notification.Builder(this, "sessao") else @Suppress("DEPRECATION") Notification.Builder(this))
+        val n = (if (Build.VERSION.SDK_INT >= 26) Notification.Builder(this, "sessao2") else @Suppress("DEPRECATION") Notification.Builder(this))
             .setSmallIcon(android.R.drawable.ic_lock_idle_lock)
-            .setContentTitle("Sessão do Arthur até $ate")
-            .setContentText("Não entre no quarto.")
+            .setContentTitle("🚪 SESSÃO DO ARTHUR até $ate")
+            .setContentText("NÃO ENTRE NO QUARTO")
+            .setColor(0xFFB3261E.toInt())
             .setOngoing(true)
             .setContentIntent(abrir)
             .build()
@@ -103,25 +109,28 @@ class SessaoServico : Service() {
         else startForeground(7099, n)
     }
 
-    /** Pílula pequena no topo, abaixo da barra de status: vinho translúcido, texto branco de 12sp, não bloqueia toques. */
+    /** Faixa vermelha de ponta a ponta no alto da tela, por cima de todos os apps: fixa, vermelha, não bloqueia toques. */
     private fun mostrar(texto: String) {
         if (Build.VERSION.SDK_INT >= 23 && !Settings.canDrawOverlays(this)) return
         val wm = getSystemService(WindowManager::class.java) ?: return
         faixa?.let { try { wm.removeView(it) } catch (e: Exception) { } }
         val dp = { v: Float -> TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, resources.displayMetrics).toInt() }
+        val barra = resources.getIdentifier("status_bar_height", "dimen", "android").let { if (it > 0) resources.getDimensionPixelSize(it) else dp(24f) }
         val v = TextView(this).apply {
             text = texto
+            gravity = Gravity.CENTER
             setTextColor(0xFFFFFFFF.toInt())
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
-            setPadding(dp(14f), dp(5f), dp(14f), dp(5f))
-            background = GradientDrawable().apply { cornerRadius = dp(20f).toFloat(); setColor(0xD98E1F1F.toInt()) }
-            elevation = dp(3f).toFloat()
+            setTypeface(typeface, android.graphics.Typeface.BOLD)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+            setPadding(dp(14f), barra + dp(6f), dp(14f), dp(8f))
+            setBackgroundColor(0xFFB3261E.toInt())
+            elevation = dp(4f).toFloat()
         }
         val tipo = if (Build.VERSION.SDK_INT >= 26) WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY else @Suppress("DEPRECATION") WindowManager.LayoutParams.TYPE_PHONE
         val lp = WindowManager.LayoutParams(
-            WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, tipo,
-            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,
-            PixelFormat.TRANSLUCENT).apply { gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL; y = dp(30f) }
+            WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.WRAP_CONTENT, tipo,
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN or WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+            PixelFormat.TRANSLUCENT).apply { gravity = Gravity.TOP or Gravity.START; y = 0 }
         try { wm.addView(v, lp); faixa = v } catch (e: Exception) { }
     }
 

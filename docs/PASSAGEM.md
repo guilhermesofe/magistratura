@@ -897,3 +897,8 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Celular: faixa vermelha FIXA durante a sessão do Arthur (29/12)
 - `#faixa-fixa` (celular/src/main.ts, `faixaFixa`): fica fora do desenho do app, `position: fixed` no alto, z-index acima de tudo (inclusive a galeria 360°), pulsa em vermelho ("NÃO ENTRE NO QUARTO") e atualiza a cada 15 s e ao voltar ao app. Amarela nos 5 min antes. Some sozinha quando a sessão acaba. Testado com relógio simulado (seg 19h: vermelha; 21h30: some). Já existiam o aviso fixo na barra e a faixa por cima dos apps (Android, `PrumoSessao.kt`) — continuam.
+
+## Faixa vermelha da sessão com o Prumo FECHADO (29/12)
+- Android (`celular/android-extra/PrumoSessao.kt` + `aplicar.sh`): a janela por cima dos apps agora é uma **faixa vermelha de ponta a ponta** (15 sp, negrito, "SESSÃO DO ARTHUR até 21h00 — NÃO ENTRE NO QUARTO"), não mais a pílula vinho discreta. A notificação fixa passou a canal **importante** (`sessao2`) e vermelha.
+- Funciona sem o app aberto: alarme exato → serviço em primeiro plano → janela. Novo `SessaoBoot` (BOOT_COMPLETED / MY_PACKAGE_REPLACED / TIME_SET / TIMEZONE_CHANGED): recria os alarmes depois de reiniciar o celular (antes só voltavam ao abrir o app).
+- Precisa, uma vez, de "Aparecer sobre outros apps" ligado à mão (sem isso fica só a notificação vermelha). Os alarmes cobrem as próximas 20 sessões gravadas em prumo-widget.json (abrir o app renova). Kotlin não compila aqui: conferir o build do CI e testar no aparelho.
