@@ -845,3 +845,10 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Pedido: "pousam, mas não podem voar no meio deles". `src/solidos.ts` (`solidoDe`) marca em voxels de 12 cm a malha da torre de ferro (`escada.glb`, corrimões e degraus), repetida a cada andar; `construirFora` guarda `g.userData.metal` e a varanda do cânion (`habitantes.ts`) passa isso como `Recanto.solido`.
 - `Vida.voar` (bichos.ts): se a curva entra no metal (fora da decolagem e do pouso), tenta curvas mais altas ou mais para o lado; o tremido da borboleta nunca a põe dentro. Pousar no metal continua valendo.
 - Teste: grade de metal no caminho; ninguém voa dentro dela e todos ainda pousam. Não conferido em foto: o usuário confere no app.
+
+## Corrimão (mureta) em frente à porta da torre tirado (29/12)
+- Pedido do usuário: "tire a mureta" (e a sombra dela) na porta de saída do Tributário (Sala 9). No `escada.glb` a única peça ~1 m de altura ali era o corrimão do patamar (z -1,34 a -1,38; tubos a 1,06 e 0,71 m e dois postes em x -0,62 e 0,74). Tirei 64 triângulos (viram triângulos colapsados, mesmo tamanho de arquivo): faixa z∈[-1,52;-1,3], y∈[-0,05;1,12], x∈[-3,5;2,2]. Cópia antes: não versionada (git tem a anterior). `solidoDe` ignora triângulo colapsado.
+- Não consegui renderizar a porta aqui; se a "mureta" que o usuário vê for outra peça, falta achá-la (perguntar a posição). O passeio continua limitado pela física (`pisoDoCaminho`), o patamar não ficou "caminhável" por isso.
+
+## Um pouso, um bicho (29/12)
+- Usuário: duas borboletas ficavam uma sobre a outra, se misturando. `Vida` agora tem grupo por `Recanto` (`GRUPOS`); `tomado(q)` recusa pouso a menos de 35 cm (e 60 cm de altura) de outro bicho pousado ou a caminho; vale em `sorteiaPouso`, `maisPerto` e `voar` (se o lugar já tem dono, segue voando). Teste: 5 bichos, 6 flores, 600 s, nunca juntos. Em testes, `vive` usa recanto próprio.

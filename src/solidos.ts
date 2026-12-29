@@ -7,7 +7,7 @@ export function solidoDe(geos: THREE.BufferGeometry[], cel = 0.1, folga = 1): (x
     const pos = g.getAttribute("position"), ix = g.index; const n = ix ? ix.count : pos.count;
     for (let t = 0; t + 2 < n; t += 3) {
       a.fromBufferAttribute(pos, ix ? ix.getX(t) : t); b.fromBufferAttribute(pos, ix ? ix.getX(t + 1) : t + 1); c.fromBufferAttribute(pos, ix ? ix.getX(t + 2) : t + 2);
-      const m = Math.max(a.distanceTo(b), b.distanceTo(c), c.distanceTo(a)), s = Math.min(60, Math.max(1, Math.ceil(m / (cel * 0.5))));
+      const m = Math.max(a.distanceTo(b), b.distanceTo(c), c.distanceTo(a)); if (m < 1e-6) continue; /* triângulo apagado (colapsado) */ const s = Math.min(60, Math.max(1, Math.ceil(m / (cel * 0.5))));
       for (let i = 0; i <= s; i++) for (let j = 0; i + j <= s; j++) { const u = i / s, v = j / s; p.set(a.x + (b.x - a.x) * u + (c.x - a.x) * v, a.y + (b.y - a.y) * u + (c.y - a.y) * v, a.z + (b.z - a.z) * u + (c.z - a.z) * v); cheio.add(K(Math.floor(p.x / cel), Math.floor(p.y / cel), Math.floor(p.z / cel))); }
     }
   }

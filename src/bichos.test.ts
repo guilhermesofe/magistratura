@@ -12,7 +12,7 @@ import { FORMAS, MEDIDAS_FORMA } from "./salasForma";
 const livre = (x: number, z: number, m = 0.25) => Math.abs(x) < 4 - m && z < -m && z > -20 + m && !(Math.abs(z + 10) < 0.2 + m && Math.abs(x) > 1);
 const pousos: Pouso[] = [[-2, -3, "flor"], [2, -6, "chao"], [0, -8, "alto"], [0, -12, "chao"], [-3, -17, "flor"], [2, -15, "agua"]].map(([x, z, t]) => ({ x: x as number, y: t === "flor" ? 1 : 0, z: z as number, t: t as Pouso["t"] }));
 const base: Recanto = { pousos, livre: (x, z) => livre(x, z, 0.1), teto: 3, chao: () => 0 };
-const vive = (e: Especie, r: Recanto, s: number, olho: THREE.Vector3, seg: number, cada: (v: Vida, antes: string) => void) => { const v = new Vida(e, r, s); for (let t = 0; t < seg; t += 1 / 30) { const a = v.estado; v.anda(1 / 30, olho); cada(v, a); } return v; };
+const vive = (e: Especie, r: Recanto, s: number, olho: THREE.Vector3, seg: number, cada: (v: Vida, antes: string) => void) => { const v = new Vida(e, { ...r }, s); /* recanto próprio: pousos são de um bicho só */ for (let t = 0; t < seg; t += 1 / 30) { const a = v.estado; v.anda(1 / 30, olho); cada(v, a); } return v; };
 describe("pássaros e borboletas", () => {
   const olho = new THREE.Vector3(0, 1.6, -5);
   it("sala fechada: já estão lá, nunca saem e nunca atravessam parede", () => { const ruins: unknown[] = []; for (const e of ["pisco", "martim", "azul", "cauda", "monarca", "beija", "coruja"] as Especie[]) for (let s = 1; s < 5; s++) vive(e, base, s, olho, 240, (v) => { const ok = v.estado !== "fora" && livre(v.p.x, v.p.z, -0.12) && v.p.y > -0.2 && v.p.y < 3.2 && v.tamanho > 0.99; if (!ok) ruins.push([e, s, v.estado, ...v.p.toArray().map((q) => +q.toFixed(2)), v.tamanho]); }); expect(ruins.slice(0, 3)).toEqual([]); });
@@ -52,5 +52,14 @@ describe("não voam no meio do metal (pousam, mas não voam no meio; usuário, 2
       vive(e, r, 5, new THREE.Vector3(6, 1.6, 4), 240, (v, a) => { if (v.estado === "voa" && grade(v.p.x, v.p.y, v.p.z)) dentro++; if (v.estado === "pousado" && a === "voa") pousou++; antes = a; });
       expect(antes).toBeTruthy(); expect(dentro, e).toBeLessThan(3); expect(pousou, e).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("um pouso, um bicho (nunca uma borboleta sobre a outra)", () => {
+  it("em um recanto com poucos pousos, dois bichos nunca ficam pousados a menos de 35 cm", () => {
+    const r: Recanto = { pousos: Array.from({ length: 6 }, (_, k) => ({ x: k * 0.8, y: 0.3, z: 0, t: "flor" }) as Pouso), livre: () => true, teto: 3 };
+    const vs = Array.from({ length: 5 }, (_, k) => new Vida("almirante", r, k + 3)); let juntas = 0; const olho = new THREE.Vector3(2, 1.6, 6);
+    for (let t = 0; t < 600; t += 1 / 30) { for (const v of vs) v.anda(1 / 30, olho); for (let a = 0; a < vs.length; a++) for (let b = a + 1; b < vs.length; b++) if (vs[a].estado === "pousado" && vs[b].estado === "pousado" && Math.hypot(vs[a].p.x - vs[b].p.x, vs[a].p.z - vs[b].p.z) < 0.3) juntas++; }
+    expect(juntas).toBe(0);
   });
 });
