@@ -392,7 +392,7 @@ setTimeout(() => { const a = document.getElementById("abertura"); if (a) { a.cla
 // Liga os avisos sozinho na primeira vez (o Android pede a permissão uma vez)
 if (!localStorage.getItem("prumo.ativado") || alterado) ativar(true);
 sincronizar();
-setInterval(() => sincronizar(), 30_000);
+setInterval(() => sincronizar(), 30 * 60_000); // de 30 em 30 minutos com o app aberto (ao abrir, ao voltar e ao marcar algo, sincroniza na hora)
 setInterval(limparSessaoFixa, 60_000);
 limparSessaoFixa();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) sincronizar(); });

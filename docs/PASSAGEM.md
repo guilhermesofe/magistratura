@@ -884,3 +884,6 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Celular: "Salvar e sincronizar" mostra o resultado (29/12)
 - Antes: ao tocar, a tela trocava para Hoje e, sem dados do PC, só aparecia "Buscando o dia…". Agora fica na tela Ligação, o botão vira "Sincronizando…" e aparece um cartão: verde (dia do PC recebido), vermelho (sem internet / senha errada / **Drive conectou mas o PC ainda não mandou o dia**).
+
+## Sincronização de 30 em 30 minutos (29/12)
+- PC (`src/App.tsx`) e celular (`celular/src/main.ts`): rodada automática a cada **30 min** com o app aberto (era 30 s). Continua sincronizando na hora ao abrir, ao voltar para a janela e, no celular, ao marcar/refazer algo.
