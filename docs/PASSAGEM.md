@@ -805,3 +805,17 @@ Uso pessoal de estudo.
 ## Gato preto: clipes de escada `sobe` e `desce` (29/12)
 - `scripts/escada-gato.py` (agora lê o nº de quadros do `passo`) rodado no `gatopreto-p.blend`; convertido com `sobe=sobe:0:19:1 desce=desce:0:19:1` além dos outros trechos. `gato.bicho` foi de 2,9 para 4,0 MB (cópia antiga fora do repo).
 - No app o código que mistura `anda` com `sobe`/`desce` conforme a inclinação já existia (`companheiro.ts`, `f.trechos.sobe`). Subindo: garupa afunda e patas de trás dobram; descendo: peito afunda, patas da frente esticam. Não conferido em foto no app (o roteiro de fotos não enquadrou a escada): o usuário confere. Para voltar: `git checkout HEAD~1 -- public/galerias/salas/bichos/gato.bicho`.
+
+## Medidas do degrau e do passo de cada bicho (29/12) — para a patinha cair em cada degrau
+**Escada de ferro da Sala 9** (`ESCADA` em `salasForma.ts`, DEGRAUS 16): fundo do degrau = RUN/16 = 4,6/16 = **0,2875 m**; altura = D/16 = 2,75/16 = **0,172 m**; largura 2,2 m. Inclinação ≈ 31°. Proporção altura:fundo ≈ 0,60.
+**Regra (gato, já feita):** o ciclo do passo na escada mede **2 degraus = 0,575 m** (2 × fundo). Assim as duas patas da frente se alternam, uma em cada degrau, e a pata de trás vem logo atrás. A pata da frente pisa no **meio** do degrau. Código: bloco "na escada, o passo mede DOIS degraus" em `companheiro.ts` (a fase do passo passa a depender da posição no degrau, medida no terreno por `degrau()`, e não mais da distância andada). Funciona em qualquer escada: mede fundo e altura do degrau no terreno (aceita fundo 0,15–0,5 m e altura 0,08–0,3 m).
+
+| bicho | passo×tam (m por ciclo, no plano) | ciclo na escada (2 degraus) | fator | situação |
+|---|---|---|---|---|
+| gato preto | 0,74 × 0,62 = **0,459** | 0,575 | ×1,25 (passo mais longo) | feito (clipes `sobe`/`desce` + fase presa ao degrau) |
+| filhote | 0,621 × 0,56 = **0,348** | 0,575 | ×1,65 (passo muito mais longo; talvez 1 pata por degrau não caiba) | a fazer — mesma regra do gato, avaliar visual |
+| labrador | 0,56 × 1,05 = **0,588** | 0,575 | ×0,98 (quase igual já!) | a fazer — só travar a fase no degrau; falta clipe `sobe`/`desce` |
+| lebre | 1,38 × 0,46 = **0,635** | — | — | anda aos saltos (`salta`): cada salto = 1 degrau, não usa o passo |
+| dodô | 0,416 × 0,62 = **0,258** | 0,2875 (1 degrau/ciclo, é ave de 2 pés) | ×1,11 | já sobe aos pulinhos (`pula`), um degrau por pulo |
+Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta && !pula`; a conta usa `apoioF` (fase do meio do apoio da pata da frente, medida no clipe `anda`) e `peF` (onde essa pata pisa à frente do centro). Para o cachorro, conferir que `chao.anda[0]` é mesmo a pata da frente.
+- **Estado (29/12):** a trava da fase no degrau (gato) passou em tipos, testes e build, mas NÃO foi vista em foto: o teste do ambiente teletransporta o gato para o topo. O usuário confere no app; se piorar, remover o bloco "na escada, o passo mede DOIS degraus" em `companheiro.ts`.
