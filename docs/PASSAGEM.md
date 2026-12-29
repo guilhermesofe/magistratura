@@ -797,3 +797,7 @@ Uso pessoal de estudo.
 
 ## Porta de correr espera o bicho (29/12)
 - `abrirPortas` (GaleriaPorDentro): a porta abre se VOCÊ ou o bicho (gato/cachorro/dodô visível) estiver a menos de 2,5 m dela, no mesmo andar; só fecha depois que o bicho passou e se afastou. Não conferido em foto.
+
+## Corpo na escada: degrau a degrau (29/12)
+- Queixas do usuário: um degrau passa pelo corpo do gato; ele sobe e desce como se a escada fosse uma rampa. Causa: a altura do corpo era a média das 4 patas, que trocam de degrau uma de cada vez (vira rampa) e a quina podia ficar na altura da barriga. Agora, com `terreno.degrau`, a altura da metade da frente e da metade de trás do corpo é a do MAIOR degrau debaixo de cada metade (em `companheiro.ts`, bloco `metade`), nunca abaixo da altura das patas. No plano nada muda.
+- Não conferido em foto (o roteiro de fotos não enquadrou o gato nessa escada): o usuário confere no app.
