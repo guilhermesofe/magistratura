@@ -996,4 +996,12 @@ Tudo em `src/companheiro.ts`; regras do usuário: "ele tem limite para esticar, 
 - **Sem patinar:** barrado, o bicho para (antes as patas corriam no lugar). Dodô: a corridinha abre a passada (`corre: 0.56`, `pisaX`); o pé deslizava 49% do caminho, agora 6%. Filhote: passada medida (`passo: 0.57`). Labrador e gato: uns 10%.
 - **Lado da pata:** ponto bem de um lado (|z| > 0,065) é da pata daquele lado; tirou as pontas no cotovelo do filhote. `canela: 0.24` só no filhote.
 - **Gato em pé, patas para cima (`empe`):** só quando há algo no alto, perto e na frente (`acima()`: passarinho, borboleta, amiguinho no ar ou o visitante); se aquilo some, ele desce. O corpo fica sobre os pés (`medeEmpe`) e as mãos balançam uma de cada vez, no ombro e no cotovelo. Apoiado na vertical continua só na borda alta de água (`alta`).
-- Ainda por fazer: as patas do filhote ficam cerca de 1 cm acima do chão (é do modelo); bolinha solta perto do rabo dele.
+
+## Patas no chão: filhote, gato, labrador e lebre (30/12)
+Tudo em `src/companheiro.ts`, sem mexer nos arquivos `.bicho` (usuário: "encosta as patas do filhote no chão", "resolva o que não está perfeito ainda").
+- **Filhote:** `assentaPatas` baixa a sola até o chão ao carregar (1 a 2 cm; `assenta: -0.18` separa as patas da frente das de trás) e ergue 1,5 cm a pata que está no ar. `semPedacoSolto` tira a bolinha solta do rabo.
+- **Escada (gato e cães):** o corpo já abaixa para a pata que vai pousar (`pousando`); a perna de trás do gato, empurrando, não passa de 0,8 da medida do plano; a mão no ar não dobra até o peito; a da frente não fica esticada para trás.
+- **Pata apoiada que encosta (descendo / subindo):** gato 92% / 98%, filhote 89% / 95%, labrador 95% / 97%.
+- **Lebre:** no chão o corpo só anda o que as patas empurram (`andaNoSalto` depende do tamanho do pulo); as mãos saem do chão no impulso; entre um pulo e outro ela não troca de pose à toa (`descanso`, `folga`). Pata pousada escorrega cerca de 1 cm (as da frente escorregavam 8 cm, e 14 cm na pausa).
+- **Pata dentro da pedra (mais de 0,5 cm):** zero nos cinco bichos, descendo e subindo (a lebre tinha 17 e 6).
+- Falta: a pata que acaba de pousar às vezes leva 1 a 3 quadros para encostar, principalmente descendo.
