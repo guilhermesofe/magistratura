@@ -967,3 +967,11 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - `planeja` calcula o salto inteiro quando ele começa (21 pontos: altura e inclinação), com limite de velocidade para subir e descer; `contorno` tira o desenho do corpo por baixo e `assenta` acha a altura em que ele apoia sem entrar no degrau. Custa 4 a 6 ms uma vez por salto (medido sem placa de vídeo).
 - A conta inclui a barriga (raspava na quina ao subir) e a pata de trás quando ela junta o corpo ao pousar.
 - Maior mudança de altura de um quadro para o outro: 10-12 cm -> 4,9 cm (a velocidade normal do salto). No apoio, encosta em 81-84% dos quadros (antes 87-88%: agora ela sai do chão um pouco antes). Raspa 3-4 cm em 4 de 446 quadros.
+
+## Pata de trás do gato descendo e trava da pedra (30/12)
+- Regra do usuário: só o MEIO da pata pode encostar na quina, até **0,5 cm** (o pelo cede ali, dentro da pedra). Mais que isso não pode.
+- `desviaDaPedra`: última conta de cada pata na escada, com os pontos reais da sola (`solasDe`). Passou do limite, a pata desvia até 5 cm para o lado livre; sem lugar, sobe. Vale para gato, labrador e filhote.
+- Pata de trás dobrando na descida: em cima da beirada ela agora atravessa de uma vez (`salta_`), e a garupa sobe mais e mais rápido (`garupa`) quando a perna está dobrada. Em 4 descidas, perna abaixo de 40% do comprimento: 78 -> 8 quadros (de uns 1.580); abaixo de 50%: 236 -> 32. Em troca, a perna passa de 130% em 123 quadros (antes 85).
+- `rijo` liga já na chegada da escada (`emEsc`): no primeiro degrau a pata balançava com o corpo.
+- Medido com a régua de 0,5 cm (uma descida e uma subida de cada): gato 19 -> 0 patas dentro da pedra, filhote 12 -> 0, labrador 22 -> 1 (1,5 cm, no ar, virando no topo).
+- Falta: numa ou noutra passada a pata de trás do gato ainda dobra por 1 ou 2 quadros na quina; numa foto do labrador, no primeiro degrau, o calcanhar encosta no espelho.
