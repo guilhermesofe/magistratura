@@ -1024,3 +1024,14 @@ Perguntas do usuário: "quando é só um degrau, como eles fazem? e quando é s�
 - **Obstáculo:** todos dão a volta (caixa de 0,8 m e bloco de 2 m), sem atravessar.
 - **Lebre no banco: BUG consertado.** Ela pulava para DENTRO do banco (`base` ficava na altura do chão). Agora pula em cima, com o desenho do salto (`faseDoSalto`), e fica 8 a 18 s.
 - **Esculturas pesadas** (mais de 90 mil triângulos) eram ignoradas por `acharPoleiros`. `relevo` mede a altura delas aos pedacinhos. Obras 100 e 820 do Constitucional: não há lugar plano para o corpo, ninguém sobe. Vitrine de 1,3 m: só o gato. A lebre ganhou lugar próprio até 0,9 m quando o melhor da peça é alto.
+
+## Gato nas obras: patas, poses e pulo pelas fotos do usuário (30/12)
+Pedido: "veja a patinha do gato de não ultrapassar as obras e da lebre também" + fotos de gatos na beirada, andando, deitados, pulando e virando.
+- **Medido** (raio-x quadro a quadro: o que do bicho está dentro da obra, fora da beirada ou dentro do chão), no banco, na vitrine e na moldura: 0 subindo, em cima e descendo. Antes o corpo atravessava a quina ao subir na vitrine e ao descer, e uma pata da frente afundava 2 cm na moldura. A lebre já estava em 0.
+- **Consertos:** a curva do pulo ganha altura antes de avançar; ele salta 12 a 30 cm mais longe da obra; cada pata mede a altura da moldura, que é inclinada; a trava do chão só é solta no rabo.
+- **Poses** (shader em `companheiro.ts`, `anca`): sentado, em apoio fino e deitado, como em REGRAS.md. O modelo e as animações não mudaram.
+- **Andar em cima:** `trilho` no `Poleiro` (medido em `acharPoleiros`), `passeiaEmCima`/`andaEmCima` no `Passeio`.
+- **Limite de 2 m:** a moldura grande (2,51 m) deixou de ser alcançada. Não existe salto em duas etapas (de um móvel para a moldura).
+
+- Depois dos recortes (30/12): pata não amassa (pulso em arco no shader, só gato); deitado com as duas patinhas lado a lado (substitui "um braço esticado, outro dobrado"); levantar direto ou sentando antes; `PETS_NA_SALA` faz borboletas e pássaros contornarem os pets (teste em `bichos.test.ts`); orelha sem fios brancos. Com o limite de 2 m o gato não alcança mais o quadro grande (2,51 m); não há pulo em dois tempos.
+

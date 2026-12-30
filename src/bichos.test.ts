@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { existsSync } from "node:fs";
 import * as THREE from "three";
 import { SALAS_ADMINISTRATIVO } from "./salasNogueira";
-import { Vida, type Especie, type Pouso, type Recanto } from "./bichos";
+import { foraDosPets, PETS_NA_SALA, Vida, type Especie, type Pouso, type Recanto } from "./bichos";
 import { pisoDeFora, sobeAte, ANDAR } from "./escadaNaRocha";
 import { pousosDaVaranda, cantosLivres, duplaDa, BORBOLETAS, quemMora, vasoDaSala, type Materia } from "./habitantes";
 // sala de 8 × 20 com uma parede no meio (vão de 2 m no centro)
@@ -52,6 +52,22 @@ describe("não voam no meio do metal (pousam, mas não voam no meio; usuário, 2
       vive(e, r, 5, new THREE.Vector3(6, 1.6, 4), 240, (v, a) => { if (v.estado === "voa" && grade(v.p.x, v.p.y, v.p.z)) dentro++; if (v.estado === "pousado" && a === "voa") pousou++; antes = a; });
       expect(antes).toBeTruthy(); expect(dentro, e).toBeLessThan(3); expect(pousou, e).toBeGreaterThan(0);
     }
+  });
+});
+
+describe("ninguém fica dentro do gato (usuário, 30/12)", () => {
+  it("borboletas e pássaros contornam o gato no caminho e ainda pousam; quem está pousado levanta voo se ele chega em cima", () => {
+    try {
+      for (const e of ["almirante", "pisco"] as Especie[]) {
+        PETS_NA_SALA.corpos = [[5.7, 0.8, 0, 6.3, 1.1, 0, 0.3]];
+        const r: Recanto = { pousos: [{ x: 1, y: 0.2, z: 0, rumo: 0 } as never, { x: 11, y: 0.2, z: 0, rumo: 0 } as never], livre: (x, z) => x > -1 && x < 13 && z > -9 && z < 9, teto: 4 };
+        let dentro = 0, pousou = 0, antes = "";
+        const v = vive(e, r, 5, new THREE.Vector3(6, 1.6, 4), 240, (v, a) => { if (foraDosPets(v.p, undefined, false)) dentro++; if (v.estado === "pousado" && a === "voa") pousou++; antes = a; });
+        expect(antes).toBeTruthy(); expect(dentro, e).toBe(0); expect(pousou, e).toBeGreaterThan(0); void v;
+        const w = new Vida(e, r, 9), olho = new THREE.Vector3(6, 1.6, 4); for (let i = 0; i < 6000 && w.estado !== "pousado"; i++) w.anda(1 / 30, olho); expect(w.estado).toBe("pousado");
+        PETS_NA_SALA.corpos = [[w.p.x - 0.2, w.p.y, w.p.z, w.p.x + 0.2, w.p.y, w.p.z, 0.25]]; let t = 0; while (foraDosPets(w.p, undefined, false) && t < 3) { w.anda(1 / 30, olho); t += 1 / 30; } expect(t, e).toBeLessThan(2);
+      }
+    } finally { PETS_NA_SALA.corpos = []; }
   });
 });
 
