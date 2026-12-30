@@ -930,3 +930,8 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 ## Fotos dos bichos na escada (30/12)
 - Câmera de teste solta: `window.__camLivre = [x, y, z, yaw, pitch]` (só teste, em `GaleriaPorDentro.tsx`) fotografa de lado sem mexer em quem visita. Com paredes escondidas e uma linha amarela com o perfil dos degraus, deu para ver cada pata.
 - Resultado: labrador, gato, filhote e dodô pisam nos degraus (descida e subida); o que parecia "pata flutuando" era a pata no ar, no meio do passo. Lebre salta vários degraus de uma vez e pousa na linha. Nada mudou no comportamento dos bichos.
+
+## Gato subindo a escada (30/12)
+- Defeito achado em foto: no trote, o gato subia com a traseira caída e a perna de trás esticada, mostrando o avesso rosado da pele.
+- Conserto em `src/companheiro.ts`: (1) na escada o bicho de quatro patas nunca corre nem galopa (`emEsc`, usa o passo "anda", que trava as patas nos degraus); (2) na escada a velocidade fica no passo calmo (`naDegrau`); (3) o corpo pode afundar `0,2 × tam` no degrau mais alto (`folga`), para a perna do degrau de baixo não esticar.
+- Conferido em foto: labrador, filhote e gato (descendo e subindo), dodô e lebre (subindo, com movimento real). Sobra uma mancha rosada pequena no gato em poucos quadros, no fim da escada.
