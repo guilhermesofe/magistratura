@@ -981,3 +981,10 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Medido até 16 cm, patas com mais de 0,5 cm dentro da pedra: labrador descendo 130 -> 7 (pior 4 -> 1 cm), subindo 28 -> 0. No primeiro degrau: 7 -> 3 quadros, pior 3,3 -> 1 cm.
 - Falta: a canela do gato ainda entra até 1,7 cm em 13 quadros descendo e 18 subindo (de uns 390 cada); as patas de trás dele subindo encostam 85-88% (antes 90-94%). Labrador chegando ao primeiro degrau abaixa muito a cabeça.
 
+
+## Cabeça do labrador e canela do gato na escada (30/12)
+- **Cabeça do labrador:** o defeito não era a inclinação. O galope dele usava o clipe `canter_fwd_01`, em que o focinho anda a ~5 cm do chão o tempo todo; ao chegar na escada galopando, parecia mergulhar. Só as linhas `galopa` do `labrador.bicho` foram trocadas pelo clipe `run_fwd_01` do mesmo arquivo (cabeça alta), com `scripts/labrador-galope.py` (12 quadros suavizados para 26). Passada medida pela pata de apoio: `galopa: 1.92` (antes 1,018, nunca medida).
+- **Perto da escada não galopa** (`escPerto`, até 1,4 m à frente): antes trocava do trote para o galope a um passo do degrau e ficava com as 4 patas no ar (recorte do usuário).
+- **Canela na pedra:** em `pernaDe` a canela inteira segue a pata (até 0,48 da altura da perna; antes 0,24) e quem cede é a coxa. A trava `desviaDaPedra` fatia pelo lugar FINAL de cada ponto, desvia até 6 cm e, se precisar subir a pata, confere e completa.
+- Medido (perna até 16 cm, mais de 0,5 cm dentro da pedra; ~390 quadros em cada sentido): gato 13 → 0 descendo e 18 → 0 subindo; labrador 7 → 1 (0,6 cm) e 0; filhote 3 → 0 e 0. Contato do gato: 91–96% nas quatro patas (as de trás subindo eram 85–88%).
+- Regra ao trocar clipe: medir a altura do focinho e a passada no chão plano antes de usar.
