@@ -988,3 +988,12 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - **Canela na pedra:** em `pernaDe` a canela inteira segue a pata (até 0,48 da altura da perna; antes 0,24) e quem cede é a coxa. A trava `desviaDaPedra` fatia pelo lugar FINAL de cada ponto, desvia até 6 cm e, se precisar subir a pata, confere e completa.
 - Medido (perna até 16 cm, mais de 0,5 cm dentro da pedra; ~390 quadros em cada sentido): gato 13 → 0 descendo e 18 → 0 subindo; labrador 7 → 1 (0,6 cm) e 0; filhote 3 → 0 e 0. Contato do gato: 91–96% nas quatro patas (as de trás subindo eram 85–88%).
 - Regra ao trocar clipe: medir a altura do focinho e a passada no chão plano antes de usar.
+
+## Passada natural, sem patinar, e o gato em pé (30/12)
+Tudo em `src/companheiro.ts`; regras do usuário: "ele tem limite para esticar, igual qualquer ser vivo"; "se naturalmente não alcançar o outro degrau, que seja no mesmo".
+- **Passada na escada:** `voltas`/`ritmoEsc` escolhem dois degraus por volta, um, ou mais passinhos no mesmo degrau, conforme a perna do bicho. Vale para degrau baixo, alto, estreito e fundo (testado com 0,22 a 0,90 m de fundo e 0,10 a 0,20 m de altura).
+- **Limite da perna:** `medeLimite`/`limitaPerna` medem quanto a perna estica no andar do plano e nunca deixam passar disso; se não alcança, o corpo abaixa (`falta`).
+- **Sem patinar:** barrado, o bicho para (antes as patas corriam no lugar). Dodô: a corridinha abre a passada (`corre: 0.56`, `pisaX`); o pé deslizava 49% do caminho, agora 6%. Filhote: passada medida (`passo: 0.57`). Labrador e gato: uns 10%.
+- **Lado da pata:** ponto bem de um lado (|z| > 0,065) é da pata daquele lado; tirou as pontas no cotovelo do filhote. `canela: 0.24` só no filhote.
+- **Gato em pé, patas para cima (`empe`):** só quando há algo no alto, perto e na frente (`acima()`: passarinho, borboleta, amiguinho no ar ou o visitante); se aquilo some, ele desce. O corpo fica sobre os pés (`medeEmpe`) e as mãos balançam uma de cada vez, no ombro e no cotovelo. Apoiado na vertical continua só na borda alta de água (`alta`).
+- Ainda por fazer: as patas do filhote ficam cerca de 1 cm acima do chão (é do modelo); bolinha solta perto do rabo dele.
