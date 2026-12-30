@@ -974,4 +974,10 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Pata de trás dobrando na descida: em cima da beirada ela agora atravessa de uma vez (`salta_`), e a garupa sobe mais e mais rápido (`garupa`) quando a perna está dobrada. Em 4 descidas, perna abaixo de 40% do comprimento: 78 -> 8 quadros (de uns 1.580); abaixo de 50%: 236 -> 32. Em troca, a perna passa de 130% em 123 quadros (antes 85).
 - `rijo` liga já na chegada da escada (`emEsc`): no primeiro degrau a pata balançava com o corpo.
 - Medido com a régua de 0,5 cm (uma descida e uma subida de cada): gato 19 -> 0 patas dentro da pedra, filhote 12 -> 0, labrador 22 -> 1 (1,5 cm, no ar, virando no topo).
-- Falta: numa ou noutra passada a pata de trás do gato ainda dobra por 1 ou 2 quadros na quina; numa foto do labrador, no primeiro degrau, o calcanhar encosta no espelho.
+- Falta: numa ou noutra passada a pata de trás do gato ainda dobra por 1 ou 2 quadros na quina.
+
+## Calcanhar do labrador no degrau (30/12)
+- A trava (`desviaDaPedra`) olhava só a sola (6 cm). Agora olha até 16 cm do chão: calcanhar e começo da canela. Roda por último, depois de o corpo inclinar (`u.corpo`), e conta que a canela segue em parte o corpo (atributo `segue`, `fatiaG`).
+- Medido até 16 cm, patas com mais de 0,5 cm dentro da pedra: labrador descendo 130 -> 7 (pior 4 -> 1 cm), subindo 28 -> 0. No primeiro degrau: 7 -> 3 quadros, pior 3,3 -> 1 cm.
+- Falta: a canela do gato ainda entra até 1,7 cm em 13 quadros descendo e 18 subindo (de uns 390 cada); as patas de trás dele subindo encostam 85-88% (antes 90-94%). Labrador chegando ao primeiro degrau abaixa muito a cabeça.
+
