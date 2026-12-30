@@ -944,8 +944,15 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Filhote: a pata da frente recolhida no modelo parado era tratada como de trás e entrava no degrau; agora `vao` separa frente e trás.
 - Lebre: inclina com a escada (`ladeira`) e sobe o que faltar (`calco`) para as patas não entrarem na pedra.
 - Dodô: pé e corpo vão no mesmo quadro (perna 0,5 a 1,2; antes 2,3); dobra as pernas no impulso e no pouso (`mola`); só pousa onde o pé cabe no degrau (`cabe`); correndo usa o clipe `anda` (sem clipe `corre`, o desenho quebrava com erro).
-- Pata raspando na quina: `acerta` usa o degrau mais alto debaixo da sola inteira. Dodô: vira de frente parado antes de descer, agacha e pousa sem escorregar. Em 500 fotos (5 bichos, subindo e descendo), 2 encostam 3–4 cm por um quadro. O gato ainda encolhe bastante a perna em alguns quadros.
+- Pata raspando na quina: `acerta` usa o degrau mais alto debaixo da sola inteira. Dodô: vira de frente parado antes de descer, agacha e pousa sem escorregar. Em 500 fotos (5 bichos, subindo e descendo), 2 encostam 3–4 cm por um quadro. Gato: ver a seção "Pata encosta no degrau".
 
 ## Bico do dodô firme (30/12)
 - Andando, o corpo gingava e levava a cabeça: a ponta do bico ia de um lado para o outro. Uniform `firme` (x = quanto, y = vaivém para a frente): a cabeça fica parada, só com o vaivém de cada passo; andando, a ave olha para a frente.
 - `firme.z`: o bico do modelo era torto ~1 cm para um lado; volta ao meio da cabeça (parado e andando).
+
+## Pata encosta no degrau (30/12)
+- Dodô: parte da altura real do degrau (flutuava 8 cm antes do pulo) e encolhe a perna só um pouco ao pousar (mínimo 0,72; antes 0,5).
+- Lado de cada pata pelo MOVIMENTO (`ladoDaPata`, atributo `pata`): as patas da frente do gato se tocam no meio e saíam rasgadas. Peso da perna espalhado pela malha (`pernaDe`, atributo `segue`, uniform `rijo` só na escada): a coxa não afina mais.
+- `degrauAdegrau` (quatro patas andando na escada): no ar, a pata já sabe onde vai cair e se adianta ou atrasa (`cabe`, até 0,1 do corpo) para caber inteira no degrau; no chão, fica presa na altura dele (`presa`, `firmeEm`). Com alcance maior que 0,1 a perna de trás vira elástico.
+- Medido só com a pata pisando (encosta = de -2 a 3 cm): gato descendo 55-72% -> 79-96%, subindo 48-67% -> 72-78%; labrador 53-96% -> 86-98%; filhote também melhorou, com poucas amostras (uma pata dele nunca é contada como pisando).
+- Falta: gato subindo ainda flutua 3-6 cm em parte das pisadas; na descida a perna de trás fica comprida por um instante; lebre descendo passa quase todo o tempo no ar (e encostou 7 cm no degrau em 1 de 50 fotos).
