@@ -926,3 +926,7 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Escultura = quadro = obra (29/12)
 - A estela agora é obra de verdade: chave `estela#hammurabi` (`CHAVE_DA_ESTELA`), registrada em `grupos` e `alvos`; aceita NÚMERO (modo afixar; `Leitor.tsx` e `testeFundos.tsx` deixam passar o prefixo `estela#`), e o CLIQUE abre no cenário (`ObraTelaCheia`: holofote, giro, zoom, adesivos, título). O nó do .glb se chama `sculpture.hammurabi`, com a frente para +Z (a sala gira 90° para olhar para +x). Testado em foto: número preso, caixa de texto, e tela cheia.
+
+## Fotos dos bichos na escada (30/12)
+- Câmera de teste solta: `window.__camLivre = [x, y, z, yaw, pitch]` (só teste, em `GaleriaPorDentro.tsx`) fotografa de lado sem mexer em quem visita. Com paredes escondidas e uma linha amarela com o perfil dos degraus, deu para ver cada pata.
+- Resultado: labrador, gato, filhote e dodô pisam nos degraus (descida e subida); o que parecia "pata flutuando" era a pata no ar, no meio do passo. Lebre salta vários degraus de uma vez e pousa na linha. Nada mudou no comportamento dos bichos.
