@@ -955,4 +955,11 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - Lado de cada pata pelo MOVIMENTO (`ladoDaPata`, atributo `pata`): as patas da frente do gato se tocam no meio e saíam rasgadas. Peso da perna espalhado pela malha (`pernaDe`, atributo `segue`, uniform `rijo` só na escada): a coxa não afina mais.
 - `degrauAdegrau` (quatro patas andando na escada): no ar, a pata já sabe onde vai cair e se adianta ou atrasa (`cabe`, até 0,1 do corpo) para caber inteira no degrau; no chão, fica presa na altura dele (`presa`, `firmeEm`). Com alcance maior que 0,1 a perna de trás vira elástico.
 - Medido só com a pata pisando (encosta = de -2 a 3 cm): gato descendo 55-72% -> 79-96%, subindo 48-67% -> 72-78%; labrador 53-96% -> 86-98%; filhote também melhorou, com poucas amostras (uma pata dele nunca é contada como pisando).
-- Falta: gato subindo ainda flutua 3-6 cm em parte das pisadas; na descida a perna de trás fica comprida por um instante; lebre descendo passa quase todo o tempo no ar (e encostou 7 cm no degrau em 1 de 50 fotos).
+
+## Gato subindo, pata de trás e lebre na escada (30/12)
+- `alt1` usa sempre o degrau: quando a pata passava na altura do corpo, usava a rampa e ela pulava 10 cm.
+- `agachado`: se a perna que pisa não alcança, o corpo abaixa um pouco (antes a pata saía do degrau). `garupa`: descendo com a pata de trás ainda no degrau de cima, a garupa sobe.
+- Pata de trás (fotos do usuário, "cuidado"): a perna tem comprimento máximo (`atrasMax`, `pernaMax`, `traz`); ao passar da beirada, a pata solta e desce (`soltou`), sem ficar pendurada fora da quina.
+- Encosta quando pisa: gato descendo 89-96%, subindo 87-94%; labrador 95-99%; filhote 80-100% (poucas amostras).
+- Lebre: `assenta` acha, com o desenho de cada quadro, a inclinação em que o corpo fica mais baixo sem entrar no degrau; no ar vai do apoio de saída ao de chegada (`apoio_`, `deSai`, `ate`). No apoio, encosta em 87-88% dos quadros.
+- Falta: a lebre ainda sobe ou desce 10-12 cm de um quadro para o outro em 1 ou 2 saltos por escada; o labrador encostou a pata na quina em 2 de 100 fotos (5 e 10 cm, um quadro).
