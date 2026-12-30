@@ -961,5 +961,9 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 - `agachado`: se a perna que pisa não alcança, o corpo abaixa um pouco (antes a pata saía do degrau). `garupa`: descendo com a pata de trás ainda no degrau de cima, a garupa sobe.
 - Pata de trás (fotos do usuário, "cuidado"): a perna tem comprimento máximo (`atrasMax`, `pernaMax`, `traz`); ao passar da beirada, a pata solta e desce (`soltou`), sem ficar pendurada fora da quina.
 - Encosta quando pisa: gato descendo 89-96%, subindo 87-94%; labrador 95-99%; filhote 80-100% (poucas amostras).
-- Lebre: `assenta` acha, com o desenho de cada quadro, a inclinação em que o corpo fica mais baixo sem entrar no degrau; no ar vai do apoio de saída ao de chegada (`apoio_`, `deSai`, `ate`). No apoio, encosta em 87-88% dos quadros.
-- Falta: a lebre ainda sobe ou desce 10-12 cm de um quadro para o outro em 1 ou 2 saltos por escada; o labrador encostou a pata na quina em 2 de 100 fotos (5 e 10 cm, um quadro).
+- Falta (labrador): encostou a pata na quina em 2 de 100 fotos (5 e 10 cm, um quadro).
+
+## Lebre sem tranco na escada (30/12)
+- `planeja` calcula o salto inteiro quando ele começa (21 pontos: altura e inclinação), com limite de velocidade para subir e descer; `contorno` tira o desenho do corpo por baixo e `assenta` acha a altura em que ele apoia sem entrar no degrau. Custa 4 a 6 ms uma vez por salto (medido sem placa de vídeo).
+- A conta inclui a barriga (raspava na quina ao subir) e a pata de trás quando ela junta o corpo ao pousar.
+- Maior mudança de altura de um quadro para o outro: 10-12 cm -> 4,9 cm (a velocidade normal do salto). No apoio, encosta em 81-84% dos quadros (antes 87-88%: agora ela sai do chão um pouco antes). Raspa 3-4 cm em 4 de 446 quadros.
