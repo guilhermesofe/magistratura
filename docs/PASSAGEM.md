@@ -1012,4 +1012,5 @@ Pedidos do usuário: "deixa ele mais na horizontal, mais as patas que se mexem";
 - **Pousa inteira no degrau:** em `pula`, a lebre escolhe o tamanho do pulo para as quatro patas caberem no mesmo degrau (`PES_LEBRE`; descendo, o calcanhar fica longe do degrau de trás). Lá ela fica encolhida (`cabeAqui`), não na pose de descanso, que tem as mãos à frente.
 - **Só as pernas decidem a altura** (`baixos`): antes o peito, em cima do degrau seguinte, segurava a lebre uns 9 cm no ar.
 - **Subindo**, na hora de pular o corpo vai um pouco na diagonal, para cima e para a frente (`subida` e `deita.w`), e o voo segue a linha da escada (pedido do usuário: "é na diagonal, para cima, um pouco"); **descendo**, só se inclina no fim, quando as mãos alcançam o degrau de baixo.
-- Medido no corpo todo (mais de 0,5 cm dentro da pedra): descendo 0; subindo 2 quadros de 239, 1 cm, com a pata no ar.
+- **Parada no degrau**, corpo baixo e pernas dobradas; só se ergue para pular (`noPulo`). Menos que isso (0,1 em `subida * (0.1 + …)`) o peito raspa no degrau de cima.
+- Medido no corpo todo (mais de 0,5 cm dentro da pedra): descendo 0; subindo 2 quadros de 237, 1 cm, com a pata no ar.
