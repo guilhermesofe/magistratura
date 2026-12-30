@@ -1017,3 +1017,10 @@ Pedidos do usuário: "deixa ele mais na horizontal, mais as patas que se mexem";
 - **Parada no degrau**, corpo baixo e pernas dobradas; só se ergue para pular (`noPulo`). Menos que isso (0,1 em `subida * (0.1 + …)`) o peito raspa no degrau de cima.
 - **Peito e pontinha da pata:** com degrau mais alto na frente, o corpo se ergue o mesmo tanto no primeiro, no meio e no último degrau (antes, no último, o peito raspava até 2,7 cm); no impulso, a altura é conferida no desenho de cada quadro.
 - Medido no corpo todo, com 7 pontos de partida, subindo e descendo (14 viagens, uns 3.200 quadros): 0 quadros com mais de 0,5 cm dentro da pedra.
+
+## Um degrau, um obstáculo e subir nas obras (30/12)
+Perguntas do usuário: "quando é só um degrau, como eles fazem? e quando é só um obstáculo?"; "os coelhos e gatos estão conseguindo subir nas obras e nos suportes? para sentar ou ficar andando?".
+- **Um degrau só** (16 cm, testado com os cinco): sobem e descem sem pata na pedra. A lebre passava a pontinha do pé até 2,7 cm do chão no pulo do reto; agora `assenta` confere também no reto.
+- **Obstáculo:** todos dão a volta (caixa de 0,8 m e bloco de 2 m), sem atravessar.
+- **Lebre no banco: BUG consertado.** Ela pulava para DENTRO do banco (`base` ficava na altura do chão). Agora pula em cima, com o desenho do salto (`faseDoSalto`), e fica 8 a 18 s.
+- **Esculturas pesadas** (mais de 90 mil triângulos) eram ignoradas por `acharPoleiros`. `relevo` mede a altura delas aos pedacinhos. Obras 100 e 820 do Constitucional: não há lugar plano para o corpo, ninguém sobe. Vitrine de 1,3 m: só o gato. A lebre ganhou lugar próprio até 0,9 m quando o melhor da peça é alto.
