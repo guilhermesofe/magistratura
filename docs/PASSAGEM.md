@@ -1015,4 +1015,5 @@ Pedidos do usuário: "deixa ele mais na horizontal, mais as patas que se mexem";
 - **Na escada, cabeça para a frente** (`naEscada`): ela não vira para olhar você nem para trás (usuário: "sobe com a cabeça para frente").
 - **A cabeça não vai e volta a cada pulo** (usuário: "ela se move naturalmente, quando ele quer olhar para o lado"): a lebre escolhe para onde olhar (`mira`), fica 2,5 a 5 s e volta devagar; o pulo não mexe nisso. Se parar no degrau por mais de 1,5 s, também pode olhar. Medido em 60 s no reto: 47 idas e voltas antes, 3 agora.
 - **Parada no degrau**, corpo baixo e pernas dobradas; só se ergue para pular (`noPulo`). Menos que isso (0,1 em `subida * (0.1 + …)`) o peito raspa no degrau de cima.
-- Medido no corpo todo (mais de 0,5 cm dentro da pedra): descendo 0; subindo 2 quadros de 227, 1 cm, com a pata no ar.
+- **Peito e pontinha da pata:** com degrau mais alto na frente, o corpo se ergue o mesmo tanto no primeiro, no meio e no último degrau (antes, no último, o peito raspava até 2,7 cm); no impulso, a altura é conferida no desenho de cada quadro.
+- Medido no corpo todo, com 7 pontos de partida, subindo e descendo (14 viagens, uns 3.200 quadros): 0 quadros com mais de 0,5 cm dentro da pedra.
