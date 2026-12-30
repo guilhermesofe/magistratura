@@ -1005,3 +1005,11 @@ Tudo em `src/companheiro.ts`, sem mexer nos arquivos `.bicho` (usuário: "encost
 - **Lebre:** no chão o corpo só anda o que as patas empurram (`andaNoSalto` depende do tamanho do pulo); as mãos saem do chão no impulso; entre um pulo e outro ela não troca de pose à toa (`descanso`, `folga`). Pata pousada escorrega cerca de 1 cm (as da frente escorregavam 8 cm, e 14 cm na pausa).
 - **Pata dentro da pedra (mais de 0,5 cm):** zero nos cinco bichos, descendo e subindo (a lebre tinha 17 e 6).
 - Falta: a pata que acaba de pousar às vezes leva 1 a 3 quadros para encostar, principalmente descendo.
+
+## Lebre na escada: corpo deitado, patas que se mexem (30/12)
+Pedidos do usuário: "deixa ele mais na horizontal, mais as patas que se mexem"; "e o corpo também"; "para descer, pensa no movimento contrário do que ele faz para subir"; "na subida, se esbarra no degrau de cima, é só colocar o corpo um pouquinho para cima, na hora de pular".
+- **Pernas separadas do tronco:** `pernasDaLebre` mede o caminho pela pele a partir das solas (atributo `coxa`). No desenho, `deita` gira e levanta só o tronco; as patas ficam onde o degrau manda.
+- **Pousa inteira no degrau:** em `pula`, a lebre escolhe o tamanho do pulo para as quatro patas caberem no mesmo degrau (`PES_LEBRE`; descendo, o calcanhar fica longe do degrau de trás). Lá ela fica encolhida (`cabeAqui`), não na pose de descanso, que tem as mãos à frente.
+- **Só as pernas decidem a altura** (`baixos`): antes o peito, em cima do degrau seguinte, segurava a lebre uns 9 cm no ar.
+- **Subindo**, na hora de pular o corpo vai um pouco na diagonal, para cima e para a frente (`subida` e `deita.w`), e o voo segue a linha da escada (pedido do usuário: "é na diagonal, para cima, um pouco"); **descendo**, só se inclina no fim, quando as mãos alcançam o degrau de baixo.
+- Medido no corpo todo (mais de 0,5 cm dentro da pedra): descendo 0; subindo 2 quadros de 239, 1 cm, com a pata no ar.
