@@ -929,9 +929,19 @@ Como aplicar a outro bicho de 4 patas: o bloco só liga se `!bipede && !salta &&
 
 ## Fotos dos bichos na escada (30/12)
 - Câmera de teste solta: `window.__camLivre = [x, y, z, yaw, pitch]` (só teste, em `GaleriaPorDentro.tsx`) fotografa de lado sem mexer em quem visita. Com paredes escondidas e uma linha amarela com o perfil dos degraus, deu para ver cada pata.
+- **CORRIGIDO na seção "Bichos na escada, com o degrau de verdade": esta conferência usou a RAMPA (`t.piso`), não os degraus, e a conclusão abaixo estava errada.**
 - Resultado: labrador, gato, filhote e dodô pisam nos degraus (descida e subida); o que parecia "pata flutuando" era a pata no ar, no meio do passo. Lebre salta vários degraus de uma vez e pousa na linha. Nada mudou no comportamento dos bichos.
 
 ## Gato subindo a escada (30/12)
 - Defeito achado em foto: no trote, o gato subia com a traseira caída e a perna de trás esticada, mostrando o avesso rosado da pele.
 - Conserto em `src/companheiro.ts`: (1) na escada o bicho de quatro patas nunca corre nem galopa (`emEsc`, usa o passo "anda", que trava as patas nos degraus); (2) na escada a velocidade fica no passo calmo (`naDegrau`); (3) o corpo pode afundar `0,2 × tam` no degrau mais alto (`folga`), para a perna do degrau de baixo não esticar.
 - Conferido em foto: labrador, filhote e gato (descendo e subindo), dodô e lebre (subindo, com movimento real). Sobra uma mancha rosada pequena no gato em poucos quadros, no fim da escada.
+
+## Bichos na escada, com o degrau de verdade (30/12)
+- Na escada, `t.piso` é uma RAMPA lisa; a altura real do degrau é `t.degrau(x, z, h)` (até 17 cm abaixo). Teste de pata na escada tem de usar `degrau`. Cada bicho foi fotografado 50x subindo e 50x descendo, com o perfil real; depois dos últimos ajustes, 25+25 de novo em gato, filhote e labrador, e 50+50 no dodô.
+- Quatro patas (`src/companheiro.ts`): o corpo segue a inclinação MÉDIA dos degraus (`media`), sem atraso, e gira no eixo certo (x = 0); `acerta()` limita a perna DEPOIS do corpo, no mesmo quadro (`ESTICA` e o teto de encolher). Perna medida: gato 0,3 a 1,35 do tamanho (antes 1,8 e invertida), filhote 0,3 a 1,38 (antes 2,3), labrador 0,5 a 1,25.
+- Gato: corpo um tico mais alto na frente (a perna dele mede um degrau); o clipe `sobe/desce` não é mais usado, porque dobrava as patas duas vezes (continua no arquivo); o avesso avermelhado da coxa vira pelo preto (`gatoU`).
+- Filhote: a pata da frente recolhida no modelo parado era tratada como de trás e entrava no degrau; agora `vao` separa frente e trás.
+- Lebre: inclina com a escada (`ladeira`) e sobe o que faltar (`calco`) para as patas não entrarem na pedra.
+- Dodô: pé e corpo vão no mesmo quadro (perna 0,5 a 1,2; antes 2,3); dobra as pernas no impulso e no pouso (`mola`); só pousa onde o pé cabe no degrau (`cabe`); correndo usa o clipe `anda` (sem clipe `corre`, o desenho quebrava com erro).
+- Resta: em poucos quadros uma pata raspa alguns cm na quina (gato, filhote), e o dodô, entrando na escada na diagonal, encosta a ponta de um pé no espelho nos 2 primeiros degraus.
