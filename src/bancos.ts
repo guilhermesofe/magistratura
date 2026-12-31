@@ -14,6 +14,21 @@ export function assentosDe(est: string, L: number, C: number): Assento[] {
   if (est === "vidro") { const l: Assento[] = []; for (let z = -4; z > -C + 3; z -= 8) l.push({ x: L / 2 - 0.65, z, w: 0.5, d: 1.8, y: 0, h: 0.42, olha: [-1, 0] }); return l; }
   return [];
 }
+/** Os bancos de frente para as obras (usuário, 31/12): o modelo segue o estilo da sala. comp x fundo x h: medidas (m) do .glb de scripts/bancos-da-obra.py. */
+export const DA_OBRA = { granito: { comp: 1.5, fundo: 0.53, h: 0.45 }, concreto: { comp: 1.6, fundo: 0.56, h: 0.45 }, classico: { comp: 1.1, fundo: 0.64, h: 0.5 }, moderno: { comp: 1.5, fundo: 0.64, h: 0.45 } };
+export type ModeloDeBanco = keyof typeof DA_OBRA;
+/** obra: onde está (x, z), para onde olha (n) e o piso diante dela. */
+export type ObraDeFrente = { x: number; z: number; nx: number; nz: number; y: number };
+/** Um banco diante de cada obra, a primeira distância que couber; sem lugar, a obra fica sem. cabe: há chão no mesmo nível e passagem em volta do retângulo. */
+export function bancosDasObras(obras: ObraDeFrente[], m: ModeloDeBanco, cabe: (x: number, z: number, meiaL: number, meioF: number, y: number) => boolean, jaHa: Assento[] = []) {
+  const { comp, fundo, h } = DA_OBRA[m], postos: (Assento & { giro: number })[] = [];
+  for (const o of obras) for (const d of [2.3, 1.8, 2.8, 1.5]) {
+    const x = o.x + o.nx * d, z = o.z + o.nz * d, emX = Math.abs(o.nz) >= Math.abs(o.nx), w = emX ? comp : fundo, p = emX ? fundo : comp;
+    if ([...jaHa, ...postos].some((q) => Math.abs(q.x - x) < (q.w + w) / 2 + 0.9 && Math.abs(q.z - z) < (q.d + p) / 2 + 0.9) || !cabe(x, z, w / 2, p / 2, o.y)) continue;
+    postos.push({ x, z, w, d: p, y: o.y, h, olha: [-o.nx, -o.nz], giro: Math.atan2(o.nx, o.nz) }); break;
+  }
+  return postos;
+}
 /** O banco que o raio encontra primeiro (contas no sistema da sala) e a que distância. */
 export function bancoNoRaio(l: Assento[], o: { x: number; y: number; z: number }, d: { x: number; y: number; z: number }): { a: Assento; t: number } | null {
   let m: { a: Assento; t: number } | null = null;

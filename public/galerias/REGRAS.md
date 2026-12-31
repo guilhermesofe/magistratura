@@ -627,3 +627,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Esferas: esfera e letra separadas (usuário, 31/12: "permitir aumentar o tamanho só da legenda ou só da esfera")
 - No painel: **Esfera − +** muda só a bola; **Letra − +** muda só o nome, as legendas e os balões dela.
+
+## Banco de frente para cada obra (usuário, 31/12)
+- Cada obra ganha um banco diante dela, virado para ela, **só onde sobra passagem**; sem lugar, fica sem (`bancosDasObras`, `src/bancos.ts`).
+- Estilo da sala: Civil = granito; Tributário = concreto e madeira; Administrativo = clássico estofado; as demais = madeira e metal.
+- Modelos leves em `public/galerias/salas/bancos/` (gerados por `scripts/bancos-da-obra.py`). Dá para sentar em todos.
+
+## Sala 9: cores (usuário, 31/12)
+- Parede das obras: âmbar forte. Parede do mapa: laranja avermelhado, bem distinto. As duas vão até o fundo, perto da segunda faixa escura.

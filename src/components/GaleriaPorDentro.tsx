@@ -46,7 +46,7 @@ import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peix
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
-import { assentosDe, bancoNoRaio, ladoDeSentar, type Assento } from "../bancos";
+import { assentosDe, bancoNoRaio, bancosDasObras, ladoDeSentar, type Assento, type ModeloDeBanco, type ObraDeFrente } from "../bancos";
 import { arquibancadaReal } from "../salaVozes";
 import { CIVIS, ehCivil, salaCivil, SALAS_CIVIL } from "../salasCivil";
 import { construirPassagem, PASSAGEM, pisoPassagem } from "../salaCivilComum";
@@ -1369,6 +1369,17 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
     const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda); lagosDe(est).forEach((l, k) => soltarPatos(i, l, k + 1));
       const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
+      { // um banco diante de cada obra, onde sobra passagem (usuário, 31/12)
+        const caixas = blocos.get(g) ?? [], obras: ObraDeFrente[] = [...frentes.values()].filter((f) => f.suporte.parent === g).map((f) => { const y = f.suporte.rotation.y; return { x: f.suporte.position.x, z: f.suporte.position.z, nx: -f.lado * Math.cos(y), nz: f.lado * Math.sin(y), y: f.piso }; });
+        if (est === "incidencia") obras.push({ x: -7.5, z: AFRESCO.z, nx: 1, nz: 0, y: 0 }, { x: -7.5, z: POSTER.z, nx: 1, nz: 0, y: 0 });
+        const chaoEm = (x: number, z: number, y: number) => (ehPropria(est) ? pisoProprio(est, x, z, y, 0.3) : pl ? (dentroDaPlanta(pl, x, z, 0.3) ? 0 : null) : Math.abs(x) < L / 2 - 0.3 && z < -0.3 && z > -C + 0.3 && !(sa.esc?.fundo && z < -C + ESCADA.RUN) && !(sa.esc?.frente && z > -ESCADA.RUN) ? 0 : null);
+        const modelo: ModeloDeBanco = ehCivil(est) ? "granito" : ehTributario(est) ? "concreto" : ehNogueira(est) ? "classico" : "moderno";
+        const postos = bancosDasObras(obras, modelo, (x, z, a, b, y) => !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < 2) && !caixas.some(([p, q, w, d]) => Math.abs(x - p) < a + w + 0.55 && Math.abs(z - q) < b + d + 0.55) && [-1, 0, 1].every((i) => [-1, 0, 1].every((k) => { const h = chaoEm(x + i * (a + 0.4), z + k * (b + 0.4), y); return h !== null && Math.abs(h - y) < 0.04; })), assentosDe(est, L, C));
+        if (postos.length) {
+          diante.set(g, postos); blocos.set(g, [...caixas, ...postos.map((q) => [q.x, q.z, q.w / 2, q.d / 2] as [number, number, number, number])]);
+          modeloDeBanco(modelo).then((o) => { if (!vivo) return; for (const q of postos) { const b = o.clone(); b.position.set(q.x, q.y, q.z); b.rotation.y = q.giro; g.add(b); } sombrear(); }).catch((e) => console.error("banco", e));
+        }
+      }
       const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
       const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
       const dentro = (x: number, z: number, m: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, m) !== null : pl ? dentroDaPlanta(pl, x, z, m) : Math.abs(x) < L / 2 - m && z < -m && z > -C + m) && !(sa.esc?.fundo && Math.abs(x) < ESCADA.W / 2 + m && z < -C + ESCADA.RUN + m) && !(sa.esc?.frente && Math.abs(x) < ESCADA.W / 2 + m && z > -ESCADA.RUN - m) && !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < (sa.canteiro ?? 0.5) + m) && !(est === "divisoria" && Math.abs(z + C / 2) < 0.3 + m && Math.abs(x) > DIV_VAO / 2 - m);
@@ -1472,9 +1483,11 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     let desliza: { yaw: number; pitch: number } | null = null;
     /** Sentado num banco: de onde veio (para levantar) e o lugar no assento. */
     let sentado: { de: THREE.Vector3; em: THREE.Vector3; alto: number } | null = null, levantando = false, sobreBanco = false;
+    const sombrear = () => { r.shadowMap.needsUpdate = true; }, diante = new Map<THREE.Object3D, Assento[]>(), modelos = new Map<ModeloDeBanco, Promise<THREE.Object3D>>(); // os bancos de frente para as obras, por sala
+    const modeloDeBanco = (m: ModeloDeBanco) => { let p = modelos.get(m); if (!p) modelos.set(m, (p = new GLTFLoader().loadAsync(`/galerias/salas/bancos/${m}.glb`).then((a) => { a.scene.traverse((o) => { o.castShadow = o.receiveShadow = true; }); return a.scene; }))); return p; };
     /** O banco debaixo do mouse, a até 7 m, no mesmo ambiente e sem nada na frente. */
     const bancoNoMouse = (e: PointerEvent): { sa: Sala; a: Assento } | null => {
-      const sa = salas[aquiE]; if (!sa?.g.visible) return null; const l = assentosDe(sa.est, sa.L, sa.C); if (!l.length) return null; ray.setFromCamera(mirar(e.clientX, e.clientY), cam);
+      const sa = salas[aquiE]; if (!sa?.g.visible) return null; const l = [...assentosDe(sa.est, sa.L, sa.C), ...(diante.get(sa.g) ?? [])]; if (!l.length) return null; ray.setFromCamera(mirar(e.clientX, e.clientY), cam);
       const inv = sa.g.matrixWorld.clone().invert(), o = ray.ray.origin.clone().applyMatrix4(inv), d = ray.ray.direction.clone().transformDirection(inv), m = bancoNoRaio(l, o, d); if (!m || m.t > 7 || Math.abs(m.a.y - (o.y - olho)) > 1) return null;
       if (sa.est === "jardim" && (o.x > sa.L / 2) !== (m.a.x > sa.L / 2)) return null; /* não se senta através da vidraça */ return { sa, a: m.a }; };
     const sentar = ({ sa, a }: { sa: Sala; a: Assento }) => {
