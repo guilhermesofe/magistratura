@@ -611,3 +611,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Porta do jardim e bancos (usuário, 31/12)
 - "deixar a porta do centro aberta para eu ir nesse jardim": na Sala 5 do Administrativo a porta do meio fica SEMPRE aberta e o jardim é caminhável. Objeto novo no jardim entra também em `livreNoJardim`, para ninguém atravessar.
 - "permitir que eu sente nos bancos das galerias, onde tiver bancos": clicar no banco senta; andar levanta. Banco novo, em qualquer sala, tem de entrar em `src/bancos.ts`.
+
+## Degrau alto, mais de 30 cm (usuário, 31/12: "verificar como que cachorros, gatos e lebres e dodos sobem degraus altos como este")
+- Labrador: para, põe as DUAS mãos em cima, inclina o tronco, agacha a garupa e empurra com as de trás quase juntas. Desce com as mãos primeiro.
+- Gato: agacha e sobe num salto só. Filhote: o degrau é da altura dele, então sobe e desce pulando. Lebre: um salto por degrau, focinho nunca dentro da pedra. Dodô: pulinho, pousa longe do espelho para o rabo não entrar.
+- Todos ficam de frente para o degrau antes. Sala nova com degrau alto: dar a altura real em `alto` (não a rampa de quem visita).

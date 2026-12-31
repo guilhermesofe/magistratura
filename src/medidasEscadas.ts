@@ -27,7 +27,7 @@ export const MEDIDAS_ESCADAS: Record<string, MedidaEscada> = {
   fortaleza: { tipo: "degraus", degraus: 24, fundo: 0.325, altura: 0.2, largura: 2.2, grausMax: 32, nota: "escada reta em 2 lances de 12 degraus com patamar no meio, sobe ao mezanino a 4,8 m; piso físico = rampa lisa" },
   patio: { tipo: "rampa", grausMax: 20, caixa: [-6.2, 6.2, -16.4, -7.4] },
   recinto: { tipo: "rampa", grausMax: 9, caixa: [-0.8, 0.8, -7.8, -6.2] },
-  vozes: { tipo: "rampa", grausMax: 49, caixa: [4.6, 8.4, -27.4, -5.4], nota: "49° é o máximo da varredura (pode ser a quina do guarda-corpo); conferir no app" },
+  vozes: { tipo: "rampa", grausMax: 49, caixa: [4.6, 8.4, -27.4, -5.4], nota: "rampa só para quem visita; para os bichos são 3 degraus altos de 0,42 m por 1,2 m de fundo (`arquibancadaReal`)" },
   solidariedade: { tipo: "rampa", grausMax: 21, caixa: [-3, 2.8, -27.4, -2], nota: "piso a -0,6 m" },
   nascimento: { tipo: "rampa", grausMax: 31, caixa: [-13, -9.6, -20.8, -16.4] },
   capacidade: { tipo: "rampa", grausMax: 20, caixa: [-8.4, 2.6, -24.2, -9.2] },

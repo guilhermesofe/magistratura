@@ -66,6 +66,8 @@ void main() {
 }` });
   return Object.assign(m, { fotos1: seixo, fotos2: ceu, fotos3: ondas });
 }
+/** A arquibancada como ela é, sem a rampa lisa de quem visita: os bichos sobem degrau por degrau (42 cm). null: fora dela. */
+export const arquibancadaReal = (x: number, z: number): number | null => { if (z > DEG.z0 - 0.05 || z < DEG.z1 + 0.05 || x < DEG.x[0] - 1.5 || x > X) return null; return DEG.h * DEG.x.filter((a) => x > a).length; };
 const naArquibancada = (x: number, z: number) => { const t = (a: number, b: number, v: number) => Math.min(1, Math.max(0, (v - a) / (b - a))), [a, b, c] = DEG.x; return DEG.h * (t(a - 0.35, a + 0.1, x) + t(b - 0.35, b + 0.1, x) + t(c - 0.35, c + 0.1, x)) * t(-DEG.z0 - 1, -DEG.z0 + 0.5, -z) * t(DEG.z1 - 0.7, DEG.z1 + 0.4, z); };
 export const VOZES: SalaNova = {
   L: 2 * X, C, saida: PORTA, luz: LUZ, agua, gira: -1.26, travertino: [2.4, 1.3, 0], janela: { olha: 0.3, meio: 2.3, abre: [0.1, 0.17] },

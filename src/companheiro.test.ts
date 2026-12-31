@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { assentaPatas, pernasDaLebre, semPedacoSolto, bichoDe, escolherPet, PETS, apoioFirme, SENTADINHO, poseDeOssos, TEMPO_DA_POSE, COMPANHEIRO, DODO, Passeio, type Amiguinho, patasNoChao, rabosDe, type Dono, type Terreno } from "./companheiro";
+import { assentaPatas, pernasDaLebre, semPedacoSolto, bichoDe, escolherPet, PETS, apoioFirme, SENTADINHO, poseDeOssos, TEMPO_DA_POSE, COMPANHEIRO, DODO, Passeio, quadroDoDegrau, type Amiguinho, patasNoChao, rabosDe, type Dono, type Terreno } from "./companheiro";
 const sala: Terreno = { piso: () => 0, pode: (x, z) => Math.abs(x) < 5 && Math.abs(z) < 5 && !(Math.abs(x) < 0.6 && Math.abs(z) < 0.6) };
 // uma escada em rampa: corredor de 2 m de largura, sobe 3 m entre z = -5 e z = -11
 const escada: Terreno = { piso: (_, z) => (z > -5 ? 0 : z < -11 ? 3 : (-5 - z) / 2), pode: (x, z) => (z > -5 ? Math.abs(x) < 5 && z < 5 : z > -11 ? Math.abs(x) < 0.7 : Math.abs(x) < 5 && z > -20) };
@@ -56,5 +56,19 @@ describe("companheiro", () => {
   it("junto da mureta ele se afasta de lado: nenhuma pata entra nela", () => {
     const t = { piso: () => 0, pode: (_x: number, z: number) => z > 0 }, b = COMPANHEIRO.constitucional, p = new Passeio(b, t), d = { x: 0, y: 0, z: 2, yaw: 0 };
     for (const z of [0.02, -0.3]) { p.anda(0.03, d); p.x = 0; p.z = z; p.y = 0; p.rumo = 0; for (let k = 0; k < 90; k++) { (p as unknown as { desencosta: (dt: number) => void }).desencosta(0.033); } expect(p.z).toBeGreaterThan(b.tam * 0.2); }
+  });
+});
+
+describe("degrau alto (arquibancada de 42 cm)", () => { // usuário, 31/12: "verificar como que cachorros, gatos e lebres e dodos sobem degraus altos como este"
+  const H = 0.42, real = (x: number) => (x < -1.5 || x > 4 ? null : x > 2.4 ? 3 * H : x > 1.2 ? 2 * H : x > 0 ? H : 0), solo: Terreno = { alto: (x) => real(x), piso: (x) => real(x) ?? (x < 0 ? 0 : 3 * H), degrau: (x) => real(x) ?? 0, pode: () => true };
+  it("o cachorro põe as mãos em cima antes de tirar os pés do chão, e o corpo nunca volta atrás", () => {
+    const j = { t: 0, dur: 1, x0: 0, z0: 0, y0: 0, y1: H, r: 0, e: 0.3, len: 0.63, pf: 0.22, pt: -0.25 }; let s = 0;
+    for (let t = 0; t <= 1.0001; t += 0.01) { const q = quadroDoDegrau({ ...j, t: Math.min(1, t) }, 0.4); expect(q.s).toBeGreaterThanOrEqual(s - 1e-9); s = q.s; if (t < 0.45) for (const k of [2, 3]) expect(q.patas[k]).toEqual([-0.25, 0]); if (t > 0.4) for (const k of [0, 1]) expect(q.patas[k][1]).toBeGreaterThanOrEqual(H - 1e-9); for (const [x, y] of q.patas) if (x > 0.3) expect(y).toBeGreaterThan(H * 0.9); }
+    const f = quadroDoDegrau({ ...j, t: 1 }, 0.4); expect(f.s).toBeCloseTo(0.63); expect(f.garupa).toBeCloseTo(H);
+  });
+  it.each(["labrador", "gato", "filhote", "lebre", "dodo"])("%s: sobe os três degraus e desce de volta, sem sumir", (nome) => {
+    const b = nome === "dodo" ? DODO : Object.values(COMPANHEIRO).find((q) => q.nome === nome)!, p = new Passeio(b, solo, sorte()), d = { x: -1, z: 0, y: 0, yaw: 0 }; p.anda(1 / 30, d); p.x = -1; p.z = 0; p.y = 0; p.vulto = 1;
+    const vai = (x: number) => { for (let k = 0; k < 900 && Math.abs(p.x - x) > 0.2; k++) { if (!p.pulo && !p.degrauAlto) p.jeito = "passeia"; Object.assign(p, { alvo: { x, z: 0 }, mania: null, saudade: 99, semBrincar: 99, sede: 99, corrida: 0, cheira: false }); const a = [p.x, p.z]; d.x = p.x - 0.3; d.z = 1.6; d.y = p.y; p.anda(1 / 30, { ...d, yaw: 0 }); expect(Math.hypot(p.x - a[0], p.z - a[1])).toBeLessThan(0.25); } };
+    vai(3); expect(p.x).toBeGreaterThan(2.7); expect(p.y).toBeCloseTo(3 * H, 1); vai(-1); expect(p.x).toBeLessThan(-0.7); expect(p.y).toBeCloseTo(0, 1); expect(p.vulto).toBe(1);
   });
 });
