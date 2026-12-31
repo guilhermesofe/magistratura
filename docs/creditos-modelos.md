@@ -20,6 +20,7 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | roseira-rosa | sm__rose_bush_cao.glb | Chi.Cao | CC-BY-NC |
 | lavanda | flower.glb | PropShop™ | CC-BY |
 | cipreste | cypress_tree.glb | ElectroNick | CC-BY |
+| cipreste-italiano | proprio__cipreste-italiano.glb (enviado pelo usuário) | não informado no arquivo | não informada: conferir |
 | carvalho, cedro | petiolate_oak_tree.glb, cedar_tree.glb | Georgeous | CC-BY |
 | bananeira, costela, samambaia-larga | tropical_plants_pack_m02p.glb | MozzarellaARC | CC-BY |
 | capim-alto, folhagem-clara, folhagem-azul, palmeirinha | date_palm_and_vegetation.glb | borsh_and | CC-BY |

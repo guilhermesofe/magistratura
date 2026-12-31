@@ -606,3 +606,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - O jardim fecha com sebe e copas nos quatro lados: nunca corte seco nem céu debaixo de árvore. Tronco tem cor de casca, não de folha (`casca` em `plantar`).
 - QUALIDADE (usuário, 31/12): o que ele enviou em alta entra em boa qualidade onde se vê de perto; versão leve só ao longe.
 - SEBE, BUXO e PAREDÃO de jardim usam a hera 3D do usuário fotografada (`hera.webp`, `scripts/hera-densa.py`): folha grande na sebe alta, miúda no buxo. Grama: `relva.webp` + tufos 3D na beira do caminho.
+- CIPRESTE: o italiano do usuário (`cipreste-italiano`), fuso estreito e alto, com raminhos soltos na borda.
+
+## Porta do jardim e bancos (usuário, 31/12)
+- "deixar a porta do centro aberta para eu ir nesse jardim": na Sala 5 do Administrativo a porta do meio fica SEMPRE aberta e o jardim é caminhável. Objeto novo no jardim entra também em `livreNoJardim`, para ninguém atravessar.
+- "permitir que eu sente nos bancos das galerias, onde tiver bancos": clicar no banco senta; andar levanta. Banco novo, em qualquer sala, tem de entrar em `src/bancos.ts`.

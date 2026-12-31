@@ -46,6 +46,7 @@ import { carregarPeixes, lagoDe, moradores, porPeixes, type Lago } from "../peix
 import { aguasDaSala, blocosDaAgua, materialDoMar, montarAgua } from "../agua";
 import { colunasDaSala, FIGURAS, porFigura, porColunas, porFontes, porLeoes, RAIO_COLUNA, type LugarDoLeao, materiaisCivicos, pedra as pedraEmMetros, PLACA } from "../pedraCivica";
 import { construirNogueira, corredorNogueira, ehNogueira, lugarNogueira, materiaisNogueira, MEDIDAS_NOGUEIRA, pisoNogueira, PORTA as PORTA_NOGUEIRA, saidaNogueira, SALAS_ADMINISTRATIVO, type MateriaisNogueira, type SalaNogueira } from "../salasNogueira";
+import { assentosDe, bancoNoRaio, ladoDeSentar, type Assento } from "../bancos";
 import { CIVIS, ehCivil, salaCivil, SALAS_CIVIL } from "../salasCivil";
 import { construirPassagem, PASSAGEM, pisoPassagem } from "../salaCivilComum";
 import { ANDAR, construirFora, pisoDeFora, PORTA_DE_CIMA, SOL, sobeAte } from "../escadaNaRocha";
@@ -1285,7 +1286,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const q = sa.g.getWorldQuaternion(new THREE.Quaternion()); yaw = new THREE.Euler().setFromQuaternion(q, "YXZ").y;
         if (sa.est === "bloco") yaw += 0.7; else if (sa.est === "arquivo") yaw -= 0.12; else if (sa.est === "cubo") yaw -= 0.36; } // arquivo: na ala livre, com o núcleo central de lado; // (22/12) bloco: recuado e ~40° para a esquerda, vendo os corredores em L e o bloco em perspectiva
     }
-    (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number, a?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0, a = andar) => { pos.set(x, h, z); olho = h; yaw = y; pitch = p; andar = a; }; /* só para testes */
+    (window as unknown as { __irPara?: (x: number, z: number, y: number, h?: number, p?: number, a?: number) => void }).__irPara = (x, z, y, h = OLHO, p = 0, a = andar) => { sentado = null; pos.set(x, h, z); olho = h; yaw = y; pitch = p; andar = a; }; /* só para testes */
     (window as unknown as { __onde?: () => number[] }).__onde = () => [pos.x, pos.y, pos.z, yaw, pitch].map((q) => +q.toFixed(3)); /* só para testes */
     (window as unknown as { __pode?: (x: number, z: number) => boolean }).__pode = (x, z) => pode(x, z); /* só para testes */
     (window as unknown as { __mapa?: () => unknown }).__mapa = () => ({ salas: salas.map((s) => { const b = caixaDe(s.g, s.L, s.C); return { est: s.est, x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }), corr: corredores.map((c) => { const b = caixaDe(c.g, PORTA_L, c.len); return { x0: b.min.x, x1: b.max.x, z0: b.min.z, z1: b.max.z }; }) }); /* só para testes */
@@ -1468,6 +1469,17 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
 
     // escrevendo no mapa a câmera NUNCA sai do lugar nem chega perto (pedido do usuário); se a ideia sair da vista, só a cabeça vira, o mínimo
     let desliza: { yaw: number; pitch: number } | null = null;
+    /** Sentado num banco: de onde veio (para levantar) e o lugar no assento. */
+    let sentado: { de: THREE.Vector3; em: THREE.Vector3; alto: number } | null = null, levantando = false, sobreBanco = false;
+    /** O banco debaixo do mouse, a até 7 m, no mesmo ambiente e sem nada na frente. */
+    const bancoNoMouse = (e: PointerEvent): { sa: Sala; a: Assento } | null => {
+      const sa = salas[aquiE]; if (!sa?.g.visible) return null; const l = assentosDe(sa.est, sa.L, sa.C); if (!l.length) return null; ray.setFromCamera(mirar(e.clientX, e.clientY), cam);
+      const inv = sa.g.matrixWorld.clone().invert(), o = ray.ray.origin.clone().applyMatrix4(inv), d = ray.ray.direction.clone().transformDirection(inv), m = bancoNoRaio(l, o, d); if (!m || m.t > 7 || Math.abs(m.a.y - (o.y - olho)) > 1) return null;
+      if (sa.est === "jardim" && (o.x > sa.L / 2) !== (m.a.x > sa.L / 2)) return null; /* não se senta através da vidraça */ return { sa, a: m.a }; };
+    const sentar = ({ sa, a }: { sa: Sala; a: Assento }) => {
+      const de = sentado?.de ?? pos.clone(), q = sa.g.worldToLocal(de.clone()), [lx, lz] = ladoDeSentar(a, q.x, q.z), aoLongo = a.w > a.d; // senta no ponto do banco mais perto de onde veio
+      const lim = (v: number, c: number, t: number) => Math.min(c + Math.max(0, t / 2 - 0.35), Math.max(c - Math.max(0, t / 2 - 0.35), v)), em = sa.g.localToWorld(new THREE.Vector3(aoLongo ? lim(q.x, a.x, a.w) : a.x, a.y, aoLongo ? a.z : lim(q.z, a.z, a.d)));
+      const v = new THREE.Vector3(lx, 0, lz).transformDirection(sa.g.matrixWorld); sentado = { de, em, alto: a.h + 0.76 }; levantando = false; desliza = { yaw: Math.atan2(-v.x, -v.z), pitch: 0 }; };
     parede3D.current = {
       lugarDe: (id) => papeis.get(id)?.papel.lugarAgora ?? null,
       pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); setaEscolhida = foco?.seta ?? null; fazerSetas(); },
@@ -1525,6 +1537,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           segura = { x: e.clientX, y: e.clientY, ponto: a.ponto.clone(), dir: n, plano: new THREE.Plane().setFromNormalAndCoplanarPoint(new THREE.Vector3(0, 1, 0).cross(n).normalize(), a.ponto), k: a.pp.metros, texto, tema: t && new THREE.Vector2(t.x - pm.x, t.y - pm.y), andou: false };
           r.domElement.setPointerCapture(e.pointerId); mao.current.desce(a.c, a.x, a.y, toque.n, e.shiftKey, alca, texto); };
     const pmove = (e: PointerEvent) => {
+      const sb = !arr && !pega && !mao.current && !afixarRef.current && !marcandoRef.current && !!bancoNoMouse(e); if (sb !== sobreBanco) { sobreBanco = sb; r.domElement.title = sb ? "Clique para sentar" : ""; }
       if (pega) { if (!pega.andou && Math.hypot(e.clientX - pega.ini.x, e.clientY - pega.ini.y) < 5) return; pega.andou = pega.mexeu = true; pega.e = e; return; }
       if (peguei && !segura) { const k = peguei;
         if (!k.abriu) { if (Math.hypot(e.clientX - k.x, e.clientY - k.y) < 6) return; const d = donoDoMapa(k.id); if (!d) { peguei = null; return; } k.abriu = true; k.antes = d; setMapaAberto(d); }
@@ -1610,7 +1623,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         const l = dono[1].grupo.worldToLocal(hit.point.clone());
         afixarCb.current?.(dono[0], [l.x, l.y, l.z]); return;
       }
-      const hObra = ray.intersectObjects(alvos, true)[0], { papel, a } = ideiaNoMouse(e);
+      const hObra = ray.intersectObjects(alvos, true)[0], { papel, a } = ideiaNoMouse(e); const bc = !hObra && !a && !mao.current ? bancoNoMouse(e) : null; if (bc) { sentar(bc); return; }
       if (a && mapaCb.current) { // clicou num mapa: escreve nele ali mesmo
         const d = donoDoMapa(a.id); if (d) { mao.current?.fechar(); setMapaAberto(d); return; }
       }
@@ -1745,8 +1758,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       for (const [k, l] of vivos) if (salas[k].g.visible) for (const f of l) f(dt, pos); for (const c of canionVivo) if (c.g.visible) c.f(dt, pos); // pássaros e borboletas
       const v = 2.2 * dt;
       const nx = pos.x + (-Math.sin(yaw) * f + Math.cos(yaw) * l) * v, nz = pos.z + (-Math.cos(yaw) * f - Math.sin(yaw) * l) * v;
-      if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; // não atravessa parede; passa pela porta
-      pos.y = olho + chao(pos.x, pos.z); // desce e sobe as escadas
+      if (sentado) { // sentado: o corpo desce até o assento; andar levanta e volta para onde estava
+        if (f || l) levantando = true; const k = 1 - Math.exp(-dt * 5), a = levantando ? sentado.de : sentado.em, alto = levantando ? OLHO : sentado.alto; pos.x += (a.x - pos.x) * k; pos.z += (a.z - pos.z) * k; olho += (alto - olho) * k; pos.y = olho + andar;
+        if (levantando && Math.hypot(a.x - pos.x, a.z - pos.z) < 0.04 && Math.abs(olho - OLHO) < 0.03) { pos.x = a.x; pos.z = a.z; olho = OLHO; sentado = null; levantando = false; }
+      } else { if (pode(nx, pos.z)) pos.x = nx; if (pode(pos.x, nz)) pos.z = nz; /* não atravessa parede; passa pela porta */ pos.y = olho + chao(pos.x, pos.z); /* desce e sobe as escadas */ }
       if (!pediuAmigo) chamarAmigo().catch((e) => console.error("companheiro", e)); procurar(); medirPoleiros(); amigo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw, sala: aquiE }, pos, luzDoAmigo); dodo?.anda(dt, { x: pos.x, z: pos.z, y: pos.y - olho, yaw, sala: aquiE }, pos, luzDoAmigo); { const l = PETS_NA_SALA.corpos; let k = 0; for (const c of [amigo, dodo]) if (c) { c.passeio.corpo((l[k] ??= [])); k++; } l.length = k; } /* borboletas e pássaros contornam os pets */ son.anda(dt, cenaDoSom());
       // entrou no vão da saída (o começo do corredor): só então a sala seguinte começa a carregar
       const ult = salas[salas.length - 1];
@@ -1779,7 +1794,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       { const d = painelEsfera.current, x = esferaAbertaRef.current && postas.get(esferaAbertaRef.current.id); if (d) { let ver = false; if (x) { const w = el.clientWidth, h = el.clientHeight; cam.updateMatrixWorld(); const v = salas[x.i].g.localToWorld(new THREE.Vector3(...x.d.p)); v.y -= x.d.r * 1.12 + (x.baixo ?? 0); /* embaixo das legendas */ v.project(cam); ver = v.z < 1 && Math.abs(v.x) < 1.2; d.style.transform = `translate(${Math.min(w - 205, Math.max(205, (v.x * 0.5 + 0.5) * w))}px, ${Math.min(h - 60 - 34 * (x.d.itens?.length ?? 0) - 74 * (x.d.b?.length ?? 0), Math.max(60, (0.5 - v.y * 0.5) * h + 6))}px)`; } d.style.visibility = ver ? "visible" : "hidden"; } }
       abrirPortas(dt); soDoLado();
       r.render(cena, cam);
-      r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : mao.current ? cursor : pega ? "grabbing" : sobreEsfera ? "grab" : "";
+      r.domElement.style.cursor = afixarRef.current || marcandoRef.current ? "crosshair" : mao.current ? cursor : pega ? "grabbing" : sobreEsfera ? "grab" : sobreBanco ? "pointer" : "";
       // números presos nas obras (só os da sala onde você está e perto): o número no ponto da peça, o quadro ao lado
       cam.updateMatrixWorld();
       const w = el.clientWidth, hh = el.clientHeight;

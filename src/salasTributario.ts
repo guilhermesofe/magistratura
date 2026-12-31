@@ -54,7 +54,7 @@ export const MEDIDAS_TRIBUTARIO: Record<SalaMineral, { L: number; C: number }> =
 export const saidaTributario = (sala: SalaMineral = "fortaleza"): { y: number; z: number; x?: number; rumo?: number } => (nova(sala) ? nova(sala)!.saida : sala === "nascente" ? { z: PORTA_NASCENTE, y: 0 } : { z: -(3 * PASSO + CF + BAIA / 2), y: 0 });
 export const PORTA_TRIB = { L: BAIA, H: 3.05 };
 const EXPOSITORES: Expositor[] = [{ x: 2.7, z: -7, w: 2.3, d: 1.5, h: 0.46 }, { x: 2.3, z: -14.6, w: 1.9, d: 1.3, h: 0.46 }, { x: -0.6, z: -23.4, w: 1.9, d: 1.2, h: 0.46 }];
-const BANCO = { x: 0.2, z: -18.6, w: 0.5, d: 1.8, h: 0.45 };
+export const BANCO = { x: 0.2, z: -18.6, w: 0.5, d: 1.8, h: 0.45 };
 const COLUNAS: [number, number][] = [[MEZ.x1 - 0.12, MEZ.z1 + 0.12], [MEZ.x + 0.1, MEZ.z1 + 0.12], [ESC.x - ESC.W / 2 + 0.04, -12.7], [ESC.x + ESC.W / 2 - 0.04, -12.7]];
 
 /* ============ ENCAIXE DO MEZANINO ENVIADO EM .glb ============

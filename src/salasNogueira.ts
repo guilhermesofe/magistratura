@@ -1,7 +1,7 @@
 // DIREITO ADMINISTRATIVO: as 8 salas de nogueira dos renders do usuário (22/12), na ordem da tabela dele (Sala 02 a Sala 09).
 // Eixo da sala: entra em z = 0 e segue para -z; saída na parede esquerda, no fundo. Vão de parede = 2,8 m entre pilastras.
 import * as THREE from "three";
-import { eixoDoJardim, jardimClassico, SAIDA_DO_TERRACO } from "./jardimClassico";
+import { BANCOS_DO_JARDIM, eixoDoJardim, livreNoJardim, jardimClassico, SAIDA_DO_TERRACO } from "./jardimClassico";
 import { tetoDeCaixas, type Desenho, type Ret } from "./tetosDeMadeira";
 import { caixinha, Marcenaria, paredeCurva, paredeReta, pisoEm, redonda, tetoEm, type Luz, type Mapa, type NomeMaterial, type V3 } from "./malhaDeMadeira";
 
@@ -49,7 +49,7 @@ const MEZ = { y: 3.0, prof: 1.9, abre: -5.6, larg: 1.5, n: 18 }; // balcão: alt
 const NAVE = 4.2, ESP = 0.7; // colunata: meia-largura da nave e espessura das arcadas
 const BLOCO = { x: 1.3, z: -9.1, m: 1.75 }; // arquivo: centro e meia-largura do bloco
 const PEDESTAL = { r: 0.95, h: 0.42 }; // rotunda: pedestal redondo e baixo no centro, referência para girar 360°
-const BANCOS_CREP: [number, number][] = [[0, -5.6], [0, -9.4]];
+export const BANCOS_CREP: [number, number][] = [[0, -5.6], [0, -9.4]];
 
 /* ---------- escada curva do mezanino ---------- */
 const ESC_P: [number, number][] = [[-1.7, -7.4], [-3.6, -10.4], [-2.4, -16.8 + 1.9]];
@@ -61,6 +61,8 @@ function naEscada(x: number, z: number) { let t = 0, d = Infinity; for (let k = 
 export function pisoNogueira(f: SalaNogueira, x: number, z: number, y: number, m = 0.42): number | null {
   const { L, C } = MEDIDAS_NOGUEIRA[f], dentro = Math.abs(x) < L / 2 - m && z < -m && z > -C + m, perto = (cx: number, cz: number, hx: number, hz: number, g = 0.3) => Math.abs(x - cx) < hx + g && Math.abs(z - cz) < hz + g;
   if (f === "cupula") return Math.hypot(x, z + 7) < 7 - m && Math.hypot(x, z + 7) > PEDESTAL.r + 0.3 ? 0 : null; // contorna o pedestal do centro
+  if (f === "jardim" && x > L / 2 - m && x < L / 2 + 25) { // a porta do meio fica aberta: sai-se para o terraço e o jardim (usuário, 31/12)
+    const d = z - eixoDoJardim(C), u = x - L / 2 - 0.35; if (u < 0.1 + Math.min(m, 0.3)) return Math.abs(d) < 0.9 - Math.min(m, 0.3) ? (u < -0.05 ? 0 : -0.05) : null; return livreNoJardim(u, d, -C - 13 - eixoDoJardim(C), -0.95 - eixoDoJardim(C), Math.min(m, 0.3)) ? -0.05 : null; }
   if (!dentro) return null;
   switch (f) {
     case "colunata": { // pilares das arcadas
@@ -207,7 +209,7 @@ function entablamento(m: Marcenaria, M: Mapa, u0: number, u1: number, A: number,
   const s0 = u0 - (op.e0 ?? 0) * 0.3, s1 = u1 + (op.e1 ?? 0) * 0.3, nm = Math.max(1, Math.round((s1 - s0) / 0.28)); for (let k = 0; k < nm; k++) { const u = s0 + ((k + 0.5) * (s1 - s0)) / nm; m.bloco(M, u - 0.055, u + 0.055, A + 0.73, A + 0.82, 0.18, 0.32, { tom: 1.25 }); m.bloco(M, u - 0.045, u + 0.045, A + 0.69, A + 0.73, 0.18, 0.26, { tom: 1.1 }); }
   if (op.sanca !== false) m.faixa(M, u0, u1, [[0.2, A + 1.01], [0.08, A + 1.1], [0.02, A + 1.25], [0, A + 1.45], [0, A + 1.59], [0.2, A + 1.592]], { ...op, mat: "luz" });
 }
-type Vao = "painel" | "porta" | "fechada" | "nicho" | "janela" | "arcojanela" | "arco" | "nada";
+type Vao = "arcoaberto" | "painel" | "porta" | "fechada" | "nicho" | "janela" | "arcojanela" | "arco" | "nada";
 /** Um vão de parede, entre os eixos u0 e u1 de duas pilastras. */
 function vao(m: Marcenaria, M: Mapa, u0: number, u1: number, tipo: Vao, n: Nivel) {
   const { y0, A } = n, c = (u0 + u1) / 2, w = (u1 - u0) / 2 - 0.42, dadoAlto = y0 + 1.08;
@@ -243,16 +245,16 @@ function vao(m: Marcenaria, M: Mapa, u0: number, u1: number, tipo: Vao, n: Nivel
     const bar = (x0: number, x1: number, y2: number, y3: number, g = 0.05) => m.bloco(M, x0, x1, y2, y3, D, D + g, { tom: 0.75 });
     for (const x of [a, b - 0.06]) bar(x, x + 0.06, v0, v1, 0.09); bar(a, b, v0, v0 + 0.07, 0.09); bar(a, b, v1 - 0.06, v1, 0.09); bar(a, b, tr - 0.05, tr + 0.05, 0.1); bar(c - 0.045, c + 0.045, v0, v1, 0.09);
     for (const s of [-1, 1]) bar(c + (s * (b - a)) / 4 - 0.013, c + (s * (b - a)) / 4 + 0.013, v0, v1); for (let k = 1; k < 4; k++) bar(a, b, v0 + ((tr - v0) * k) / 4 - 0.013, v0 + ((tr - v0) * k) / 4 + 0.013); bar(a, b, (tr + v1) / 2 - 0.013, (tr + v1) / 2 + 0.013);
-  } else if (tipo === "arcojanela" || tipo === "arco") {
-    const vitral = tipo === "arcojanela", r = vitral ? 0.93 : 0.95, sp = vitral ? 2.92 : 2.95, D = vitral ? -0.3 : -ESP, K = 20, P = (k: number, R = r): [number, number] => { const t = Math.PI - (k / K) * Math.PI; return [c + R * Math.cos(t), sp + R * Math.sin(t)]; };
+  } else if (tipo === "arcojanela" || tipo === "arcoaberto" || tipo === "arco") {
+    const vitral = tipo !== "arco", aberto = tipo === "arcoaberto", r = vitral ? 0.93 : 0.95, sp = vitral ? 2.92 : 2.95, D = vitral ? -0.3 : -ESP, K = 20, P = (k: number, R = r): [number, number] => { const t = Math.PI - (k / K) * Math.PI; return [c + R * Math.cos(t), sp + R * Math.sin(t)]; };
     parede(u0, c - r, y0, A); parede(c + r, u1, y0, A);
     for (let k = 0; k < K; k++) { const p = P(k), q = P(k + 1); m.q(M, [[p[0], p[1], 0], [q[0], q[1], 0], [q[0], A, 0], [p[0], A, 0]], { tom: 0.94 });
       m.q(M, [[p[0], p[1], D], [q[0], q[1], D], [q[0], q[1], 0], [p[0], p[1], 0]], { tom: vitral ? 1.0 : 0.95 }); // intradorso
       const arq = [[0, 0], [0.01, 0.045], [0.06, 0.055], [0.075, 0.035], [0.14, 0.03], [0.17, 0.05], [0.19, 0]]; for (let s = 0; s < arq.length - 1; s++) { const [a0, w0] = arq[s], [a1, w1] = arq[s + 1], A0 = P(k, r + a0), A1 = P(k + 1, r + a0), B1 = P(k + 1, r + a1), B0 = P(k, r + a1); m.q(M, [[...A0, w0], [...A1, w0], [...B1, w1], [...B0, w1]], { tom: s % 2 ? 0.85 : 1.08 }); } }
     for (let j = 0; j < 4; j++) { const e = y0 + ((sp - y0) * j) / 4, g = y0 + ((sp - y0) * (j + 1)) / 4; m.q(M, [[c - r, e, 0], [c - r, e, D], [c - r, g, D], [c - r, g, 0]], { tom: vitral ? 1.25 : 0.9 }); m.q(M, [[c + r, e, D], [c + r, e, 0], [c + r, g, 0], [c + r, g, D]], { tom: vitral ? 1.25 : 0.9 }); }
     if (vitral) { for (const s of [-1, 1]) { const x = c + s * (r + 0.09); m.bloco(M, x - 0.09, x + 0.09, y0, sp, 0, 0.045); }
-      m.placa(((u: number, v: number, w: number) => M(u, y0 + 0.002 + w, -v)) as Mapa, c - r, c + r, 0, -D, 0, { tom: 1.5, deitado: true }); const G = D + 0.02, bar = (x0: number, x1: number, y2: number, y3: number, g = 0.05) => m.bloco(M, x0, x1, y2, y3, G, G + g, { tom: 0.95, n: 1, deitado: x1 - x0 > y3 - y2 }); bar(c - 0.055, c + 0.055, y0, sp, 0.08); for (const s of [-1, 1]) { const x = c + s * (r - 0.04); bar(x - 0.04, x + 0.04, y0, sp, 0.08); bar(c + s * 0.47 - 0.015, c + s * 0.47 + 0.015, y0, sp); }
-      bar(c - r, c + r, y0, y0 + 0.24, 0.07); bar(c - r, c + r, sp - 0.05, sp + 0.07, 0.1); for (let k = 1; k < 5; k++) { const y = y0 + 0.24 + ((sp - y0 - 0.29) * k) / 5; bar(c - r, c + r, y - 0.015, y + 0.015); }
+      m.placa(((u: number, v: number, w: number) => M(u, y0 + 0.002 + w, -v)) as Mapa, c - r, c + r, 0, -D, 0, { tom: 1.5, deitado: true }); const G = D + 0.02, bar = (x0: number, x1: number, y2: number, y3: number, g = 0.05) => m.bloco(M, x0, x1, y2, y3, G, G + g, { tom: 0.95, n: 1, deitado: x1 - x0 > y3 - y2 }); if (!aberto) bar(c - 0.055, c + 0.055, y0, sp, 0.08); for (const s of [-1, 1]) { if (aberto) { folhaAberta(m, M, c, s, r, y0, sp, D); continue; } const x = c + s * (r - 0.04); bar(x - 0.04, x + 0.04, y0, sp, 0.08); bar(c + s * 0.47 - 0.015, c + s * 0.47 + 0.015, y0, sp); }
+      if (!aberto) bar(c - r, c + r, y0, y0 + 0.24, 0.07); bar(c - r, c + r, sp - 0.05, sp + 0.07, 0.1); if (!aberto) for (let k = 1; k < 5; k++) { const y = y0 + 0.24 + ((sp - y0 - 0.29) * k) / 5; bar(c - r, c + r, y - 0.015, y + 0.015); }
       const raio = (a: number, r0: number, r1: number, e: number) => { const x = Math.cos(a), y = Math.sin(a), q = (R: number, s: number): V3 => [c + R * x - s * e * y, sp + R * y + s * e * x, G + 0.05]; m.q(M, [q(r0, -1), q(r1, -1), q(r1, 1), q(r0, 1)], { tom: 0.95 }); }; for (const a of [0.25, 0.5, 0.75]) raio(a * Math.PI, a === 0.5 ? 0 : 0.42, r, 0.018);
       for (const [R, e] of [[0.42, 0.03], [r - 0.04, 0.07]]) for (let k = 0; k < K; k++) { const p = P(k, R), q = P(k + 1, R), p1 = P(k, R + e), q1 = P(k + 1, R + e); m.q(M, [[...p, G + 0.06], [...q, G + 0.06], [...q1, G + 0.06], [...p1, G + 0.06]], { tom: 0.95 }); }
     } else { // pilar: almofadas, imposta e pedra de fecho
@@ -262,6 +264,15 @@ function vao(m: Marcenaria, M: Mapa, u0: number, u1: number, tipo: Vao, n: Nivel
     }
   }
 }
+/** Meia porta de vidro aberta para fora, encostada na ombreira: a mesma grade das janelas, vista dos dois lados. */
+function folhaAberta(m: Marcenaria, M: Mapa, c: number, s: number, r: number, y0: number, sp: number, D: number) {
+  const l = r - 0.02, x = c + s * (r - 0.03), faces: Mapa[] = [(u, v, w) => M(x - w, v, D - u), (u, v, w) => M(x + w, v, D - l + u)]; // para dentro do vão e para fora
+  faces.forEach((F, k) => { const b = (a: number, e: number, v0: number, v1: number, g = 0.02) => m.bloco(F, k ? l - e : a, k ? l - a : e, v0, v1, -0.02, g, { tom: 0.95 });
+    b(0, 0.09, y0 + 0.02, sp - 0.05); b(l - 0.09, l, y0 + 0.02, sp - 0.05); b(0.09, l - 0.09, y0 + 0.02, y0 + 0.24); b(0.09, l - 0.09, sp - 0.14, sp - 0.05); b(l / 2 - 0.015, l / 2 + 0.015, y0 + 0.24, sp - 0.14, 0.012); for (let q = 1; q < 5; q++) { const y = y0 + 0.24 + ((sp - y0 - 0.29) * q) / 5; b(0.09, l - 0.09, y - 0.015, y + 0.015, 0.012); }
+    b(l - 0.06, l - 0.03, y0 + 0.95, y0 + 1.15, 0.05); }); // o puxador
+}
+/** Os três bancos de pedra do terraço, nas contas da sala. */
+export const bancosDoJardim = (): [number, number][] => { const { L, C } = MEDIDAS_NOGUEIRA.jardim; return BANCOS_DO_JARDIM.d.map((d) => [L / 2 + 0.35 + BANCOS_DO_JARDIM.u, eixoDoJardim(C) + d]); };
 const ehPorta = (t: Vao) => t === "porta" || t === "fechada";
 /** Parede inteira: pilastras nos eixos (recuadas nos cantos), os vãos e o entablamento. */
 function parede(m: Marcenaria, M: Mapa, vaos: Vao[], n: Nivel, op: { e0?: number; e1?: number; b?: number; semEnt?: boolean; passo?: number; sanca?: boolean; pontas?: [boolean, boolean] } = {}) {
@@ -344,7 +355,7 @@ export async function construirNogueira(g: THREE.Group, f: SalaNogueira, mats: M
       if (k < n - 1) m.placa(pisoEm(y + dh), z - passo, z + 0.01, -L / 2, L / 2, 0, { tom: 1.7, nv: 6, deitado: true }); }
     m.faixa(paredeReta(-L / 2, -C, 1, 0), 0, L, [[0.09, h], [0.09, h + 0.14], [0.06, h + 0.17]]); for (const s of [-1, 1]) { const M = s < 0 ? paredeReta(-L / 2, zt, 0, -1) : paredeReta(L / 2, -C, 0, 1); m.faixa(M, 0, C + zt, [[0.1, h], [0.1, h + 0.14], [0.06, h + 0.17]]); // rodapé do platô
       m.qm([[s * (L / 2 - 0.1), 0, zs + 0.5], [s * (L / 2 - 0.1), 0.34, zs + 0.5], [s * (L / 2 - 0.1), h + 0.34, zt - 0.1], [s * (L / 2 - 0.1), 0, zt - 0.1]], [-s, 0, 0]); m.linha([[s * (L / 2 - 0.13), 0.34, zs + 0.5], [s * (L / 2 - 0.13), h + 0.34, zt - 0.1]], caixinha(0.16, 0, 0.05)); }
-  } else if (f === "jardim") { caixa("painel", rep("arcojanela", nz), rep("painel", 3)); piso(m, -L / 2, L / 2, -C, 0, 0, ret, (x) => 1 + 0.25 * Math.exp(-(L / 2 - x) / 2)); fora = jardim(g, mats, L, C, nz); }
+  } else if (f === "jardim") { caixa("painel", rep("arcojanela", nz).map((t, k) => (k === nz - 1 - Math.floor(-eixoDoJardim(C) / B) ? "arcoaberto" : t)), rep("painel", 3)); piso(m, -L / 2, L / 2, -C, 0, 0, ret, (x) => 1 + 0.25 * Math.exp(-(L / 2 - x) / 2)); fora = jardim(g, mats, L, C, nz); }
   else if (f === "colunata") {
     const X = NAVE, Lx = L / 2, laje = ESP, corr = Lx - X - laje, dist = (x: number, z: number) => { const a = Math.abs(x); return Math.min(-z, z + C, a < X + laje / 2 ? X - a : Math.min(a - X - laje, Lx - a)); }; m = new Marcenaria(luzDaSala(dist, A));
     const curta: Vao[] = ["painel"], P0 = paredeReta(-X, 0, 0, -1), P1 = paredeReta(X, -C, 0, 1), arcos = rep("arco", nz);
@@ -451,12 +462,28 @@ function mezanino(m: Marcenaria, L: number, C: number, nz: number, saida: Vao, e
 }
 
 /* ---------- Sala 06: o jardim clássico lá fora e o sol no piso ---------- */
+/** A casa vista do jardim: parede de pedra com os arcos das janelas, pilastras, cornija e platibanda; depois da sala, arcos cegos até a sebe do fundo. */
+function fachada(m: Marcenaria, x: number, C: number, nz: number) {
+  const antes = m.luz; m.luz = (...a) => { const [q, v, b] = antes(...a); return [q * 1.62, v * 1.55, b * 1.42]; }; // de costas para o sol, mas a pedra clara devolve a luz do terraço
+  const F = paredeReta(x, 0, 0, -1), r = 0.925, sp = 2.92, H = 5.9, K = 18, o = { mat: "pedra" as const, tom: 1.12 }, n = Math.ceil((C + 13) / B), fim = n * B;
+  for (let k = 0; k < n; k++) { const a = k * B, c = a + B / 2, b = a + B; m.placa(F, a, c - r, -0.06, sp, 0, o); m.placa(F, c + r, b, -0.06, sp, 0, o); m.placa(F, a, c - r, sp, H, 0, o); m.placa(F, c + r, b, sp, H, 0, o);
+    const P = (q: number, R = r): [number, number] => { const t = Math.PI - (q / K) * Math.PI; return [c + R * Math.cos(t), sp + R * Math.sin(t)]; };
+    for (let q = 0; q < K; q++) { const p0 = P(q), p1 = P(q + 1); m.q(F, [[...p0, 0], [...p1, 0], [p1[0], H, 0], [p0[0], H, 0]], o); for (const [i0, w0, i1, w1, t] of [[0, 0, 0, 0.05, 0.9], [0, 0.05, 0.17, 0.05, 1.25], [0.17, 0.05, 0.17, 0, 0.8]]) m.q(F, [[...P(q, r + i0), w0], [...P(q + 1, r + i0), w0], [...P(q + 1, r + i1), w1], [...P(q, r + i1), w1]], { mat: "pedra", tom: t }); }
+    for (const s of [-1, 1]) { const e = c + s * (r + 0.085); m.bloco(F, e - 0.085, e + 0.085, -0.06, sp, 0, 0.05, { ...o, tom: 1.25 }); m.bloco(F, e - 0.12, e + 0.12, sp - 0.14, sp, 0, 0.09, { ...o, tom: 1.3 }); }
+    m.bloco(F, c - 0.1, c + 0.1, sp + r - 0.03, sp + r + 0.36, 0, 0.12, { ...o, tom: 1.35 });
+    if (k >= nz) { const f = -0.18; m.placa(F, c - r, c + r, -0.06, sp + r, f, { ...o, tom: 0.95 }); for (const s of [-1, 1]) m.q(F, s < 0 ? [[c - r, -0.06, f], [c - r, -0.06, 0], [c - r, sp, 0], [c - r, sp, f]].reverse() as V3[] : [[c + r, -0.06, f], [c + r, -0.06, 0], [c + r, sp, 0], [c + r, sp, f]], { ...o, tom: 0.8 }); } }
+  for (let k = 0; k <= n; k++) { const e = Math.min(fim - 0.2, Math.max(0.2, k * B)); m.bloco(F, e - 0.2, e + 0.2, -0.06, H - 0.55, 0, 0.09, { ...o, tom: 1.2 }); m.bloco(F, e - 0.25, e + 0.25, -0.06, 0.3, 0, 0.14, { ...o, tom: 1.15 }); m.faixa(F, e - 0.24, e + 0.24, [[0.09, H - 0.8], [0.14, H - 0.76], [0.14, H - 0.7], [0.18, H - 0.6], [0.18, H - 0.55], [0, H - 0.55]], { ...o, tom: 1.3 }); }
+  m.faixa(F, 0, fim, [[0, H - 0.55], [0.1, H - 0.53], [0.1, H - 0.3], [0.16, H - 0.26], [0.16, H - 0.2], [0.34, H - 0.1], [0.38, H - 0.06], [0.38, H], [0.02, H + 0.03], [0.02, H + 0.55], [0.08, H + 0.58], [0.08, H + 0.66], [-0.3, H + 0.68]], { ...o, tom: 1.25 });
+  for (let k = 0; k < Math.round(fim / 0.3); k++) m.bloco(F, k * 0.3 + 0.08, k * 0.3 + 0.22, H - 0.3, H - 0.2, 0.1, 0.2, { ...o, tom: 1.2, n: 1, nv: 1 });
+  m.luz = antes;
+}
 function jardim(g: THREE.Group, mats: MateriaisNogueira, L: number, C: number, nz: number) {
   const x0 = L / 2 + 0.35, sol: V3 = [-0.55, 0.72, 0.42], m = new Marcenaria((x, y, z, nx, ny, nz1) => { const k = 0.75 + 1.5 * Math.max(0, nx * sol[0] + ny * sol[1] + nz1 * sol[2]) + 0.05 * Math.sin(x * 7 + z * 9 + y * 5); return [k * 1.02, k, k * 0.93]; });
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(5, 60), mats.terraco); chao.rotation.x = -Math.PI / 2; chao.position.set(x0 + 2.2, -0.06, -28); g.add(chao);
   const P = pisoEm(-0.05), meio = eixoDoJardim(C);
   const Y = -0.05, zb1 = -C - 8, xb = x0 + 4.2; /* a saída do terraço: os pedestais dos leões ficam no vão, e o primeiro pilar vem depois deles (antes o pilar atravessava o leão) */ for (const [de, n] of [[meio + SAIDA_DO_TERRACO + 3.08 * 3, 3], [meio - SAIDA_DO_TERRACO, 6]]) for (let k = 0; k < n; k++) for (const [l, a, b, tom] of [[0.3, 0, 0.12, 1.18], [0.32, 0.78, 0.92, 1.25]]) m.linha([[xb, Y, de - k * 3.08], [xb, Y, de - (k + 1) * 3.08]], caixinha(l, a, b), { mat: "pedra", tom }); /* em pedras de 3 m: numa peça só, comprida demais, ela aparecia através da parede */ // balaustrada de pedra
   const bl: V3[] = []; for (const s of [1, -1]) for (let k = 0; s > 0 ? k <= 33 : meio - SAIDA_DO_TERRACO - k * 0.28 > zb1; k++) { const z = meio + s * (SAIDA_DO_TERRACO + k * 0.28); if (k % 11 === 0) m.bloco(P, z - 0.17, z + 0.17, xb - 0.18, xb + 0.18, 0, 1.02, { mat: "pedra", tom: 1.18 }); else bl.push([xb, Y + 0.12, z]); }
+  fachada(m, x0 - 0.01, C, nz);
   for (const k of m.baldes.keys()) g.add(new THREE.Mesh(m.geometria(k)!, k === "pedra" ? mats.pedraClara : mats[k])); const bs = new THREE.Group(); balaustres(bs, { ...mats, madeira: mats.pedraClara } as MateriaisNogueira, bl, 0.68, 1.5); g.add(bs);
   const pronto = jardimClassico(g, x0, C, mats.pedraClara);
   // sol pelas janelas: a mancha de cada vidraça, inclinada, somada ao piso

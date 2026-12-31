@@ -13,7 +13,7 @@ const RAMPA = { x: -6.35, s0: 9, s1: 24.1 }, MURO = { x0: -6.35, x1: -6.0 };
 const MACICOS: [number, number][] = [[0, 3.2], [9.6, 13.8], [20.2, 24.4], [30.8, 34]], TOPO = 5.4;
 const NICHOS = [{ a: 3.2, b: 9.6, y: 0 }, { a: 13.8, b: 20.2, y: P2 + 0.45 }, { a: 24.4, b: 30.8, y: P3 + 0.45 }];
 const PONTE = { a: 26.2, b: 29, y: 6.18, t: 6.6 }, PORTA = { x: 6.9, y: P3 }, CLAR = [6.75, 17.25, 27.5], CX = 3.6, CZ = 2.4;
-const PEDESTAIS = [{ x: -4.3, z: -6.4, w: 1.9, d: 1.9, h: 0.72, y: 0 }, { x: 5.3, z: -19.8, w: 1.8, d: 1.6, h: 0.72, y: P2 }, { x: 5.2, z: -25.6, w: 1.6, d: 1.3, h: 0.72, y: P3 }], BANCO = { x: 0.2, z: -18.6, w: 0.95, d: 2.6, y: P2 };
+const PEDESTAIS = [{ x: -4.3, z: -6.4, w: 1.9, d: 1.9, h: 0.72, y: 0 }, { x: 5.3, z: -19.8, w: 1.8, d: 1.6, h: 0.72, y: P2 }, { x: 5.2, z: -25.6, w: 1.6, d: 1.3, h: 0.72, y: P3 }]; export const BANCO = { x: 0.2, z: -18.6, w: 0.95, d: 2.6, y: P2 };
 const AGUA = -0.13, FUNDURA = -0.5, FUNDO = [-1.9, 1.9];
 /** As ilhas (x, s, raio): a = metros da entrada em que começa cada piso. As de baixo entram embaixo do patamar 2 pelos lados da escada. */
 const CANTEIRO = contorno([[-6.4, 0.7, 0.05], [-2.5, 0.7, 0.05], [-2.5, 4.3, 0.05], [-6.4, 4.3, 0.05]]);

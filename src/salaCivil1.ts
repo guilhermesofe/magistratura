@@ -22,7 +22,7 @@ const FUNDOS = contorno([[3.4, 20.8, 1.2], [2.0, 23.6, 2.4], [2.0, 27.8, 1.6], [
 const ILHAS = [CANTEIRO, NASCENTE, DIREITA, FUNDOS];
 const PONTES = [{ xa: 2.66, xb: 7.55, s0: 8.1, s1: 10.1, lado: 1 }, { xa: -6.25, xb: -0.45, s0: 22.3, s1: 24.1, lado: -1 }];
 const PORTA = { x: -7.2, y: 0 };
-const PEDESTAIS = [{ x: -4.1, z: -10.2, w: 1.9, d: 1.9, h: 0.72 }, { x: 5.3, z: -18.6, w: 1.8, d: 1.6, h: 0.72 }], BANCOS = [{ x: 1.75, z: -5.6, w: 0.95, d: 3 }, { x: 0.15, z: -28, w: 0.95, d: 2.6 }];
+const PEDESTAIS = [{ x: -4.1, z: -10.2, w: 1.9, d: 1.9, h: 0.72 }, { x: 5.3, z: -18.6, w: 1.8, d: 1.6, h: 0.72 }]; export const BANCOS = [{ x: 1.75, z: -5.6, w: 0.95, d: 3 }, { x: 0.15, z: -28, w: 0.95, d: 2.6 }];
 const PAINEIS = [{ s: 3.5, w: 3.6 }, { s: 10.3, w: 3.4 }, { s: 22.3, w: 3.3 }, { s: 28.7, w: 3.3 }], PH = [0.75, 3.55], FUNDO = [-1.25, 4.75], PARD = [7.5, 17, 26.5], PHD = [0.9, 5.1]; // os panos de pedra lisa onde vão as obras
 
 const LUZ = `${LUZ_CIVIL}
