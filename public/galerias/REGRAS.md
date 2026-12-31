@@ -630,6 +630,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Banco de frente para cada obra (usuário, 31/12)
 - Cada obra ganha um banco diante dela, virado para ela, **só onde sobra passagem**; sem lugar, fica sem (`bancosDasObras`, `src/bancos.ts`).
+- (31/12) Banco **exatamente no meio** da peça (mede-se ela toda). O **mapa mental conta como uma peça só**. Quanto maior, mais longe, para ver tudo sentado; para caber muda só a distância, nunca vai para o lado. Sentado, a vista já mira o meio. Estela, afresco e pôster também.
 - Estilo da sala: Civil = granito; Tributário = concreto e madeira; Administrativo = clássico estofado; as demais = madeira e metal.
 - Modelos leves em `public/galerias/salas/bancos/` (gerados por `scripts/bancos-da-obra.py`). Dá para sentar em todos.
 

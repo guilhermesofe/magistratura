@@ -1040,6 +1040,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const escuros = new Map<number, THREE.Group>(); // sala → a penumbra no vão que leva a ela
     const sumindo: THREE.Group[] = []; // depois da abertura, cada sala nova é preparada em segundo plano
     let vivo = true, espera = 0, acomodarMapas = () => {}; // mapas mentais desviam das obras
+    let esperaBancos = 0, agendarBancos = () => {};
     const frentes = new Map<string, { suporte: THREE.Group; lado: number; piso: number }>(); // obra → para que lado ela olha (fotos para o celular)
     const grupos = new Map<string, { grupo: THREE.Group; sala: THREE.Group }>(); // obra → peças (os números ficam presos nelas)
     function carregarObras({ g: sala, L: LARG, VAO, C: COMP, ordem, est }: Sala, i: number) { return new Promise<void>((chegou) => {
@@ -1171,7 +1172,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           else if (onde === "lado") cartela.position.set(fundo, OLHO - suporte.position.y, -lado * (tam.z / 2 + 0.15 + c.larg / 2));
           else if (onde === "baixo") cartela.position.set(fundo, -0.04 - c.alt / 2, 0);
           else cartela.position.set(-lado * (tam.x / 2 + 0.12 + c.alt * 0.4), (c.alt / 2) * Math.cos(0.9) + 0.012, 0);
-          cartela.userData.chave = chaveT; suporte.add(cartela);
+          cartela.userData.chave = chaveT; cartela.userData.cartela = true; suporte.add(cartela);
         };
         cartelas.current.set(chaveT, porTitulo);
         document.fonts.load('500 40px "Newsreader Variable"').catch(() => {}).then(porTitulo);
@@ -1260,7 +1261,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     acomodarMapas = () => { clearTimeout(espera); espera = window.setTimeout(() => { if (!vivo) return;
       for (let i = 0; i < salas.length; i++) { const l = [...papeis.values()].filter((x) => x.i === i && x.papel.trilha).map((x) => x.papel); if (!l.length) continue;
         l.forEach((x) => x.acomodar([])); const firmes = l.filter((x) => x.livre); for (const x of l) if (!x.livre) { x.acomodar(firmes); firmes.push(x); } }
-      fazerSetas(); }, 60); };
+      fazerSetas(); agendarBancos(); }, 60); };
     // abre as salas até a da apostila aberta; as seguintes só abrem quando você chega na saída da última aberta
     const ate = Math.max(0, lista.current.findIndex((x) => x.atual));
     for (let i = 0; i <= ate; i++) abrirSala(i);
@@ -1367,19 +1368,32 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const vidasDe = new Map<number, Vivos["vidas"]>(), vivos = new Map<number, Vivos["anda"][]>(), BANDO: Partial<Record<EstiloSala, [number, number]>> = { janelas: [34, 9], vidro: [38, 8], oceano: [40, 8], crepusculo: [44, 8] };
     (window as unknown as { __vidas?: unknown }).__vidas = vidasDe; /* só para testes */
     (window as unknown as { __bichos?: () => unknown }).__bichos = () => [...vidasDe].flatMap(([i, l]) => l.map((v) => ({ i, e: v.especie, s: v.estado, p: salas[i].g.localToWorld(v.p.clone()).toArray().map((q) => +q.toFixed(2)) }))); /* só para testes */
+    // um banco no meio de cada obra e de cada mapa (usuário, 31/12); refeito quando um mapa muda
+    const feitos = new Map<THREE.Object3D, { json: string; objs: THREE.Object3D[]; blocos: [number, number, number, number][] }>();
+    const porBancos = (i: number) => { const sa = salas[i], { g, L, C, est } = sa, pl = ehForma(est) ? planta(est) : null;
+      g.updateWorldMatrix(true, true);
+      const paraSala = g.matrixWorld.clone().invert(), medir = (o: THREE.Object3D, nx: number, nz: number) => { const b = new THREE.Box3(), p = new THREE.Box3(), m = new THREE.Matrix4();
+        o.traverseVisible((c) => { const q = c as THREE.Mesh; if (!q.isMesh || q.userData.cartela) return; q.geometry.boundingBox ?? q.geometry.computeBoundingBox(); b.union(p.copy(q.geometry.boundingBox!).applyMatrix4(m.multiplyMatrices(paraSala, q.matrixWorld))); });
+        const c = b.getCenter(new THREE.Vector3()), t = b.getSize(new THREE.Vector3()); return { x: c.x, z: c.z, larg: Math.abs(nz) * t.x + Math.abs(nx) * t.z, alto: t.y, meio: c.y }; };
+      const chaoEm = (x: number, z: number, y: number) => (ehPropria(est) ? pisoProprio(est, x, z, y, 0.3) : pl ? (dentroDaPlanta(pl, x, z, 0.3) ? 0 : null) : Math.abs(x) < L / 2 - 0.3 && z < -0.3 && z > -C + 0.3 && !(sa.esc?.fundo && z < -C + ESCADA.RUN) && !(sa.esc?.frente && z > -ESCADA.RUN) ? 0 : null);
+      const obras: ObraDeFrente[] = [...frentes.values()].filter((f) => f.suporte.parent === g).map((f) => { const y = f.suporte.rotation.y, nx = -f.lado * Math.cos(y), nz = f.lado * Math.sin(y); return { ...medir(f.suporte, nx, nz), nx, nz, y: f.piso }; });
+      for (const k of [CHAVE_DO_AFRESCO, CHAVE_DO_POSTER, CHAVE_DA_ESTELA]) { const x = grupos.get(k); if (x?.sala === g) obras.push({ ...medir(x.grupo, 1, 0), nx: 1, nz: 0, y: 0 }); } // as três olham para +x
+      for (const { papel, i: onde } of papeis.values()) { if (onde !== i || !papel.trilha || papel.caixas.length < 3) continue; // um mapa (balão solto não é)
+        const b = new THREE.Box3(); for (const c of papel.caixas) for (const [a, d] of [[-1, -1], [1, 1], [-1, 1], [1, -1]]) b.expandByPoint(papel.noMundo(c.x + (a * c.w) / 2, c.y + (d * c.h) / 2).applyMatrix4(paraSala));
+        const n = papel.normal.clone().transformDirection(paraSala), h = Math.hypot(n.x, n.z) || 1, nx = n.x / h, nz = n.z / h, c = b.getCenter(new THREE.Vector3()), t = b.getSize(new THREE.Vector3());
+        obras.push({ x: c.x, z: c.z, nx, nz, y: chaoEm(c.x + nx * 2, c.z + nz * 2, 0) ?? 0, larg: Math.abs(nz) * t.x + Math.abs(nx) * t.z, alto: t.y, meio: c.y }); }
+      const antes = feitos.get(g), json = JSON.stringify(obras.map((o) => Object.values(o).map((v) => v.toFixed(2)))); if (antes?.json === json) return;
+      let caixas = blocos.get(g); if (!caixas) blocos.set(g, (caixas = []));
+      if (antes) { antes.objs.forEach((o) => o.removeFromParent()); for (const b of antes.blocos) { const k = caixas.indexOf(b); if (k >= 0) caixas.splice(k, 1); } }
+      const modelo: ModeloDeBanco = ehCivil(est) ? "granito" : ehTributario(est) ? "concreto" : ehNogueira(est) ? "classico" : "moderno";
+      const postos = bancosDasObras(obras, modelo, (x, z, a, b, y) => !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < 2) && !caixas.some(([p, q, w, d]) => Math.abs(x - p) < a + w + 0.55 && Math.abs(z - q) < b + d + 0.55) && [-1, 0, 1].every((k) => [-1, 0, 1].every((m) => { const h = chaoEm(x + k * (a + 0.4), z + m * (b + 0.4), y); return h !== null && Math.abs(h - y) < 0.04; })), assentosDe(est, L, C));
+      const meu = { json, objs: [] as THREE.Object3D[], blocos: postos.map((q) => [q.x, q.z, q.w / 2, q.d / 2] as [number, number, number, number]) }; feitos.set(g, meu); diante.set(g, postos); caixas.push(...meu.blocos); sombrear();
+      if (postos.length) modeloDeBanco(modelo).then((o) => { if (!vivo || feitos.get(g) !== meu) return; for (const q of postos) { const b = o.clone(); b.position.set(q.x, q.y, q.z); b.rotation.y = q.giro; g.add(b); meu.objs.push(b); } sombrear(); }).catch((e) => console.error("banco", e));
+    };
+    agendarBancos = () => { clearTimeout(esperaBancos); esperaBancos = window.setTimeout(() => { if (vivo && !sentado) for (const i of vivos.keys()) porBancos(i); }, 400); };
     const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda); lagosDe(est).forEach((l, k) => soltarPatos(i, l, k + 1));
       const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
-      { // um banco diante de cada obra, onde sobra passagem (usuário, 31/12)
-        const caixas = blocos.get(g) ?? [], obras: ObraDeFrente[] = [...frentes.values()].filter((f) => f.suporte.parent === g).map((f) => { const y = f.suporte.rotation.y; return { x: f.suporte.position.x, z: f.suporte.position.z, nx: -f.lado * Math.cos(y), nz: f.lado * Math.sin(y), y: f.piso }; });
-        if (est === "incidencia") obras.push({ x: -7.5, z: AFRESCO.z, nx: 1, nz: 0, y: 0 }, { x: -7.5, z: POSTER.z, nx: 1, nz: 0, y: 0 });
-        const chaoEm = (x: number, z: number, y: number) => (ehPropria(est) ? pisoProprio(est, x, z, y, 0.3) : pl ? (dentroDaPlanta(pl, x, z, 0.3) ? 0 : null) : Math.abs(x) < L / 2 - 0.3 && z < -0.3 && z > -C + 0.3 && !(sa.esc?.fundo && z < -C + ESCADA.RUN) && !(sa.esc?.frente && z > -ESCADA.RUN) ? 0 : null);
-        const modelo: ModeloDeBanco = ehCivil(est) ? "granito" : ehTributario(est) ? "concreto" : ehNogueira(est) ? "classico" : "moderno";
-        const postos = bancosDasObras(obras, modelo, (x, z, a, b, y) => !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < 2) && !caixas.some(([p, q, w, d]) => Math.abs(x - p) < a + w + 0.55 && Math.abs(z - q) < b + d + 0.55) && [-1, 0, 1].every((i) => [-1, 0, 1].every((k) => { const h = chaoEm(x + i * (a + 0.4), z + k * (b + 0.4), y); return h !== null && Math.abs(h - y) < 0.04; })), assentosDe(est, L, C));
-        if (postos.length) {
-          diante.set(g, postos); blocos.set(g, [...caixas, ...postos.map((q) => [q.x, q.z, q.w / 2, q.d / 2] as [number, number, number, number])]);
-          modeloDeBanco(modelo).then((o) => { if (!vivo) return; for (const q of postos) { const b = o.clone(); b.position.set(q.x, q.y, q.z); b.rotation.y = q.giro; g.add(b); } sombrear(); }).catch((e) => console.error("banco", e));
-        }
-      }
+      porBancos(i);
       const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
       const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
       const dentro = (x: number, z: number, m: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, m) !== null : pl ? dentroDaPlanta(pl, x, z, m) : Math.abs(x) < L / 2 - m && z < -m && z > -C + m) && !(sa.esc?.fundo && Math.abs(x) < ESCADA.W / 2 + m && z < -C + ESCADA.RUN + m) && !(sa.esc?.frente && Math.abs(x) < ESCADA.W / 2 + m && z > -ESCADA.RUN - m) && !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < (sa.canteiro ?? 0.5) + m) && !(est === "divisoria" && Math.abs(z + C / 2) < 0.3 + m && Math.abs(x) > DIV_VAO / 2 - m);
@@ -1493,7 +1507,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const sentar = ({ sa, a }: { sa: Sala; a: Assento }) => {
       const de = sentado?.de ?? pos.clone(), q = sa.g.worldToLocal(de.clone()), [lx, lz] = ladoDeSentar(a, q.x, q.z), aoLongo = a.w > a.d; // senta no ponto do banco mais perto de onde veio
       const lim = (v: number, c: number, t: number) => Math.min(c + Math.max(0, t / 2 - 0.35), Math.max(c - Math.max(0, t / 2 - 0.35), v)), em = sa.g.localToWorld(new THREE.Vector3(aoLongo ? lim(q.x, a.x, a.w) : a.x, a.y, aoLongo ? a.z : lim(q.z, a.z, a.d)));
-      const v = new THREE.Vector3(lx, 0, lz).transformDirection(sa.g.matrixWorld); sentado = { de, em, alto: a.h + 0.76 }; levantando = false; desliza = { yaw: Math.atan2(-v.x, -v.z), pitch: 0 }; };
+      if (a.mira !== undefined) em.copy(sa.g.localToWorld(new THREE.Vector3(a.x, a.y, a.z))); // diante da obra: bem no meio, olhando para o meio dela
+      const v = new THREE.Vector3(lx, 0, lz).transformDirection(sa.g.matrixWorld); sentado = { de, em, alto: a.h + 0.76 }; levantando = false; desliza = { yaw: Math.atan2(-v.x, -v.z), pitch: a.mira === undefined ? 0 : Math.atan2(a.mira - a.y - a.h - 0.76, a.longe!) }; };
     parede3D.current = {
       lugarDe: (id) => papeis.get(id)?.papel.lugarAgora ?? null,
       pintar: (sala, m, figs, foco) => { const i = salas.findIndex((_, k) => chaveDaSala(lista.current[k]) === sala); if (i < 0) return; const x = papelDe(i, m.id); x.json = foco ? "" : jsonDe(i, m); x.papel.pintar(m, figs, foco); setaEscolhida = foco?.seta ?? null; fazerSetas(); },
