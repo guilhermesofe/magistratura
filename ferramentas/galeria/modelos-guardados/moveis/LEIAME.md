@@ -44,4 +44,4 @@ Separação: **dentro** = salas; **fora** = jardim, terraço, pátios. Os que n�
 | modern_bench_1 | banco de dentro | Elasta Kristya | CC-BY-4.0 |
 | bench (1) | banco de fora | Spark | CC-BY-4.0 |
 
-Não guardados (licença): `vintage_zen_dining_chair` e `steampunk_bench_2` (Sketchfab Standard), `scanned-benches-on-cobble.zip` (sem licença).
+Guardados a pedido do usuário, que vai tornar o repositório PRIVADO (31/12). **Não podem ser redistribuídos**; usar no app só depois de ele fechar: `vintage_zen_dining_chair` (cadeira) e `steampunk_bench_2` (banco de fora), Sketchfab Standard; `scanned-benches-on-cobble.zip` (bancos de fora, sem licença).
