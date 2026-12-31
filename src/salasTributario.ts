@@ -15,7 +15,7 @@ import { PORTICO } from "./salaPortico";
 import { ESPERA } from "./salaEspera";
 import { RECINTO } from "./salaRecinto";
 import { VOZES } from "./salaVozes";
-import { FENDA } from "./salaFenda";
+import { AFRESCO, FENDA } from "./salaFenda";
 import { PONTE_S10 } from "./salaPonte";
 import { CIVIS, ehCivil, type SalaCivil } from "./salasCivil";
 import { aguaCaindo } from "./ilhasCivil";
@@ -192,6 +192,7 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
       agua, queda: aguaCaindo(agua.uniforms.tempo), forroRefletido: cor(0x9c7052), claroRefletido: cor(0xf3ecdf) } as never; // as mesmas funções servem às duas matérias
   }
   return { paraSala, sol,
+    ...(sala === "incidencia" ? { afresco: mineral("/galerias/salas/afresco-justiniano.jpg", 0xd9d4cc, { rough: 0.9, placa: [400, 400, 0], faixa: [AFRESCO.l, AFRESCO.h], relevo: 0.45 }, 1) } : {}), // o afresco: a mesma luz da parede, a imagem na cor dela
     // a parte de fora (escadaNaRocha.ts): a rocha de perto, o aço da escada do usuário, os batentes e o cânion
     penhasco: Object.assign(mineral(`${FORA}penhasco.jpg`, 0xffffff, { rough: 0.95, placa: largo2, lado: 7, relevo: 1.1, rocha: true }), { color: new THREE.Color(1.75, 1.85, 2.9) }) /* a foto é ocre: o rosado do cânion */, aco: mineral(`${FORA}aco.jpg`, 0x8b9094, { rough: 0.42, metal: 0.8, placa: largo2, lado: 0.8, relevo: 0.25, brilho: 1, reflete: true }),
     portal: mineral(`${T}liso.jpg`, 0xa39d94, { rough: 0.92, placa: largo2, lado: 1.6, relevo: 0.2 }), pisoTunel: mineral(`${T}calcario.jpg`, 0x9b9382, { rough: 0.95, placa: [1.8, 0.9, 1], lado: 2 }), folha: mineral(`${T}corten.jpg`, 0x777a78, { rough: 0.65, metal: 0.3, placa: largo2, lado: 2.4, brilho: 0.7 }),

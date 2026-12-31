@@ -15,6 +15,17 @@ export const VASO_DA_QUINA = { x: -6.9, z: -0.7 };
 /** A estela é uma obra: o número (fio da apostila) se prende nela como no quadro. */
 export const CHAVE_DA_ESTELA = "estela#hammurabi";
 export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6, base: 0.335 };
+/** O afresco de Rafael (Justiniano entrega as Pandectas a Triboniano), pintado direto na parede da esquerda, onde o usuário marcou (31/12): ao lado da estela. z: meio; y0: pé; l x h: tamanho (m); luz: altura do foco. É obra: aceita número e abre em tela cheia. */
+export const CHAVE_DO_AFRESCO = "afresco#justiniano";
+export const AFRESCO = { z: -2.73, y0: 0.5, l: 2.56, h: 3.4, luz: 7.6 };
+/** Reboco pintado: só 6 mm à frente do concreto (cobre os furos e as juntas), com a beirada irregular de massa. O grupo olha como o .glb da tela cheia (frente +z), para o número cair no mesmo lugar nos dois. */
+function pintarAfresco(g: THREE.Object3D, mats: object) {
+  const { z, y0, l, h } = AFRESCO, p = new Pedreiro(), borda: [number, number][] = [], torto = (k: number) => 0.006 * (1 + Math.sin(k * 0.31)) + 0.003 * (1 + Math.sin(k * 1.13 + 2)) + 0.003 * (((Math.sin(k * 12.9898) * 43758.5453) % 1 + 1) % 1) /* massa passada à mão: ondula de leve */; let k = 0;
+  for (const [ax, ay, bx, by, dx, dy] of [[0, 0, l, 0, 0, 1], [l, 0, l, h, -1, 0], [l, h, 0, h, 0, -1], [0, h, 0, 0, 1, 0]]) { const n = Math.ceil(Math.hypot(bx - ax, by - ay) / 0.09); for (let i = 0; i < n; i++, k++) { const q = torto(k); borda.push([ax + ((bx - ax) * i) / n + dx * q, ay + ((by - ay) * i) / n + dy * q]); } } // só para dentro: a imagem não repete na beira
+  const v = ([x, y]: [number, number]): V3 => [x - l / 2, y, 0], canto: V3 = [-l / 2, 0, 0];
+  borda.forEach((a, i) => p.poly("afresco", [v([l / 2, h / 2]), v(a), v(borda[(i + 1) % borda.length])], [0, 0, 1], canto));
+  const a = new THREE.Group(); a.name = "afresco"; a.position.set(-X + 0.006, y0, z); a.rotation.y = Math.PI / 2; p.montar(a, mats as Record<string, unknown>); g.add(a);
+}
 /** A base de mármore preto polido (usuário, 30/12: "de marmore preto lindo"): rodapé, corpo e tampo com aba, na medida do pé da peça + folga. Em metros, apoiada em y = 0, com ESTELA.base de altura. */
 export function baseDaEstela(largo: number, fundo: number, marmore: THREE.Texture) {
   const g = new THREE.Group(), mt = new THREE.MeshStandardMaterial({ map: marmore, roughness: 0.14, metalness: 0.08, envMapIntensity: 1.1 }); marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.colorSpace = THREE.SRGBColorSpace; marmore.anisotropy = 8;
@@ -86,6 +97,7 @@ export const FENDA: SalaNova = {
     { x: 4.9, z: -C, nx: 0 }, { x: -4.7, z: -C, nx: 0 }, { x: -4.4, z: 0, nx: 0 }, { x: 4.4, z: 0, nx: 0 },
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.nx ? l.x - Math.sign(l.x) * 3 : l.x, TETO, l.nx ? l.z : l.z ? l.z + 2.8 : -2.8] as V3, forca: 85, alcance: 13 })),
   construir(g, mats, op, expositores) {
+    pintarAfresco(g, mats);
     const p = new Pedreiro(), { m, z: zb, y0, y1 } = BL; chaoPlano(p, "calcario", -X - 0.1, X + RASGO.fundo, 0, -C);
     // os dois blocos, cada um em duas pedras com a junta no meio
     for (const s of [0, 1]) { const a = s ? 0 : -m, b = s ? m : 0; p.caixa("xisto", a, b, 0, y0, zb - m, zb + m, s * 3 + 2); for (const t of [-1, 1]) p.poly("coluna", [[a, y1, zb + t * m], [b, y1, zb + t * m], [b, CEU, zb + t * m], [a, CEU, zb + t * m]], [0, 0, t], [a, y1, zb], s * 2); const w = s ? m : -m; for (const t of [-1, 1]) p.poly("coluna", [[w, y1, zb], [w, y1, zb + t * m], [w, CEU, zb + t * m], [w, CEU, zb]], [s ? 1 : -1, 0, 0], [w, y1, t * (s ? 1 : -1) > 0 ? zb + t * m : zb], s * 2 + t + 1); }

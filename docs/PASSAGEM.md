@@ -1052,3 +1052,7 @@ Pedido: "o coelho na hora de virar está pulando sem sair no lugar". Era um pulo
 
 ## Esfera: legendas com quebra de linha (31/12)
 Pedido: "permitir no texto da legenda soltar parágrafo". Nome e legendas do painel viraram `textarea` (Enter abre linha); `etiqueta` (`src/esferas.ts`) desenha as linhas.
+
+## Afresco de Rafael na Sala 9 (31/12)
+Pedido: "coloque aqui este afresco, pintado diretamente na parede", "é do lado do código de Hamurabi". O lugar saiu do ajuste da câmera da foto do usuário (erro de 3 px). Arquivos em `public/galerias/salas/`: `afresco-justiniano.jpg` (com o grão do reboco), `-relevo.jpg`, `.glb` (tela cheia; usa o mesmo .jpg) e `LEIA-ME-afresco.txt`. Domínio público. Falta conferir no PC do usuário.
+

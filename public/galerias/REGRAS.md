@@ -570,3 +570,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - (usuário, 30/12) Uma pata nunca atravessa a outra ("dois corpos não ocupam o mesmo espaço"). Conferir quadro a quadro em todas as poses.
 - (usuário, 30/12) Deitado e sentado, a parte de trás é cheia e redonda (como nas fotos): nada reto e sem carne, e sem abrir para os lados feito asa. As costas do gato deitado fazem um arco.
 - (usuário, 30/12) Em cima das obras o gato usa os MESMOS movimentos de ossos do chão (nunca a malha deformada no desenho, que amassa as patas). Deitado, ele não abaixa a cabeça (o queixo entrava no móvel).
+
+## Afresco na parede (31/12, usuário: "coloque aqui este afresco, pintado diretamente na parede")
+- Afresco vai PINTADO DIRETO NA PAREDE, sem moldura e sem cavalete: reboco fino a 6 mm do concreto (cobre furos e juntas), beirada de massa que ondula de leve e se apaga, grão do reboco na tinta, a mesma luz da parede mais um foco quente fraco.
+- Ele é obra: aceita número, seta e abre em tela cheia.
+- Sala 9 do Tributário: Rafael, "Justiniano entrega as Pandectas a Triboniano", na parede da esquerda, ao lado da Estela de Hammurabi, no retângulo que o usuário marcou (`AFRESCO` em `src/salaFenda.ts`: meio z −2,73; de 0,5 a 3,9 m; 2,56 × 3,4 m).
+
