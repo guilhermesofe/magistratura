@@ -1226,10 +1226,10 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
     const fazerEsferas = async () => {
       const quer = new Map(salas.flatMap((_, i) => esferasDaSala(daObra.get(i) ?? [], esferasRef.current?.[chaveDaSala(lista.current[i])]).map((d) => [d.id, { d, i }] as const))), prontas: Promise<unknown>[] = []; let mudou = false;
       for (const [id, x] of postas) if (!quer.has(id)) { x.g?.removeFromParent(); x.bloco[2] = x.bloco[3] = -9; grupos.delete(chaveDaEsfera(id)); postas.delete(id); mudou = true; }
-      for (const [id, { d, i }] of quer) { const json = JSON.stringify([i, d.s, d.t, d.itens, d.r, d.b]); let x = postas.get(id);
+      for (const [id, { d, i }] of quer) { const json = JSON.stringify([i, d.s, d.t, d.itens, d.r, d.b, d.le, d.rl]); let x = postas.get(id);
         if (x?.json === json) { if (pega?.x !== x && JSON.stringify(x.d) !== JSON.stringify(d)) { x.d = d; porNoLugar(x); mudou = true; } continue; }
         if (!x) { postas.set(id, (x = { json, i, d, alt: 0, bloco: [0, 0, -9, -9] })); blocos.get(salas[i].g)?.push(x.bloco); } x.json = json; x.d = d; porNoLugar(x); const q = x, semente = 1 + [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % 9;
-        prontas.push(fazerEsfera({ simbolo: d.s, titulo: d.t, itens: d.itens, baloes: d.b, d: 0, y: d.alt ?? 0, r: d.r }, semente).then(async (f) => { if (!vivo) return; if (aberta1) await r.compileAsync(f.g, cam, cena); if (!vivo || postas.get(id) !== q || q.json !== json) return;
+        prontas.push(fazerEsfera({ simbolo: d.s, titulo: d.t, itens: d.itens, baloes: d.b, d: 0, y: d.alt ?? 0, r: d.r, le: d.le, rl: d.rl }, semente).then(async (f) => { if (!vivo) return; if (aberta1) await r.compileAsync(f.g, cam, cena); if (!vivo || postas.get(id) !== q || q.json !== json) return;
           q.g?.removeFromParent(); q.g = f.g; q.casca = f.casca; q.baloes = f.baloes; q.itens = f.itens; q.baixo = f.baixo; q.chao = f.chao; q.alt = d.alt ?? 0; q.anda = f.anda; porNoLugar(q); salas[q.i].g.add(f.g); grupos.set(chaveDaEsfera(id), { grupo: f.casca, sala: salas[q.i].g }); q.anda(performance.now() / 1000, pos); fazerSetas(); }).catch((e) => console.error("esfera", e))); }
       if (mudou) fazerSetas(); await Promise.all(prontas);
     };

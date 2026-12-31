@@ -624,3 +624,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Planta nasce de terra ou floreira, nunca direto da pedra do piso. Hera presa na parede não balança com o vento (o topo atravessava a parede).
 - Hera nunca espremida (folha no tamanho certo), borda esgarçada (nunca retângulo colado) e longe de porta que abre.
 - Sombra no chão só de coisa que existe em cima dele.
+
+## Esferas: esfera e letra separadas (usuário, 31/12: "permitir aumentar o tamanho só da legenda ou só da esfera")
+- No painel: **Esfera − +** muda só a bola; **Letra − +** muda só o nome, as legendas e os balões dela.

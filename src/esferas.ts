@@ -13,7 +13,9 @@ import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
 export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia", "vaso", "armilar", "funil", "existencia", "validade", "eficacia", "dama", "extunc", "exnunc", "modulacao", "discricionario", "vinculado", "abstrato", "concreto", "geral", "individual", "cogente", "dispositiva", "balanca", "escada", "escudo"] as const;
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
-  /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
+  /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number; /** tamanho das letras (1 = o normal) */ le?: number; /** o raio com que a letra foi medida: mudar a esfera não muda a letra */ rl?: number }
+/** A altura das letras (m) do nome, das legendas e dos balões: não segue a esfera depois que o usuário mexe nela (31/12). */
+export const medidasDaLetra = ({ r, le = 1, rl = r }: Pick<Esfera, "r" | "le" | "rl">) => ({ titulo: (0.052 + rl * 0.05) * le, item: 0.046 * le, balao: (0.036 + rl * 0.05) * le });
 export interface BalaoDaEsfera { t: string; p: string; /** negrito, itálico e sublinhado (estilos.ts) */ e?: Estilo[] }
 let lista: Promise<Record<string, Esfera[]>> | null = null;
 export const lerEsferas = () => (lista ??= fetch("/galerias/esferas.json").then((r) => r.json() as Promise<Record<string, Esfera[]>>).catch(() => { lista = null; return {} as Record<string, Esfera[]>; }));
@@ -596,14 +598,14 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   // etiquetas: num painel que se vira para quem olha
   const painel = new THREE.Group(), fio = new THREE.MeshBasicMaterial({ color: 0xffe2a4, transparent: true, opacity: 0.9, toneMapped: false }); corpo.add(painel);
   const liga = (a: [number, number], b: [number, number]) => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]), m = peca(new THREE.PlaneGeometry(0.005, l), fio, 4); m.position.set((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0); m.rotation.z = -Math.atan2(b[0] - a[0], b[1] - a[1]); const p = peca(new THREE.CircleGeometry(0.011, 16), fio, 4); p.position.set(a[0], a[1], 0.001); painel.add(m, p); };
-  const letra = 0.052 + R * 0.05, tit = etiqueta(e.titulo, letra), yT = R * 1.02 + 0.1 + tit.alt / 2; tit.m.position.y = yT; painel.add(tit.m); liga([0, R], [0, yT - tit.alt / 2]);
-  const it = (e.itens ?? []).map((t) => etiqueta(t, 0.046)), n = it.length;
-  const largas = n > 2 && it.some((q, i) => i + 2 < n && (q.larg + it[i + 2].larg) / 2 + 0.05 > R * 1.25); let baixo = n ? 0.38 : 0;
+  const letra = medidasDaLetra(e), k = Math.max(1, e.le ?? 1), tit = etiqueta(e.titulo, letra.titulo), yT = R * 1.02 + 0.1 + tit.alt / 2; tit.m.position.y = yT; painel.add(tit.m); liga([0, R], [0, yT - tit.alt / 2]);
+  const it = (e.itens ?? []).map((t) => etiqueta(t, letra.item)), n = it.length;
+  const largas = n > 2 && it.some((q, i) => i + 2 < n && (q.larg + it[i + 2].larg) / 2 + 0.05 > R * 1.25); let baixo = n ? 0.38 * k : 0;
   if (largas || n > 3 || it.some((q) => q.varias)) { let y = -R - 0.09, antes = -R; it.forEach((q) => { const yc = y - q.alt / 2; q.m.position.set(0, yc, 0); painel.add(q.m); liga([0, antes], [0, y]); antes = y - q.alt; y = antes - 0.045; }); baixo = -y - R + 0.06; } // muitas, compridas ou de várias linhas: uma embaixo da outra, na ordem, num fio só
-  else it.forEach((q, i) => { const meio = (n - 1) / 2, k = i - meio, lado = Math.sign(k), fundo = Math.abs(k) < 1, x = n === 1 ? 0 : fundo && n % 2 === 0 ? lado * (q.larg / 2 + 0.03) : lado * R * 1.25, y = fundo ? -R - 0.3 : -R - 0.1, a = n === 1 ? 0 : k * 0.42; q.m.position.set(x, y, 0); painel.add(q.m); liga([Math.sin(a) * R, -Math.cos(a) * R], [x * 0.82, y + q.alt / 2]); });
+  else it.forEach((q, i) => { const meio = (n - 1) / 2, k = i - meio, lado = Math.sign(k), fundo = Math.abs(k) < 1, x = n === 1 ? 0 : fundo && n % 2 === 0 ? lado * (q.larg / 2 + 0.03) : lado * R * 1.25, y = fundo ? -R - 0.1 - 0.2 * k : -R - 0.1, a = n === 1 ? 0 : k * 0.42; q.m.position.set(x, y, 0); painel.add(q.m); liga([Math.sin(a) * R, -Math.cos(a) * R], [x * 0.82, y + q.alt / 2]); });
   // balões: um para cada lado, empilhados, cada um com o seu fio; andam com a esfera
   if (e.baloes?.length) { await Promise.all([texturasDasPlacas(), document.fonts.load('600 40px "Newsreader Variable"')]).catch(() => {});
-    for (const lado of [1, -1]) { const l = e.baloes.filter((_, i) => (i % 2 ? -1 : 1) === lado).map((b) => balao(b, 0.036 + R * 0.05)), FOLGA = 0.05; let y = (l.reduce((s, b) => s + b.alt, 0) + FOLGA * (l.length - 1)) / 2;
+    for (const lado of [1, -1]) { const l = e.baloes.filter((_, i) => (i % 2 ? -1 : 1) === lado).map((b) => balao(b, letra.balao)), FOLGA = 0.05; let y = (l.reduce((s, b) => s + b.alt, 0) + FOLGA * (l.length - 1)) / 2;
       for (const b of l) { const x = lado * (R * 1.36 + 0.06 + b.larg / 2), yb = y - b.alt / 2, a = Math.max(-1, Math.min(1, yb / (R * 1.6))); y -= b.alt + FOLGA; b.m.position.set(x, yb, 0.004); painel.add(b.m); baloes.push(b.m); liga([lado * Math.cos(a) * R, Math.sin(a) * R], [x - (lado * b.larg) / 2, yb]); } } }
   const chao = peca(new THREE.PlaneGeometry(R * 3.4, R * 3.4), new THREE.MeshBasicMaterial({ map: clarao(), transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false }), 0); chao.rotation.x = -Math.PI / 2; chao.position.y = 0.012; g.add(chao);
   const v = new THREE.Vector3(), fase = semente * 1.7, ladoAnel = semente % 2 ? 1 : -1;

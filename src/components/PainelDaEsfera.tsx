@@ -2,7 +2,7 @@
 import { MessageCirclePlus, Minus, Plus, Tag, Trash2, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import type { BalaoDaEsfera } from "../esferas";
-import { RAIOS, type EsferaSolta } from "../esferasSoltas";
+import { comRaio, LETRAS, RAIOS, type EsferaSolta } from "../esferasSoltas";
 import { CORES_RAMO } from "../mapaMental";
 import { METAIS } from "../placaDoBalao";
 import { acompanhar, BOTOES_DE_ESTILO, estiloDaTecla, estilizar } from "../estilos";
@@ -16,19 +16,20 @@ export function PainelDaEsfera({ esfera, onMudar, onTirar, onFechar }: { esfera:
   const guardar = () => { const { esfera, onMudar } = agora.current, novo = comTudo(); if (JSON.stringify(novo) !== JSON.stringify(esfera)) onMudar(novo); };
   useEffect(() => { const k = setTimeout(guardar, 600); return () => clearTimeout(k); }, [t, b, it]);
   const saiu = useRef(false); useEffect(() => { saiu.current = false; return () => { saiu.current = true; queueMicrotask(() => { if (saiu.current) guardar(); }); }; }, []); // fechou antes de salvar: salva agora
-  const i = RAIOS.reduce((m, r, j) => (Math.abs(r - esfera.r) < Math.abs(RAIOS[m] - esfera.r) ? j : m), 0), tam = (k: number) => onMudar({ ...comTudo(), r: RAIOS[k] }), mudaB = (k: number, m: Partial<BalaoDaEsfera>) => setB((l) => l.map((q, j) => (j === k ? { ...q, ...m } : q)));
+  const i = RAIOS.reduce((m, r, j) => (Math.abs(r - esfera.r) < Math.abs(RAIOS[m] - esfera.r) ? j : m), 0), tam = (k: number) => onMudar(comRaio(comTudo(), RAIOS[k])), j = LETRAS.reduce((m, v, q) => (Math.abs(v - (esfera.le ?? 1)) < Math.abs(LETRAS[m] - (esfera.le ?? 1)) ? q : m), 0), letra = (k: number) => onMudar({ ...comTudo(), le: LETRAS[k] }), mudaB = (k: number, m: Partial<BalaoDaEsfera>) => setB((l) => l.map((q, j) => (j === k ? { ...q, ...m } : q)));
   /** Negrito, itálico ou sublinhado no que está escolhido no campo do balão k (sem escolha: no balão inteiro). */
   const campos = useRef<(HTMLTextAreaElement | null)[]>([]), estilo = (k: number, s: number) => { const c = campos.current[k], q = b[k]; if (c && q) mudaB(k, { e: estilizar(q.t, q.e, c.selectionStart, c.selectionEnd, s) }); };
   return <div role="dialog" aria-label="Esfera" className="pointer-events-auto max-h-[60vh] -translate-x-1/2 overflow-y-auto rounded-md border border-[#d9b45f]/60 bg-[#2b2118]/90 p-1.5 text-white shadow-lg"
     onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Escape" || (e.key === "Enter" && !(e.target as HTMLElement).closest("textarea,button"))) { e.preventDefault(); onFechar(); } }}>
     <div className="flex items-center gap-1">
     <textarea autoFocus value={t} rows={linhas(t)} onChange={(e) => setT(e.target.value)} onFocus={(e) => e.target.select()} aria-label="Nome da esfera" placeholder="Nome" maxLength={120} className="w-44 resize-none rounded bg-white/10 px-2 py-1 text-[13px] text-white outline-none focus:bg-white/20" />
-    <button className={BOTAO} disabled={!i} onClick={() => tam(i - 1)} title="Diminuir" aria-label="Diminuir"><Minus size={14} /></button>
-    <button className={BOTAO} disabled={i === RAIOS.length - 1} onClick={() => tam(i + 1)} title="Aumentar" aria-label="Aumentar"><Plus size={14} /></button>
     <button className={BOTAO} disabled={it.length >= 6} onClick={() => setIt([...it, ""])} title="Pendurar uma legenda embaixo" aria-label="Pôr uma legenda"><Tag size={14} /></button>
     <button className={BOTAO} disabled={b.length >= 6} onClick={() => setB([...b, { t: "", p: b[b.length - 1]?.p ?? "ouro" }])} title="Pôr um balão nesta esfera" aria-label="Pôr um balão"><MessageCirclePlus size={15} /></button>
     <button className={BOTAO} onClick={onTirar} title="Tirar da sala" aria-label="Tirar da sala"><Trash2 size={14} /></button>
     <button className={BOTAO} onClick={onFechar} title="Fechar" aria-label="Fechar"><X size={14} /></button></div>
+    <div className="mt-1 flex items-center justify-center gap-4 text-[12px]">{([["Esfera", "a esfera", i, RAIOS.length, tam], ["Letra", "a letra", j, LETRAS.length, letra]] as const).map(([nome, qual, k, n, muda]) => <div key={nome} className="flex items-center gap-0.5"><span className="mr-1 opacity-80">{nome}</span>
+      <button className={BOTAO} disabled={!k} onClick={() => muda(k - 1)} title={`Diminuir ${qual}`} aria-label={`Diminuir ${qual}`}><Minus size={14} /></button>
+      <button className={BOTAO} disabled={k === n - 1} onClick={() => muda(k + 1)} title={`Aumentar ${qual}`} aria-label={`Aumentar ${qual}`}><Plus size={14} /></button></div>)}</div>
     {!!it.length && <div className="mt-1.5 grid gap-1 border-t border-white/15 pt-1.5">{it.map((q, k) => <div key={k} className="flex items-center gap-1"><textarea autoFocus={!q} value={q} rows={linhas(q)} onChange={(e) => setIt(it.map((x, j) => (j === k ? e.target.value : x)))} aria-label={`Legenda ${k + 1}`} placeholder="Legenda" maxLength={120} className="min-w-0 flex-1 resize-none rounded bg-white/10 px-2 py-1 text-[13px] text-white outline-none focus:bg-white/20" />
       <button className={BOTAO} onClick={() => setIt(it.filter((_, j) => j !== k))} title="Tirar esta legenda" aria-label={`Tirar a legenda ${k + 1}`}><Trash2 size={14} /></button></div>)}</div>}
     {b.map((q, k) => <div key={k} className="mt-1.5 border-t border-white/15 pt-1.5">

@@ -1,7 +1,7 @@
 // As esferas de cada sala: as que o usuário põe pelo botão de categorias e as que já vêm ao lado de uma obra (esferas.json), que ele também arrasta, renomeia e tira.
 import type { BalaoDaEsfera, Esfera } from "./esferas";
 /** p: o meio da esfera, nas medidas da sala; r: raio (m). */
-export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; itens?: string[]; /** balões presos a ela */ b?: BalaoDaEsfera[]; p: [number, number, number]; r: number; /** a que já veio com a obra e ninguém mexeu: altura do meio até o chão */ alt?: number; /** 1: a que veio com a obra foi tirada */ x?: 1 }
+export interface EsferaSolta { id: string; s: Esfera["simbolo"]; t: string; itens?: string[]; /** balões presos a ela */ b?: BalaoDaEsfera[]; p: [number, number, number]; r: number; /** tamanho das letras e o raio com que foram medidas (esferas.ts) */ le?: number; rl?: number; /** a que já veio com a obra e ninguém mexeu: altura do meio até o chão */ alt?: number; /** 1: a que veio com a obra foi tirada */ x?: 1 }
 /** Guardadas pelo nome fixo da sala, como os mapas mentais. */
 export type EsferasPorSala = Record<string, EsferaSolta[]>;
 /** curto: o nome dentro do menu, quando o do grupo já diz o resto. */
@@ -23,6 +23,9 @@ export const CATEGORIAS: Categoria[] = GRUPOS.flatMap((g) => g.itens);
 /** Nomes que mudaram: a esfera posta antes, com o nome que veio do botão, passa a mostrar o novo. */
 const NOVO_NOME: Record<string, string> = { "Sentido lato": "Sentido amplo (lato sensu)", "Sentido estrito": "Sentido estrito (stricto sensu)", Abstrato: "Sentido abstrato", Concreto: "Sentido concreto" };
 export const RAIOS = [0.16, 0.22, 0.3, 0.36, 0.44, 0.54, 0.66, 0.8, 1];
+export const LETRAS = [0.8, 1, 1.25, 1.55, 1.9, 2.4];
+/** Muda só a esfera: a letra fica do tamanho em que estava. */
+export const comRaio = (e: EsferaSolta, r: number): EsferaSolta => ({ ...e, r, rl: e.rl ?? e.r });
 /** As que já vêm na sala, por estilo dela. Estas ficavam em volta de "A Condição Humana", tirada a pedido do usuário (27/12): continuam no mesmo lugar e com o mesmo id, para não perder o que ele mudou nelas nem os números presos nelas. */
 export const DA_SALA: Record<string, EsferaSolta[]> = { incidencia: [
   { id: "galerias/tributario-2#100/0", s: "escudo", t: "Exclui multa e juros · art. 100", p: [6.66, 2.7, -10.75], r: 0.34, alt: 2.7 },
