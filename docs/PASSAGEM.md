@@ -1069,3 +1069,6 @@ Depois: "não coloca vaso ali". O vaso da quina da Sala 9 (e o do canto perto da
 ## Pôster com fita e adesivos na estela e no afresco (31/12)
 Adesivos não apareciam na sala no afresco e na estela (faltava `colar`). Pôster novo: `poster-extincao.jpg/.glb` e `fita.png` em `public/galerias/salas/`. PENDENTE DO USUÁRIO: deixar o repositório privado (cartaz com direitos reservados).
 31/12: fita refeita com textura visível (cor + relevo + brilho do modelo).
+
+## Gato e dodô mais devagar (31/12, usuário: "o gato está andando muito rapido")
+Gato: 3,2 -> 2 passadas/s te seguindo (0,92 m/s), 1,3 passeando (`ritmo`, `calmo`). Dodô: 3,6 -> 2,1 (0,73 m/s). Filhote, labrador e lebre ficaram (naturais). A passada segue presa à distância: as patas não patinam.
