@@ -25,6 +25,17 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
   borda.forEach((a, i) => p.poly("afresco", [v([l / 2, h / 2]), v(a), v(borda[(i + 1) % borda.length])], [0, 0, 1], canto));
   const a = new THREE.Group(); a.name = "afresco"; a.position.set(-X + 0.006, y0, z); a.rotation.y = Math.PI / 2; p.montar(a, mats as Record<string, unknown>); g.add(a);
 }
+/** O pôster que o usuário pôs no retângulo vermelho (31/12: "coloca la"), preso nos quatro cantos por pedaços de silver tape (a banana do modelo não entra). É obra, como o afresco. */
+export const CHAVE_DO_POSTER = "poster#extincao";
+export const POSTER = { z: -5.62, y0: 1.28, l: 1.3, h: 1.96 };
+/** As mesmas medidas do .glb da tela cheia (public/galerias/salas/poster-extincao.glb): o número e o adesivo caem no mesmo lugar nos dois. */
+function pregarPoster(g: THREE.Object3D, mats: object) {
+  const { z, y0, l, h } = POSTER, p = new Pedreiro(), a = new THREE.Group(); a.name = "poster";
+  p.poly("poster", [[-l / 2, 0, 0], [l / 2, 0, 0], [l / 2, h, 0], [-l / 2, h, 0]], [0, 0, 1], [-l / 2, 0, 0]); p.montar(a, mats as Record<string, unknown>);
+  const fita = (mats as { silverTape: THREE.Material }).silverTape /* "fita" já é a luz no rodapé */, tira = new THREE.PlaneGeometry(0.34, 0.106);
+  for (const [x, y, graus] of [[-l / 2, h, 45], [l / 2, h, -45], [-l / 2, 0, -45], [l / 2, 0, 45]]) { const m = new THREE.Mesh(tira, fita); m.position.set(x, y, 0.004); m.rotation.z = THREE.MathUtils.degToRad(graus); m.renderOrder = 2; a.add(m); }
+  a.position.set(-X + 0.008, y0, z); a.rotation.y = Math.PI / 2; g.add(a);
+}
 /** A base de mármore preto polido (usuário, 30/12: "de marmore preto lindo"): rodapé, corpo e tampo com aba, na medida do pé da peça + folga. Em metros, apoiada em y = 0, com ESTELA.base de altura. */
 export function baseDaEstela(largo: number, fundo: number, marmore: THREE.Texture) {
   const g = new THREE.Group(), mt = new THREE.MeshStandardMaterial({ map: marmore, roughness: 0.14, metalness: 0.08, envMapIntensity: 1.1 }); marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.colorSpace = THREE.SRGBColorSpace; marmore.anisotropy = 8;
@@ -97,6 +108,7 @@ export const FENDA: SalaNova = {
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.nx ? l.x - Math.sign(l.x) * 3 : l.x, TETO, l.nx ? l.z : l.z ? l.z + 2.8 : -2.8] as V3, forca: 85, alcance: 13 })),
   construir(g, mats, op, expositores) {
     pintarAfresco(g, mats);
+    pregarPoster(g, mats);
     const p = new Pedreiro(), { m, z: zb, y0, y1 } = BL; chaoPlano(p, "calcario", -X - 0.1, X + RASGO.fundo, 0, -C);
     // os dois blocos, cada um em duas pedras com a junta no meio
     for (const s of [0, 1]) { const a = s ? 0 : -m, b = s ? m : 0; p.caixa("xisto", a, b, 0, y0, zb - m, zb + m, s * 3 + 2); for (const t of [-1, 1]) p.poly("coluna", [[a, y1, zb + t * m], [b, y1, zb + t * m], [b, CEU, zb + t * m], [a, CEU, zb + t * m]], [0, 0, t], [a, y1, zb], s * 2); const w = s ? m : -m; for (const t of [-1, 1]) p.poly("coluna", [[w, y1, zb], [w, y1, zb + t * m], [w, CEU, zb + t * m], [w, CEU, zb]], [s ? 1 : -1, 0, 0], [w, y1, t * (s ? 1 : -1) > 0 ? zb + t * m : zb], s * 2 + t + 1); }

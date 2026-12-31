@@ -1065,3 +1065,6 @@ Depois: "não coloca vaso ali". O vaso da quina da Sala 9 (e o do canto perto da
 
 ## Negrito, itálico e sublinhado nos balões e mapas (31/12)
 `src/estilos.ts`: trechos `e: [de, até, estilo]` ao lado do texto (como o grifo `g`). Largura, quebra de linha, cursor e seleção levam o estilo em conta. No balão de esfera o campo mostra o texto puro; o estilo aparece no balão. Falta: celular só vê pelas fotos (ok); conferir no PC.
+
+## Pôster com fita e adesivos na estela e no afresco (31/12)
+Adesivos não apareciam na sala no afresco e na estela (faltava `colar`). Pôster novo: `poster-extincao.jpg/.glb` e `fita.png` em `public/galerias/salas/`. PENDENTE DO USUÁRIO: deixar o repositório privado (cartaz com direitos reservados).

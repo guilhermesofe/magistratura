@@ -587,3 +587,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Negrito, itálico e sublinhado (31/12, usuário: "PERMITIR COLOCAR NEGRITO E ITALICO NOS BALÕES E MAPAS" / "e sublinhado")
 - Vale em balão da parede, balão no ar, mapa mental e balão de esfera: botões N, I, S (ou Ctrl+B, Ctrl+I, Ctrl+U).
 - No trecho escolhido; sem trecho, no balão inteiro. Repetir tira. O estilo acompanha as palavras quando o texto muda.
+
+## Pôster na parede (31/12, usuário: "como se trata de um pôster, então aproveite a duct tape")
+- Pôster não tem moldura: vai preso nos quatro cantos por pedaços curtos de silver tape (textura do modelo que o usuário mandou; a banana não entra). É obra: número, adesivo, título, tela cheia.
+- Sala 9 do Tributário: "Resident Evil 3: A Extinção", no retângulo vermelho, entre o afresco e a estela (`POSTER` em `src/salaFenda.ts`).
+- ATENÇÃO: o cartaz tem direitos reservados e o repositório está público. O usuário pediu assim e disse que vai deixar o repositório privado.
+- Adesivo colado na tela cheia tem de aparecer na sala em TODA obra (usuário: "perceba que nao ta ficando a colagem"). Obra fora do laço dos quadros: `colar(...)` em `GaleriaPorDentro.tsx`.
