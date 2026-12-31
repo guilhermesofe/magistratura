@@ -11,13 +11,12 @@ const FAIXAS = [-9.7, -16.4, -22.9], FW = 0.95, FS = 0.09; // ardósia em pé na
 const PORTA = { z: -20.9, y: 0 };
 /** A Estela de Hammurabi (modelo de pmanuelian, CC-BY-NC-SA 4.0): de pé no fundo, à direita, de frente para a sala. (x, z): onde o usuário marcou, no chão, na frente da parede esquerda, ao lado da primeira faixa preta, virada para o centro da sala. `luz`: altura do foco. */
 /** O vaso que ficava ao lado da estela foi para a quina marcada pelo usuário (29/12): canto da parede esquerda com a da entrada. */
-export const VASO_DA_QUINA = { x: -6.9, z: -0.7 };
 /** A estela é uma obra: o número (fio da apostila) se prende nela como no quadro. */
 export const CHAVE_DA_ESTELA = "estela#hammurabi";
 export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6, base: 0.335 };
 /** O afresco de Rafael (Justiniano entrega as Pandectas a Triboniano), pintado direto na parede da esquerda, onde o usuário marcou (31/12): ao lado da estela. z: meio; y0: pé; l x h: tamanho (m); luz: altura do foco. É obra: aceita número e abre em tela cheia. */
 export const CHAVE_DO_AFRESCO = "afresco#justiniano";
-export const AFRESCO = { z: -2.73, y0: 0.5, l: 2.56, h: 3.4, luz: 7.6 };
+export const AFRESCO = { z: -3.1, y0: 0.5, l: 2.56, h: 3.4, luz: 7.6 };
 /** Reboco pintado: só 6 mm à frente do concreto (cobre os furos e as juntas), com a beirada irregular de massa. O grupo olha como o .glb da tela cheia (frente +z), para o número cair no mesmo lugar nos dois. */
 function pintarAfresco(g: THREE.Object3D, mats: object) {
   const { z, y0, l, h } = AFRESCO, p = new Pedreiro(), borda: [number, number][] = [], torto = (k: number) => 0.006 * (1 + Math.sin(k * 0.31)) + 0.003 * (1 + Math.sin(k * 1.13 + 2)) + 0.003 * (((Math.sin(k * 12.9898) * 43758.5453) % 1 + 1) % 1) /* massa passada à mão: ondula de leve */; let k = 0;

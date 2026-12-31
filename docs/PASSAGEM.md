@@ -1058,3 +1058,7 @@ Pedido: "coloque aqui este afresco, pintado diretamente na parede", "é do lado 
 
 ## Título da obra na estela e no afresco (31/12)
 As duas não entravam no laço que faz a plaquinha dos quadros. Agora usam `legendar`. O campo do título virou `textarea` que cresce; `linhasDoTitulo` respeita o Enter.
+
+## Afresco mais para o lado (31/12)
+"Colocar o afresco mais para o lado (limite indicado)": andou 37 cm para a direita (z −2,73 → −3,1), até a linha preta do usuário.
+Depois: "não coloca vaso ali". O vaso da quina da Sala 9 (e o do canto perto da estela) saiu.
