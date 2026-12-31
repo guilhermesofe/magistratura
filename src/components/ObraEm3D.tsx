@@ -86,7 +86,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
       if (!vivo) return;
       const { grupo, vazio, giro: giro0 } = pecasDaObra(g, obra);
       if (vazio) { setEstado("sem"); return; }
-      grupo.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = true; } });
+      grupo.traverse((m) => { const ms = m as THREE.Mesh; if (ms.isMesh) { ms.castShadow = true; ms.receiveShadow = !/\/relevo-/.test(galeria) /* no relevo a sombra calculada pontilha */; } });
       if (/\/(afresco|poster)-/.test(galeria)) grupo.traverse((m) => { const ms = m as THREE.Mesh, mapa = ms.isMesh ? (ms.material as THREE.MeshStandardMaterial).map : null; if (mapa?.image && !(ms.material as THREE.Material).transparent /* a fita fica como é */) ms.material = telaClara(mapa); }); // afresco e pôster: sem moldura, com a cor da própria imagem
       // QUADRO: moldura escolhida pela pintura e, em pé no chão, um CAVALETE (o topo do quadro encosta na trava de cima)
       const q = await vestirQuadro(grupo).catch(() => null);

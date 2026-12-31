@@ -642,3 +642,9 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Adesivos em qualquer lugar (usuário, 31/12)
 - Na sala, o botão **Adesivos** cola em parede, chão, banco, pedestal: onde se quiser. Os das obras continuam como eram.
+
+## Relevos de Neumagen, Sala 9 (usuário, 31/12)
+- Na parede do fundo, lado a lado, **como irmãs**: mesma medida, mesma pedra, mesmas pontas de folhagem, mesma prateleira e a mesma luz quente.
+- **Pagamento** = obrigação principal ("DINHEIRO"). Só as **moedas** são de ouro, cada uma redonda.
+- **Escola** = obrigação acessória ("FAZER OU NÃO FAZER"). Só os **pergaminhos e a mala** são pintados, na cor deles (não dourado). Madeira não precisa.
+- Um arco dourado volta da acessória para a principal: "se descumprida".

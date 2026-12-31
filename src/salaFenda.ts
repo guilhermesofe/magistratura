@@ -25,6 +25,31 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
   borda.forEach((a, i) => p.poly("afresco", [v([l / 2, h / 2]), v(a), v(borda[(i + 1) % borda.length])], [0, 0, 1], canto));
   const a = new THREE.Group(); a.name = "afresco"; a.position.set(-X + 0.006, y0, z); a.rotation.y = Math.PI / 2; p.montar(a, mats as Record<string, unknown>); g.add(a);
 }
+/** Os dois relevos de Neumagen, lado a lado na parede do fundo (usuário, 31/12): o pagamento simboliza a obrigação principal; a escola, a acessória (art. 113 do CTN). São obras: aceitam número e abrem em tela cheia. x: meio; y: meio da altura; larg x alt (m). */
+export const RELEVOS = [
+  { chave: "relevo#pagamento", obra: "pagamento", x: -1.5, larg: 2.6, alt: 0.91, titulo: "Obrigação principal - DINHEIRO\npagar dinheiro (tributo ou multa)" },
+  { chave: "relevo#escola", obra: "escola", x: 1.5, larg: 2.6, alt: 0.91, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
+] as const;
+export const RELEVO = { y: 2.15, z: -C + 0.004, luz: 7.6 };
+/** A volta do ciclo (usuário, 31/12: "uma setinha, meio que o ciclo voltando se descumprido... bem bonita"): um arco dourado que sai da acessória e desce na principal. Art. 113, § 3º: descumprida, a acessória vira principal quanto à multa. */
+export function arcoDaVolta(): THREE.Mesh {
+  const L = 1600, A = 520, c = document.createElement("canvas"); c.width = L; c.height = A; const x = c.getContext("2d")!;
+  const ini: [number, number] = [L - 150, A - 30], fim: [number, number] = [150, A - 30], c1: [number, number] = [L - 250, -90], c2: [number, number] = [250, -90];
+  const em = (t: number) => [0, 1].map((k) => (1 - t) ** 3 * ini[k] + 3 * (1 - t) ** 2 * t * c1[k] + 3 * (1 - t) * t * t * c2[k] + t ** 3 * fim[k]) as [number, number];
+  const ouro_ = x.createLinearGradient(0, 0, L, A); [[0, "#b98a2c"], [0.3, "#ffe9a3"], [0.55, "#d6a63c"], [0.8, "#fff0b8"], [1, "#b98a2c"]].forEach(([p, cor]) => ouro_.addColorStop(p as number, cor as string));
+  x.shadowColor = "rgba(30,18,4,0.65)"; x.shadowBlur = 14; x.shadowOffsetY = 7; x.fillStyle = ouro_;
+  // a fita começa fina na acessória e engrossa até a ponta, na principal
+  const lados: [number, number][][] = [[], []];
+  for (let i = 0; i <= 90; i++) { const t = (i / 90) * 0.955, p = em(t), q = em(t + 0.004), d = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, nx = -(q[1] - p[1]) / d, ny = (q[0] - p[0]) / d, g = 3 + 13 * t; lados[0].push([p[0] + nx * g, p[1] + ny * g]); lados[1].push([p[0] - nx * g, p[1] - ny * g]); }
+  x.beginPath(); [...lados[0], ...lados[1].reverse()].forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.fill();
+  const b0 = em(0.93), ponta = em(1), d = Math.hypot(ponta[0] - b0[0], ponta[1] - b0[1]), ux = (ponta[0] - b0[0]) / d, uy = (ponta[1] - b0[1]) / d;
+  x.beginPath(); x.moveTo(ponta[0] + ux * 22, ponta[1] + uy * 22); x.lineTo(ponta[0] - ux * 62 - uy * 42, ponta[1] - uy * 62 + ux * 42); x.quadraticCurveTo(ponta[0] - ux * 34, ponta[1] - uy * 34, ponta[0] - ux * 62 + uy * 42, ponta[1] - uy * 62 - ux * 42); x.closePath(); x.fill();
+  x.beginPath(); x.arc(ini[0], ini[1], 9, 0, 2 * Math.PI); x.fill();
+  x.textAlign = "center"; x.fillStyle = "#ffedb5"; x.font = 'italic 600 104px "Newsreader Variable", Georgia, serif'; x.fillText("se descumprida", L / 2, 262);
+  x.fillStyle = "#f3e7c8"; x.font = '500 52px "Newsreader Variable", Georgia, serif'; x.fillText("a multa vira obrigação principal · art. 113, § 3º", L / 2, 345);
+  const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, (3.4 * A) / L), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false })); m.name = "arco-da-volta"; m.position.set(0, RELEVO.y + 0.46 + (3.4 * A) / L / 2, RELEVO.z + 0.03); return m;
+}
 /** A cor da luz geral no canto das obras (afresco, pôster e estela); os focos das obras não mudam (usuário, 31/12). Âmbar, escolhida por ele entre as opções; 1, 1, 1 = a luz de antes. */
 export const LUZ_DO_ALTO = { value: new THREE.Vector3(1.6, 1.08, 0.36) };
 /** O outro lado (a parede da direita, a do mapa): laranja, na mesma extensão do canto das obras (usuário, 31/12). */
@@ -107,7 +132,7 @@ export const FENDA: SalaNova = {
     if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || perto(x, z, { x: 0, z: BL.z, w: 2 * BL.m, d: 2 * BL.m }) || perto(x, z, { x: ESTELA.x, z: ESTELA.z, w: ESTELA.w, d: ESTELA.d })) return null; return 0;
   },
   lugares: [
-    { x: X, z: -8, nx: -1 }, { x: -X, z: -6.4, nx: 1 }, { x: X, z: -12.7, nx: -1 }, { x: -X, z: -13.1, nx: 1 }, { x: 0, z: -C, nx: 0 }, { x: X, z: -3, nx: -1 }, { x: -X, z: -2.4, nx: 1 }, { x: X, z: -20.6, nx: -1 },
+    { x: X, z: -8, nx: -1 }, { x: -X, z: -6.4, nx: 1 }, { x: X, z: -12.7, nx: -1 }, { x: -X, z: -13.1, nx: 1 }, /* o meio do fundo é dos relevos */ { x: X, z: -3, nx: -1 }, { x: -X, z: -2.4, nx: 1 }, { x: X, z: -20.6, nx: -1 },
     { x: 4.9, z: -C, nx: 0 }, { x: -4.7, z: -C, nx: 0 }, { x: -4.4, z: 0, nx: 0 }, { x: 4.4, z: 0, nx: 0 },
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.nx ? l.x - Math.sign(l.x) * 3 : l.x, TETO, l.nx ? l.z : l.z ? l.z + 2.8 : -2.8] as V3, forca: 85, alcance: 13 })),
   construir(g, mats, op, expositores) {
