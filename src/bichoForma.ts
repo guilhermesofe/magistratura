@@ -1,7 +1,7 @@
 /** O arquivo .bicho: a malha leve de um animal com todos os quadros da animação (scripts/bichos.py e bichos.mjs) e o desenho dele. */
 import * as THREE from "three";
 import { arredonda } from "./arredonda";
-export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa" | "senta" | "leao" | "convite" | "esticado" | /** meio-levantado, só do cachorro */ "apoio" | "esfinge" | /** coça atrás da orelha */ "coca" | "delado" | "barriga" | "rosca" | /** de gato */ "lava" | "patinha" | "empe" | "salto" | "pao" | /** de gato: do pãozinho para sentado, esticando só as patas da frente */ "sentapao" | "arco" | /** de gato: andar subindo/descendo escada (garupa afunda / peito afunda) */ "sobe" | "desce";
+export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa" | /** salto de verdade do cachorro */ "pula" | "senta" | "leao" | "convite" | "esticado" | /** meio-levantado, só do cachorro */ "apoio" | "esfinge" | /** coça atrás da orelha */ "coca" | "delado" | "barriga" | "rosca" | /** de gato */ "lava" | "patinha" | "empe" | "salto" | "pao" | /** de gato: do pãozinho para sentado, esticando só as patas da frente */ "sentapao" | "arco" | /** de gato: andar subindo/descendo escada (garupa afunda / peito afunda) */ "sobe" | "desce";
 export type Forma = { geo: THREE.BufferGeometry; foto: THREE.Texture; quadros: THREE.DataTexture; trechos: Partial<Record<Trecho, [number, number]>> };
 const prontas = new Map<string, Promise<Forma>>();
 const baixar = async (nome: string): Promise<Forma> => {

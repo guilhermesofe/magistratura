@@ -612,7 +612,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - "deixar a porta do centro aberta para eu ir nesse jardim": na Sala 5 do Administrativo a porta do meio fica SEMPRE aberta e o jardim é caminhável. Objeto novo no jardim entra também em `livreNoJardim`, para ninguém atravessar.
 - "permitir que eu sente nos bancos das galerias, onde tiver bancos": clicar no banco senta; andar levanta. Banco novo, em qualquer sala, tem de entrar em `src/bancos.ts`.
 
-## Degrau alto, mais de 30 cm (usuário, 31/12: "verificar como que cachorros, gatos e lebres e dodos sobem degraus altos como este")
-- Labrador: para, põe as DUAS mãos em cima, inclina o tronco, agacha a garupa e empurra com as de trás quase juntas. Desce com as mãos primeiro.
-- Gato: agacha e sobe num salto só. Filhote: o degrau é da altura dele, então sobe e desce pulando. Lebre: um salto por degrau, focinho nunca dentro da pedra. Dodô: pulinho, pousa longe do espelho para o rabo não entrar.
-- Todos ficam de frente para o degrau antes. Sala nova com degrau alto: dar a altura real em `alto` (não a rampa de quem visita).
+## Degrau: pata ou salto (usuário, 31/12: "Faça um limite de degrau em que ele vai com a pata ou ele precisa saltar" / "O mesmo para gato")
+- Limite (altura do cotovelo): labrador 30 cm, gato 22 cm, filhote 22 cm (`salto` em `COMPANHEIRO`). Até aí sobe andando; acima, SALTA. Lebre e dodô sempre saltam.
+- Salto do labrador = clipe do próprio modelo (`hopping_water_fwd_01`, trecho `pula`, `scripts/labrador-salto.py`). NÃO inventar movimento de cachorro calculado: pernas esticadas "como borracha" foi reprovado. Primeiro procurar o clipe real no modelo.
+- Sala nova com degrau acima do limite: dar a altura real em `alto` (não a rampa de quem visita).
