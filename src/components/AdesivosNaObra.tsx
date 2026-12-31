@@ -8,7 +8,7 @@ import { PainelAdesivos } from "./PainelAdesivos";
 /** O que a cena 3D oferece: colar sob um ponto da tela, achar o adesivo sob ele e dizer onde um adesivo está na tela. */
 export interface CenaAdesivos { colar: (x: number, y: number, t: number | null, prop: number) => { p: P3; n: P3; t: number } | null; achar: (x: number, y: number) => string | null; meio: (id: string) => { x: number; y: number; prop: number } | null; tela: (id: string) => { x: number; y: number } | null }
 
-export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel }: { painel: boolean; setPainel: (v: boolean) => void; caixa: RefObject<HTMLDivElement>; cena: RefObject<CenaAdesivos | null>; lista: Adesivo[]; onMudar: (l: Adesivo[]) => void }) {
+export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel, lugar = "left-3", titulo = "Colar adesivos na obra", dica }: { /** onde fica o botão, o que ele diz e a dica do painel (na sala: em qualquer lugar) */ lugar?: string; titulo?: string; dica?: string; painel: boolean; setPainel: (v: boolean) => void; caixa: RefObject<HTMLDivElement>; cena: RefObject<CenaAdesivos | null>; lista: Adesivo[]; onMudar: (l: Adesivo[]) => void }) {
   const [sel, setSel] = useState<string | null>(null);
   const [mao, setMao] = useState<{ x: ItemAdesivo; id?: string; ini: [number, number]; solto: boolean } | null>(null); // adesivo na mão (seguindo o mouse); solto: pego com um clique
   const atual = useRef(lista); atual.current = lista;
@@ -70,9 +70,9 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel 
   const bot = "grid h-7 w-7 place-items-center rounded hover:bg-black/10";
   return (
     <>
-      <button onClick={(e) => { e.stopPropagation(); setPainel(!painel); }} aria-pressed={painel} title="Colar adesivos na obra"
-        className="absolute left-3 top-2 z-30 flex items-center gap-1.5 rounded bg-black/60 px-2.5 py-1.5 text-[13px] text-white/90 hover:text-white"><Sticker size={15} />Adesivos</button>
-      {painel && <PainelAdesivos onPegar={pegar} onFechar={() => setPainel(false)} />}
+      <button onClick={(e) => { e.stopPropagation(); setPainel(!painel); }} aria-pressed={painel} title={titulo} aria-label="Adesivos"
+        className={`absolute ${lugar} top-2 z-30 flex items-center gap-1.5 rounded bg-black/60 px-2.5 py-1.5 text-[13px] text-white/90 hover:text-white`}><Sticker size={15} />Adesivos</button>
+      {painel && <PainelAdesivos dica={dica} onPegar={pegar} onFechar={() => setPainel(false)} />}
       {sel && !mao && <div ref={barra} data-barra-adesivo className="absolute left-0 top-0 z-20 flex gap-0.5 rounded-md border border-[#b8975e] bg-[#fffbf3] p-0.5 text-[#2b2520] shadow-lg" style={{ visibility: "hidden" }} onPointerDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}>
         <button className={bot} title="Menor" onClick={() => tamanho(1 / 1.2)}><Minus size={15} /></button>
         <button className={bot} title="Maior" onClick={() => tamanho(1.2)}><Plus size={15} /></button>

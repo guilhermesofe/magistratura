@@ -21,7 +21,8 @@ import { Sons, somLigado, type Cena } from "../sons";
 import { adesivosDoMapa, comAlvo, comSeta, type Alvo, ESCALA_INICIAL, fontesDoMapa, ideiaEm, naAlca, noTexto, medirNaTela, setaEm, novoId, novaChave, novaPlaca, ehPlaca, novaIdeia, vazio, type Caixa, type MapaMental, type MapasPorSala } from "../mapaMental";
 import { acharParede, descartarSeta, figurasDoMapa, setaEntreMapas, setaPeloAr, frenteDe, PapelDoMapa, type Lugar } from "../mapaNaParede";
 import { CORES_DA_SETA, EditorDoMapa, type MaoDoMapa, type ParedeDoMapa } from "./EditorDoMapa";
-import { colarNaPeca, type Adesivo, type AdesivosPorObra } from "../adesivos";
+import { colarNaPeca, lugarDoAdesivo, type Adesivo, type AdesivosPorObra } from "../adesivos";
+import { AdesivosNaObra, type CenaAdesivos } from "./AdesivosNaObra";
 import { cartelaDoTitulo, descartarCartela } from "./TituloDaObra";
 import { lugarDoPoste, nomeDaObra, posteDaObra } from "../posteDaObra";
 import { telaClara, vestirQuadro } from "../molduras";
@@ -219,6 +220,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
   const cartelas = useRef(new Map<string, () => void>());
   const adesivosRef = useRef(adesivos); adesivosRef.current = adesivos;
   const colagens = useRef(new Map<string, () => void>());
+  // adesivos em qualquer lugar da sala onde se está (usuário, 31/12): parede, chão, banco, pedestal
+  const [salaAd, setSalaAd] = useState<string | null>(null), [colandoNaSala, setColandoNaSala] = useState(false), cenaDaSala = useRef<CenaAdesivos | null>(null);
   useEffect(() => { colagens.current.forEach((f) => f()); }, [adesivos]);
   useEffect(() => { cartelas.current.forEach((f) => f()); }, [titulos]);
   const entrarCb = useRef(onEntrarSala); entrarCb.current = onEntrarSala;
@@ -1391,9 +1394,19 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
       if (postos.length) modeloDeBanco(modelo).then((o) => { if (!vivo || feitos.get(g) !== meu) return; for (const q of postos) { const b = o.clone(); b.position.set(q.x, q.y, q.z); b.rotation.y = q.giro; g.add(b); meu.objs.push(b); } sombrear(); }).catch((e) => console.error("banco", e));
     };
     agendarBancos = () => { clearTimeout(esperaBancos); esperaBancos = window.setTimeout(() => { if (vivo && !sentado) for (const i of vivos.keys()) porBancos(i); }, 400); };
+    const naTela = (v: THREE.Vector3) => { const q = v.clone().project(cam), b = r.domElement.getBoundingClientRect(); return { x: b.left + (q.x * 0.5 + 0.5) * b.width, y: b.top + (-q.y * 0.5 + 0.5) * b.height, z: q.z }; };
+    const colados = () => { const sa = salas[aquiE]; return sa && { g: sa.g as THREE.Group, m: (sa.g.userData.adesivos ?? new Map()) as Map<string, THREE.Mesh> }; };
+    cenaDaSala.current = {
+      colar: (x, y, t, prop) => { const c = colados(); if (!c) return null; const k = t ?? (prop > 1.5 ? 0.22 : 0.35), l = lugarDoAdesivo(mirar(x, y), cam, c.g, k, prop); return l && { ...l, t: +k.toFixed(4) }; },
+      meio: (id) => { const m = colados()?.m.get(id); if (!m) return null; const p = naTela(m.getWorldPosition(new THREE.Vector3())); return { x: p.x, y: p.y, prop: (m.userData.prop as number) || 1 }; },
+      achar: (x, y) => { const c = colados(); if (!c?.m.size) return null; const q = new THREE.Raycaster(); q.setFromCamera(mirar(x, y), cam); const hs = q.intersectObjects([...c.m.values()].filter((m) => m.visible), false); if (!hs.length) return null; // a sala só é olhada se o mouse está mesmo num adesivo
+        const f = q.intersectObject(c.g, true).find((z) => (z.object as THREE.Mesh).isMesh && !z.object.userData.adesivo && z.object.visible); const h = hs.filter((z) => !f || f.distance >= z.distance - 0.03).sort((a, b) => b.object.renderOrder - a.object.renderOrder)[0]; return h ? (h.object.userData.adesivo as string) : null; },
+      tela: (id) => { const m = colados()?.m.get(id); if (!m) return null; const p = naTela(m.getWorldPosition(new THREE.Vector3()).addScaledVector(new THREE.Vector3(0, 1, 0).applyQuaternion(cam.quaternion), -m.getWorldScale(new THREE.Vector3()).y / 2)), b = r.domElement.getBoundingClientRect(); return p.z < 1 ? { x: p.x - b.left, y: p.y - b.top } : null; },
+    };
     const habitar = async (i: number) => { const sa = salas[i], { g, L, C, est, pe } = sa, propria = ehPropria(est), anda: Vivos["anda"][] = []; vivos.set(i, anda); lagosDe(est).forEach((l, k) => soltarPatos(i, l, k + 1));
       const materia = materiaDe(est), luz = luzDosBichos(materia, est), pl = ehForma(est) ? planta(est) : null;
       porBancos(i);
+      { const chave = `parede:${chaveDaSala(lista.current[i])}`, cola = () => { if (vivo) colarNaPeca(g, adesivosRef.current?.[chave] ?? []); }; colagens.current.set(chave, cola); cola(); }
       const aguas = civ ? aguasDaSala(est, L, C) : [], tanques = blocosDaAgua(aguas), bl = blocos.get(g) ?? [], semAgua = bl.filter((b) => !tanques.some((t) => t.every((q, k) => q === b[k])));
       const altura = (x: number, z: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, 0.3) : 0);
       const dentro = (x: number, z: number, m: number) => (ehPropria(est) ? pisoProprio(est, x, z, 0, m) !== null : pl ? dentroDaPlanta(pl, x, z, m) : Math.abs(x) < L / 2 - m && z < -m && z > -C + m) && !(sa.esc?.fundo && Math.abs(x) < ESCADA.W / 2 + m && z < -C + ESCADA.RUN + m) && !(sa.esc?.frente && Math.abs(x) < ESCADA.W / 2 + m && z > -ESCADA.RUN - m) && !(sa.tronco && Math.hypot(x - sa.tronco.x, z - sa.tronco.y) < (sa.canteiro ?? 0.5) + m) && !(est === "divisoria" && Math.abs(z + C / 2) < 0.3 + m && Math.abs(x) > DIV_VAO / 2 - m);
@@ -1808,7 +1821,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
         if (op <= 0) { e.parent?.remove(e); sumindo.splice(k, 1); }
       }
       const aqui = doAndar(({ g, L, C, est }) => { tmp.set(pos.x, 0, pos.z); g.worldToLocal(tmp); return g.visible && dentroDaLargura(est, L, tmp.x, 0.5) && tmp.z < 0.5 && tmp.z > -C - 0.5; });
-      if (aqui >= 0) { if (aquiE !== aqui || conta < 3) luzDoAmigo = luzDosBichos(materiaDe(salas[aqui].est), salas[aqui].est); aquiE = aqui; }
+      if (aqui >= 0) { if (aquiE !== aqui || conta < 3) luzDoAmigo = luzDosBichos(materiaDe(salas[aqui].est), salas[aqui].est); aquiE = aqui; setSalaAd(chaveDaSala(lista.current[aqui])); /* igual ao de antes, o React não redesenha */ }
       if (aqui >= 0 && aqui !== naSala) { // entrou de vez noutra sala (já no piso dela, fora da escada): a apostila ao lado troca junto
         const sa = salas[aqui]; tmp.set(pos.x, 0, pos.z); sa.g.worldToLocal(tmp);
         if (tmp.z < (sa.esc?.frente ? -ESCADA.RUN - 0.4 : -1.2) && tmp.z > -sa.C + (sa.esc?.fundo ? ESCADA.RUN + 0.4 : 1.2)) {
@@ -1918,6 +1931,8 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
           ))}
         </div>
       </div>
+      {onAdesivos && salaAd && !aberta && !mapaAberto && !marcando && !puxando && <AdesivosNaObra key={salaAd} caixa={caixa} cena={cenaDaSala} lista={adesivos?.[`parede:${salaAd}`] ?? []} onMudar={(l) => onAdesivos(`parede:${salaAd}`, l)} painel={colandoNaSala} setPainel={setColandoNaSala}
+        lugar="left-[322px]" titulo="Colar adesivos em qualquer lugar da sala" dica="Clique num adesivo e depois onde quiser: parede, chão, banco (ou arraste até lá)." />}
       {aberta && <div className="pointer-events-auto"><ObraTelaCheia galeria={aberta.galeria} obra={aberta.obra} texto={aberta.texto.includes("\n") ? aberta.texto : undefined /* só o nome: sem painel */} cor={aberta.cor}
         numeros={lista.current.flatMap((sa) => sa.obras).find((o) => o.chave === aberta.chave)?.numeros ?? numerosDasEsferas?.[aberta.chave] ?? aberta.numeros /* sempre os atuais */} chave={aberta.chave}
         adesivos={adesivos?.[aberta.chave]} onAdesivos={onAdesivos && ((l) => onAdesivos(aberta.chave, l))}

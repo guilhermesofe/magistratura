@@ -639,3 +639,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Parede das obras: âmbar forte. Parede do mapa: laranja avermelhado, bem distinto. As duas vão até o fundo, perto da segunda faixa escura.
 - **Sala ou área nova: escolher o banco que mais combina** com o estilo dela (usuário, 31/12: "coloque o que mais combina"), entre os de `ferramentas/galeria/modelos-guardados/moveis/LEIAME.md`; dentro e fora. Jardim clássico: ferro fundido e madeira (`bench (1)`, de Spark).
 - Banco encostado em balaustrada ou parede: **encosto nela**, assento para o lado livre (usuário, 31/12: no jardim estava "virado para o outro lado").
+
+## Adesivos em qualquer lugar (usuário, 31/12)
+- Na sala, o botão **Adesivos** cola em parede, chão, banco, pedestal: onde se quiser. Os das obras continuam como eram.

@@ -100,11 +100,12 @@ export function colarNaPeca(peca: THREE.Object3D, lista: Adesivo[], chave?: stri
 /** Põe um adesivo por cima (ou por baixo) de todos os outros da obra. */
 export const mudarCamada = (l: Adesivo[], id: string, frente: boolean) => { const a = l.filter((q) => q.id === id), r = l.filter((q) => q.id !== id); return frente ? [...r, ...a] : [...a, ...r]; };
 
+const seVe = (o: THREE.Object3D | null): boolean => !o || (o.visible && seVe(o.parent));
 /** Onde o adesivo cola: no ponto sob o mouse, deitado na superfície e para fora dela o bastante para não afundar. 9 raios, só ao soltar. */
 export function lugarDoAdesivo(ndc: THREE.Vector2, cam: THREE.Camera, peca: THREE.Object3D, t: number, prop = 1): { p: P3; n: P3 } | null {
   const ray = new THREE.Raycaster();
   const bate = (o?: THREE.Vector3) => { if (o) ray.set(cam.getWorldPosition(new THREE.Vector3()), o.clone().sub(cam.getWorldPosition(new THREE.Vector3())).normalize()); else ray.setFromCamera(ndc, cam);
-    const h = ray.intersectObject(peca, true).find((q) => !q.object.userData.adesivo); if (!h) return null;
+    const h = ray.intersectObject(peca, true).find((q) => (q.object as THREE.Mesh).isMesh && !q.object.userData.adesivo && seVe(q.object)); if (!h) return null; // só superfície que se vê: fio, linha e peça escondida não seguram adesivo
     const n = h.face ? h.face.normal.clone().applyNormalMatrix(new THREE.Matrix3().getNormalMatrix(h.object.matrixWorld)) : ray.ray.direction.clone().negate(); if (n.dot(ray.ray.direction) > 0) n.negate(); return { p: h.point.clone(), n }; };
   peca.updateMatrixWorld(true); const c = bate(); if (!c) return null;
   const olho = cam.getWorldPosition(new THREE.Vector3()).sub(c.p).normalize(), lx = new THREE.Vector3(1, 0, 0).applyQuaternion(cam.getWorldQuaternion(new THREE.Quaternion())), ly = new THREE.Vector3(0, 1, 0).applyQuaternion(cam.getWorldQuaternion(new THREE.Quaternion()));
