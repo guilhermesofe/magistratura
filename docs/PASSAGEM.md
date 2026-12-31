@@ -1081,3 +1081,4 @@ Ainda rápido (31/12): gato 1,4 passadas/s te seguindo (0,64 m/s), 1 passeando; 
 Pontinhos brancos das folhas (todas as salas): fundo do canvas preto. Jardim: sombras pintadas, verde sóbrio, forração, água clara, pátina na fonte, três bancos, mais dois vasos, ciprestes na sebe do lado. Tudo com o que já havia no repositório; texturas/modelos melhores pedidos ao usuário.
 Leões e estátua refeitos do original (9 mil -> 58 mil faces), lavanda e roseira finas perto do terraço. Pendente: hera e sebe em alta.
 31/12: hera, grama e pedrisco de verdade no jardim do Administrativo (`scripts/hera-densa.py`, `scripts/jardim-fotos.py`); ramo de hera dos jardins do Civil com a folha real. Cena: 2,03 milhões de triângulos.
+Flores do campo da grass_1 nos canteiros (`scripts/campo-florido.py`). LEMBRETE: tornar o repositório PRIVADO (grass_1.glb não pode ser redistribuída).
