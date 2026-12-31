@@ -49,6 +49,8 @@ Guardados para depois: pavão (royal_peafowl, Arif, CC-BY), esquilo, cisne, águ
 
 ## Jardins (27/12)
 
-Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Hera e folhas secas: feitas com a folha de rose_bush_-_detailed.glb, CC-BY 4.0. Casca (bark_brown_02) e rocha (mossy_rock): Poly Haven, CC0. Rochas e pedrinhas em 3D dos jardins (boulder_01, rock_07, rock_09, stone_01, namaqualand boulders, rocks e stones): Poly Haven, CC0.
+Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Folhas secas: feitas com a folha de rose_bush_-_detailed.glb, CC-BY 4.0. Casca (bark_brown_02) e rocha (mossy_rock): Poly Haven, CC0. Rochas e pedrinhas em 3D dos jardins (boulder_01, rock_07, rock_09, stone_01, namaqualand boulders, rocks e stones): Poly Haven, CC0.
 
 31/12, versões finas tiradas dos mesmos originais: `leao-fino` (laying_lion.glb), `gauleses-fino` (32296_mnpa_ludovisi_gauls.glb), `roseira-fina` (rose_bush.glb). `lavanda-fina`: lavenderplant3dmodel.glb, MeanElephant9598, CC-BY.
+
+31/12, hera e grama enviadas pelo usuário: `hera.webp`, `hera-moita` e o ramo de hera de `civil/jardim.webp` (Realistic HD Green ivy bushy 2/10, PlantCatalog, CC-BY 4.0); `relva.webp` e `relva` (Grass, Cosmic_dust, CC-BY 4.0); `pedrisco.webp` (dry_river_pebbles, Poly Haven, CC0); `roseira-cha` (rose_bush.glb, RosticOstafi, CC-BY). Guardadas sem uso: hera 5/10 (PlantCatalog, CC-BY) e realistics_grass_06 (Digital screen official, CC-BY). `grass_1` (Georgeous) é SKETCHFAB Standard: não entra no repositório público.

@@ -1,5 +1,5 @@
 """Folha de desenhos do jardim (public/galerias/salas/civil/jardim.webp) e terra (terra.jpg), com o que o usuário já mandou:
-casca com musgo e rocha com líquen (Poly Haven, CC0), hera feita com a folha da roseira (rose_bush_-_detailed, CC-BY), folhas secas do bordo (japanese_maple, CC-BY)
+casca com musgo e rocha com líquen (Poly Haven, CC0), hera com a folha da hera 3D do usuário (PlantCatalog, CC-BY), folhas secas do bordo (japanese_maple, CC-BY)
 e o chão de folhas e gravetos (chaos-molhados, CC-BY). Só troca o canto da casca e as beiradas vazias do canto da samambaia. Rodar: python3 -I scripts/jardim-atlas.py"""
 import io, json, math, os, random, struct
 import numpy as np
@@ -18,11 +18,12 @@ r = np.asarray(Image.open(P + "mossy_rock-cor.webp").convert("RGB").resize((1024
 sobra = Image.new("RGBA", (296, 1024))
 # hera: um ramo pendente, folhas alternadas menores para a ponta
 folha = foto("rose_bush_-_detailed.glb", "Material.006").rotate(-90, expand=True)  # cabo em cima
-h = sobra.copy(); eixo = lambda t: 148 + 34 * math.sin(t * 7.5) * (0.4 + t)
+h = sobra.copy(); IVY = [foto("ferramentas/galeria/plantas/realistic_hd_green_ivy_bushy_210.glb", k=k) for k in (2, 4, 5)]  # a folha da hera de verdade (PlantCatalog, CC-BY)
+eixo = lambda t: 148 + 34 * math.sin(t * 7.5) * (0.4 + t)
 for y in range(0, 985): r = 4 - 2.4 * y / 985; x = eixo(y / 1000); h.paste((74, 62, 38, 255), (int(x - r), y, int(x + r) + 1, y + 1))
 for i in range(38):
-    t = 0.01 + i / 39.5; s = int((112 - 58 * t) * random.uniform(0.82, 1.12)); lado = 1 if i % 2 else -1; l = random.uniform(0.7, 1.1); f = folha.resize((int(s * 0.86), s)); q = np.asarray(f, float).copy(); q[..., :3] = np.clip(q[..., :3] * np.array([1.05, 0.92, 0.8]) * l * 1.35, 0, 255)
-    f = Image.fromarray(q.astype("uint8")); W = Image.new("RGBA", (s * 3, s * 3)); W.paste(f, (int(s * 1.5 - f.width / 2), int(s * 1.5))); W = W.rotate(lado * random.uniform(28, 74), Image.BICUBIC); x, y = eixo(t), t * 1000; L = Image.new("RGBA", h.size); L.paste(W, (int(x - s * 1.5), int(y - s * 1.5))); h = Image.alpha_composite(h, L)
+    t = 0.01 + i / 39.5; s = int((112 - 58 * t) * random.uniform(0.82, 1.12)); lado = 1 if i % 2 else -1; l = random.uniform(0.7, 1.1); s = int(s * 0.82); f = IVY[i % 3].resize((s, s), Image.LANCZOS); q = np.asarray(f, float).copy(); q[..., :3] = np.clip(q[..., :3] * np.array([1.0, 0.98, 0.85]) * l * 1.12 * np.linspace(0.62, 1.12, s)[:, None, None], 0, 255)
+    f = Image.fromarray(q.astype("uint8")); W = Image.new("RGBA", (s * 3, s * 3)); W.paste(f, (int(s * 1.5 - f.width / 2), int(s * 1.5))); W = W.rotate(lado * random.uniform(28, 74), Image.BICUBIC); x, y = eixo(t), t * 1000; L = Image.new("RGBA", h.size); L.paste(W, (int(x - s * 1.5), int(y - s * 1.5))); so = Image.new('RGBA', L.size, (14, 22, 6, 0)); so.putalpha(L.getchannel('A').filter(ImageFilter.GaussianBlur(5)).point(lambda v: v * 0.6)); so = Image.composite(so, Image.new('RGBA', L.size), h.getchannel('A')); h = Image.alpha_composite(Image.alpha_composite(h, so), L)
 A.paste(h, (728, 1024))
 # folhas secas: quatro, uma por casa de 256 px
 b = foto("japanese_maple.glb", "Material_0"); b = b.crop((int(b.width * 0.47), int(b.height * 0.5), b.width, b.height)); m = np.asarray(b); r = m.astype(int); so = (m[..., 3] > 120) & (r[..., 0] > 150); ls, n = label(so); cx = sorted(((o, k + 1) for k, o in enumerate(find_objects(ls))), key=lambda e: -(ls[e[0]] == e[1]).sum())
