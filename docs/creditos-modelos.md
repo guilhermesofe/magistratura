@@ -23,6 +23,7 @@ Modelos enviados pelo usuário, convertidos em `public/galerias/salas/bichos/` p
 | cipreste-italiano | proprio__cipreste-italiano.glb (enviado pelo usuário) | não informado no arquivo | não informada: conferir |
 | carvalho, cedro | petiolate_oak_tree.glb, cedar_tree.glb | Georgeous | CC-BY |
 | arvore-platano, -faia, -nogueira, -betula, -pinheiro | gravel_rally_tree_pack_27_trees_3_seasons.glb | deni_spa | CC-BY 4.0 |
+| hera-cortina, -cipo, -de-parede, -moita-pequena | ferramentas/galeria/modelos-guardados/ | Daniel Gryningstjerna; august_and_the_sun; arca_done; PlantCatalog | CC-BY 4.0 |
 | bananeira, costela, samambaia-larga | tropical_plants_pack_m02p.glb | MozzarellaARC | CC-BY |
 | capim-alto, folhagem-clara, folhagem-azul, palmeirinha | date_palm_and_vegetation.glb | borsh_and | CC-BY |
 | flor-lilas (e suas cores) | butterfly_and_flower.glb | Erina eka syaharani | CC-BY |

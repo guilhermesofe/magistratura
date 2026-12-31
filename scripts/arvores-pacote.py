@@ -2,7 +2,7 @@
 Cada uma vira um atlas: à esquerda a folha, à direita a casca já repetida (no arquivo ela se repete no tronco).
 python3 -I scripts/arvores-pacote.py PACOTE.glb PASTA   depois: node scripts/bichos.mjs PASTA/arvore-NOME 9000"""
 import json, struct, sys, io, numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 arq, pasta = sys.argv[1:3]; QUAIS = {'arvore-platano': 'Plane', 'arvore-faia': 'Beech', 'arvore-nogueira': 'Walnut', 'arvore-betula': 'Birch', 'arvore-pinheiro': 'Tall black pine'}
 b = open(arq, 'rb').read(); n = struct.unpack('<I', b[12:16])[0]; j = json.loads(b[20:20 + n]); N = j['nodes']; B = 28 + n
 def acc(i):
@@ -36,7 +36,8 @@ for nome, ps in partes.items():
             faixa = faixa.resize((S, S), Image.LANCZOS); faixa.putalpha(255); atlas.paste(faixa, (S, 0)); uv = (uv - u0) / K; uv[:, 0] = 0.5 + uv[:, 0] / 2
         else:
             from scipy.ndimage import distance_transform_edt
-            a = np.asarray(im.resize((S, S), Image.LANCZOS)).copy(); ix = distance_transform_edt(a[..., 3] < 128, return_distances=False, return_indices=True); a[..., :3] = a[ix[0], ix[1], :3]; atlas.paste(Image.fromarray(a, 'RGBA'), (0, 0)); uv = uv.copy(); uv[:, 0] /= 2
+            a = np.asarray(im.resize((S, S), Image.LANCZOS)).copy(); ix = distance_transform_edt(a[..., 3] < 128, return_distances=False, return_indices=True); a[..., :3] = a[ix[0], ix[1], :3]; im2 = Image.fromarray(a, 'RGBA'); im2.putalpha(im2.getchannel('A').filter(ImageFilter.MaxFilter(5 if nome == 'arvore-pinheiro' else 3))) # folha fina some de longe e vira tracinho (serrilhado): engrossa o recorte
+            atlas.paste(im2, (0, 0)); uv = uv.copy(); uv[:, 0] /= 2
         I.append(acc(p['indices']).astype(int).reshape(-1, 3) + base); V.append(P); U.append(uv); base += len(P)
     V = np.concatenate(V); U = np.concatenate(U); I = np.concatenate(I); y0 = V[:, 1].min(); H = V[:, 1].max() - y0; tronco = V[V[:, 1] < y0 + 0.05 * H]; V = (V - [tronco[:, 0].mean(), y0, tronco[:, 2].mean()]) / H
     V.astype('f4').tofile(f'{pasta}/{nome}.pos'); U.astype('f4').tofile(f'{pasta}/{nome}.uv'); I.astype('u4').tofile(f'{pasta}/{nome}.tri'); atlas.save(f'{pasta}/{nome}.webp', quality=86, exact=True); json.dump({'n': len(V), 'trechos': {'pousa': [0, 1]}}, open(f'{pasta}/{nome}.json', 'w')); print(nome, len(V), len(I), 'larg', np.ptp(V[:, 0]).round(2), 'alt real', H.round(1))

@@ -1,7 +1,7 @@
 // DIREITO ADMINISTRATIVO: as 8 salas de nogueira dos renders do usuário (22/12), na ordem da tabela dele (Sala 02 a Sala 09).
 // Eixo da sala: entra em z = 0 e segue para -z; saída na parede esquerda, no fundo. Vão de parede = 2,8 m entre pilastras.
 import * as THREE from "three";
-import { BANCOS_DO_JARDIM, eixoDoJardim, livreNoJardim, jardimClassico, SAIDA_DO_TERRACO } from "./jardimClassico";
+import { BANCOS_DO_JARDIM, eixoDoJardim, livreNoJardim, jardimClassico, SAIDA_DO_TERRACO, herasNaFachada } from "./jardimClassico";
 import { tetoDeCaixas, type Desenho, type Ret } from "./tetosDeMadeira";
 import { caixinha, Marcenaria, paredeCurva, paredeReta, pisoEm, redonda, tetoEm, type Luz, type Mapa, type NomeMaterial, type V3 } from "./malhaDeMadeira";
 
@@ -485,7 +485,7 @@ function jardim(g: THREE.Group, mats: MateriaisNogueira, L: number, C: number, n
   const bl: V3[] = []; for (const s of [1, -1]) for (let k = 0; s > 0 ? k <= 33 : meio - SAIDA_DO_TERRACO - k * 0.28 > zb1; k++) { const z = meio + s * (SAIDA_DO_TERRACO + k * 0.28); if (k % 11 === 0) m.bloco(P, z - 0.17, z + 0.17, xb - 0.18, xb + 0.18, 0, 1.02, { mat: "pedra", tom: 1.18 }); else bl.push([xb, Y + 0.12, z]); }
   fachada(m, x0 - 0.01, C, nz);
   for (const k of m.baldes.keys()) g.add(new THREE.Mesh(m.geometria(k)!, k === "pedra" ? mats.pedraClara : mats[k])); const bs = new THREE.Group(); balaustres(bs, { ...mats, madeira: mats.pedraClara } as MateriaisNogueira, bl, 0.68, 1.5); g.add(bs);
-  const pronto = jardimClassico(g, x0, C, mats.pedraClara);
+  const pronto = Promise.all([jardimClassico(g, x0, C, mats.pedraClara), herasNaFachada(g, x0 - 0.01, B, nz, meio, (Math.ceil((C + 13) / B)) * B)]);
   // sol pelas janelas: a mancha de cada vidraça, inclinada, somada ao piso
   const cv = document.createElement("canvas"); cv.width = 256; cv.height = 512; const c = cv.getContext("2d")!; c.filter = "blur(3px)"; c.fillStyle = "rgba(255,206,136,0.3)"; c.beginPath(); c.moveTo(24, 500); c.lineTo(24, 160); c.arc(128, 160, 104, Math.PI, 0); c.lineTo(232, 500); c.closePath(); c.fill(); c.globalCompositeOperation = "destination-out"; c.fillStyle = "rgba(0,0,0,0.85)"; c.fillRect(120, 20, 16, 490); for (const x of [72, 180]) c.fillRect(x, 160, 5, 350); for (let y = 160; y < 500; y += 68) c.fillRect(20, y, 220, y === 160 ? 14 : 5);
   const map = new THREE.CanvasTexture(cv); map.colorSpace = THREE.SRGBColorSpace; const pos: number[] = [], uv: number[] = [], w = 0.93, alc = 3.4, desl = -1.9;
