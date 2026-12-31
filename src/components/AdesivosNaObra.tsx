@@ -6,7 +6,7 @@ import type { P3 } from "../contorno";
 import { PainelAdesivos } from "./PainelAdesivos";
 
 /** O que a cena 3D oferece: colar sob um ponto da tela, achar o adesivo sob ele e dizer onde um adesivo está na tela. */
-export interface CenaAdesivos { colar: (x: number, y: number, t: number | null, prop: number) => { p: P3; n: P3; t: number } | null; achar: (x: number, y: number) => string | null; meio: (id: string) => { x: number; y: number; prop: number } | null; tela: (id: string) => { x: number; y: number } | null }
+export interface CenaAdesivos { colar: (x: number, y: number, t: number | null, prop: number, /** figurinha do usuário: nasce maior, para ler */ minha?: boolean) => { p: P3; n: P3; t: number } | null; achar: (x: number, y: number) => string | null; meio: (id: string) => { x: number; y: number; prop: number } | null; tela: (id: string) => { x: number; y: number } | null }
 
 export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel, lugar = "left-3", titulo = "Colar adesivos na obra", dica }: { /** onde fica o botão, o que ele diz e a dica do painel (na sala: em qualquer lugar) */ lugar?: string; titulo?: string; dica?: string; painel: boolean; setPainel: (v: boolean) => void; caixa: RefObject<HTMLDivElement>; cena: RefObject<CenaAdesivos | null>; lista: Adesivo[]; onMudar: (l: Adesivo[]) => void }) {
   const [sel, setSel] = useState<string | null>(null);
@@ -39,7 +39,7 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel,
       if (mao.id) { setMao(null); if (!andou) return; } // só um clique no adesivo colado: fica selecionado
       else if (!andou && !mao.solto) { setMao({ ...mao, solto: true }); return; } // clicou na figura: ela fica na mão até o próximo clique
       else if (noPainel) { setMao(null); return; }
-      const velho = atual.current.find((a) => a.id === mao.id), r = cena.current?.colar(e.clientX, e.clientY, velho?.t ?? null, propDoAdesivo(mao.x));
+      const velho = atual.current.find((a) => a.id === mao.id), r = cena.current?.colar(e.clientX, e.clientY, velho?.t ?? null, propDoAdesivo(mao.x), !!mao.x.u);
       if (!r) { if (!mao.id) setMao({ ...mao, solto: true }); return; } // fora da obra: continua na mão (ou volta para onde estava)
       if (velho) mudar(mudarCamada(atual.current.map((a) => (a.id === velho.id ? { ...a, ...r } : a)), velho.id, true)); // o que se move fica por cima
       else { const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`; mudar([...atual.current, { id, s: mao.x.i, ...r, g: 0 }]); setSel(id); setMao(null); }
@@ -66,7 +66,7 @@ export function AdesivosNaObra({ caixa, cena, lista, onMudar, painel, setPainel,
   }, [sel, caixa, cena]);
   const ajusta = (f: (a: Adesivo) => Partial<Adesivo>) => mudar(atual.current.map((a) => (a.id === sel ? { ...a, ...f(a) } : a)));
   // maior: confere de novo a superfície em volta, para a figura não entrar na moldura nem na peça
-  const tamanho = (f: number) => ajusta((a) => { const t = Math.min(3, Math.max(0.02, a.t * f)), m = f > 1 ? cena.current?.meio(a.id) : null, r = m && cena.current?.colar(m.x, m.y, t, m.prop); return r ? { ...r, t } : { t }; });
+  const tamanho = (f: number) => ajusta((a) => { const t = Math.min(5, Math.max(0.02, a.t * f)), m = f > 1 ? cena.current?.meio(a.id) : null, r = m && cena.current?.colar(m.x, m.y, t, m.prop); return r ? { ...r, t } : { t }; });
   const bot = "grid h-7 w-7 place-items-center rounded hover:bg-black/10";
   return (
     <>

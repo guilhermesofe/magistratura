@@ -21,7 +21,8 @@ async function guardarMeu(x: ItemAdesivo) { await salvarPreferencia(PREFIXO_MEU 
 /** Some da coleção; onde já estiver colada, continua. */
 export const tirarMeu = (x: ItemAdesivo) => guardarMeu({ ...x, fora: 1 });
 export const nomeDoArquivo = (n: string) => n.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").trim() || "Minha figurinha";
-const LADO = 512; // toda figurinha importada vira um quadrado deste tamanho (px): nítido de perto e leve
+const LADO = 512, LADO_MAX = 1600; // a figurinha vira um quadrado: do tamanho dela, entre estes dois (px). Quadro com texto precisa dos pontos (usuário, 31/12: "nao da pra ler")
+export const ladoDaFigurinha = (w: number, h: number) => Math.min(LADO_MAX, Math.max(LADO, Math.round(Math.max(w, h))));
 /** Tamanho padrão: o desenho inteiro, centralizado, encostando nas bordas do quadrado (imagem pequena cresce, grande diminui; nunca estica nem corta). */
 export function encaixe(w: number, h: number, lado = LADO) { const k = lado / Math.max(w, h), lw = w * k, lh = h * k; return { x: (lado - lw) / 2, y: (lado - lh) / 2, w: lw, h: lh }; }
 /** Parte da imagem que tem desenho (sem as sobras transparentes em volta); null: imagem toda transparente. */
@@ -36,9 +37,9 @@ export async function importarAdesivo(f: File): Promise<ItemAdesivo> {
   try {
     const img = new Image(); img.src = url; await img.decode();
     const nw = img.naturalWidth || LADO, nh = img.naturalHeight || LADO, tela = (w: number, h: number) => { const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w)); c.height = Math.max(1, Math.round(h)); const x = c.getContext("2d", { willReadFrequently: true })!; x.imageSmoothingQuality = "high"; return [c, x] as const; };
-    const k0 = Math.min(1, 1600 / Math.max(nw, nh)), [a, ax] = tela(nw * k0, nh * k0); ax.drawImage(img, 0, 0, a.width, a.height);
+    const k0 = Math.min(1, LADO_MAX / Math.max(nw, nh)), [a, ax] = tela(nw * k0, nh * k0); ax.drawImage(img, 0, 0, a.width, a.height);
     const r = recorteUtil(ax.getImageData(0, 0, a.width, a.height).data, a.width, a.height); if (!r) throw new Error("imagem vazia");
-    const q = encaixe(r.w, r.h), [c, cx] = tela(LADO, LADO); cx.drawImage(a, r.x, r.y, r.w, r.h, q.x, q.y, q.w, q.h);
+    const lado = ladoDaFigurinha(r.w, r.h), q = encaixe(r.w, r.h, lado), [c, cx] = tela(lado, lado); cx.drawImage(a, r.x, r.y, r.w, r.h, q.x, q.y, q.w, q.h);
     const x: ItemAdesivo = { i: `meu-${Date.now().toString(36)}-${(ordem++).toString(36).padStart(3, "0")}`, n: nomeDoArquivo(f.name), k: "minha figurinha", c: MINHAS, b: "", w: c.width, h: c.height, u: c.toDataURL("image/webp", 0.92) };
     await guardarMeu(x); return x;
   } finally { URL.revokeObjectURL(url); }
@@ -65,7 +66,7 @@ function textura(s: string) {
   if (!texturas.has(s)) texturas.set(s, (async () => {
     const x = (await bancoDeAdesivos()).find((q) => q.i === s); if (!x) throw new Error(`adesivo desconhecido: ${s}`);
     const img = new Image(); img.src = figura(x, 224); await img.decode();
-    const e = x.u ? 2 : 1 /* a foto do usuário não é desenho: pede mais pontos */, iw = (224 * e * (x.w ?? 32)) / (x.h ?? 32), ih = 224 * e, m = 16 * e, c = document.createElement("canvas"), b = document.createElement("canvas"); c.width = b.width = iw + 2 * m; c.height = b.height = ih + 2 * m;
+    const e = x.u ? Math.max(2, (x.h ?? LADO) / 224) : 1 /* a figura do usuário não é desenho: vai com todos os pontos que tem */, iw = (224 * e * (x.w ?? 32)) / (x.h ?? 32), ih = 224 * e, m = 16 * e, c = document.createElement("canvas"), b = document.createElement("canvas"); c.width = b.width = iw + 2 * m; c.height = b.height = ih + 2 * m;
     const bx = b.getContext("2d")!; bx.drawImage(img, m, m, iw, ih); bx.globalCompositeOperation = "source-in"; bx.fillStyle = "#fff"; bx.fillRect(0, 0, b.width, b.height);
     const cx = c.getContext("2d")!; for (let k = 0; k < 24; k++) cx.drawImage(b, 10 * e * Math.cos((k / 12) * Math.PI), 10 * e * Math.sin((k / 12) * Math.PI)); cx.drawImage(img, m, m, iw, ih);
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;

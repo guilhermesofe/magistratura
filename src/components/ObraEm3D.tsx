@@ -149,7 +149,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
     const alturaPeca = () => new THREE.Box3().setFromObject(obraGrupo!).getSize(new THREE.Vector3());
     const naTela = (x: number, y: number) => { const b = r.domElement.getBoundingClientRect(); return new THREE.Vector2(((x - b.left) / b.width) * 2 - 1, -((y - b.top) / b.height) * 2 + 1); };
     cenaAd.current = {
-      colar: (x, y, t, prop) => { if (!obraGrupo) return null; let k = t; if (k === null) { const m = alturaPeca(); k = (prop > 1.5 ? 0.09 : 0.14) * Math.min(m.y, Math.max(m.x, m.z)); } const l = lugarDoAdesivo(naTela(x, y), cam, obraGrupo, k, prop); return l && { ...l, t: +k.toFixed(4) }; },
+      colar: (x, y, t, prop, minha) => { if (!obraGrupo) return null; let k = t; if (k === null) { const m = alturaPeca(); k = (minha ? 0.45 : prop > 1.5 ? 0.09 : 0.14) * Math.min(m.y, Math.max(m.x, m.z)); } const l = lugarDoAdesivo(naTela(x, y), cam, obraGrupo, k, prop); return l && { ...l, t: +k.toFixed(4) }; },
       meio: (id) => { const m = (obraGrupo?.userData.adesivos as Map<string, THREE.Mesh> | undefined)?.get(id); if (!m) return null; const c = m.getWorldPosition(new THREE.Vector3()).project(cam), b = r.domElement.getBoundingClientRect();
         return { x: b.left + (c.x * 0.5 + 0.5) * b.width, y: b.top + (-c.y * 0.5 + 0.5) * b.height, prop: (m.userData.prop as number) || 1 }; },
       achar: (x, y) => { if (!obraGrupo) return null; const q = new THREE.Raycaster(); q.setFromCamera(naTela(x, y), cam); // só vale se nada da peça estiver na frente
