@@ -1046,3 +1046,6 @@ Pedidos: mãos de tamanhos diferentes, uma pata atravessando a outra, pulso dobr
 
 ## Estela de Hammurabi na base de mármore preto (31/12)
 Pedido: base de mármore preto e a estela com 2,25 m. A pedra já media 2,25 m (conferido no app); ganhou a base `baseDaEstela` (33 cm) e subiu sobre ela. Os números presos na pedra sobem junto.
+
+## Lebre virando (31/12)
+Pedido: "o coelho na hora de virar está pulando sem sair no lugar". Era um pulo de tamanho zero, com o desenho inteiro do salto. Agora, em virada grande (mais de 0,7 rad) ou sem caminho, ela gira no chão sobre as patas de trás com a frente um pouco erguida (`pivo`/`roda` em `companheiro.ts`), em passos de até 1,1 rad, e depois pula. Teste em `companheiro.test.ts`.
