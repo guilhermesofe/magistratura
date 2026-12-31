@@ -583,3 +583,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Sala 9 do Tributário sem vaso na quina da entrada (31/12, usuário: "nao coloca vaso ali")
 - Nenhum vaso perto da estela e do afresco. Não recolocar (substitui o pedido anterior de vaso na quina).
+
+## Negrito, itálico e sublinhado (31/12, usuário: "PERMITIR COLOCAR NEGRITO E ITALICO NOS BALÕES E MAPAS" / "e sublinhado")
+- Vale em balão da parede, balão no ar, mapa mental e balão de esfera: botões N, I, S (ou Ctrl+B, Ctrl+I, Ctrl+U).
+- No trecho escolhido; sem trecho, no balão inteiro. Repetir tira. O estilo acompanha as palavras quando o texto muda.

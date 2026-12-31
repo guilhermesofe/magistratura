@@ -1062,3 +1062,6 @@ As duas não entravam no laço que faz a plaquinha dos quadros. Agora usam `lege
 ## Afresco mais para o lado (31/12)
 "Colocar o afresco mais para o lado (limite indicado)": andou 37 cm para a direita (z −2,73 → −3,1), até a linha preta do usuário.
 Depois: "não coloca vaso ali". O vaso da quina da Sala 9 (e o do canto perto da estela) saiu.
+
+## Negrito, itálico e sublinhado nos balões e mapas (31/12)
+`src/estilos.ts`: trechos `e: [de, até, estilo]` ao lado do texto (como o grifo `g`). Largura, quebra de linha, cursor e seleção levam o estilo em conta. No balão de esfera o campo mostra o texto puro; o estilo aparece no balão. Falta: celular só vê pelas fotos (ok); conferir no PC.

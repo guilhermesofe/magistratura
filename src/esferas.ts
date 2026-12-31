@@ -1,5 +1,6 @@
 // ESFERAS DOS CONCEITOS (26/12, imagem do usuário em docs/imagens-tributario/esferas.jpg): um conceito que não ganha obra própria fica dentro de uma esfera
 // de vidro SEMPRE TRANSPARENTE, com um anel de ouro em volta, flutuando perto da obra. Quais e onde: public/galerias/esferas.json. Prazo = ampulheta; sentido objetivo = motor (modelos dele); sentido subjetivo = homem e alma; interpretação = lupa sobre o livro; sentido material = camadas de ouro em volta do núcleo (o conteúdo), antes bolinhas de matéria que se juntam; sentido formal = vaso que se reconstrói; sentido lato = esfera armilar, tudo girando; sentido estrito = funil de que sai uma só esfera; planos da existência, validade e eficácia = escada de três degraus.
+import { escrever, larguraCom, type Estilo } from "./estilos";
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
@@ -13,7 +14,7 @@ export const SIMBOLOS = ["ampulheta", "motor", "alma", "interpretacao", "materia
 export interface Esfera { simbolo: (typeof SIMBOLOS)[number]; titulo: string; /** palavras penduradas embaixo */ itens?: string[];
   /** balões presos à esfera, um de cada lado; p: a textura ou a cor (placaDoBalao.ts) */ baloes?: BalaoDaEsfera[];
   /** para a direita (+) ou a esquerda (−) do meio da obra, de quem olha; altura do meio; raio; distância da parede (m) */ d: number; y: number; r: number; fora?: number }
-export interface BalaoDaEsfera { t: string; p: string }
+export interface BalaoDaEsfera { t: string; p: string; /** negrito, itálico e sublinhado (estilos.ts) */ e?: Estilo[] }
 let lista: Promise<Record<string, Esfera[]>> | null = null;
 export const lerEsferas = () => (lista ??= fetch("/galerias/esferas.json").then((r) => r.json() as Promise<Record<string, Esfera[]>>).catch(() => { lista = null; return {} as Record<string, Esfera[]>; }));
 
@@ -567,12 +568,14 @@ function etiqueta(texto: string, alt: number) {
   return { m, larg: c.width * k, alt: c.height * k, varias: ls.length > 1 };
 }
 /** Balão preso à esfera: a mesma placa dos balões da parede (textura e entalhe). alt: altura da letra (m). */
-function balao({ t, p }: BalaoDaEsfera, alt: number) {
+function balao({ t, p, e }: BalaoDaEsfera, alt: number) {
   const px = 44, fonte = `600 ${px}px "Newsreader Variable", Georgia, serif`, c = document.createElement("canvas"), x = c.getContext("2d")!, linhas: string[] = []; x.font = fonte;
-  for (const par of (t.trim() || "…").split("\n")) { let l = ""; for (const q of par.split(/\s+/)) { const n = l ? `${l} ${q}` : q; if (l && x.measureText(n).width > 430) { linhas.push(l); l = q; } else l = n; } linhas.push(l); }
-  const w = Math.ceil(Math.max(120, ...linhas.map((l) => x.measureText(l).width)) + 92), h = Math.ceil(linhas.length * px * 1.22 + 62); c.width = w + 12; c.height = h + 12;
+  const inicios: number[] = [], texto = t.trim() ? t : "…"; let comeco = 0; // inicios: a letra do texto em que cada linha começa (o negrito e cia. seguem as letras)
+  const mede = (q: string, o: number) => larguraCom(q, o, e, fonte, (s, f) => { x.font = f; return x.measureText(s).width; }), por = (l: string, o: number) => { if (l.trim()) { linhas.push(l.trim()); inicios.push(o + l.length - l.trimStart().length); } };
+  for (const par of texto.split("\n")) { let l = "", o = comeco; comeco += par.length + 1; for (const q of par.split(" ")) { const n = l ? `${l} ${q}` : q; if (l && mede(n, o) > 430) { por(l, o); o += l.length + 1; l = q; } else l = n; } por(l, o); }
+  const w = Math.ceil(Math.max(120, ...linhas.map((l, i) => mede(l, inicios[i]))) + 92), h = Math.ceil(linhas.length * px * 1.22 + 62); c.width = w + 12; c.height = h + 12;
   placa(x, { x: c.width / 2, y: c.height / 2, w, h }, p, 13, (q, f) => { q.beginPath(); q.roundRect(6 - f, 6 - f, w + 2 * f, h + 2 * f, Math.max(4, 26 + f)); });
-  x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = METAIS[p]?.letra ?? "#fff"; linhas.forEach((l, i) => x.fillText(l, c.width / 2, c.height / 2 + (i - (linhas.length - 1) / 2) * px * 1.22 + px * 0.04));
+  x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle"; x.fillStyle = METAIS[p]?.letra ?? "#fff"; linhas.forEach((l, i) => escrever(x, l, inicios[i], e, c.width / 2, c.height / 2 + (i - (linhas.length - 1) / 2) * px * 1.22 + px * 0.04, px));
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const k = alt / px, m = peca(new THREE.PlaneGeometry(c.width * k, c.height * k), new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false }), 5);
   return { m, larg: c.width * k, alt: c.height * k };
 }
@@ -581,7 +584,7 @@ const clarao = () => { if (luz) return luz; const c = document.createElement("ca
 
 /** Monta uma esfera com o meio em (0, e.y, 0) do chão. anda(t, olho): flutua devagar, balança o anel, vira a etiqueta para quem olha. */
 export async function fazerEsfera(e: Esfera, semente: number) {
-  await document.fonts.load('600 40px "Instrument Sans Variable"').catch(() => {});
+  await Promise.all(['600 40px "Instrument Sans Variable"', ...["600", "800", "italic 600", "italic 800"].map((f) => `${f} 40px "Newsreader Variable"`)].map((f) => document.fonts.load(f))).catch(() => {});
   const g = new THREE.Group(), corpo = new THREE.Group(), R = e.r; g.name = "esfera-conceito"; corpo.position.y = e.y; g.add(corpo);
   let mexe: ((t: number) => void) | null = null, dentro: THREE.Group;
   const animado = ({ ampulheta, motor, alma, interpretacao, materia, vaso, armilar, funil, existencia: () => plano(0), validade: () => plano(1), eficacia: () => plano(2), dama, extunc: () => efeitos(0), exnunc: () => efeitos(1), modulacao: () => efeitos(null), discricionario, vinculado: () => discricionario(true), abstrato, concreto, geral, individual, cogente, dispositiva } as Partial<Record<Esfera["simbolo"], () => Animado | Promise<Animado>>>)[e.simbolo];

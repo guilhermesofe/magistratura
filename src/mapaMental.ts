@@ -1,7 +1,8 @@
 // Mapa mental: a árvore de ideias, o arranjo automático e o desenho (o mesmo desenho serve ao editor e à parede). Sem 3D aqui.
 import { aparar, rotaDaSeta, tamanhoDoFio, type Bloco, type Limite, type Ponto } from "./rotaDaSeta";
 import { METAIS, placa, texturasDasPlacas } from "./placaDoBalao";
-export interface No { id: string; t: string; f: No[]; /** cor do ramo */ cor?: string; /** só na placa (balão individual): "ouro", "prata", "bronze" ou uma cor */ p?: string; /** na ideia de fora: 1, é placa; 0, é mapa (sem nada: placa se não tiver ramo) */ u?: 0 | 1; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** só a largura e só a altura, por cima do tamanho (sem nada: 1). A letra não estica: o texto se arruma no novo formato */ kw?: number; kh?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
+import { acompanhar, escrever, estilizar, fonteCom, larguraCom, type Estilo } from "./estilos";
+export interface No { id: string; t: string; f: No[]; /** negrito, itálico e sublinhado (estilos.ts) */ e?: Estilo[]; /** cor do ramo */ cor?: string; /** só na placa (balão individual): "ouro", "prata", "bronze" ou uma cor */ p?: string; /** na ideia de fora: 1, é placa; 0, é mapa (sem nada: placa se não tiver ramo) */ u?: 0 | 1; /** adesivo */ s?: string; /** empurrão dado pelo usuário (o ramo inteiro vai junto) */ dx?: number; dy?: number; /** lado em que fica (sem nada: à direita do centro, ou o mesmo lado da ideia de fora) */ l?: Lado; /** balão (sem nada: caixa) */ b?: Balao; /** tamanho desta ideia: balão, letra e adesivo juntos (sem nada: 1) */ k?: number; /** só a largura e só a altura, por cima do tamanho (sem nada: 1). A letra não estica: o texto se arruma no novo formato */ kw?: number; kh?: number; /** as ideias de dentro ficam abraçadas por um colchete (sem nada: linhas curvas) */ c?: 1; /** marca-texto: trechos grifados (em ordem, sem se cruzar) */ g?: Grifo[]; /** só na chave solta: para onde ela abre e o comprimento */ v?: Abre; a?: number }
 /** d: { · e: } · b: abre para baixo · c: abre para cima */
 export type Abre = "d" | "e" | "b" | "c";
 /** Balão individual, solto na parede: tem textura, entalhe na borda e cor à escolha. O mapa (e a chave) não. */
@@ -71,12 +72,13 @@ export const arrumado = (r: No): No => { // tudo volta ao lugar automático; o r
 const comGrifos = ({ g: _g, ...n }: No, g: Grifo[]): No => { const l: Grifo[] = []; for (const q of g.filter(([a, b]) => b > a).sort((x, y) => x[0] - y[0])) { const u = l[l.length - 1]; if (u && u[1] === q[0] && u[2] === q[2]) u[1] = q[1]; else l.push([...q]); } return l.length ? { ...n, g: l } : n; };
 /** Grifa o trecho com a cor (null: apaga o grifo dele); o resto continua como estava. */
 export const grifar = (n: No, a: number, b: number, cor: number | null): No => comGrifos(n, [...(n.g ?? []).flatMap(([x, y, c]): Grifo[] => [[x, Math.min(y, a), c], [Math.max(x, b), y, c]]), ...(cor === null ? [] : [[a, Math.min(b, n.t.length), cor] as Grifo])]);
-/** Troca o texto; cada grifo acompanha as suas palavras. */
+/** Troca o texto; o grifo e o estilo acompanham as suas palavras. */
 export function comTexto(n: No, t: string): No {
-  if (!n.g) return { ...n, t }; const v = n.t; let i = 0; while (i < v.length && i < t.length && v[i] === t[i]) i++; let f = 0; while (f < v.length - i && f < t.length - i && v[v.length - 1 - f] === t[t.length - 1 - f]) f++;
-  const fim = v.length - f, d = t.length - v.length; // mudou de i até fim
-  return comGrifos({ ...n, t }, n.g.map(([a, b, c]) => [a < i ? a : a >= fim ? a + d : fim + d, b <= i ? b : b >= fim ? b + d : i, c]));
+  const { e: _e, ...r } = n, e = n.e && acompanhar(n.t, t, n.e), novo: No = { ...r, t, ...(e?.length ? { e } : {}) };
+  return n.g ? comGrifos(novo, acompanhar(n.t, t, n.g)) : novo;
 }
+/** Negrito, itálico ou sublinhado no trecho (a = b: na ideia inteira); repetir tira. */
+export function comEstilo(n: No, a: number, b: number, s: number): No { const { e: _e, ...r } = n, e = estilizar(n.t, n.e, a, b, s); return e.length ? { ...r, e } : r; }
 /** A palavra em volta da letra i. */
 export function palavraEm(t: string, i: number): [number, number] { let a = i, b = i; while (a > 0 && !/\s/.test(t[a - 1])) a--; while (b < t.length && !/\s/.test(t[b])) b++; return [a, b]; }
 /** Liga duas ideias; repetir a mesma seta tira. */
@@ -115,8 +117,9 @@ export const vazio = (r: No) => r.b !== "chave" && !r.t.trim() && !r.s && !r.f.l
 export type Medir = (texto: string, fonte: string) => number;
 export interface Caixa { no: No; pai: Caixa | null; nivel: number; cor: string; lado: Lado; x: number; y: number; w: number; h: number; linhas: string[]; tam: number; /** tamanho da letra (igual ao da ideia; menor quando o balão ficou baixo ou estreito demais para ela) */ kl?: number; larg: number; /** centro do texto, a partir do centro da caixa */ tx: number; fig: number; /** parte da largura e da altura que não estica (entalhe, borda da nuvem) */ fixo?: [number, number] }
 export const fonteDe = (nivel: number, k = 1) => `${nivel === 0 ? 600 : nivel === 1 ? 600 : 550} ${+((nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * k).toFixed(2)}px ${FONTE}`;
-const quebrar = (t: string, max: number, mede: (s: string) => number) => t.split("\n").flatMap((p) => { const l: string[] = []; let a = "";
-  for (const w of p.split(" ")) { const b = a ? `${a} ${w}` : w; if (a && mede(b) > max) { l.push(a); a = w; } else a = b; } return [...l, a]; });
+/** mede(linha, o): o = letra do texto em que a linha começa (cada quebra gasta uma letra). */
+const quebrar = (t: string, max: number, mede: (s: string, o: number) => number) => { let comeco = 0; return t.split("\n").flatMap((p) => { const l: string[] = []; let a = "", o = comeco; comeco += p.length + 1;
+  for (const w of p.split(" ")) { const b = a ? `${a} ${w}` : w; if (a && mede(b, o) > max) { l.push(a); o += a.length + 1; a = w; } else a = b; } return [...l, a]; }); };
 /** Posição de cada ideia: centro no meio, ramos para os quatro lados, cada ramo com o seu espaço (nada se encosta). */
 interface Espaco { /** quanto o ramo inteiro ocupa a partir do meio da ideia */ e: number; d: number; c: number; b: number; /** tem ramo para cima ou para baixo? */ v: boolean; /** onde vai cada ideia de dentro */ lugar: Map<Caixa, [number, number]> }
 export function arranjar(raiz: No, medir: Medir): Caixa[] {
@@ -125,7 +128,7 @@ export function arranjar(raiz: No, medir: Medir): Caixa[] {
   const fazer = (no: No, pai: Caixa | null, nivel: number, cor: string, lado: Lado): Caixa => {
     const k = no.k ?? 1, { kw = 1, kh = 1 } = no, [px, py] = (nivel === 0 ? [22, 14] : nivel === 1 ? [14, 8] : [11, 6]).map((v) => v * k);
     /** O texto e o adesivo com a letra do tamanho kl, quebrando as linhas em max. */
-    const miolo = (kl: number | undefined, max: number) => { const tam = (nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * (kl ?? 1), mede = (q: string) => medir(q, fonteDe(nivel, kl)), linhas = no.t ? quebrar(no.t, max, mede) : [], larg = linhas.length ? Math.max(...linhas.map(mede)) : no.s ? 0 : tam * 3;
+    const miolo = (kl: number | undefined, max: number) => { const tam = (nivel === 0 ? 26 : nivel === 1 ? 19 : 16) * (kl ?? 1), mede = (q: string, o: number) => larguraCom(q, o, no.e, fonteDe(nivel, kl), medir), linhas = no.t ? quebrar(no.t, max, mede) : [], larg = linhas.length ? Math.max(...linhas.map((l, i) => mede(l, linhas.slice(0, i).reduce((s, q) => s + q.length + 1, 0)))) : no.s ? 0 : tam * 3;
       const fig = no.s ? (linhas.length ? tam * 2 : tam * 3) : 0, vao = fig && larg ? 8 * (kl ?? 1) : 0; return { kl, tam, linhas, larg, fig, vao, w: larg + fig + vao, h: Math.max(fig, Math.max(1, linhas.length) * tam * LINHA) }; };
     let q = miolo(no.k, (nivel === 0 ? 300 : 230) * k), w = q.w + 2 * px, h = q.h + 2 * py;
     if (kw !== 1 || kh !== 1) { // largura e altura escolhidas: o texto se arruma em novas linhas; a letra só diminui se não couber
@@ -220,8 +223,8 @@ const inicioDaLinha = (c: Caixa, i: number) => c.linhas.slice(0, i).reduce((s, l
 const topoDaLinha = (c: Caixa, i: number) => c.y + (i - Math.max(1, c.linhas.length) / 2) * c.tam * LINHA;
 /** Letra do texto mais perto do ponto clicado. */
 export function letraEm(c: Caixa, x: number, y: number, medir: Medir) {
-  if (!c.linhas.length) return 0; const f = fonteDe(c.nivel, c.kl ?? c.no.k), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], e = c.x + c.tx - medir(l, f) / 2;
-  let melhor = 0; for (let k = 1; k <= l.length; k++) if (Math.abs(e + medir(l.slice(0, k), f) - x) < Math.abs(e + medir(l.slice(0, melhor), f) - x)) melhor = k; return inicioDaLinha(c, i) + melhor;
+  if (!c.linhas.length) return 0; const f = fonteDe(c.nivel, c.kl ?? c.no.k), i = Math.min(c.linhas.length - 1, Math.max(0, Math.floor((y - topoDaLinha(c, 0)) / (c.tam * LINHA)))), l = c.linhas[i], o = inicioDaLinha(c, i), mede = (s: string) => larguraCom(s, o, c.no.e, f, medir), e = c.x + c.tx - mede(l) / 2;
+  let melhor = 0; for (let k = 1; k <= l.length; k++) if (Math.abs(e + mede(l.slice(0, k)) - x) < Math.abs(e + mede(l.slice(0, melhor)) - x)) melhor = k; return o + melhor;
 }
 /** O ponto está em cima das letras? (no balão escolhido, puxar aí seleciona o texto; na borda, move o balão) */
 export const noTexto = (c: Caixa, x: number, y: number, medir: Medir) => !!c.no.t && marcasDoTexto(c, 0, c.no.t.length, medir).some((q) => { const f = Math.min(c.tam * 0.6, Math.max(0, (c.w - q.w) / 4)); return x > q.x - f && x < q.x + q.w + f && y >= q.y && y <= q.y + q.h; });
@@ -229,7 +232,7 @@ export const noTexto = (c: Caixa, x: number, y: number, medir: Medir) => !!c.no.
 export function marcasDoTexto(c: Caixa, a: number, b: number, medir: Medir) {
   const f = fonteDe(c.nivel, c.kl ?? c.no.k), h = c.tam * LINHA; if (!c.linhas.length) return [{ x: c.x + c.tx, y: topoDaLinha(c, 0), w: 0, h }];
   const r: { x: number; y: number; w: number; h: number }[] = [];
-  c.linhas.forEach((l, i) => { const o = inicioDaLinha(c, i), e = c.x + c.tx - medir(l, f) / 2, p = Math.max(a, o), q = Math.min(b, o + l.length); if (p > q || (a !== b && p === q) || (a === b && r.length)) return; const x = e + medir(l.slice(0, p - o), f); r.push({ x, y: topoDaLinha(c, i), w: e + medir(l.slice(0, q - o), f) - x, h }); }); return r;
+  c.linhas.forEach((l, i) => { const o = inicioDaLinha(c, i), mede = (s: string) => larguraCom(s, o, c.no.e, f, medir), e = c.x + c.tx - mede(l) / 2, p = Math.max(a, o), q = Math.min(b, o + l.length); if (p > q || (a !== b && p === q) || (a === b && r.length)) return; const x = e + mede(l.slice(0, p - o)); r.push({ x, y: topoDaLinha(c, i), w: e + mede(l.slice(0, q - o)) - x, h }); }); return r;
 }
 
 // ——— desenho ———
@@ -282,7 +285,7 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
     cx.font = fonteDe(c.nivel, c.kl ?? c.no.k); cx.fillStyle = cor;
     if (f && !c.linhas.length && !c.no.s) { cx.globalAlpha = 0.45; cx.fillText(c.nivel ? "Ideia" : "Tema", c.x, c.y + 1); cx.globalAlpha = 1; }
     if (f) { const a = alcaDe(c); cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, Math.PI * 2); cx.fillStyle = "#fffdf8"; cx.fill(); cx.strokeStyle = "#b8975e"; cx.lineWidth = 3; cx.stroke(); cx.fillStyle = cor; }
-    if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA, texto = () => c.linhas.forEach((l, i) => cx.fillText(l, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1));
+    if (f?.cursor && f.a === f.b) for (const q of marcasDoTexto(c, f.a, f.b, medirNaTela)) cx.fillRect(q.x - 1, q.y + 1, 2, q.h - 2); const a = c.tam * LINHA, texto = () => c.linhas.forEach((l, i) => escrever(cx, l, inicioDaLinha(c, i), c.no.e, c.x + c.tx, c.y + (i - (c.linhas.length - 1) / 2) * a + 1, c.tam));
     if (soPlaca(c) && c.no.b !== "livre") { const d = c.tam * 0.05, luz = METAIS[c.no.p ?? ""]?.luz; cx.save(); cx.translate(0, d); cx.fillStyle = luz || "rgba(0,0,0,0.45)"; texto(); cx.restore(); } // letra gravada na placa
     texto();
     if (c.no.g && c.linhas.length) for (const [de, ate, k] of c.no.g) for (const q of marcasDoTexto(c, de, ate, medirNaTela)) { // grifo: fundo da cor e a letra escura por cima (lê bem até no balão colorido)
@@ -296,5 +299,5 @@ export function desenhar(cx: CanvasRenderingContext2D, cs: Caixa[], figuras: Map
 }
 let regua: CanvasRenderingContext2D | null = null;
 export const medirNaTela: Medir = (t, f) => { regua ??= document.createElement("canvas").getContext("2d")!; if (regua.font !== f) regua.font = f; return regua.measureText(t).width; };
-export const fontesDoMapa = () => Promise.all([...[0, 1, 2].map((n) => document.fonts.load(fonteDe(n))), texturasDasPlacas()]).catch(() => {});
+export const fontesDoMapa = () => Promise.all([...[0, 1, 2].flatMap((n) => [0, 1, 2].map((s) => document.fonts.load(fonteCom(fonteDe(n), s)))), texturasDasPlacas()]).catch(() => {});
 export const adesivosDoMapa = (r: No): string[] => [...new Set([...(r.s ? [r.s] : []), ...r.f.flatMap(adesivosDoMapa)])];

@@ -2,8 +2,9 @@
 import { perguntar } from "../perguntar";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MutableRefObject } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp, Eraser, Highlighter, Network, Brackets, Spline, AArrowDown, AArrowUp, Check, MessageCircle, MoveUpRight, ListTree, Minus, Move, Plus, Sticker, Trash2, Undo2, Wand2, X } from "lucide-react";
-import { chaveEsticada, ehPlaca, comAlvo, setasDe, type Alvo, type Abre, acharNo, adesivosDoMapa, arrumado, comFilho, arranjar, comSeta, comTamanho, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, CORES_GRIFO, grifar, comCores, comTexto, palavraEm, ladosCertos, podeSair, type Lado, letraEm, medirNaTela, mudarNo, novaIdeia, puxado, comLugar, semMexer, TAMANHOS, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
+import { chaveEsticada, ehPlaca, comAlvo, setasDe, type Alvo, type Abre, acharNo, adesivosDoMapa, arrumado, comFilho, arranjar, comSeta, comTamanho, contornoDoBalao, CORES_RAMO, fonteDe, fontesDoMapa, CORES_GRIFO, grifar, comCores, comTexto, palavraEm, comEstilo, ladosCertos, podeSair, type Lado, letraEm, medirNaTela, mudarNo, novaIdeia, puxado, comLugar, semMexer, TAMANHOS, paiDe, semNo, type Caixa, type Balao, type Foco, type MapaMental, type No, type Seta } from "../mapaMental";
 import { METAIS } from "../placaDoBalao";
+import { BOTOES_DE_ESTILO, estiloDaTecla, temEstilo } from "../estilos";
 import { figurasDoMapa } from "../mapaNaParede";
 import { PainelAdesivos } from "./PainelAdesivos";
 
@@ -65,6 +66,8 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
   const [grifo, setGrifo] = useState<{ cor: number | null } | null>(null), [cores, setCores] = useState(false), passando = useRef<{ c: Caixa; x: number; y: number; i: number; a: number; b: number } | null>(null);
   const pegarCor = (cor: number | null) => { if (ponta.a !== ponta.b && !grifo) { mudar(mudarNo(m.raiz, no.id, (n) => grifar(n, ponta.a, ponta.b, cor))); const e = campo.current; e?.setSelectionRange(ponta.b, ponta.b); lerPonta(); setCores(false); } else setGrifo(grifo && grifo.cor === cor ? null : { cor }); };
   const largarGrifo = () => { setGrifo(null); setCores(false); };
+  // negrito, itálico e sublinhado: no trecho escolhido ou, sem trecho, na ideia inteira
+  const estilo = (s: number) => mudar(mudarNo(m.raiz, no.id, (n) => comEstilo(n, ponta.a, ponta.b, s)));
   const placa = ehPlaca(m.raiz), chave = m.raiz.b === "chave", apagarChave = () => { salvo.current = atual.current; onApagar(); };
   const apagar = () => { if (chave && !setaSel) return apagarChave(); if (setaSel) { mudarSetas(setas.filter((s) => s.id !== setaSel)); setSetaSel(null); return; } const p = paiDe(m.raiz, sel); if (!p) return; const i = p.f.findIndex((f) => f.id === sel); mudar(semMexer(m.raiz, semNo(m.raiz, sel), medirNaTela) /* as outras não saem do lugar */, "", (p.f[i - 1] ?? p.f[i + 1] ?? p).id); };
   const fechar = () => { gravar(); onFechar(); };
@@ -109,6 +112,7 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
       <textarea ref={campo} readOnly={chave} value={no.t} spellCheck={false} aria-label="Texto da ideia" tabIndex={-1} onFocus={lerPonta} onBlur={lerPonta} onSelect={lerPonta}
         onChange={(e) => { if (!grifo) setCores(false); mudar(mudarNo(m.raiz, no.id, (n) => comTexto(n, e.target.value)), `texto:${no.id}`); }}
         onKeyDown={(e) => { e.stopPropagation(); if (e.nativeEvent.isComposing) return;
+          const s = (e.ctrlKey || e.metaKey) && !e.altKey ? estiloDaTecla(e.key) : undefined; if (s) { e.preventDefault(); if (!chave && !setaSel) estilo(s); return; }
           if (chave && !setaSel) { if (e.key === "Delete" || e.key === "Backspace") { e.preventDefault(); apagarChave(); } else if (e.key === "Tab" || e.key === "Enter") e.preventDefault(); return; }
           if (placa && !setaSel && e.key === "Tab") { e.preventDefault(); return; } if (placa && !setaSel && e.key === "Enter") return; // na placa, Enter pula de linha
           if (setaSel && (e.key === "Tab" || e.key === "Enter")) { e.preventDefault(); setSetaSel(null); return; } // com a seta escolhida, só larga a seta
@@ -127,6 +131,8 @@ export function EditorDoMapa({ sala, mapa, setaInicial, parede, mao, onSalvar, o
         {!chave && <>
         <div className="relative"><button className={bot} onClick={() => { setBaloes(!baloes); setLigando(false); largarGrifo(); }} aria-pressed={baloes} title="Formato do balão"><MessageCircle size={15} />Balão</button>
           {baloes && <div className="absolute left-0 top-full z-10 mt-2 grid w-[212px] grid-cols-3 gap-1 rounded-lg border border-black/10 bg-[#fffbf3] p-1.5 shadow-lg">{BALOES.map(([b, nome]) => <button key={nome} onClick={() => { mudar(mudarNo(m.raiz, no.id, ({ b: _b, ...n }) => (b ? { ...n, b } : n))); setBaloes(false); }} className={`flex flex-col items-center rounded px-1 py-1 text-[11px] hover:bg-black/8 ${no.b === b ? "bg-black/8 font-semibold" : ""}`}><Miniatura b={b} />{nome}</button>)}</div>}</div>
+        {BOTOES_DE_ESTILO.map(([s, letra, nome, tecla]) => <button key={s} className={`${bot} min-w-[26px] justify-center font-display text-[15px] ${s === 1 ? "font-extrabold" : s === 2 ? "italic" : "underline"} ${!setaSel && temEstilo(no.t, no.e, ponta.a, ponta.b, s) ? "bg-black/12" : ""}`}
+          disabled={!!setaSel || !no.t} aria-pressed={temEstilo(no.t, no.e, ponta.a, ponta.b, s)} aria-label={nome} title={`${nome} (Ctrl+${tecla.toUpperCase()}): no trecho escolhido ou no balão inteiro`} onClick={() => estilo(s)}>{letra}</button>)}
         <div className={`flex items-center rounded ${cores ? "bg-black/5" : ""}`}><button className={`${bot} ${grifo ? "bg-black/10" : ""}`} disabled={!!setaSel} aria-pressed={cores} onClick={() => { if (cores) largarGrifo(); else { setCores(true); setBaloes(false); setLigando(false); } }} title="Marca-texto: grifar palavras dentro do balão"><Highlighter size={15} />Grifar</button>
           {cores && <div className="flex items-center gap-1.5 px-1.5">{CORES_GRIFO.map(([nome, cor], i) => <button key={nome} onClick={() => pegarCor(i)} aria-pressed={grifo?.cor === i} title={`Grifar de ${nome.toLowerCase()}`} aria-label={`Grifar de ${nome.toLowerCase()}`} className={`h-5 w-5 rounded-full border border-black/15 ${grifo?.cor === i ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`} style={{ background: cor }} />)}
             <button onClick={() => pegarCor(null)} aria-pressed={!!grifo && grifo.cor === null} title="Apagar o grifo" aria-label="Apagar o grifo" className={`grid h-6 w-6 place-items-center rounded-full hover:bg-black/8 ${grifo && grifo.cor === null ? "ring-2 ring-[#2b2520] ring-offset-1" : ""}`}><Eraser size={15} /></button></div>}</div>
