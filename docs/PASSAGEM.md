@@ -1043,3 +1043,6 @@ Pedidos: mãos de tamanhos diferentes, uma pata atravessando a outra, pulso dobr
 - **Curvas:** `src/arredonda.ts` divide as arestas compridas do gato ao carregar (3.580 → menos de 8.192 pontos); o arquivo não cresce. A cor de dentro da orelha é pintada no shader.
 - **Medido:** raio-x no banco (com borboleta forçada embaixo) e na vitrine: 0 dentro; escada: 0 patas dentro do degrau.
 - **Próximos (pedidos do usuário):** base da estela de Hamurábi em mármore preto, estela com 2,25 m; lebre virando pula sem sair do lugar.
+
+## Estela de Hammurabi na base de mármore preto (31/12)
+Pedido: base de mármore preto e a estela com 2,25 m. A pedra já media 2,25 m (conferido no app); ganhou a base `baseDaEstela` (33 cm) e subiu sobre ela. Os números presos na pedra sobem junto.

@@ -1,6 +1,7 @@
 // DIREITO TRIBUTÁRIO: Sala 9 · A Fenda da Incidência (docs/imagens-tributario/sala-9.jpg): a lei em cima, o fato embaixo; onde se encontram, passa a luz.
 // Um bloco de concreto desce do teto sobre um bloco de ardósia. Entre os dois sobra uma fenda, e o sol de um rasgo no travertino atravessa por ela.
 import * as THREE from "three";
+import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { Pedreiro, type V3 } from "./pedreiro";
 import { chaoPlano, LUZ_COMUM, n3 as f, noVao, paredeDaEntrada, perto, SOMBRA_DE_CAIXA, teto, trecho, VAO, vaoDaPorta, type Expositor, type SalaNova } from "./salaModelo";
 
@@ -13,7 +14,18 @@ const PORTA = { z: -20.9, y: 0 };
 export const VASO_DA_QUINA = { x: -6.9, z: -0.7 };
 /** A estela é uma obra: o número (fio da apostila) se prende nela como no quadro. */
 export const CHAVE_DA_ESTELA = "estela#hammurabi";
-export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6 };
+export const ESTELA = { x: -6.75, z: -7.2, alto: 2.25, w: 0.9, d: 1.1, luz: 7.6, base: 0.335 };
+/** A base de mármore preto polido (usuário, 30/12: "de marmore preto lindo"): rodapé, corpo e tampo com aba, na medida do pé da peça + folga. Em metros, apoiada em y = 0, com ESTELA.base de altura. */
+export function baseDaEstela(largo: number, fundo: number, marmore: THREE.Texture) {
+  const g = new THREE.Group(), mt = new THREE.MeshStandardMaterial({ map: marmore, roughness: 0.14, metalness: 0.08, envMapIntensity: 1.1 }); marmore.wrapS = marmore.wrapT = THREE.RepeatWrapping; marmore.colorSpace = THREE.SRGBColorSpace; marmore.anisotropy = 8;
+  let y = 0;
+  for (const [alto, aba] of [[0.07, 0.085], [0.22, 0.06], [0.045, 0.085]] as const) {
+    const geo = new RoundedBoxGeometry(largo + 2 * aba, alto, fundo + 2 * aba, 2, 0.008), P = geo.getAttribute("position"), N = geo.getAttribute("normal"), uv = geo.getAttribute("uv");
+    for (let i = 0; i < P.count; i++) { const nx = Math.abs(N.getX(i)), ny = Math.abs(N.getY(i)), nz = Math.abs(N.getZ(i)); uv.setXY(i, ((nx > ny && nx > nz ? P.getZ(i) : P.getX(i)) + 0.37 * y) / 0.9, ((ny >= nx && ny >= nz ? P.getZ(i) : P.getY(i) + y) + y) / 0.9); } // o veio na mesma escala em todas as faces, sem esticar
+    const m = new THREE.Mesh(geo, mt); m.position.y = y + alto / 2; m.castShadow = m.receiveShadow = true; g.add(m); y += alto;
+  }
+  return g;
+}
 const RASGO = { m: 0.6, y0: 0.9, y1: 4.7, fundo: 0.75 }, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
 const PEDESTAIS: Expositor[] = [{ x: -2.3, z: -4.75, w: 2, d: 1.3, h: 0.42 }, { x: 2.75, z: -5.9, w: 2.05, d: 1.3, h: 0.42 }, { x: 4.2, z: -19.6, w: 1.5, d: 1.2, h: 0.42 }];
 
