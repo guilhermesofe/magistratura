@@ -31,9 +31,9 @@ class Sombras {
 async function bancos(g: THREE.Group, lugares: V3[]) {
   const m = (await new GLTFLoader().loadAsync("/galerias/salas/bancos/ferro.glb")).scene;
   m.traverse((o) => { const q = o as THREE.Mesh; o.raycast = () => {}; if (!q.isMesh) return; const v = q.material as THREE.MeshStandardMaterial, n = q.geometry.getAttribute("normal"), c = new Float32Array(n.count * 3), d = new THREE.Vector3();
-    for (let k = 0; k < n.count; k++) { d.fromBufferAttribute(n, k).applyAxisAngle(THREE.Object3D.DEFAULT_UP, Math.PI / 2); const l = 0.85 + 0.75 * Math.max(0, d.dot(SOL)) + 0.1 * d.y; c.set([l, l * 0.97, l * 0.9], k * 3); }
+    for (let k = 0; k < n.count; k++) { d.fromBufferAttribute(n, k).applyAxisAngle(THREE.Object3D.DEFAULT_UP, -Math.PI / 2); const l = 0.85 + 0.75 * Math.max(0, d.dot(SOL)) + 0.1 * d.y; c.set([l, l * 0.97, l * 0.9], k * 3); }
     q.geometry.setAttribute("color", new THREE.BufferAttribute(c, 3)); q.material = new THREE.MeshBasicMaterial({ map: v.map, color: v.map ? 0xffffff : v.color, vertexColors: true, side: THREE.DoubleSide, fog: false }); });
-  for (const p of lugares) { const b = m.clone(); b.position.set(...p); b.rotation.y = Math.PI / 2; /* de frente para o jardim */ g.add(b); }
+  for (const p of lugares) { const b = m.clone(); b.position.set(...p); b.rotation.y = -Math.PI / 2; /* encosto na balaustrada, assento para a casa (usuário, 31/12: "está virado para o outro lado") */ g.add(b); }
 }
 /** BUXO podado: três cascas de folha miúda, uma por cima da outra (a de dentro fechada e escura), com a superfície levemente irregular e raminhos soltos. */
 class Buxo {

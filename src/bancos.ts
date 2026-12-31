@@ -7,7 +7,7 @@ import { BANCO as BANCO_CIVIL2 } from "./salaCivil2";
 export type Assento = { x: number; z: number; w: number; d: number; y: number; h: number; olha?: [number, number] };
 export function assentosDe(est: string, L: number, C: number): Assento[] {
   if (est === "crepusculo") return BANCOS_CREP.map(([x, z]) => ({ x, z, w: 2.04, d: 0.48, y: 0, h: 0.48 }));
-  if (est === "jardim") return bancosDoJardim().map(([x, z]) => ({ x, z, w: 0.77, d: 1.8, y: -0.05, h: 0.42, olha: [1, 0] })); // de frente para o jardim, por cima da balaustrada
+  if (est === "jardim") return bancosDoJardim().map(([x, z]) => ({ x, z, w: 0.77, d: 1.8, y: -0.05, h: 0.42, olha: [-1, 0] })); // encosto na balaustrada: quem senta olha a casa
   if (est === "fortaleza") return [{ ...BANCO_TRIB, y: 0 }];
   if (est === "nascimento") return BANCOS_CIVIL1.map((b) => ({ ...b, y: 0, h: 0.46 }));
   if (est === "capacidade") return [{ ...BANCO_CIVIL2, h: 0.46 }];
