@@ -9,6 +9,7 @@ a = next(o for o in bpy.data.objects if o.type == 'ARMATURE'); M = a.matrix_worl
 B = a.pose.bones; acha = lambda *p: next((b for b in B if all(k in b.name for k in p)), None); onde = lambda b: M @ b.head
 if poe_joelho(a): B = a.pose.bones
 local = {b.name: b.matrix_basis.copy() for b in B}; pe0 = {b.name: (M @ b.matrix).to_3x3().normalized() for b in B}; a.animation_data.action = None
+PRETO = lambda: GATO and not acha('Head_Jaw') # o gato preto (o filhote tem o mesmo tipo de esqueleto, mas tem queixo)
 RAIZ = acha('DogROOT') or acha('Back') or acha('ROOTSH'); GATO = acha('ROOTSH') is not None; CAO = acha('DogROOT') is not None or acha('BackLeg.L') is not None # atenção: GATO vale também para o filhote (mesmo tipo de esqueleto); CAO é quem é cachorro de verdade
 LAB = acha('BackLeg.L') is not None; esp = []; b = acha('Neck_Top')
 while b != RAIZ: esp.insert(0, b); b = b.parent
@@ -98,7 +99,10 @@ def pao(): # pãozinho: tudo guardado embaixo do corpo
         if np.percentile(P[P[:, 1] < m][:, 2], 1) - chao0 > min(np.percentile(P[P[:, 1] > m][:, 2], 1) - chao0, ancas() - LIM * 1.3): alto = g
         else: baixo = g
     poe(RAIZ, Matrix.Translation(V((0, 0, -0.05 * U))))
-    for l, s in lados: o = onde(J[l + 'F'][0]); fr = (O0[l + 'F'][2] - O0[l + 'F'][1]).length; perna(l + 'F', (s * 0.07 * U, o.y - 0.3 * fr, z3(l + 'F')), (0, -1, 0.1), (s * 0.2, 1, -0.3), mole=0.1); dobra_tras(l, s, *TG)
+    for l, s in lados:
+        if PRETO(): frente(l, s, 0.0, PATAS_PAO) # patas retas à frente do peito, sem passar do queixo, o pulso não dobra (usuário, 30/12)
+        else: o = onde(J[l + 'F'][0]); fr = (O0[l + 'F'][2] - O0[l + 'F'][1]).length; perna(l + 'F', (s * 0.07 * U, o.y - 0.3 * fr, z3(l + 'F')), (0, -1, 0.1), (s * 0.2, 1, -0.3), mole=0.1)
+        dobra_tras(l, s, *TG)
     curva(pescoco, -0.25, X); nivela(); enrola(1, 2.4)
 def senta():
     alto, baixo = (1.75 if GATO else 1.25), 0.4 # quanto o tronco se ergue: até a perna da frente ficar reta
@@ -118,8 +122,10 @@ def leao():
         if ancas() < LIM * 1.02: alto = g
         else: baixo = g
     sobe_ancas()
-    for l, s in lados: frente(l, s, 0.03); dobra_tras(l, s, *((0.2, 0.2, (0.6, -1, 0.15)) if LAB else (0.06, 0.14)))
+    for l, s in lados: frente(l, s, 0.03); dobra_tras(l, s, *((0.2, 0.2, (0.6, -1, 0.15)) if LAB else (-0.1, 0.12, (0.2, -1, 0.6)) if PRETO() else (0.06, 0.14))) # gato: coxa junto do corpo (aberta para o lado parecia asa) e o pé aparecendo (30/12)
     curva(pescoco, -0.1, X); nivela(); cauda(-0.1, 0.5); rabo_no_chao()
+def sentapao(): senta() # do pãozinho para sentado: estica só as patas da frente (usuário, 30/12)
+PATAS_PAO = -0.45
 def convite():
     alto, baixo = 1.0, 0.1; ce = (O0['lT'][0] + O0['rT'][0]) / 2
     for _ in range(9):
@@ -215,8 +221,8 @@ def rosca(): # deita de lado e se fecha: a barriga para dentro, o focinho junto 
 def quando(t, b, n): # ao levantar (o trecho anda para trás) a cabeça gira primeiro, depois o tórax, e o quadril por último
     if CAO and n in ('barriga', 'delado'): u = 1 - t; u = min(1, u * (1.7 if b in pescoco or 'Head' in b.name else 1.25 if b in costas[1:] else 1)); t = 1 - u
     return t * t * (3 - 2 * t)
-DE = {'esticado': 'leao', 'esfinge': 'apoio', 'coca': 'senta', 'delado': 'esfinge' if CAO else 'leao', 'rosca': 'leao', 'barriga': 'delado', 'lava': 'senta', 'patinha': 'senta'}; QUADROS = 6 if GATO else 7; feita = {}
-POSES = {f.__name__: f for f in ((senta, lava, patinha, empe, salto, pao, leao, convite, arco, esticado, *((coca, apoio, esfinge) if CAO else ()), delado, barriga, rosca) if GATO else (senta, leao, convite, esticado, coca, apoio, esfinge, delado, barriga, rosca)) if not (LAB and f is esticado)} # a perna do labrador não estica para trás sem afinar
+DE = {'sentapao': 'pao', 'esticado': 'leao', 'esfinge': 'apoio', 'coca': 'senta', 'delado': 'esfinge' if CAO else 'leao', 'rosca': 'leao', 'barriga': 'delado', 'lava': 'senta', 'patinha': 'senta'}; QUADROS = 6 if GATO else 7; feita = {}
+POSES = {f.__name__: f for f in ((senta, lava, patinha, empe, salto, pao, leao, convite, arco, esticado, *((coca, apoio, esfinge) if CAO else ()), delado, barriga, rosca, *((sentapao,) if PRETO() else ())) if GATO else (senta, leao, convite, esticado, coca, apoio, esfinge, delado, barriga, rosca)) if not (LAB and f is esticado)} # a perna do labrador não estica para trás sem afinar
 if fotos:
     s = cena; s.render.engine = 'CYCLES'; s.cycles.samples = 4; s.cycles.max_bounces = 1; s.render.threads_mode = 'FIXED'; s.render.threads = 2; s.render.resolution_x = 600 if so else 300; s.render.resolution_y = 520 if so else 260; w = bpy.data.worlds.new('w'); s.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.6, .6, .6, 1)
     l = bpy.data.objects.new('l', bpy.data.lights.new('l', 'SUN')); l.data.energy = 2.6; l.rotation_euler = (.9, .2, .9); s.collection.objects.link(l); c = bpy.data.objects.new('c', bpy.data.cameras.new('c')); s.collection.objects.link(c); s.camera = c; c.data.type = 'ORTHO'; c.data.ortho_scale = U * 3.6; c.data.clip_end = U * 90; me = bpy.data.meshes.new('p'); me.from_pydata([(x * U * 9, y * U * 9, chao0) for x, y in ((-1, -1), (1, -1), (1, 1), (-1, 1))], [], [(0, 1, 2, 3)]); s.collection.objects.link(bpy.data.objects.new('p', me))
@@ -227,13 +233,20 @@ for n, f in POSES.items():
     f(); P = pele(); print('POSE', n, 'min', round((P[:, 2].min() - chao0) / U, 3), 'alto', round((P[:, 2].max() - chao0) / U, 2)); ac = bpy.data.actions.get(n) or bpy.data.actions.new(n); ac.use_fake_user = True; a.animation_data.action = ac
     feita[n] = {b.name: b.matrix_basis.decompose() for b in B}; feita.setdefault(None, {k: m.decompose() for k, m in local.items()})
     if not so:
-        d0, d1 = feita[DE.get(n)], feita[n]
+        d0, d1 = feita[DE.get(n)], feita[n]; chapa = PRETO() and n in ('pao', 'leao', 'sentapao')
+        def marca(d): # onde está cada pata da frente e para onde vai o pulso, naquela pose
+            for b in B: b.location, b.rotation_quaternion, b.scale = d[b.name]
+            bpy.context.view_layer.update(); return {l: (onde(J[l + 'F'][3]), (onde(J[l + 'F'][2]) - onde(J[l + 'F'][3])).normalized()) for l, _ in lados}
+        if chapa: m0, m1 = marca(d0), marca(d1)
         for f_ in range(QUADROS):
             t = f_ / (QUADROS - 1); t = t * t * (3 - 2 * t)
             for b in B:
                 (l0, q0, s0), (l1_, q1, s1) = d0[b.name], d1[b.name]; t = quando(f_ / (QUADROS - 1), b, n); b.location = l0.lerp(l1_, t); b.rotation_quaternion = q0.slerp(q1 if q0.dot(q1) >= 0 else -q1, t); b.scale = s0.lerp(s1, t)
             bpy.context.view_layer.update()
             if 0 < f_ < QUADROS - 1: z = pele()[:, 2]; poe(RAIZ, Matrix.Translation(V((0, 0, chao0 - float(np.percentile(z, 0.1))))))
+            if chapa and 0 < f_ < QUADROS - 1: # misturar os ossos enrolava o pulso no meio do caminho: a pata fica chapada no chão e só o cotovelo dobra (usuário, 30/12)
+                u_ = f_ / (QUADROS - 1); u_ = u_ * u_ * (3 - 2 * u_)
+                for l, s in lados: perna(l + 'F', m0[l][0].lerp(m1[l][0], u_), m0[l][1].slerp(m1[l][1], u_), (s * 0.15, 1, -0.75))
             for b in B: [b.keyframe_insert(c_, frame=f_) for c_ in ('rotation_quaternion', 'location', 'scale')]
     if fotos:
         m = V(((P[:, 0].min() + P[:, 0].max()) / 2, (P[:, 1].min() + P[:, 1].max()) / 2, chao0 + 0.45 * U))

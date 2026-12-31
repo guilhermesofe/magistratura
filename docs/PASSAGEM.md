@@ -1035,3 +1035,11 @@ Pedido: "veja a patinha do gato de não ultrapassar as obras e da lebre também"
 
 - Depois dos recortes (30/12): pata não amassa (pulso em arco no shader, só gato); deitado com as duas patinhas lado a lado (substitui "um braço esticado, outro dobrado"); levantar direto ou sentando antes; `PETS_NA_SALA` faz borboletas e pássaros contornarem os pets (teste em `bichos.test.ts`); orelha sem fios brancos. Com o limite de 2 m o gato não alcança mais o quadro grande (2,51 m); não há pulo em dois tempos.
 
+## Gato: patas, anca, orelhas e curvas (30 e 31/12)
+Pedidos: mãos de tamanhos diferentes, uma pata atravessando a outra, pulso dobrando, traseira reta e sem carne, partes retas demais, ponta e cor da orelha.
+- **Causa do pulso/amassado:** em cima das obras o gato era deformado no desenho (shader). Agora usa sempre os movimentos de ossos (`COMPACTA` em `companheiro.ts`).
+- **Levantar do pãozinho sentando:** clipe novo `sentapao` (`scripts/poses.py`; está na lista de chão de `scripts/bichos.py`, senão a perna passa do piso).
+- **Refazer o `gato.bicho`:** `poses.py` → `escada-gato.py` → `bichos.py` → `bichos.mjs`, com o `barriga` do arquivo anterior (esse clipe não se reproduz), e depois `scripts/gato-retoque.py` UMA vez (mãos iguais, anca e lombo, patas que não se atravessam, barriga sem mancha, ponta e borda da orelha).
+- **Curvas:** `src/arredonda.ts` divide as arestas compridas do gato ao carregar (3.580 → menos de 8.192 pontos); o arquivo não cresce. A cor de dentro da orelha é pintada no shader.
+- **Medido:** raio-x no banco (com borboleta forçada embaixo) e na vitrine: 0 dentro; escada: 0 patas dentro do degrau.
+- **Próximos (pedidos do usuário):** base da estela de Hamurábi em mármore preto, estela com 2,25 m; lebre virando pula sem sair do lugar.

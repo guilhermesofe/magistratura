@@ -559,7 +559,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - **TODA ESCULTURA (regra geral, 29/12, usuário: "sempre toda escultura é assim, memorize")**: fica no lugar que o usuário marcar (ele desenha um retângulo verde no chão), VIRADA PARA O CENTRO DA SALA (de frente para quem olha), com um FOCO DE LUZ quente em cima apontado para ela (`SpotLight` 0xffd6a3, como `pôrEstela`). Escultura junto a uma parede olha para o lado oposto da parede. Bloqueia o piso (ninguém atravessa).
 - Estela: lugar marcado = junto à parede esquerda, antes da primeira faixa preta (x −6,75; z −7,2), virada para +x (centro).
 - **ESCULTURA = QUADRO = OBRA (29/12, usuário)**: para o app é tudo a mesma coisa. Toda escultura (como a Estela de Hammurabi, chave `estela#hammurabi`, `CHAVE_DA_ESTELA`) aceita NÚMERO preso nela (modo afixar), CLIQUE que abre no cenário (`ObraTelaCheia`: holofote, giro em volta, zoom, números e adesivos) e tem os mesmos efeitos do quadro. Escultura nova: nomear o nó do .glb `sculpture.<nome>` com a frente para +Z, registrar em `grupos` e em `alvos`, e deixar o prefixo da chave passar nos filtros de números (`Leitor.tsx`, `testeFundos.tsx`).
-- (usuário, 30/12) Gato deitado: as duas patinhas da frente lado a lado, bem encostadas, sem uma esticada e outra dobrada, e **nunca cruzadas**. A pata não pode amassar: o pulso dobra em arco.
+- (usuário, 30/12) Gato deitado: as duas patinhas da frente lado a lado, bem encostadas, retas, sem uma esticada e outra dobrada, e **nunca cruzadas**. **O pulso não dobra.** A ponta da pata vai no máximo até a linha do queixo.
 - (usuário, 30/12) Levantar de deitado: direto, ou sentando antes (estica as da frente, depois as de trás).
 - (usuário, 30/12) Borboleta, pássaro e outros bichos nunca ficam dentro do gato: contornam; quem está pousado levanta voo.
-- (usuário, 30/12) Orelha por dentro rosada e macia, sem riscos brancos.
+- (usuário, 30/12) Orelha por dentro rosa empoeirado e macio, sem riscos brancos; a borda e a ponta têm pelo preto; a ponta é arredondada, nunca cortada reta.
+- (usuário, 30/12) As duas mãozinhas do mesmo tamanho e grossura.
+- (usuário, 30/12) Uma pata nunca atravessa a outra ("dois corpos não ocupam o mesmo espaço"). Conferir quadro a quadro em todas as poses.
+- (usuário, 30/12) Deitado e sentado, a parte de trás é cheia e redonda (como nas fotos): nada reto e sem carne, e sem abrir para os lados feito asa. As costas do gato deitado fazem um arco.
+- (usuário, 30/12) Em cima das obras o gato usa os MESMOS movimentos de ossos do chão (nunca a malha deformada no desenho, que amassa as patas). Deitado, ele não abaixa a cabeça (o queixo entrava no móvel).

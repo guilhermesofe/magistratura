@@ -1,14 +1,16 @@
 /** O arquivo .bicho: a malha leve de um animal com todos os quadros da animação (scripts/bichos.py e bichos.mjs) e o desenho dele. */
 import * as THREE from "three";
-export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa" | "senta" | "leao" | "convite" | "esticado" | /** meio-levantado, só do cachorro */ "apoio" | "esfinge" | /** coça atrás da orelha */ "coca" | "delado" | "barriga" | "rosca" | /** de gato */ "lava" | "patinha" | "empe" | "salto" | "pao" | "arco" | /** de gato: andar subindo/descendo escada (garupa afunda / peito afunda) */ "sobe" | "desce";
+import { arredonda } from "./arredonda";
+export type Trecho = "voa" | "pousa" | "bica" | "anda" | "corre" | "galopa" | "senta" | "leao" | "convite" | "esticado" | /** meio-levantado, só do cachorro */ "apoio" | "esfinge" | /** coça atrás da orelha */ "coca" | "delado" | "barriga" | "rosca" | /** de gato */ "lava" | "patinha" | "empe" | "salto" | "pao" | /** de gato: do pãozinho para sentado, esticando só as patas da frente */ "sentapao" | "arco" | /** de gato: andar subindo/descendo escada (garupa afunda / peito afunda) */ "sobe" | "desce";
 export type Forma = { geo: THREE.BufferGeometry; foto: THREE.Texture; quadros: THREE.DataTexture; trechos: Partial<Record<Trecho, [number, number]>> };
 const prontas = new Map<string, Promise<Forma>>();
 const baixar = async (nome: string): Promise<Forma> => {
   const r = await fetch(`/galerias/salas/bichos/${nome}.bicho`); if (!r.ok) throw new Error(`bicho ${nome}: ${r.status}`); const b = await r.arrayBuffer(), h = new DataView(b).getUint32(0, true), { n, q, tri, trechos } = JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, h))) as { n: number; q: number; tri: number; trechos: Forma["trechos"] };
-  let o = 4 + h; const D = new Int16Array(b, o, n * q * 4); o += D.byteLength; const U = new Uint16Array(b, o, n * 2); o += U.byteLength; const I = new Uint16Array(b, o, tri * 3); o += Math.ceil(I.byteLength / 4) * 4;
-  const quadros = new THREE.DataTexture(D, n, q, THREE.RGBAIntegerFormat, THREE.ShortType); quadros.internalFormat = "RGBA16I"; quadros.unpackAlignment = 2; quadros.needsUpdate = true;
+  let o = 4 + h; const D0 = new Int16Array(b, o, n * q * 4); o += D0.byteLength; const U0 = new Uint16Array(b, o, n * 2); o += U0.byteLength; const I0 = new Uint16Array(b, o, tri * 3); o += Math.ceil(I0.byteLength / 4) * 4;
+  const { D, U, I, n: N } = nome === "gato" ? arredonda(D0, U0, I0, n, q) : { D: D0, U: U0, I: I0, n }; // o gato ganha curvas ao carregar
+  const quadros = new THREE.DataTexture(D, N, q, THREE.RGBAIntegerFormat, THREE.ShortType); quadros.internalFormat = "RGBA16I"; quadros.unpackAlignment = 2; quadros.needsUpdate = true;
   const img = await createImageBitmap(new Blob([b.slice(o)], { type: "image/webp" }), { premultiplyAlpha: "none" }), foto = new THREE.Texture(img); foto.flipY = false; foto.colorSpace = THREE.SRGBColorSpace; foto.anisotropy = 4; foto.needsUpdate = true;
-  const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(n * 3), 3)); geo.setAttribute("uv", new THREE.BufferAttribute(U, 2, true)); geo.setIndex(new THREE.BufferAttribute(I, 1)); return { geo, foto, quadros, trechos };
+  const geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(N * 3), 3)); geo.setAttribute("uv", new THREE.BufferAttribute(U, 2, true)); geo.setIndex(new THREE.BufferAttribute(I, 1)); return { geo, foto, quadros, trechos };
 };
 /** Planta, vaso ou estátua (um quadro só, 1 de altura): vira malha comum, com a normal junto. */
 export const paradaDe = async (nome: string) => { const f = await formaDe(nome); if (!f.geo.hasAttribute("normal")) { const D = f.quadros.image.data as Int16Array, n = D.length / 4, P = f.geo.getAttribute("position"), N = new Float32Array(n * 3), v = new THREE.Vector3();
