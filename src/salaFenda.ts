@@ -51,7 +51,7 @@ export function baseDaEstela(largo: number, fundo: number, marmore: THREE.Textur
   }
   return g;
 }
-const RASGO = { m: 0.6, y0: 0.9, y1: 4.7, fundo: 0.75 }, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
+const RASGO = { m: 0.6, y0: 0, y1: 4.7, fundo: 0.75 } /* sem mureta: a vista vai até o chão (usuário, 31/12: "tira essa mureta") */, SOL: V3 = [0.8650, 0.0600, -0.4981], RZ = BL.z + (X * SOL[2]) / SOL[0]; // rasgo da direita: a reta do sol passa pelo meio da fenda
 const PEDESTAIS: Expositor[] = [{ x: -2.3, z: -4.75, w: 2, d: 1.3, h: 0.42 }, { x: 2.75, z: -5.9, w: 2.05, d: 1.3, h: 0.42 }, { x: 4.2, z: -19.6, w: 1.5, d: 1.2, h: 0.42 }];
 
 /** Quanto do sol do rasgo chega em p: tem de entrar pelo rasgo e não bater em nenhum dos dois blocos. */
