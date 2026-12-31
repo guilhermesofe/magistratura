@@ -172,14 +172,14 @@ k_ = W / 1770
 M = LARG / 1770                                    # metros por ponto da foto reduzida
 altura_em = lambda x, y: GROSSO + float(z[min(NY - 1, int(y * k_ / H * NY)), min(NX - 1, int(x * k_ / W * NX))])
 moedas = []                                        # (x, y na foto reduzida, raio)
-passo = 17.0
+passo = 21.0                                       # moedas graúdas: dá para ver o perfil
 for lin, y in enumerate(np.arange(380, 760, passo * 0.82)):
     for x in np.arange(300, 1000, passo) + (passo / 2) * (lin % 2):
         x_, y_ = x + rng.uniform(-2.5, 2.5), y + rng.uniform(-2.5, 2.5)
         # a moeda inteira tem de caber no monte ou no cesto
         if all(ouro[min(H - 1, int((y_ + b_) * k_)), min(W - 1, int((x_ + a_) * k_))] for a_, b_ in ((0, 0), (6, 0), (-6, 0), (0, 6), (0, -5))) and not (720 < x_ < 780 and y_ < 515):
-            moedas.append((x_, y_, rng.uniform(9.5, 11.5)))
-moedas.append((749, 483, 19))                      # a da mão
+            moedas.append((x_, y_, rng.uniform(12.0, 14.0)))
+moedas.append((749, 483, 23))                      # a da mão
 LADOS = 28
 perfil = [(1.0, 0.0), (1.0, 0.55), (0.93, 0.8), (0.82, 0.8), (0.74, 0.55), (0.42, 0.86), (0.0, 1.0)]   # borda, aro, sulco e miolo
 cp, cn_uv, ct = [], [], []
@@ -188,7 +188,7 @@ for n_, (x, y, r) in enumerate(moedas):
     centro = np.array([(x / 1770 - 0.5) * LARG, (0.5 - y / 828) * ALT, altura_em(x, y) + alto * 0.05 + rng.uniform(0, 0.004)])
     n = np.array([rng.uniform(-0.4, 0.4), rng.uniform(-0.1, 0.55), 1.0]); n /= np.linalg.norm(n)   # cada uma deitada de um jeito
     t1 = np.cross([0, 1, 0], n); t1 /= np.linalg.norm(t1); t2 = np.cross(n, t1)
-    giro = rng.uniform(0, 2 * np.pi)
+    giro = rng.uniform(-0.6, 0.6) if n_ < len(moedas) - 1 else 0.0   # quase de pé: o rosto se reconhece
     o = len(cp)
     for rr, hh in perfil:
         for q in range(LADOS):
@@ -203,16 +203,14 @@ for n_, (x, y, r) in enumerate(moedas):
                 ct.append((a_, d_, c_))
 cp, cn_uv, ct = np.array(cp), np.array(cn_uv), np.array(ct)
 cnor = normais(cp, ct)
-# a face da moeda: aro de pontos e um perfil de imperador, como nos áureos de Trier
-face = np.full((256, 256, 3), (224, 166, 32), np.uint8)
-cv2.circle(face, (128, 128), 112, (255, 226, 120), 6, cv2.LINE_AA)
-for q in range(44):
-    cv2.circle(face, (int(128 + 98 * np.cos(q * np.pi / 22)), int(128 + 98 * np.sin(q * np.pi / 22))), 4, (255, 232, 140), -1, cv2.LINE_AA)
-busto = np.array([(92, 190), (112, 160), (106, 140), (92, 132), (100, 122), (90, 112), (102, 100), (104, 76), (130, 60), (158, 72), (166, 100), (152, 128), (150, 156), (176, 190)])
-cv2.fillPoly(face, [busto + 4], (150, 96, 8), cv2.LINE_AA)
-cv2.fillPoly(face, [busto], (250, 206, 76), cv2.LINE_AA)
-cv2.polylines(face, [np.array([(104, 78), (130, 72), (156, 86)])], False, (150, 96, 8), 6, cv2.LINE_AA)
-face = cv2.GaussianBlur(face, (0, 0), 0.8)
+# a face da moeda: um áureo de Trajano de verdade (foto enviada pelo usuário, 31/12), recortado em círculo
+if len(sys.argv) > 5:
+    aureo = np.array(Image.open(sys.argv[5]).convert("RGB"))[556 - 350:556 + 350, 942 - 350:942 + 350]
+    face = cv2.resize(aureo, (384, 384), interpolation=cv2.INTER_AREA)
+    yy_, xx_ = np.mgrid[0:384, 0:384]
+    face[(xx_ - 192) ** 2 + (yy_ - 192) ** 2 > 186 ** 2] = (176, 128, 36)   # fora do círculo: ouro, para a beirada não sair branca
+else:
+    face = np.full((384, 384, 3), (224, 166, 32), np.uint8)
 jpg3 = io.BytesIO()
 Image.fromarray(face).save(jpg3, "JPEG", quality=92)
 # o fundo do monte fica mais escuro: a sombra entre uma moeda e outra
@@ -227,7 +225,7 @@ g = {"asset": {"version": "2.0", "generator": "scripts/relevo-de-foto.py"}, "sce
      "meshes": [{"primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 3, "material": 0}, {"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 4, "material": 1}, {"attributes": {"POSITION": 5, "NORMAL": 6, "TEXCOORD_0": 7}, "indices": 8, "material": 2}]}],
      "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "metallicFactor": 0, "roughnessFactor": 0.9}},
                    {"name": "ouro", "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.85, "roughnessFactor": 0.28}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.12, 0.11, 0.08]},
-                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 2}, "metallicFactor": 0.85, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 2}, "emissiveFactor": [0.24, 0.22, 0.15]}],
+                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 2}, "metallicFactor": 0.85, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 2}, "emissiveFactor": [0.2, 0.18, 0.12]}],
      "textures": [{"source": 0}, {"source": 1}, {"source": 2}], "images": [{"bufferView": 4, "mimeType": "image/jpeg"}, {"bufferView": 5, "mimeType": "image/jpeg"}, {"bufferView": 10, "mimeType": "image/jpeg"}],
      "accessors": [
          {"bufferView": 0, "componentType": 5126, "count": len(pos), "type": "VEC3", "min": pos.min(0).tolist(), "max": pos.max(0).tolist()},
