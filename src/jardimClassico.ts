@@ -64,13 +64,16 @@ class Buxo {
 export const eixoDoJardim = (C: number) => -(Math.floor(C / 5.6) + 0.5) * 2.8;
 /** Do meio da saída do terraço até o primeiro pilar da balaustrada: cabem a passagem e o leão. */
 export const SAIDA_DO_TERRACO = 2.5;
+/** Quantos panos de 3,08 m (um pilar a cada um) a balaustrada tem do lado do fundo. `fim`: o d da sebe que fecha o jardim; antes dela fica a passagem. */
+export const panosDoFundo = (fim: number) => Math.ceil((-(fim + 5) - SAIDA_DO_TERRACO) / 3.08);
 /** Bancos de pedra: distância do meio do jardim (d) e da parede (u). */
 export const BANCOS_DO_JARDIM = { u: 3.62, d: [-7.3, 4.75, 8.4] };
 /** Por onde se anda no jardim. u: da parede para fora; d: do meio do jardim; fim: o d da sebe que fecha o fundo; lado: o d da sebe do lado. */
 export function livreNoJardim(u: number, d: number, fim: number, lado: number, g = 0.3): boolean {
   if (u < 0.1 + g || u > 18.45 - g || d > lado - g || d < fim + g) return false;
   const cx = (a: number, b: number, w: number, h: number) => Math.abs(u - a) < w + g && Math.abs(d - b) < h + g, bola = (a: number, b: number, r: number) => Math.hypot(u - a, d - b) < r + g;
-  if (Math.abs(u - 4.2) < 0.2 + g && Math.abs(d) > SAIDA_DO_TERRACO - 0.2 - g && d > fim + 5) return false; // balaustrada
+  if (Math.abs(u - 4.2) < 0.2 + g && Math.abs(d) > SAIDA_DO_TERRACO - 0.2 - g && d > -(SAIDA_DO_TERRACO + 3.08 * panosDoFundo(fim) + 0.2 + g)) return false; // balaustrada
+  if (u < 0.5 + g && Math.abs((((d % 2.8) + 2.8) % 2.8) - 1.4) < 0.27 + g) return false; // floreiras ao pé das pilastras
   if ([-2, 2].some((s) => cx(4.3, s, 0.77, 0.33)) || bola(10.6, 0, 1.55) || [3.4, -3.4, -9.9].some((s) => bola(10.6, s, 0.32))) return false; // leões, fonte, urnas
   if (BANCOS_DO_JARDIM.d.some((s) => cx(BANCOS_DO_JARDIM.u, s, 0.25, 0.85)) || [5.2, 9.4, -6.4, -10.4, 3.1, -3.1].some((s) => bola(3.55, -s, 0.28))) return false;
   for (const a of [5.4, 12.2]) for (const [d0, d1] of [[1.9, 9.3], [-9.3, -1.9], [-17.7, -10.3]]) if (cx(a + 1.85, (d0 + d1) / 2, 1.85, (d1 - d0) / 2)) return false; // canteiros
@@ -136,10 +139,9 @@ export async function jardimClassico(g: THREE.Group, x0: number, C: number, pedr
   for (const s of [-1, 1]) for (const [bx, by, bz, y0] of [[1.44, 0.34, 0.56, 0.1], [1.54, 0.11, 0.66, 0], [1.52, 0.07, 0.64, 0.43]]) /* corpo, soco e tampo com moldura */ { const b = new RoundedBoxGeometry(bx, by, bz, 2, by < 0.2 ? 0.022 : 0.006), P = b.getAttribute("position"), n = b.getAttribute("normal"), uv = b.getAttribute("uv"), c = new Float32Array(P.count * 3); for (let k = 0; k < P.count; k++) { const l = 0.85 + 0.75 * Math.max(0, n.getX(k) * SOL.x + n.getY(k) * SOL.y + n.getZ(k) * SOL.z); c.set([l, l * 0.97, l * 0.9], k * 3); uv.setXY(k, (Math.abs(n.getX(k)) > 0.5 ? P.getZ(k) : P.getX(k)) / 1.6, (Math.abs(n.getY(k)) > 0.5 ? P.getZ(k) : P.getY(k)) / 1.6); } b.setAttribute("color", new THREE.BufferAttribute(c, 3)); const m = new THREE.Mesh(b, pedra); m.position.set(X(4.3), Y + y0 + by / 2, zc + s * 2.0); g.add(m); if (y0) continue; sombra(X(4.3), zc + s * 2, 0.75, 0.31, 0.5, { reta: true }); sombra(X(4.3), zc + s * 2, 0.5, 0.2, 1.05); }
   for (const d of BANCOS_DO_JARDIM.d) { banco(g, X(3.62), Y, zc + d, pedra); sombra(X(3.62), zc + d, 0.27, 0.87, 0.49, { reta: true }); } // bancos encostados na balaustrada
   // a balaustrada (salasNogueira.ts): base, corrimão, pilaretes e balaústres, com a claridade passando entre eles
-  for (const s of [1, -1]) for (let k = 0; k <= (s > 0 ? 33 : 66); k++) { const z = zc + s * (SAIDA_DO_TERRACO + k * 0.28), pilar = k % 11 === 0; S.peca(X(4.2), z, 0.16, 0.15, 0, 0.12, { reta: true }); S.peca(X(4.2), z, 0.16, 0.15, 0.78, 0.92, { reta: true }); if (pilar) S.peca(X(4.2), z, 0.18, 0.17, 0, 1.02, { reta: true }); else S.peca(X(4.2), z, 0.055, 0.055, 0.12, 0.8); }
+  for (const s of [1, -1]) for (let k = 0; k <= (s > 0 ? 33 : 11 * panosDoFundo(zf - zc)); k++) { const z = zc + s * (SAIDA_DO_TERRACO + k * 0.28), pilar = k % 11 === 0; S.peca(X(4.2), z, 0.16, 0.15, 0, 0.12, { reta: true }); S.peca(X(4.2), z, 0.16, 0.15, 0.78, 0.92, { reta: true }); if (pilar) S.peca(X(4.2), z, 0.18, 0.17, 0, 1.02, { reta: true }); else S.peca(X(4.2), z, 0.055, 0.055, 0.12, 0.8); }
   for (const q of rosas) sombra(q.p[0], q.p[2], 0.3, 0.3, 1.0, { raio: (t) => (t < 0.5 ? 0.7 : 1.15) });
   sombra(X(fu), zc, 1.5, 1.5, 0.4, { alta: true }); S.peca(X(fu), zc, 0.2, 0.2, 0.3, 2.6, { alta: true }); for (const [r, y] of [[0.78, 1.35], [0.5, 2.02], [0.33, 2.46]]) S.peca(X(fu), zc, r, r, y - 0.15, y, { alta: true }); S.peca(X(fundo + 0.6), zc, 0.75, 0.75, 0, 3, { alta: true, raio: (t) => 1 - 0.6 * t });
-  { const so = sorteio(9); for (let k = 0; k < 150; k++) S.peca(X(0.4 + so() * 3.4), zc - 20 + so() * 6.5 + (k % 3 ? 0 : 24), 0.05 + so() * 0.16, 0.04 + so() * 0.1, 0, 0.02, { macia: 0.05, forca: 0.55 }); } // folhagem filtrando o sol nas duas pontas do terraço
   // hera inteira, em 3D, saindo do pé e da face das sebes altas; e tufos de grama na beira do caminho
   const moitas: Muda[] = [], tufos: Muda[] = [], sh = sorteio(21);
   for (let u = 4.9; u < 18; u += 1.9) for (const [y, f] of [[0, 0.75]]) moitas.push({ p: [X(u + (sh() - 0.5) * 0.5 + (y ? 0.6 : 0)), Y + y - 0.12, -1.06 + (y ? 0.12 : -0.05)], h: f * (0.8 + 0.45 * sh()), giro: sh() * 6, tom: 0.85 + sh() * 0.3 });
@@ -162,13 +164,15 @@ export async function jardimClassico(g: THREE.Group, x0: number, C: number, pedr
 }
 
 /** A fachada vista do jardim com as plantas do usuário (31/12: "Coloca e onde vc achar melhor tbm"; scripts/heras-cartao.py): hera em cortina caindo da platibanda,
- * cipós subindo nas pilastras, hera fechada nos arcos cegos e arbustos ao pé. xf = o plano da parede; `ao` = o z da porta. */
+ * cipós subindo nas pilastras, hera fechada nos arcos cegos e arbustos, sempre nascendo de floreira (nunca da pedra do piso). xf = o plano da parede; `ao` = o z da porta. */
 export async function herasNaFachada(g: THREE.Group, xf: number, B: number, nz: number, ao: number, fim: number) {
-  const vira = Math.PI / 2, ac = sorteio(77), cortina: Muda[] = [], cipo: Muda[] = [], parede: Muda[] = [], moita: Muda[] = [];
+  const vira = Math.PI / 2, ac = sorteio(77), cortina: Muda[] = [], cipo: Muda[] = [], parede: Muda[] = [], moita: Muda[] = [], lado = () => (ac() < 0.5 ? vira : -vira) /* de costas é a mesma planta espelhada: não repete */;
   for (let k = 1; k * B < fim - 0.5; k++) { const z = -k * B, naPorta = Math.abs(z - ao) < B; // uma pilastra com cortina, outra com cipó
-    if (k % 2) cortina.push({ p: [xf + 0.43, 3.75 - ac() * 0.25, z] as V3, h: 2.75 + ac() * 0.3, giro: vira, larg: 0.95, tom: 0.92 + ac() * 0.16 });
-    if (!(k % 2) || naPorta) cipo.push({ p: [xf + 0.16, -0.05, z + (ac() - 0.5) * 0.12] as V3, h: 3.0 + ac() * 1.0, giro: vira, larg: 1.2, tom: 0.95 + ac() * 0.15 });
-    moita.push({ p: [xf + 0.34, -0.12, z + (ac() - 0.5) * 0.3] as V3, h: 0.62 + ac() * 0.22, giro: vira + (ac() - 0.5) * 0.3, tom: 0.9 + ac() * 0.2 }); }
-  for (let k = nz; (k + 0.5) * B < fim - 0.5; k++) parede.push({ p: [xf - 0.15, -0.1, -(k + 0.5) * B] as V3, h: 3.15, giro: vira, larg: 0.415, tom: 0.9 + ac() * 0.2 });
-  await Promise.all([plantar(g, "hera-cortina", cortina, { base: 0.9, cor: [0.82, 0.95, 0.62] }), plantar(g, "hera-cipo", cipo, { base: 0.9, cor: [1.25, 1.4, 0.95] }), plantar(g, "hera-de-parede", parede, { base: 0.75 }), plantar(g, "hera-moita-pequena", moita, { base: 0.7 })]);
+    if (k % 2) { const h = 1.9 + ac() * 1.3; cortina.push({ p: [xf + 0.43, 6.54 - h, z + (ac() - 0.5) * 0.5] as V3, h, giro: lado(), larg: 0.7 + ac() * 0.35, tom: 0.9 + ac() * 0.2 }); }
+    else if (!naPorta) cipo.push({ p: [xf + 0.16, FLOREIRA, z] as V3, h: 2.6 + ac() * 1.1, giro: lado(), larg: 0.75, tom: 0.95 + ac() * 0.15 }); // na porta não: as folhas dela abrem ali
+    moita.push({ p: [xf + 0.32, FLOREIRA - 0.06, z + (ac() - 0.5) * 0.12] as V3, h: 0.46 + ac() * 0.16, giro: lado(), larg: 0.8, tom: 0.9 + ac() * 0.2 }); }
+  for (let k = nz; (k + 0.5) * B < fim - 0.5; k++) parede.push({ p: [xf - 0.15, -0.1, -(k + 0.5) * B] as V3, h: 3.75, giro: lado(), tom: 0.9 + ac() * 0.2 });
+  await Promise.all([plantar(g, "hera-cortina", cortina, { vento: 0.12, base: 0.9, cor: [0.82, 0.95, 0.62] }), plantar(g, "hera-cipo", cipo, { vento: 0, base: 0.9, cor: [1.25, 1.4, 0.95] }), plantar(g, "hera-de-parede", parede, { vento: 0, base: 0.8 }), plantar(g, "hera-moita-pequena", moita, { base: 0.8 })]);
 }
+/** a altura da terra nas floreiras de pedra (salasNogueira.ts → fachada) */
+export const FLOREIRA = 0.24;

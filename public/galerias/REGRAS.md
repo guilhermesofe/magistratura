@@ -619,3 +619,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 
 ## Rosas variadas (usuário, 31/12: "o colorido não está em cada rosa separada")
 - No vaso misturado, a cor é por ROSA inteira (nunca cortar uma rosa em duas cores) e vizinhas não repetem. Botões da urna: `scripts/botoes-da-urna.py` → `src/rosasDaUrna.ts`. Vaso novo: conferir de perto.
+
+## Plantas no jardim (31/12, depois de "Analise as partes do jardim e encontre erros")
+- Planta nasce de terra ou floreira, nunca direto da pedra do piso. Hera presa na parede não balança com o vento (o topo atravessava a parede).
+- Hera nunca espremida (folha no tamanho certo), borda esgarçada (nunca retângulo colado) e longe de porta que abre.
+- Sombra no chão só de coisa que existe em cima dele.
