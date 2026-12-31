@@ -27,6 +27,8 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
 }
 /** A cor da luz geral no canto das obras (afresco, pôster e estela); os focos das obras não mudam (usuário, 31/12). Âmbar, escolhida por ele entre as opções; 1, 1, 1 = a luz de antes. */
 export const LUZ_DO_ALTO = { value: new THREE.Vector3(1.38, 0.98, 0.52) };
+/** O outro lado (a parede da direita, a do mapa): laranja, na mesma extensão do canto das obras (usuário, 31/12). */
+export const LUZ_DA_DIREITA = { value: new THREE.Vector3(1.5, 0.82, 0.36) };
 /** O pôster que o usuário pôs no retângulo vermelho (31/12: "coloca la"), preso nos quatro cantos por pedaços de silver tape (a banana do modelo não entra). É obra, como o afresco. */
 export const CHAVE_DO_POSTER = "poster#extincao";
 export const POSTER = { z: -5.62, y0: 1.28, l: 1.3, h: 1.96 };
