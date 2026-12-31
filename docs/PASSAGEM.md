@@ -1056,3 +1056,5 @@ Pedido: "permitir no texto da legenda soltar parágrafo". Nome e legendas do pai
 ## Afresco de Rafael na Sala 9 (31/12)
 Pedido: "coloque aqui este afresco, pintado diretamente na parede", "é do lado do código de Hamurabi". O lugar saiu do ajuste da câmera da foto do usuário (erro de 3 px). Arquivos em `public/galerias/salas/`: `afresco-justiniano.jpg` (com o grão do reboco), `-relevo.jpg`, `.glb` (tela cheia; usa o mesmo .jpg) e `LEIA-ME-afresco.txt`. Domínio público. Falta conferir no PC do usuário.
 
+## Título da obra na estela e no afresco (31/12)
+As duas não entravam no laço que faz a plaquinha dos quadros. Agora usam `legendar`. O campo do título virou `textarea` que cresce; `linhasDoTitulo` respeita o Enter.

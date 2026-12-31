@@ -1,5 +1,5 @@
 // Título que o usuário escreve para a obra: campo na obra aberta e cartela (3D) ao lado dela na galeria.
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import { ouro } from "../ouro";
 
@@ -8,22 +8,27 @@ export function CampoTitulo({ titulo, onTitulo }: { titulo: string; onTitulo: (t
   const [v, setV] = useState(titulo);
   const ult = useRef({ v: titulo, salvo: titulo, cb: onTitulo }); ult.current.cb = onTitulo;
   const salvar = useRef(() => { const u = ult.current; if (u.v !== u.salvo) { u.salvo = u.v; u.cb(u.v); } }).current;
-  const t = useRef(0);
+  const t = useRef(0), campo = useRef<HTMLTextAreaElement>(null);
+  useLayoutEffect(() => { const c = campo.current; if (c) { c.style.height = "0px"; c.style.height = `${c.scrollHeight + 2}px`; } }, [v]); // cresce para mostrar o título inteiro
   useEffect(() => () => { window.clearTimeout(t.current); salvar(); }, [salvar]);
   return (
-    <input value={v} maxLength={140} placeholder="Escreva o título da obra…" aria-label="Título da obra" spellCheck={false}
+    <textarea ref={campo} rows={1} value={v} maxLength={140} placeholder="Escreva o título da obra…" aria-label="Título da obra" spellCheck={false}
       onChange={(e) => { setV(e.target.value); ult.current.v = e.target.value; window.clearTimeout(t.current); t.current = window.setTimeout(salvar, 400); }}
       onBlur={salvar} onPointerDown={(e) => e.stopPropagation()} onClick={(e) => e.stopPropagation()}
-      onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Enter" || e.key === "Escape") e.currentTarget.blur(); }}
-      className="absolute bottom-5 left-1/2 z-20 w-[min(560px,80%)] -translate-x-1/2 rounded-md border border-white/20 bg-[rgba(246,241,230,0.92)] px-4 py-2 text-center font-display text-[19px] text-[#2b2520] shadow-lg outline-none placeholder:italic placeholder:text-[#8d8378] focus:border-[#b8975e]" />
+      onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Escape") e.currentTarget.blur(); }}
+      className="absolute bottom-5 left-1/2 z-20 w-[min(560px,80%)] -translate-x-1/2 resize-none overflow-hidden leading-snug rounded-md border border-white/20 bg-[rgba(246,241,230,0.92)] px-4 py-2 text-center font-display text-[19px] text-[#2b2520] shadow-lg outline-none placeholder:italic placeholder:text-[#8d8378] focus:border-[#b8975e]" />
   );
 }
 
 /** Quebra o título em linhas de até max (na medida que a função mede devolve). */
 export function linhasDoTitulo(texto: string, max: number, mede: (t: string) => number): string[] {
-  const out: string[] = []; let l = "";
-  for (const p of texto.trim().split(/\s+/).filter(Boolean)) { const n = l ? `${l} ${p}` : p; if (l && mede(n) > max) { out.push(l); l = p; } else l = n; }
-  if (l) out.push(l); return out;
+  const out: string[] = [];
+  for (const linha of texto.trim().split("\n")) { // o Enter do usuário vale: cada parágrafo começa na sua linha
+    let l = "";
+    for (const p of linha.split(/\s+/).filter(Boolean)) { const n = l ? `${l} ${p}` : p; if (l && mede(n) > max) { out.push(l); l = p; } else l = n; }
+    if (l) out.push(l);
+  }
+  return out;
 }
 
 const LETRA = 0.1, LETRA_MIN = 0.045, PX = 700; // altura da letra (m), a menor aceita e pontos por metro

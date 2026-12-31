@@ -576,3 +576,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Ele é obra: aceita número, seta e abre em tela cheia.
 - Sala 9 do Tributário: Rafael, "Justiniano entrega as Pandectas a Triboniano", na parede da esquerda, ao lado da Estela de Hammurabi, no retângulo que o usuário marcou (`AFRESCO` em `src/salaFenda.ts`: meio z −2,73; de 0,5 a 3,9 m; 2,56 × 3,4 m).
 
+## Título da obra (31/12, usuário: "o que digitamos aqui não aparece normalmente na legenda da obra e deveria")
+- TODA obra (quadro, escultura, afresco) mostra na sala a plaquinha com o título que o usuário escreveu: quadro e afresco logo acima; escultura, inclinada no chão à frente.
+- O campo do título mostra o texto inteiro (cresce para baixo) e o Enter pula linha, na tela e na plaquinha.
+- Obra nova fora da lista de quadros da aula (como a estela e o afresco): ligar a plaquinha com `legendar(...)` em `GaleriaPorDentro.tsx`.

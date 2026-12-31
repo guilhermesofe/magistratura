@@ -6,6 +6,7 @@ it("título da obra: quebra em linhas sem perder palavras", () => {
   const l = linhasDoTitulo("Os Síndicos da Guilda dos Tecelões", 14, mede);
   expect(l.join(" ")).toBe("Os Síndicos da Guilda dos Tecelões"); expect(l.every((x) => x.length <= 14)).toBe(true);
   expect(linhasDoTitulo("   ", 10, mede)).toEqual([]);
+  expect(linhasDoTitulo("Rafael\nJustiniano", 40, mede)).toEqual(["Rafael", "Justiniano"]);
 });
 it("título da obra: a letra diminui só o necessário para caber embaixo do quadro", () => {
   const mede = (t: string) => t.length * 0.5; // letra de 1 m: 0,5 m por caractere
