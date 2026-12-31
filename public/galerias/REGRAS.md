@@ -616,3 +616,6 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Limite (altura do cotovelo): labrador 30 cm, gato 22 cm, filhote 22 cm (`salto` em `COMPANHEIRO`). Até aí sobe andando; acima, SALTA. Lebre e dodô sempre saltam.
 - Salto do labrador = clipe do próprio modelo (`hopping_water_fwd_01`, trecho `pula`, `scripts/labrador-salto.py`). NÃO inventar movimento de cachorro calculado: pernas esticadas "como borracha" foi reprovado. Primeiro procurar o clipe real no modelo.
 - Sala nova com degrau acima do limite: dar a altura real em `alto` (não a rampa de quem visita).
+
+## Rosas variadas (usuário, 31/12: "o colorido não está em cada rosa separada")
+- No vaso misturado, a cor é por ROSA inteira (nunca cortar uma rosa em duas cores) e vizinhas não repetem. Botões da urna: `scripts/botoes-da-urna.py` → `src/rosasDaUrna.ts`. Vaso novo: conferir de perto.
