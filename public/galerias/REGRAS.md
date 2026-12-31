@@ -593,3 +593,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Sala 9 do Tributário: "Resident Evil 3: A Extinção", no retângulo vermelho, entre o afresco e a estela (`POSTER` em `src/salaFenda.ts`).
 - ATENÇÃO: o cartaz tem direitos reservados e o repositório está público. O usuário pediu assim e disse que vai deixar o repositório privado.
 - Adesivo colado na tela cheia tem de aparecer na sala em TODA obra (usuário: "perceba que nao ta ficando a colagem"). Obra fora do laço dos quadros: `colar(...)` em `GaleriaPorDentro.tsx`.
+
+## Sala 9: luz do canto das obras (31/12)
+- A luz geral (de cima) do canto do afresco, do pôster e da estela é ÂMBAR (`LUZ_DO_ALTO` em `src/salaFenda.ts`). Os focos das obras continuam como estavam: não mudam com a cor.
+- O afresco de Rafael tem foco próprio visível, como a estela (usuário: "nao colocou luz na outra obra de rafael").

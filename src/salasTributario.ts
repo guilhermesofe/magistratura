@@ -15,7 +15,7 @@ import { PORTICO } from "./salaPortico";
 import { ESPERA } from "./salaEspera";
 import { RECINTO } from "./salaRecinto";
 import { VOZES } from "./salaVozes";
-import { AFRESCO, FENDA, POSTER } from "./salaFenda";
+import { AFRESCO, FENDA, LUZ_DO_ALTO, POSTER } from "./salaFenda";
 import { PONTE_S10 } from "./salaPonte";
 import { CIVIS, ehCivil, type SalaCivil } from "./salasCivil";
 import { aguaCaindo } from "./ilhasCivil";
@@ -145,10 +145,10 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
     const rel = foto(url.replace(".jpg", "-relevo.jpg"), false), cor = new THREE.Color(hex).multiplyScalar(1 / claro); // a foto tem média 0,5: a cor pedida é a que se vê
     const m = new THREE.MeshStandardMaterial({ color: cor, map: foto(url, true), roughness: rough, metalness: metal, ...(metal ? { envMap: cofre(), envMapIntensity: brilho } : {}) });
     m.onBeforeCompile = (s) => {
-      Object.assign(s.uniforms, { relevoMap: { value: rel }, placa: { value: new THREE.Vector3(...placa) }, forca: { value: relevo }, paraSala, ...(grao ? { graoMap: { value: foto(grao[0], true) }, graoRel: { value: foto(grao[0].replace(".jpg", "-relevo.jpg"), false) } } : {}), ...(sala === "fora" ? { sombraDoSol: sol.mapa, paraSol: sol.matriz, degrau: sol.degrau } : {}) });
+      Object.assign(s.uniforms, { relevoMap: { value: rel }, placa: { value: new THREE.Vector3(...placa) }, forca: { value: relevo }, paraSala, luzDoAlto: LUZ_DO_ALTO, ...(grao ? { graoMap: { value: foto(grao[0], true) }, graoRel: { value: foto(grao[0].replace(".jpg", "-relevo.jpg"), false) } } : {}), ...(sala === "fora" ? { sombraDoSol: sol.mapa, paraSol: sol.matriz, degrau: sol.degrau } : {}) });
       s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute vec2 medida; varying vec2 vMed; varying vec3 vPs, vNs, vNw; uniform mat4 paraSala;")
         .replace("#include <begin_vertex>", "#include <begin_vertex>\nvMed = medida; vec4 pw = modelMatrix * vec4(transformed, 1.0); vPs = (paraSala * pw).xyz; vNw = mat3(modelMatrix) * normal; vNs = mat3(paraSala) * vNw;");
-      s.fragmentShader = s.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec2 vMed; varying vec3 vPs, vNs, vNw; uniform sampler2D relevoMap; uniform vec3 placa; uniform float forca; uniform mat4 paraSala; ${grao ? "uniform sampler2D graoMap, graoRel;" : ""}\n${rocha ? ROCHA_GLSL : ""}\n${LUZES[sala]}`)
+      s.fragmentShader = s.fragmentShader.replace("#include <common>", `#include <common>\nvarying vec2 vMed; varying vec3 vPs, vNs, vNw; uniform sampler2D relevoMap; uniform vec3 placa; uniform float forca; uniform mat4 paraSala; uniform vec3 luzDoAlto; ${grao ? "uniform sampler2D graoMap, graoRel;" : ""}\n${rocha ? ROCHA_GLSL : ""}\n${LUZES[sala]}`)
         .replace("#include <map_fragment>", `${rocha ? FUROS : ""} vec2 gx = fwidth(vMed); float px = max(gx.x, gx.y);
           vec2 pl = vMed / placa.xy; pl.x += 0.5 * placa.z * mod(floor(pl.y), 2.0); vec2 id = floor(pl), de = (fract(pl) - 0.5) * placa.xy, falta = placa.xy * 0.5 - abs(de);
           vec4 sorte = fract(fract(sin(dot(id, vec2(127.1, 311.7))) * 43758.5453) * vec4(1.0, 57.31, 113.7, 239.1));
@@ -167,9 +167,9 @@ export function materiaisTributario(sala: SalaMineral | "fora" | "passagem" = "f
           vec3 Ns = normalize(vNs), Ts = abs(Ns.y) > 0.9 ? vec3(1.0, 0.0, 0.0) : normalize(cross(vec3(0.0, 1.0, 0.0), Ns)), Nps = normalize(Ns + Ts * incl.x + cross(Ns, Ts) * incl.y);`)
         .replace("#include <roughnessmap_fragment>", "float roughnessFactor = clamp(roughness * (1.0 + rl.z * 0.35) + tapa * 0.3, 0.06, 1.0);")
         .replace("#include <normal_fragment_maps>", "normal = normalize((viewMatrix * vec4(Np, 0.0)).xyz);")
-        .replace("#include <lights_fragment_end>", `irradiance = luzDaSala(vPs, Nps, Ns);\n${reflete ? "radiance = reflexoDeFora(vPs, normalize(mix(Ns, Nps, 0.5)), Ns, normalize(vPs - (paraSala * vec4(cameraPosition, 1.0)).xyz));" : ""}\n#include <lights_fragment_end>`);
+        .replace("#include <lights_fragment_end>", `irradiance = luzDaSala(vPs, Nps, Ns);\n${sala === "incidencia" && !faixa ? "irradiance *= mix(vec3(1.0), luzDoAlto, (1.0 - smoothstep(-3.8, -1.4, vPs.x)) * smoothstep(-10.6, -8.6, vPs.z)); // o canto das obras; a pintura e o pôster ficam como são\n" : ""}${reflete ? "radiance = reflexoDeFora(vPs, normalize(mix(Ns, Nps, 0.5)), Ns, normalize(vPs - (paraSala * vec4(cameraPosition, 1.0)).xyz));" : ""}\n#include <lights_fragment_end>`);
     };
-    m.customProgramCacheKey = () => `tributario${sala}${lado}${inteira}${faixa}${tabua}${rocha}${reflete}${veio}${canto}${fiada}${furos}${varia}${grao}`; return Object.assign(m, { relevo: rel });
+    m.customProgramCacheKey = () => `tributario${sala}${lado}${inteira}${faixa}${tabua}${rocha}${reflete}${veio}${canto}${fiada}${furos}${varia}${grao}luzDoAlto`; return Object.assign(m, { relevo: rel });
   };
   /** Céu nas fendas do teto: um disco visto pela direção do olhar, como se estivesse muito longe (scripts/ceu-tributario.py). */
   const ceuDasFendas = (url: string) => { const m = new THREE.MeshBasicMaterial({ map: foto(url, true), fog: false, ...(sala === "fora" ? { side: THREE.BackSide, depthWrite: false } : {}) }); m.onBeforeCompile = (s) => { s.uniforms.paraSala = paraSala;
