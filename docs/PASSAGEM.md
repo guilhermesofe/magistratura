@@ -1072,3 +1072,4 @@ Adesivos não apareciam na sala no afresco e na estela (faltava `colar`). Pôste
 
 ## Gato e dodô mais devagar (31/12, usuário: "o gato está andando muito rapido")
 Gato: 3,2 -> 2 passadas/s te seguindo (0,92 m/s), 1,3 passeando (`ritmo`, `calmo`). Dodô: 3,6 -> 2,1 (0,73 m/s). Filhote, labrador e lebre ficaram (naturais). A passada segue presa à distância: as patas não patinam.
+Ainda rápido (31/12): gato 1,4 passadas/s te seguindo (0,64 m/s), 1 passeando; dodô 1,6; na curva o giro não soma passos à caminhada.
