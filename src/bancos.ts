@@ -22,10 +22,23 @@ export type ModeloDeBanco = keyof typeof DA_OBRA;
 export type ObraDeFrente = { x: number; z: number; nx: number; nz: number; y: number; larg: number; alto: number; meio: number };
 /** A que distância se vê a peça inteira sentado (olhando para o meio dela): quanto maior, mais longe. */
 export const distanciaDaObra = (o: Pick<ObraDeFrente, "larg" | "alto">) => Math.min(7, Math.max(1.8, o.larg * 0.85, o.alto * 0.95));
+/** Três ou mais peças juntas na mesma parede não pedem um banco cada (usuário, 31/12: "não precisa colocar 3, pode colocar 2"): viram metade de grupos vizinhos, o mais parelhos que der, e cada grupo conta como uma peça só. */
+export function juntarVizinhas(obras: ObraDeFrente[]): ObraDeFrente[] {
+  const ao = (o: ObraDeFrente) => o.z * o.nx - o.x * o.nz /* ao longo da parede */, fundo = (o: ObraDeFrente) => o.x * o.nx + o.z * o.nz, parede = (o: ObraDeFrente) => `${Math.round(o.nx * 4)},${Math.round(o.nz * 4)}`;
+  const um = (g: ObraDeFrente[]): ObraDeFrente => { if (g.length === 1) return g[0]; const [{ nx, nz, y }] = g, a = Math.min(...g.map((o) => ao(o) - o.larg / 2)), b = Math.max(...g.map((o) => ao(o) + o.larg / 2)), t = (a + b) / 2, f = g.reduce((s, o) => s + fundo(o), 0) / g.length;
+    return { x: f * nx - t * nz, z: f * nz + t * nx, nx, nz, y, larg: b - a, alto: Math.max(...g.map((o) => o.alto)), meio: g.reduce((s, o) => s + o.meio, 0) / g.length }; };
+  const filas: ObraDeFrente[][] = [];
+  for (const o of [...obras].sort((a, b) => parede(a).localeCompare(parede(b)) || ao(a) - ao(b))) { const f = filas[filas.length - 1], u = f?.[f.length - 1];
+    if (u && parede(u) === parede(o) && Math.abs(fundo(u) - fundo(o)) < 1.5 && Math.abs(u.y - o.y) < 0.05 && ao(o) - o.larg / 2 - (ao(u) + u.larg / 2) < 1.2) f.push(o); else filas.push([o]); }
+  return filas.flatMap((f) => { if (f.length < 3) return f; const n = Math.ceil(f.length / 2);
+    const parte = (de: number, k: number): { pior: number; grupos: ObraDeFrente[][] } => { if (k === 1) { const g = f.slice(de); return { pior: um(g).larg, grupos: [g] }; } let m = { pior: Infinity, grupos: [] as ObraDeFrente[][] };
+      for (let ate = de + 1; ate <= f.length - k + 1; ate++) { const g = f.slice(de, ate), r = parte(ate, k - 1), pior = Math.max(um(g).larg, r.pior); if (pior < m.pior) m = { pior, grupos: [g, ...r.grupos] }; } return m; };
+    return parte(0, n).grupos.map(um); });
+}
 /** Um banco exatamente no meio de cada peça (usuário, 31/12), na distância que mostra ela toda; só muda a distância para caber, nunca vai para o lado. As maiores escolhem primeiro. */
 export function bancosDasObras(obras: ObraDeFrente[], m: ModeloDeBanco, cabe: (x: number, z: number, meiaL: number, meioF: number, y: number) => boolean, jaHa: Assento[] = []) {
   const { comp, fundo, h } = DA_OBRA[m], postos: (Assento & { giro: number })[] = [];
-  for (const o of [...obras].sort((a, b) => b.larg * b.alto - a.larg * a.alto)) {
+  for (const o of juntarVizinhas(obras).sort((a, b) => b.larg * b.alto - a.larg * a.alto)) {
     const ideal = distanciaDaObra(o), tentar = [ideal];
     for (let k = 1; k <= 12; k++) tentar.push(ideal + 0.25 * k); // primeiro mais para trás (passa do pedestal), que continua mostrando tudo
     for (let k = 1; ideal - 0.25 * k >= 1.4; k++) tentar.push(ideal - 0.25 * k);
