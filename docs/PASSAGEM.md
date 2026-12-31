@@ -1076,3 +1076,7 @@ Ainda rápido (31/12): gato 1,4 passadas/s te seguindo (0,64 m/s), 1 passeando; 
 
 ## Luz âmbar no canto das obras da Sala 9 (31/12)
 `LUZ_DO_ALTO` âmbar (só a luz geral; a pintura e o pôster não são tingidos). Foco do afresco: 40 -> 120.
+
+## Jardim do Administrativo (Sala 5) revisto (31/12)
+Pontinhos brancos das folhas (todas as salas): fundo do canvas preto. Jardim: sombras pintadas, verde sóbrio, forração, água clara, pátina na fonte, três bancos, mais dois vasos, ciprestes na sebe do lado. Tudo com o que já havia no repositório; texturas/modelos melhores pedidos ao usuário.
+Leões e estátua refeitos do original (9 mil -> 58 mil faces), lavanda e roseira finas perto do terraço. Pendente: hera e sebe em alta.

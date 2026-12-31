@@ -597,3 +597,11 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 ## Sala 9: luz do canto das obras (31/12)
 - A luz geral (de cima) do canto do afresco, do pôster e da estela é ÂMBAR (`LUZ_DO_ALTO` em `src/salaFenda.ts`). Os focos das obras continuam como estavam: não mudam com a cor.
 - O afresco de Rafael tem foco próprio visível, como a estela (usuário: "nao colocou luz na outra obra de rafael").
+
+## Jardim dos Bens Públicos, revisão (usuário, 31/12: "Sim, todos")
+- Folha sem pontinho branco: o fundo do canvas é preto (`r.domElement.style.background`), porque a borda macia das folhas grava transparência. Vale para todas as salas.
+- Sol do jardim = sol das manchas no piso da sala: a sombra cai para a casa. Sombra pintada uma vez (`Sombras` em `src/jardimClassico.ts`); objeto novo no jardim tem de entrar nela.
+- Verde sóbrio e em manchas; canteiro cheio, quase sem terra; água rasa e clara, não azul do mar; fonte com limo e pedra envelhecida; bancos e vasos no terraço sem tapar a fonte; ciprestes e arbustos na frente da sebe do lado.
+- Nenhuma peça atravessa outra: o leão fica no vão da balaustrada, ao lado do pilar (`SAIDA_DO_TERRACO`).
+- O jardim fecha com sebe e copas nos quatro lados: nunca corte seco nem céu debaixo de árvore. Tronco tem cor de casca, não de folha (`casca` em `plantar`).
+- QUALIDADE (usuário, 31/12): o que ele enviou em alta entra em boa qualidade onde se vê de perto; versão leve só ao longe.

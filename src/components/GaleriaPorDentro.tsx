@@ -234,7 +234,7 @@ export default function GaleriaPorDentro({ salas: salasIn, afixar = false, onAfi
 
   useEffect(() => {
     const el = caixa.current!;
-    const r = new THREE.WebGLRenderer({ antialias: true });
+    const r = new THREE.WebGLRenderer({ antialias: true }); r.domElement.style.background = "#000"; /* a borda macia das folhas grava transparência na tela: com a página clara atrás, viravam pontinhos brancos (31/12) */
     r.setPixelRatio(Math.min(devicePixelRatio, 2));
     r.outputColorSpace = THREE.SRGBColorSpace;
     r.toneMapping = THREE.ACESFilmicToneMapping; r.localClippingEnabled = true; // recorte: só o desfiladeiro da Sala 1 de Tributário usa

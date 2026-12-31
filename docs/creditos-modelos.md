@@ -50,3 +50,5 @@ Guardados para depois: pavão (royal_peafowl, Arif, CC-BY), esquilo, cisne, águ
 ## Jardins (27/12)
 
 Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Hera e folhas secas: feitas com a folha de rose_bush_-_detailed.glb, CC-BY 4.0. Casca (bark_brown_02) e rocha (mossy_rock): Poly Haven, CC0. Rochas e pedrinhas em 3D dos jardins (boulder_01, rock_07, rock_09, stone_01, namaqualand boulders, rocks e stones): Poly Haven, CC0.
+
+31/12, versões finas tiradas dos mesmos originais: `leao-fino` (laying_lion.glb), `gauleses-fino` (32296_mnpa_ludovisi_gauls.glb), `roseira-fina` (rose_bush.glb). `lavanda-fina`: lavenderplant3dmodel.glb, MeanElephant9598, CC-BY.

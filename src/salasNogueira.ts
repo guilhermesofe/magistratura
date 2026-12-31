@@ -1,7 +1,7 @@
 // DIREITO ADMINISTRATIVO: as 8 salas de nogueira dos renders do usuário (22/12), na ordem da tabela dele (Sala 02 a Sala 09).
 // Eixo da sala: entra em z = 0 e segue para -z; saída na parede esquerda, no fundo. Vão de parede = 2,8 m entre pilastras.
 import * as THREE from "three";
-import { eixoDoJardim, jardimClassico } from "./jardimClassico";
+import { eixoDoJardim, jardimClassico, SAIDA_DO_TERRACO } from "./jardimClassico";
 import { tetoDeCaixas, type Desenho, type Ret } from "./tetosDeMadeira";
 import { caixinha, Marcenaria, paredeCurva, paredeReta, pisoEm, redonda, tetoEm, type Luz, type Mapa, type NomeMaterial, type V3 } from "./malhaDeMadeira";
 
@@ -455,8 +455,8 @@ function jardim(g: THREE.Group, mats: MateriaisNogueira, L: number, C: number, n
   const x0 = L / 2 + 0.35, sol: V3 = [-0.55, 0.72, 0.42], m = new Marcenaria((x, y, z, nx, ny, nz1) => { const k = 0.75 + 1.5 * Math.max(0, nx * sol[0] + ny * sol[1] + nz1 * sol[2]) + 0.05 * Math.sin(x * 7 + z * 9 + y * 5); return [k * 1.02, k, k * 0.93]; });
   const chao = new THREE.Mesh(new THREE.PlaneGeometry(5, 60), mats.terraco); chao.rotation.x = -Math.PI / 2; chao.position.set(x0 + 2.2, -0.06, -28); g.add(chao);
   const P = pisoEm(-0.05), meio = eixoDoJardim(C);
-  const Y = -0.05, zb0 = meio + 1.4 + 3.08 * 3, zb1 = -C - 8, xb = x0 + 4.2, vao = (z: number) => Math.abs(z - meio) < 1.39; /* a saída do terraço, entre os leões */ for (const [de, n] of [[zb0, 3], [meio - 1.4, 6]]) for (let k = 0; k < n; k++) for (const [l, a, b, tom] of [[0.3, 0, 0.12, 1.18], [0.32, 0.78, 0.92, 1.25]]) m.linha([[xb, Y, de - k * 3.08], [xb, Y, de - (k + 1) * 3.08]], caixinha(l, a, b), { mat: "pedra", tom }); /* em pedras de 3 m: numa peça só, comprida demais, ela aparecia através da parede */ // balaustrada de pedra
-  const bl: V3[] = []; for (let z = zb0; z > zb1; z -= 0.28) { if (vao(z)) continue; if (Math.round((zb0 - z) / 0.28) % 11 === 0) m.bloco(P, z - 0.17, z + 0.17, xb - 0.18, xb + 0.18, 0, 1.02, { mat: "pedra", tom: 1.18 }); else bl.push([xb, Y + 0.12, z]); }
+  const Y = -0.05, zb1 = -C - 8, xb = x0 + 4.2; /* a saída do terraço: os pedestais dos leões ficam no vão, e o primeiro pilar vem depois deles (antes o pilar atravessava o leão) */ for (const [de, n] of [[meio + SAIDA_DO_TERRACO + 3.08 * 3, 3], [meio - SAIDA_DO_TERRACO, 6]]) for (let k = 0; k < n; k++) for (const [l, a, b, tom] of [[0.3, 0, 0.12, 1.18], [0.32, 0.78, 0.92, 1.25]]) m.linha([[xb, Y, de - k * 3.08], [xb, Y, de - (k + 1) * 3.08]], caixinha(l, a, b), { mat: "pedra", tom }); /* em pedras de 3 m: numa peça só, comprida demais, ela aparecia através da parede */ // balaustrada de pedra
+  const bl: V3[] = []; for (const s of [1, -1]) for (let k = 0; s > 0 ? k <= 33 : meio - SAIDA_DO_TERRACO - k * 0.28 > zb1; k++) { const z = meio + s * (SAIDA_DO_TERRACO + k * 0.28); if (k % 11 === 0) m.bloco(P, z - 0.17, z + 0.17, xb - 0.18, xb + 0.18, 0, 1.02, { mat: "pedra", tom: 1.18 }); else bl.push([xb, Y + 0.12, z]); }
   for (const k of m.baldes.keys()) g.add(new THREE.Mesh(m.geometria(k)!, k === "pedra" ? mats.pedraClara : mats[k])); const bs = new THREE.Group(); balaustres(bs, { ...mats, madeira: mats.pedraClara } as MateriaisNogueira, bl, 0.68, 1.5); g.add(bs);
   const pronto = jardimClassico(g, x0, C, mats.pedraClara);
   // sol pelas janelas: a mancha de cada vidraça, inclinada, somada ao piso
