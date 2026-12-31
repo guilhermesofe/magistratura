@@ -62,3 +62,4 @@ Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Folhas secas: feitas
 - "Granite Bench" e "bench - street furniture": YouniqueĪdeaStudio
 - "Classical Bench": cebraVFX
 - "Modern Bench 1": Elasta Kristya
+- "Bench" (banco de ferro do jardim): Spark

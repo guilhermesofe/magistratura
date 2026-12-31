@@ -7,7 +7,7 @@ import { BANCO as BANCO_CIVIL2 } from "./salaCivil2";
 export type Assento = { x: number; z: number; w: number; d: number; y: number; h: number; olha?: [number, number] };
 export function assentosDe(est: string, L: number, C: number): Assento[] {
   if (est === "crepusculo") return BANCOS_CREP.map(([x, z]) => ({ x, z, w: 2.04, d: 0.48, y: 0, h: 0.48 }));
-  if (est === "jardim") return bancosDoJardim().map(([x, z]) => ({ x, z, w: 0.5, d: 1.7, y: -0.05, h: 0.49, olha: [1, 0] })); // de frente para o jardim, por cima da balaustrada
+  if (est === "jardim") return bancosDoJardim().map(([x, z]) => ({ x, z, w: 0.77, d: 1.8, y: -0.05, h: 0.42, olha: [1, 0] })); // de frente para o jardim, por cima da balaustrada
   if (est === "fortaleza") return [{ ...BANCO_TRIB, y: 0 }];
   if (est === "nascimento") return BANCOS_CIVIL1.map((b) => ({ ...b, y: 0, h: 0.46 }));
   if (est === "capacidade") return [{ ...BANCO_CIVIL2, h: 0.46 }];
@@ -16,6 +16,7 @@ export function assentosDe(est: string, L: number, C: number): Assento[] {
 }
 /** Os bancos de frente para as obras (usuário, 31/12): o modelo segue o estilo da sala. comp x fundo x h: medidas (m) do .glb de scripts/bancos-da-obra.py. */
 export const DA_OBRA = { granito: { comp: 1.5, fundo: 0.53, h: 0.45 }, concreto: { comp: 1.6, fundo: 0.56, h: 0.45 }, classico: { comp: 1.1, fundo: 0.64, h: 0.5 }, moderno: { comp: 1.5, fundo: 0.64, h: 0.45 } };
+/** O do jardim (ferro e madeira, com encosto) fica em jardimClassico.ts. */
 export type ModeloDeBanco = keyof typeof DA_OBRA;
 /** obra: onde está (x, z), para onde olha (n) e o piso diante dela. */
 export type ObraDeFrente = { x: number; z: number; nx: number; nz: number; y: number };
