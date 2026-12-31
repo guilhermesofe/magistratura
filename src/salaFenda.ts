@@ -32,8 +32,8 @@ export const POSTER = { z: -5.62, y0: 1.28, l: 1.3, h: 1.96 };
 function pregarPoster(g: THREE.Object3D, mats: object) {
   const { z, y0, l, h } = POSTER, p = new Pedreiro(), a = new THREE.Group(); a.name = "poster";
   p.poly("poster", [[-l / 2, 0, 0], [l / 2, 0, 0], [l / 2, h, 0], [-l / 2, h, 0]], [0, 0, 1], [-l / 2, 0, 0]); p.montar(a, mats as Record<string, unknown>);
-  const fita = (mats as { silverTape: THREE.Material }).silverTape /* "fita" já é a luz no rodapé */, tira = new THREE.PlaneGeometry(0.34, 0.106);
-  for (const [x, y, graus] of [[-l / 2, h, 45], [l / 2, h, -45], [-l / 2, 0, -45], [l / 2, 0, 45]]) { const m = new THREE.Mesh(tira, fita); m.position.set(x, y, 0.004); m.rotation.z = THREE.MathUtils.degToRad(graus); m.renderOrder = 2; a.add(m); }
+  const fita = (mats as { silverTape: THREE.Material }).silverTape /* "fita" já é a luz no rodapé */, tira = new THREE.PlaneGeometry(0.3482, 0.117) /* a tira e a folga da sombrinha dela */;
+  for (const [x, y, graus] of [[-l / 2, h, 45], [l / 2, h, 135], [-l / 2, 0, 135], [l / 2, 0, 45]]) { const m = new THREE.Mesh(tira, fita); m.position.set(x, y, 0.004); m.rotation.z = THREE.MathUtils.degToRad(graus); m.renderOrder = 2; a.add(m); }
   a.position.set(-X + 0.008, y0, z); a.rotation.y = Math.PI / 2; g.add(a);
 }
 /** A base de mármore preto polido (usuário, 30/12: "de marmore preto lindo"): rodapé, corpo e tampo com aba, na medida do pé da peça + folga. Em metros, apoiada em y = 0, com ESTELA.base de altura. */
