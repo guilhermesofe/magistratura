@@ -25,12 +25,12 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
   borda.forEach((a, i) => p.poly("afresco", [v([l / 2, h / 2]), v(a), v(borda[(i + 1) % borda.length])], [0, 0, 1], canto));
   const a = new THREE.Group(); a.name = "afresco"; a.position.set(-X + 0.006, y0, z); a.rotation.y = Math.PI / 2; p.montar(a, mats as Record<string, unknown>); g.add(a);
 }
-/** Os dois relevos de Neumagen, lado a lado na parede do fundo (usuário, 31/12): o pagamento simboliza a obrigação principal; a escola, a acessória (art. 113 do CTN). São obras: aceitam número e abrem em tela cheia. x: meio; y: meio da altura; larg x alt (m). */
+/** Os dois relevos de Neumagen, lado a lado na parede de travertino da direita, atrás do bloco de latão, entre a fenda e o fundo (usuário, 31/12, retângulo vermelho na foto; NÃO é a parede de concreto): o pagamento simboliza a obrigação principal; a escola, a acessória (art. 113 do CTN). São obras: aceitam número e abrem em tela cheia. dz: distância do meio do par (negativo = à esquerda de quem olha); larg x alt: tamanho na parede (m). */
 export const RELEVOS = [
-  { chave: "relevo#pagamento", obra: "pagamento", x: -1.5, larg: 2.6, alt: 0.91, titulo: "Obrigação principal - DINHEIRO\npagar dinheiro (tributo ou multa)" },
-  { chave: "relevo#escola", obra: "escola", x: 1.5, larg: 2.6, alt: 0.91, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
+  { chave: "relevo#pagamento", obra: "pagamento", dz: -1.3, larg: 2.34, alt: 0.82, titulo: "Obrigação principal - DINHEIRO\npagar dinheiro (tributo ou multa)" },
+  { chave: "relevo#escola", obra: "escola", dz: 1.3, larg: 2.34, alt: 0.82, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
 ] as const;
-export const RELEVO = { y: 2.15, z: -C + 0.004, luz: 7.6 };
+export const RELEVO = { x: X - 0.004, y: 2.25, z: -19.6, escala: 0.9 /* o .glb tem 2,6 m */, luz: 7.6 };
 /** A volta do ciclo (usuário, 31/12: "uma setinha, meio que o ciclo voltando se descumprido... bem bonita"): um arco dourado que sai da acessória e desce na principal. Art. 113, § 3º: descumprida, a acessória vira principal quanto à multa. */
 export function arcoDaVolta(): THREE.Mesh {
   const L = 1600, A = 520, c = document.createElement("canvas"); c.width = L; c.height = A; const x = c.getContext("2d")!;
@@ -48,7 +48,7 @@ export function arcoDaVolta(): THREE.Mesh {
   x.textAlign = "center"; x.fillStyle = "#ffedb5"; x.font = 'italic 600 104px "Newsreader Variable", Georgia, serif'; x.fillText("se descumprida", L / 2, 262);
   x.fillStyle = "#f3e7c8"; x.font = '500 52px "Newsreader Variable", Georgia, serif'; x.fillText("a multa vira obrigação principal · art. 113, § 3º", L / 2, 345);
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, (3.4 * A) / L), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false })); m.name = "arco-da-volta"; m.position.set(0, RELEVO.y + 0.46 + (3.4 * A) / L / 2, RELEVO.z + 0.03); return m;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, (3.4 * A) / L), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false })); m.name = "arco-da-volta"; m.position.set(RELEVO.x - 0.03, RELEVO.y + 0.42 + (3.4 * A) / L / 2, RELEVO.z); m.rotation.y = -Math.PI / 2; /* a parede olha para -x */ return m;
 }
 /** A cor da luz geral no canto das obras (afresco, pôster e estela); os focos das obras não mudam (usuário, 31/12). Âmbar, escolhida por ele entre as opções; 1, 1, 1 = a luz de antes. */
 export const LUZ_DO_ALTO = { value: new THREE.Vector3(1.6, 1.08, 0.36) };
@@ -132,7 +132,7 @@ export const FENDA: SalaNova = {
     if (z > -m || z < -C + m || Math.abs(x) > X - m || PEDESTAIS.some((e) => perto(x, z, e)) || perto(x, z, { x: 0, z: BL.z, w: 2 * BL.m, d: 2 * BL.m }) || perto(x, z, { x: ESTELA.x, z: ESTELA.z, w: ESTELA.w, d: ESTELA.d })) return null; return 0;
   },
   lugares: [
-    { x: X, z: -8, nx: -1 }, { x: -X, z: -6.4, nx: 1 }, { x: X, z: -12.7, nx: -1 }, { x: -X, z: -13.1, nx: 1 }, /* o meio do fundo é dos relevos */ { x: X, z: -3, nx: -1 }, { x: -X, z: -2.4, nx: 1 }, { x: X, z: -20.6, nx: -1 },
+    { x: X, z: -8, nx: -1 }, { x: -X, z: -6.4, nx: 1 }, { x: X, z: -12.7, nx: -1 }, { x: -X, z: -13.1, nx: 1 }, { x: 0, z: -C, nx: 0 }, { x: X, z: -3, nx: -1 }, { x: -X, z: -2.4, nx: 1 }, /* x: X, z: -20.6 é dos relevos */
     { x: 4.9, z: -C, nx: 0 }, { x: -4.7, z: -C, nx: 0 }, { x: -4.4, z: 0, nx: 0 }, { x: 4.4, z: 0, nx: 0 },
   ].map((l) => ({ ...l, y: 0, nz: l.nx ? 0 : l.z ? 1 : -1, deita: 0, luz: [l.nx ? l.x - Math.sign(l.x) * 3 : l.x, TETO, l.nx ? l.z : l.z ? l.z + 2.8 : -2.8] as V3, forca: 85, alcance: 13 })),
   construir(g, mats, op, expositores) {
