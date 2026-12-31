@@ -559,12 +559,12 @@ function plano(n: 0 | 1 | 2): Animado {
 
 /** Etiqueta: papel de vidro areia, fio de ouro, letras claras. O que vem entre parênteses no fim, como "(lato sensu)", desce para uma segunda linha, em itálico. alt: altura da letra (m). */
 function etiqueta(texto: string, alt: number) {
-  const px = 64, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const [, nome, latim] = /^(.*?\S)\s*(\([^()]+\))\s*$/.exec(texto) ?? ["", texto, ""], t = nome.toUpperCase(), fina = `italic 500 ${px * 0.8}px "Newsreader Variable", Georgia, serif`; x.font = fina; const larga = latim ? x.measureText(latim).width : 0; x.font = fonte;
-  const w = Math.ceil(Math.max(x.measureText(t).width, larga) + px * 1.1), h = Math.round(px * (latim ? 2.6 : 1.75)); c.width = w + 8; c.height = h + 8; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
+  const px = 64, passo = px * 1.18, fonte = `600 ${px}px "Instrument Sans Variable", system-ui, sans-serif`, c = document.createElement("canvas"), x = c.getContext("2d")!; const [, nome, latim] = /^(.*?\S)\s*(\([^()]+\))\s*$/.exec(texto) ?? ["", texto, ""], ls = nome.toUpperCase().split("\n") /* a quebra de linha é a que o usuário deu */, fina = `italic 500 ${px * 0.8}px "Newsreader Variable", Georgia, serif`; x.font = fina; const larga = latim ? x.measureText(latim).width : 0; x.font = fonte;
+  const w = Math.ceil(Math.max(larga, ...ls.map((l) => x.measureText(l).width)) + px * 1.1), h = Math.round(px * (latim ? 2.6 : 1.75) + passo * (ls.length - 1)); c.width = w + 8; c.height = h + 8; x.font = fonte; x.textAlign = "center"; x.textBaseline = "middle";
   x.beginPath(); x.roundRect(4, 4, w, h, 18); const f = x.createLinearGradient(0, 0, 0, h); f.addColorStop(0, "rgba(120,98,66,0.80)"); f.addColorStop(1, "rgba(84,66,42,0.80)"); x.fillStyle = f; x.fill(); x.lineWidth = 4; x.strokeStyle = "#f2d9a0"; x.stroke();
-  x.fillStyle = "#fffaf0"; x.fillText(t, c.width / 2, c.height / 2 + px * (latim ? -0.4 : 0.05)); if (latim) { x.font = fina; x.fillStyle = "#f6dfae"; x.fillText(latim, c.width / 2, c.height / 2 + px * 0.6); }
+  x.fillStyle = "#fffaf0"; ls.forEach((l, i) => x.fillText(l, c.width / 2, c.height / 2 + (i - (ls.length - 1) / 2) * passo + px * (latim ? -0.4 : 0.05))); if (latim) { x.font = fina; x.fillStyle = "#f6dfae"; x.fillText(latim, c.width / 2, c.height / 2 + px * 0.6); }
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const k = alt / px, m = peca(new THREE.PlaneGeometry(c.width * k, c.height * k), new THREE.MeshBasicMaterial({ map, transparent: true, toneMapped: false, depthWrite: false }), 5);
-  return { m, larg: c.width * k, alt: c.height * k };
+  return { m, larg: c.width * k, alt: c.height * k, varias: ls.length > 1 };
 }
 /** Balão preso à esfera: a mesma placa dos balões da parede (textura e entalhe). alt: altura da letra (m). */
 function balao({ t, p }: BalaoDaEsfera, alt: number) {
@@ -596,7 +596,7 @@ export async function fazerEsfera(e: Esfera, semente: number) {
   const letra = 0.052 + R * 0.05, tit = etiqueta(e.titulo, letra), yT = R * 1.02 + 0.1 + tit.alt / 2; tit.m.position.y = yT; painel.add(tit.m); liga([0, R], [0, yT - tit.alt / 2]);
   const it = (e.itens ?? []).map((t) => etiqueta(t, 0.046)), n = it.length;
   const largas = n > 2 && it.some((q, i) => i + 2 < n && (q.larg + it[i + 2].larg) / 2 + 0.05 > R * 1.25); let baixo = n ? 0.38 : 0;
-  if (largas || n > 3) { let y = -R - 0.09, antes = -R; it.forEach((q) => { const yc = y - q.alt / 2; q.m.position.set(0, yc, 0); painel.add(q.m); liga([0, antes], [0, y]); antes = y - q.alt; y = antes - 0.045; }); baixo = -y - R + 0.06; } // muitas ou compridas: uma embaixo da outra, na ordem, num fio só
+  if (largas || n > 3 || it.some((q) => q.varias)) { let y = -R - 0.09, antes = -R; it.forEach((q) => { const yc = y - q.alt / 2; q.m.position.set(0, yc, 0); painel.add(q.m); liga([0, antes], [0, y]); antes = y - q.alt; y = antes - 0.045; }); baixo = -y - R + 0.06; } // muitas, compridas ou de várias linhas: uma embaixo da outra, na ordem, num fio só
   else it.forEach((q, i) => { const meio = (n - 1) / 2, k = i - meio, lado = Math.sign(k), fundo = Math.abs(k) < 1, x = n === 1 ? 0 : fundo && n % 2 === 0 ? lado * (q.larg / 2 + 0.03) : lado * R * 1.25, y = fundo ? -R - 0.3 : -R - 0.1, a = n === 1 ? 0 : k * 0.42; q.m.position.set(x, y, 0); painel.add(q.m); liga([Math.sin(a) * R, -Math.cos(a) * R], [x * 0.82, y + q.alt / 2]); });
   // balões: um para cada lado, empilhados, cada um com o seu fio; andam com a esfera
   if (e.baloes?.length) { await Promise.all([texturasDasPlacas(), document.fonts.load('600 40px "Newsreader Variable"')]).catch(() => {});

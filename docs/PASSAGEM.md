@@ -1049,3 +1049,6 @@ Pedido: base de mármore preto e a estela com 2,25 m. A pedra já media 2,25 m (
 
 ## Lebre virando (31/12)
 Pedido: "o coelho na hora de virar está pulando sem sair no lugar". Era um pulo de tamanho zero, com o desenho inteiro do salto. Agora, em virada grande (mais de 0,7 rad) ou sem caminho, ela gira no chão sobre as patas de trás com a frente um pouco erguida (`pivo`/`roda` em `companheiro.ts`), em passos de até 1,1 rad, e depois pula. Teste em `companheiro.test.ts`.
+
+## Esfera: legendas com quebra de linha (31/12)
+Pedido: "permitir no texto da legenda soltar parágrafo". Nome e legendas do painel viraram `textarea` (Enter abre linha); `etiqueta` (`src/esferas.ts`) desenha as linhas.

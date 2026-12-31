@@ -449,6 +449,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - RALO (27/12, usuário): onde sobrar buraco ou houver água no chão, um ralo (`ralo()` em `salaModelo.ts`, grelha de bronze). Nada de mureta ou ralo onde a vista já resolve ("precisa mesmo disso?"): janela até o chão.
 - NÚMEROS EM TUDO (27/12, usuário): o número da apostila se prende em obra, categoria, balão, item de mapa mental, legenda e balão de categoria. Acompanha o balão que anda ou cresce. Num mapa, a contagem segue pelo mapa inteiro, com uma cor só.
 - LEGENDAS PENDURADAS NUMA CATEGORIA nunca se tapam: mais de três, ou compridas, ficam uma embaixo da outra, na ordem (27/12).
+- (usuário, 31/12) Nome e legendas da categoria aceitam QUEBRA DE LINHA (Enter no painel; Esc fecha). Legenda de várias linhas fica uma embaixo da outra.
 - JARDIM DOS BENS PÚBLICOS (27/12, usuário: "agora você já tem outras texturas"): madeira pintada de verde-sálvia claro sobre o cedro dele, terraço em lajes grandes de pedra, balaustrada inteira da mesma pedra. Nada de tapete de seixos.
 
 ## Bichos e vasos (27/12, usuário: "amo pássaro")
