@@ -133,7 +133,8 @@ tex.save(jpg, "JPEG", quality=90)
 # as moedas, uma a uma, onde estão esculpidas (marcadas sobre a foto reduzida a 1770 px: x, y, raio)
 # o contorno do monte e da boca do cesto, como estão na pedra: as moedas enchem tudo, sem buraco (usuário, 1/1)
 # (traçado na foto nítida e levado para a foto-base: a mão pousada no monte fica livre, sem moeda em cima)
-MONTE = [(445,705),(450,680),(474,662),(501,647),(528,638),(571,630),(610,622),(645,616),(676,628),(714,637),(746,637),(770,643),(802,643),(817,633),(839,643),(842,659),(864,672),(900,680),(932,692),(962,699),(959,709),(920,717),(878,725),(838,726),(777,728),(698,730),(620,728),(544,726),(488,726),(453,717)]
+MONTE = [(445,705),(450,680),(474,662),(501,647),(528,638),(571,630),(610,622),(645,608),(660,594),(700,586),(760,584),(805,592),(830,612),(839,643),(842,659),(864,672),(900,680),(932,692),(962,699),(959,709),(920,717),(878,725),(838,726),(777,728),(698,730),(620,728),(544,726),(488,726),(453,717)]
+MAO = [(662,601),(690,590),(730,586),(790,592),(822,605),(831,622),(815,633),(800,640),(782,646),(762,645),(745,635),(720,629),(695,625),(672,615)]
 CESTO = [(322,586),(332,574),(352,567),(386,564),(420,567),(442,575),(450,586),(438,597),(412,603),(384,605),(354,602),(334,596)]
 rng = np.random.default_rng(1993)
 k_ = W / 1770
@@ -141,7 +142,7 @@ M = LARG / 1770                                    # metros por ponto da foto re
 altura_em = lambda x, y: GROSSO + float(z[min(NY - 1, int(y * k_ / H * NY)), min(NX - 1, int(x * k_ / W * NX))])
 
 
-def enche(pol, raio, passo):
+def enche(pol, raio, passo, fora=None):
     """duas camadas de moedas sobrepostas: a de baixo tapa os vãos da de cima"""
     pol = np.array(pol, np.float32)
     (x0, y0), (x1, y1) = pol.min(0), pol.max(0)
@@ -149,11 +150,13 @@ def enche(pol, raio, passo):
         for lin, y in enumerate(np.arange(y0 + camada * passo * 0.4, y1, passo * 0.8)):
             for x in np.arange(x0 + (lin % 2 + camada) * passo / 2, x1, passo):
                 x_, y_ = x + rng.uniform(-1.5, 1.5), y + rng.uniform(-1.5, 1.5)
+                if fora is not None and cv2.pointPolygonTest(np.array(fora, np.float32), (float(x_), float(y_)), True) > -raio * 0.65:
+                    continue            # a mão fica por cima do monte: a moeda só encosta nela
                 if cv2.pointPolygonTest(pol, (float(x_), float(y_)), True) >= folga:
                     yield (x_, y_, raio * rng.uniform(0.94, 1.06), camada)
 
 
-moedas = list(enche(MONTE, 13.5, 16)) + list(enche(CESTO, 10.5, 12.5)) + [(749, 483, 19, 1)]          # a última é a da mão
+moedas = list(enche(MONTE, 13.5, 16, MAO)) + list(enche(CESTO, 10.5, 12.5)) + [(749, 483, 19, 1)]          # a última é a da mão
 LADOS = 20
 perfil = [(1.0, 0.0), (1.0, 0.55), (0.93, 0.8), (0.82, 0.8), (0.74, 0.55), (0.42, 0.86), (0.0, 1.0)]   # borda, aro, sulco e miolo
 cp, cn_uv, ct = [], [], []
