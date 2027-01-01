@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # Faz o relevo em 3D a partir de UMA foto de frente (Pagamento de Neumagen, o original de Trier).
-# uso: python3 -I scripts/relevo-de-foto.py FOTO MODELO_DE_PROFUNDIDADE.onnx SAIDA.glb
+# uso: python3 -I scripts/relevo-de-foto.py FOTO MODELO_DE_PROFUNDIDADE.onnx SAIDA.glb FOTO_DO_AUREO
+# Regra do usuário (1/1): fiel ao original. Nada que não exista na pedra: nem moldura, nem prateleira, nem cor trocada.
 # A profundidade vem do Depth Anything V2 (pequeno, Apache-2.0, pacote oficial da Qualcomm AI Hub).
 import io, json, struct, sys
 import numpy as np, cv2, onnxruntime as ort
@@ -15,8 +16,6 @@ BORDA = [(30,58),(190,35),(300,20),(520,42),(640,58),(700,62),(880,38),(1000,48)
  (1752,190),(1730,300),(1708,362),(1722,380),(1718,420),(1728,520),(1742,600),(1746,660),(1730,740),(1712,778),(1640,795),(1520,800),(1420,785),
  (1330,778),(1300,796),(1180,803),(1000,797),(860,806),(700,797),(560,802),(420,798),(300,806),(200,800),(130,790),(62,745),(30,690),(22,600),
  (34,520),(34,380),(24,300),(22,180),(24,75)]
-# os lados e o alto quase retos: o miolo tem de encostar nas pontas de folhagem sem folga
-BORDA = [(40 if x < 70 else 1712 if x > 1690 else x, 40 + (x * 7 % 13) if y < 130 else y) for x, y in BORDA]
 mascara = np.zeros((H, W), np.uint8)
 cv2.fillPoly(mascara, [np.round(np.array(BORDA) * (W / 1770)).astype(np.int32)], 1)
 
@@ -62,20 +61,9 @@ alt = np.clip((r - lo) / (hi - lo), 0, 1)
 cinza = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY).astype(np.float32) / 255
 fino = cv2.GaussianBlur(cinza, (0, 0), 1.5) - cv2.GaussianBlur(cinza, (0, 0), 14)
 
-# as moedas (o monte, a da mão e as do cesto) são de ouro (usuário, 31/12: "as moedas devem reluzir como ouro")
-MOEDAS = [[(452,692),(462,676),(482,662),(522,650),(562,636),(602,626),(640,610),(700,596),(790,594),(818,606),(826,634),(844,664),(888,672),(903,690),(880,711),
-           (840,721),(740,725),(600,725),(500,723),(466,712)],   # só o monte: o tampo da mesa fica de pedra (usuário, 31/12)
-          [(724,475),(742,463),(764,462),(774,480),(772,500),(752,508),(730,500)],
-          [(322,585),(332,560),(365,548),(410,548),(448,565),(456,590),(430,603),(385,608),(340,602)]]
-ouro = np.zeros((H, W), np.uint8)
-for m_ in MOEDAS:
-    q_ = np.array(m_, float)
-    for _ in range(3):   # contorno arredondado (usuário, 31/12: "e arredonda")
-        q_ = np.stack([0.75 * q_ + 0.25 * np.roll(q_, -1, 0), 0.25 * q_ + 0.75 * np.roll(q_, -1, 0)], 1).reshape(-1, 2)
-    cv2.fillPoly(ouro, [np.round(q_ * (W / 1770)).astype(np.int32)], 255)
 LARG = 1.95                                  # metros (fica da mesma altura do relevo da escola)
 ALT = LARG * H / W
-SALTO, GROSSO = 0.17, 0.16                   # o quanto as figuras saem; a espessura da laje
+SALTO, GROSSO = 0.14, 0.12                   # o quanto as figuras saem; a espessura da laje
 NX = 600
 NY = round(NX * H / W)
 
@@ -138,55 +126,32 @@ def normais(p, t):
 
 nor = normais(pos, tris)
 
-if len(sys.argv) > 4:   # a mesma pedra do relevo da escola, que fica ao lado (usuário, 31/12): leva a cor e o tom da textura dele
-    ref = cv2.cvtColor(np.array(Image.open(sys.argv[4]).convert("RGB").resize((1024, 1024))), cv2.COLOR_RGB2LAB).astype(np.float32).reshape(-1, 3)
-    ref = ref[(ref[:, 0] > 60) & (ref[:, 0] < 245)]
-    lab = cv2.cvtColor(img, cv2.COLOR_RGB2LAB).astype(np.float32)
-    meu = lab[mascara > 0]
-    lab = (lab - meu.mean(0)) * np.minimum(ref.std(0) / meu.std(0), 1.05) + ref.mean(0)
-    img = cv2.cvtColor(np.clip(lab, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB)
 tex = Image.fromarray(img)
 tex.thumbnail((3072, 3072), Image.LANCZOS)
 jpg = io.BytesIO()
 tex.save(jpg, "JPEG", quality=90)
-ouro_ = cv2.GaussianBlur(ouro, (0, 0), 3)
-centro = uv[tris].mean(1)
-eh = ouro[np.clip((centro[:, 1] * (H - 1)).astype(int), 0, H - 1), np.clip((centro[:, 0] * (W - 1)).astype(int), 0, W - 1)] > 0
-eh &= (tris < base).all(1)
-ordem = np.argsort(eh, kind="stable")
-tris, eh = tris[ordem], eh[ordem]
-n_pedra, n_ouro = int((~eh).sum()) * 3, int(eh.sum()) * 3
-# a cor do ouro: do escuro ao claro pela sombra da foto, com o contraste puxado para brilhar
-lo_, hi_ = np.percentile(cinza[ouro > 0], 3), np.percentile(cinza[ouro > 0], 97)
-t_ = np.clip((cinza - lo_) / (hi_ - lo_), 0, 1)[..., None]
-dourado = np.where(t_ < 0.55, np.array([105, 66, 6]) + (np.array([226, 166, 28]) - np.array([105, 66, 6])) * (t_ / 0.55),
-                   np.array([226, 166, 28]) + (np.array([255, 236, 140]) - np.array([226, 166, 28])) * ((t_ - 0.55) / 0.45))
-dourado[ouro_ == 0] = (120, 80, 10)
-tex2 = Image.fromarray(dourado.astype(np.uint8))
-tex2.thumbnail((2048, 2048), Image.LANCZOS)
-jpg2 = io.BytesIO()
-tex2.save(jpg2, "JPEG", quality=92)
-# cada moeda é uma peça redonda, com aro e miolo abaulado (usuário, 31/12: "arredonda cada moeda")
+# as moedas, uma a uma, onde estão esculpidas (marcadas sobre a foto reduzida a 1770 px: x, y, raio)
+MONTE = [(665,621,13),(692,619,13),(720,617,13),(747,619,13),(775,619,13),(802,617,14),(710,604,12),(744,602,12),(777,604,12),
+         (662,645,14),(690,640,14),(720,640,14),(749,640,14),(777,641,14),(821,650,15),(799,657,17),
+         (550,650,18),(587,647,16),(619,637,14),(645,657,14),(510,657,14),(737,662,15),(776,667,17),
+         (530,670,16),(572,667,18),(609,669,16),(667,670,17),(702,670,16),(752,677,17),(820,677,15),
+         (477,679,19),(467,695,17),(495,692,18),(552,686,16),(585,692,18),(624,690,17),(699,690,17),(796,689,16),(842,686,16),(857,690,16),(877,692,16),(905,686,15),
+         (526,700,18),(662,697,18),(772,699,17),(819,705,17),
+         (481,712,17),(526,712,18),(560,709,17),(599,709,17),(635,712,17),(696,714,17),(732,709,18),(756,720,14),(784,717,16)]
+CESTO = [(331,581,12),(347,580,12),(364,576,12),(380,572,12),(396,570,12),(412,571,12),(429,575,12),(442,581,11),
+         (340,592,12),(359,592,12),(377,590,12),(397,587,12),(417,589,12),(434,592,11)]
 rng = np.random.default_rng(1993)
 k_ = W / 1770
 M = LARG / 1770                                    # metros por ponto da foto reduzida
 altura_em = lambda x, y: GROSSO + float(z[min(NY - 1, int(y * k_ / H * NY)), min(NX - 1, int(x * k_ / W * NX))])
-moedas = []                                        # (x, y na foto reduzida, raio)
-passo = 21.0                                       # moedas graúdas: dá para ver o perfil
-for lin, y in enumerate(np.arange(380, 760, passo * 0.82)):
-    for x in np.arange(300, 1000, passo) + (passo / 2) * (lin % 2):
-        x_, y_ = x + rng.uniform(-2.5, 2.5), y + rng.uniform(-2.5, 2.5)
-        # a moeda inteira tem de caber no monte ou no cesto
-        if all(ouro[min(H - 1, int((y_ + b_) * k_)), min(W - 1, int((x_ + a_) * k_))] for a_, b_ in ((0, 0), (6, 0), (-6, 0), (0, 6), (0, -5))) and not (720 < x_ < 780 and y_ < 515):
-            moedas.append((x_, y_, rng.uniform(12.0, 14.0)))
-moedas.append((749, 483, 23))                      # a da mão
+moedas = MONTE + CESTO + [(749, 483, 19)]          # a última é a da mão
 LADOS = 28
 perfil = [(1.0, 0.0), (1.0, 0.55), (0.93, 0.8), (0.82, 0.8), (0.74, 0.55), (0.42, 0.86), (0.0, 1.0)]   # borda, aro, sulco e miolo
 cp, cn_uv, ct = [], [], []
 for n_, (x, y, r) in enumerate(moedas):
-    raio, alto = r * M, r * M * 0.42
-    centro = np.array([(x / 1770 - 0.5) * LARG, (0.5 - y / 828) * ALT, altura_em(x, y) + alto * 0.05 + rng.uniform(0, 0.004)])
-    n = np.array([rng.uniform(-0.4, 0.4), rng.uniform(-0.1, 0.55), 1.0]); n /= np.linalg.norm(n)   # cada uma deitada de um jeito
+    raio, alto = r * 1.12 * M, r * M * 0.34   # encostadas, como na pedra
+    centro = np.array([(x / 1770 - 0.5) * LARG, (0.5 - y / 828) * ALT, altura_em(x, y) - alto * 0.25 + y * 0.000004])   # a de baixo fica na frente
+    n = np.array([rng.uniform(-0.12, 0.12), rng.uniform(0.0, 0.2), 1.0]); n /= np.linalg.norm(n)   # cada uma deitada de um jeito
     t1 = np.cross([0, 1, 0], n); t1 /= np.linalg.norm(t1); t2 = np.cross(n, t1)
     giro = rng.uniform(-0.6, 0.6) if n_ < len(moedas) - 1 else 0.0   # quase de pé: o rosto se reconhece
     o = len(cp)
@@ -204,8 +169,8 @@ for n_, (x, y, r) in enumerate(moedas):
 cp, cn_uv, ct = np.array(cp), np.array(cn_uv), np.array(ct)
 cnor = normais(cp, ct)
 # a face da moeda: um áureo de Trajano de verdade (foto enviada pelo usuário, 31/12), recortado em círculo
-if len(sys.argv) > 5:
-    aureo = np.array(Image.open(sys.argv[5]).convert("RGB"))[556 - 350:556 + 350, 942 - 350:942 + 350]
+if len(sys.argv) > 4:
+    aureo = np.array(Image.open(sys.argv[4]).convert("RGB"))[556 - 350:556 + 350, 942 - 350:942 + 350]
     face = cv2.resize(aureo, (384, 384), interpolation=cv2.INTER_AREA)
     yy_, xx_ = np.mgrid[0:384, 0:384]
     face[(xx_ - 192) ** 2 + (yy_ - 192) ** 2 > 186 ** 2] = (176, 128, 36)   # fora do círculo: ouro, para a beirada não sair branca
@@ -213,30 +178,28 @@ else:
     face = np.full((384, 384, 3), (224, 166, 32), np.uint8)
 jpg3 = io.BytesIO()
 Image.fromarray(face).save(jpg3, "JPEG", quality=92)
-# o fundo do monte fica mais escuro: a sombra entre uma moeda e outra
-tex2 = Image.fromarray((dourado * 0.55).astype(np.uint8)); tex2.thumbnail((1024, 1024), Image.LANCZOS)
-jpg2 = io.BytesIO(); tex2.save(jpg2, "JPEG", quality=88)
-partes = [pos.astype(np.float32).tobytes(), nor.astype(np.float32).tobytes(), uv.astype(np.float32).tobytes(), tris.astype(np.uint32).tobytes(), jpg.getvalue(), jpg2.getvalue(), cp.astype(np.float32).tobytes(), cnor.astype(np.float32).tobytes(), cn_uv.astype(np.float32).tobytes(), ct.astype(np.uint32).tobytes(), jpg3.getvalue()]
+partes = [pos.astype(np.float32).tobytes(), nor.astype(np.float32).tobytes(), uv.astype(np.float32).tobytes(), tris.astype(np.uint32).tobytes(), jpg.getvalue(), cp.astype(np.float32).tobytes(), cnor.astype(np.float32).tobytes(), cn_uv.astype(np.float32).tobytes(), ct.astype(np.uint32).tobytes(), jpg3.getvalue()]
 vistas, bin_ = [], b""
 for p in partes:
     vistas.append({"buffer": 0, "byteOffset": len(bin_), "byteLength": len(p)})
     bin_ += p + b"\0" * (-len(p) % 4)
 g = {"asset": {"version": "2.0", "generator": "scripts/relevo-de-foto.py"}, "scene": 0, "scenes": [{"nodes": [0]}], "nodes": [{"mesh": 0, "name": "sculpture.pagamento"}],
-     "meshes": [{"primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 3, "material": 0}, {"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 4, "material": 1}, {"attributes": {"POSITION": 5, "NORMAL": 6, "TEXCOORD_0": 7}, "indices": 8, "material": 2}]}],
-     "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "metallicFactor": 0, "roughnessFactor": 0.9}},
-                   {"name": "ouro", "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.85, "roughnessFactor": 0.28}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.12, 0.11, 0.08]},
-                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 2}, "metallicFactor": 0.85, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 2}, "emissiveFactor": [0.2, 0.18, 0.12]}],
-     "textures": [{"source": 0}, {"source": 1}, {"source": 2}], "images": [{"bufferView": 4, "mimeType": "image/jpeg"}, {"bufferView": 5, "mimeType": "image/jpeg"}, {"bufferView": 10, "mimeType": "image/jpeg"}],
+     "meshes": [{"primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 3, "material": 0},
+                               {"attributes": {"POSITION": 4, "NORMAL": 5, "TEXCOORD_0": 6}, "indices": 7, "material": 1}]}],
+     # a pedra leva metade da luz da própria foto: a sombra calculada não escurece os rostos
+     "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "baseColorFactor": [0.55, 0.55, 0.55, 1], "metallicFactor": 0, "roughnessFactor": 0.9},
+                    "emissiveTexture": {"index": 0}, "emissiveFactor": [0.3, 0.3, 0.3]},
+                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.85, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.2, 0.18, 0.12]}],
+     "textures": [{"source": 0}, {"source": 1}], "images": [{"bufferView": 4, "mimeType": "image/jpeg"}, {"bufferView": 9, "mimeType": "image/jpeg"}],
      "accessors": [
          {"bufferView": 0, "componentType": 5126, "count": len(pos), "type": "VEC3", "min": pos.min(0).tolist(), "max": pos.max(0).tolist()},
          {"bufferView": 1, "componentType": 5126, "count": len(pos), "type": "VEC3"},
          {"bufferView": 2, "componentType": 5126, "count": len(uv), "type": "VEC2"},
-         {"bufferView": 3, "componentType": 5125, "count": n_pedra, "type": "SCALAR"},
-         {"bufferView": 3, "byteOffset": n_pedra * 4, "componentType": 5125, "count": n_ouro, "type": "SCALAR"},
-         {"bufferView": 6, "componentType": 5126, "count": len(cp), "type": "VEC3", "min": cp.min(0).tolist(), "max": cp.max(0).tolist()},
-         {"bufferView": 7, "componentType": 5126, "count": len(cp), "type": "VEC3"},
-         {"bufferView": 8, "componentType": 5126, "count": len(cp), "type": "VEC2"},
-         {"bufferView": 9, "componentType": 5125, "count": ct.size, "type": "SCALAR"}],
+         {"bufferView": 3, "componentType": 5125, "count": tris.size, "type": "SCALAR"},
+         {"bufferView": 5, "componentType": 5126, "count": len(cp), "type": "VEC3", "min": cp.min(0).tolist(), "max": cp.max(0).tolist()},
+         {"bufferView": 6, "componentType": 5126, "count": len(cp), "type": "VEC3"},
+         {"bufferView": 7, "componentType": 5126, "count": len(cp), "type": "VEC2"},
+         {"bufferView": 8, "componentType": 5125, "count": ct.size, "type": "SCALAR"}],
      "bufferViews": vistas, "buffers": [{"byteLength": len(bin_)}]}
 js = json.dumps(g).encode()
 js += b" " * (-len(js) % 4)

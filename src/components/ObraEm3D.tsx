@@ -117,7 +117,7 @@ function Cena({ galeria, obra, style, onAmpliar, grande, numeros: numeros0 = [],
       holofote.position.set(Math.sin(giro + 0.4) * raio * 1.5, h + raio * 1.6, Math.cos(giro + 0.4) * raio * 1.5);
       holofote.target.position.copy(foco);
       holofote.distance = raio * 8;
-      holofote.intensity = (q?.moldura === "sob-medida" ? 22 : 40) * raio * raio; // pintura clara e comprida: menos luz, para o branco não estourar
+      holofote.intensity = (/\/relevo-/.test(galeria) ? 14 /* a pedra já traz a luz da foto: com o holofote cheio ela estoura */ : q?.moldura === "sob-medida" ? 22 : 40) * raio * raio; // pintura clara e comprida: menos luz, para o branco não estourar
       contra.position.set(-Math.sin(giro) * raio * 1.5, h, -Math.cos(giro) * raio * 1.5);
       ctl.target.copy(foco);
       // vista de três quartos: como quem anda pelo corredor e olha a obra na parede

@@ -27,8 +27,8 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
 }
 /** Os dois relevos de Neumagen, lado a lado na parede de travertino da direita, atrás do bloco de latão, entre a fenda e o fundo (usuário, 31/12, retângulo vermelho na foto; NÃO é a parede de concreto): o pagamento simboliza a obrigação principal; a escola, a acessória (art. 113 do CTN). São obras: aceitam número e abrem em tela cheia. dz: distância do meio do par (negativo = à esquerda de quem olha); larg x alt: tamanho na parede (m). */
 export const RELEVOS = [
-  { chave: "relevo#pagamento", obra: "pagamento", dz: -1.3, larg: 2.34, alt: 0.82, titulo: "Obrigação principal - DINHEIRO\npagar dinheiro (tributo ou multa)" },
-  { chave: "relevo#escola", obra: "escola", dz: 1.3, larg: 2.34, alt: 0.82, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
+  { chave: "relevo#pagamento", obra: "pagamento", dz: -1.3, larg: 1.72, alt: 0.77, titulo: "Obrigação principal - DINHEIRO\npagar dinheiro (tributo ou multa)" },
+  { chave: "relevo#escola", obra: "escola", dz: 1.05, larg: 2.34, alt: 0.82, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
 ] as const;
 export const RELEVO = { x: X - 0.004, y: 2.25, z: -19.6, escala: 0.9 /* o .glb tem 2,6 m */, luz: 7.6 };
 /** A volta do ciclo (usuário, 31/12: "uma setinha, meio que o ciclo voltando se descumprido... bem bonita"): um arco dourado que sai da acessória e desce na principal. Art. 113, § 3º: descumprida, a acessória vira principal quanto à multa. */
@@ -48,7 +48,7 @@ export function arcoDaVolta(): THREE.Mesh {
   x.textAlign = "center"; x.fillStyle = "#ffedb5"; x.font = 'italic 600 104px "Newsreader Variable", Georgia, serif'; x.fillText("se descumprida", L / 2, 262);
   x.fillStyle = "#f3e7c8"; x.font = '500 52px "Newsreader Variable", Georgia, serif'; x.fillText("a multa vira obrigação principal · art. 113, § 3º", L / 2, 345);
   const map = new THREE.CanvasTexture(c); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8;
-  const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, (3.4 * A) / L), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false })); m.name = "arco-da-volta"; m.position.set(RELEVO.x - 0.03, RELEVO.y + 0.42 + (3.4 * A) / L / 2, RELEVO.z); m.rotation.y = -Math.PI / 2; /* a parede olha para -x */ return m;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(2.9, (2.9 * A) / L), new THREE.MeshBasicMaterial({ map, transparent: true, depthWrite: false, toneMapped: false })); m.name = "arco-da-volta"; m.position.set(RELEVO.x - 0.03, RELEVO.y + 0.42 + (2.9 * A) / L / 2, RELEVO.z - 0.125 /* do meio de um ao meio do outro */); m.rotation.y = -Math.PI / 2; /* a parede olha para -x */ return m;
 }
 /** A cor da luz geral no canto das obras (afresco, pôster e estela); os focos das obras não mudam (usuário, 31/12). Âmbar, escolhida por ele entre as opções; 1, 1, 1 = a luz de antes. */
 export const LUZ_DO_ALTO = { value: new THREE.Vector3(1.6, 1.08, 0.36) };

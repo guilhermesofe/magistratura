@@ -65,4 +65,4 @@ Terra: Ground Liquid (Leaves & Twigs), -Arthur-, CC-BY 4.0. Folhas secas: feitas
 - "Bench" (banco de ferro do jardim): Spark
 
 - **Relevo da escola de Neumagen** (`salas/relevo-escola.glb`): modelo enviado pelo usuário; autor e licença NÃO vieram no arquivo (confirmar). Original do Rheinisches Landesmuseum Trier.
-- **Relevo do pagamento** (`salas/relevo-pagamento.glb`): volume estimado a partir de foto enviada pelo usuário (`Trier1041.jpg`; autor e licença a confirmar), com as pontas e a prateleira do relevo da escola. A face das moedas vem de foto de um áureo de Trajano enviada pelo usuário (autor e licença a confirmar).
+- **Relevo do pagamento** (`salas/relevo-pagamento.glb`): volume estimado a partir de foto enviada pelo usuário (`Trier1041.jpg`; autor e licença a confirmar). A face das moedas vem de foto de um áureo de Trajano enviada pelo usuário (autor e licença a confirmar).

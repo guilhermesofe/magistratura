@@ -644,7 +644,8 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Na sala, o botão **Adesivos** cola em parede, chão, banco, pedestal: onde se quiser. Os das obras continuam como eram.
 
 ## Relevos de Neumagen, Sala 9 (usuário, 31/12)
-- Na parede de **travertino da direita**, atrás do bloco de latão (NÃO na de concreto), lado a lado, **como irmãs**: mesma medida, mesma pedra, mesmas pontas de folhagem, mesma prateleira e a mesma luz quente.
+- Na parede de **travertino da direita**, atrás do bloco de latão (NÃO na de concreto), lado a lado, com a mesma altura e a mesma luz quente.
+- **Fiel ao original** (usuário, 1/1): nunca acrescentar o que a peça não tem (moldura, pontas, prateleira), nem mudar o contorno ou a cor da pedra, nem com a desculpa de combinar.
 - **Pagamento** = obrigação principal ("DINHEIRO"). Só as **moedas** são de ouro, cada uma redonda.
 - **Escola** = obrigação acessória ("FAZER OU NÃO FAZER"). Só os **pergaminhos e a mala** são pintados, na cor deles (não dourado). Madeira não precisa.
 - Um arco dourado volta da acessória para a principal: "se descumprida".
