@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Faz o relevo em 3D a partir de UMA foto de frente (Pagamento de Neumagen, o original de Trier).
-# uso: python3 -I scripts/relevo-de-foto.py FOTO MODELO_DE_PROFUNDIDADE.onnx SAIDA.glb FOTO_DO_AUREO
+# uso: python3 -I scripts/relevo-de-foto.py FOTO MODELO_DE_PROFUNDIDADE.onnx SAIDA.glb FOTO_DO_AUREO FOTO_DA_COPIA_CLARA
 # Regra do usuário (1/1): fiel ao original. Nada que não exista na pedra: nem moldura, nem prateleira, nem cor trocada.
 # A profundidade vem do Depth Anything V2 (pequeno, Apache-2.0, pacote oficial da Qualcomm AI Hub).
 import io, json, struct, sys
@@ -18,6 +18,70 @@ BORDA = [(30,58),(190,35),(300,20),(520,42),(640,58),(700,62),(880,38),(1000,48)
  (34,520),(34,380),(24,300),(22,180),(24,75)]
 mascara = np.zeros((H, W), np.uint8)
 cv2.fillPoly(mascara, [np.round(np.array(BORDA) * (W / 1770)).astype(np.int32)], 1)
+
+# os rostos: a foto do original é borrada neles. O desenho vem da cópia clara (a da placa, nítida), encaixada rosto a rosto;
+# a cor e a luz de fundo continuam as da pedra original (usuário, 1/1: "lide com a cara deles que não tá bom")
+def rostos(img, copia):
+    base = cv2.resize(img, (1770, 828), interpolation=cv2.INTER_AREA)
+    a = np.array(Image.open(copia).convert("RGB"))
+    k = a.shape[1] / 1600
+    # (caixa na foto-base, caixa na cópia reduzida a 1600 px) de cada cabeça
+    cab = [((55,143,227,348),(95,160,235,308)), ((304,99,487,309),(295,128,427,282)), ((520,165,713,375),(446,160,598,322)),
+           ((741,215,901,403),(620,195,752,338)), ((962,226,1145,414),(783,185,932,345)), ((1205,198,1355,370),(988,165,1112,302)),
+           ((1416,160,1609,375),(1153,140,1302,298))]
+    clahe = cv2.createCLAHE(2.0, (8, 8))
+    cinz = lambda i: clahe.apply(cv2.cvtColor(i, cv2.COLOR_RGB2GRAY))
+
+    def grad(i):
+        g = cv2.GaussianBlur(cinz(i).astype(np.float32), (0, 0), 2)
+        m = cv2.magnitude(cv2.Sobel(g, cv2.CV_32F, 1, 0), cv2.Sobel(g, cv2.CV_32F, 0, 1))
+        return m / (m.max() + 1e-6)
+
+    e = img.shape[1] / 1770
+    saida = img.astype(np.float32)
+    lab0 = cv2.cvtColor(img, cv2.COLOR_RGB2LAB).astype(np.float32)
+    P = 30
+    for (x0, y0, x1, y1), (u0, v0, u1, v1) in cab:
+        w, h = x1 - x0 + 2 * P, y1 - y0 + 2 * P
+        sx, sy = (u1 - u0) * k / (x1 - x0), (v1 - v0) * k / (y1 - y0)
+        M0 = np.float32([[sx, 0, u0 * k - P * sx], [0, sy, v0 * k - P * sy]])
+        c = cv2.warpAffine(a, M0, (w, h), flags=cv2.INTER_AREA | cv2.WARP_INVERSE_MAP)
+        t = base[y0 - P:y1 + P, x0 - P:x1 + P]
+        if (x0, y0) == (55, 143):   # o da esquerda tem o rosto gasto: sem traço para o encaixe automático, pontos marcados à mão
+            nb = np.float32([(182,300),(200,325),(175,152),(226,230),(65,270),(78,325),(105,345)]) - (x0 - P, y0 - P)
+            nc = np.float32([(200,276),(215,294),(166,161),(238,222),(103,252),(110,290),(135,306)]) * k
+            M = cv2.estimateAffine2D(nb, nc, method=cv2.LMEDS)[0]
+            M0, A, f = M, np.eye(2, 3, dtype=np.float32), np.zeros((h, w, 2), np.float32)
+        else:
+            _, A = cv2.findTransformECC(grad(t), grad(c), np.eye(2, 3, dtype=np.float32), cv2.MOTION_AFFINE,
+                                        (cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 400, 1e-7), None, 7)
+            c2 = cv2.warpAffine(c, A, (w, h), flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REPLICATE)
+            dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+            dis.setFinestScale(1); dis.setVariationalRefinementIterations(8)
+            f = cv2.GaussianBlur(dis.calc(cv2.GaussianBlur(cinz(t), (0, 0), 1.5), cv2.GaussianBlur(cinz(c2), (0, 0), 1.5), None), (0, 0), 5)
+        # o mesmo encaixe, agora em tamanho cheio, puxando direto da cópia (sem perder nitidez)
+        X0, Y0, X1, Y1 = int((x0 - P) * e), int((y0 - P) * e), int((x1 + P) * e), int((y1 + P) * e)
+        yy, xx = np.mgrid[Y0:Y1, X0:X1].astype(np.float32)
+        px, py = xx / e - (x0 - P), yy / e - (y0 - P)
+        qx = px + cv2.remap(f[..., 0], px, py, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        qy = py + cv2.remap(f[..., 1], px, py, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+        rx = A[0, 0] * qx + A[0, 1] * qy + A[0, 2]
+        ry = A[1, 0] * qx + A[1, 1] * qy + A[1, 2]
+        peca = cv2.remap(a, (M0[0, 0] * rx + M0[0, 1] * ry + M0[0, 2]).astype(np.float32), (M0[1, 0] * rx + M0[1, 1] * ry + M0[1, 2]).astype(np.float32), cv2.INTER_CUBIC)
+        labc = cv2.cvtColor(peca, cv2.COLOR_RGB2LAB).astype(np.float32)
+        sig = 16 * e
+        novo = cv2.GaussianBlur(lab0[Y0:Y1, X0:X1], (0, 0), sig)                  # cor e luz larga: do original
+        novo[..., 0] += labc[..., 0] - cv2.GaussianBlur(labc[..., 0], (0, 0), sig)  # o desenho: da cópia
+        novo = cv2.cvtColor(np.clip(novo, 0, 255).astype(np.uint8), cv2.COLOR_LAB2RGB)
+        m = np.zeros((Y1 - Y0, X1 - X0), np.float32)
+        cv2.ellipse(m, (int(((x1 - x0) / 2 + P) * e), int(((y1 - y0) / 2 + P) * e)), (int((x1 - x0) * 0.52 * e), int((y1 - y0) * 0.52 * e)), 0, 0, 360, 1, -1)
+        m = cv2.GaussianBlur(m, (0, 0), 9 * e)[..., None]
+        saida[Y0:Y1, X0:X1] = saida[Y0:Y1, X0:X1] * (1 - m) + novo * m
+    return np.clip(saida, 0, 255).astype(np.uint8)
+
+
+if len(sys.argv) > 5:
+    img = rostos(img, sys.argv[5])
 
 sess = ort.InferenceSession(modelo, providers=["CPUExecutionProvider"])
 nome = sess.get_inputs()[0].name
@@ -63,7 +127,7 @@ fino = cv2.GaussianBlur(cinza, (0, 0), 1.5) - cv2.GaussianBlur(cinza, (0, 0), 14
 
 LARG = 1.95                                  # metros (fica da mesma altura do relevo da escola)
 ALT = LARG * H / W
-SALTO, GROSSO = 0.14, 0.12                   # o quanto as figuras saem; a espessura da laje
+SALTO, GROSSO = 0.115, 0.12                  # o quanto as figuras saem; a espessura da laje
 NX = 600
 NY = round(NX * H / W)
 
@@ -199,8 +263,8 @@ g = {"asset": {"version": "2.0", "generator": "scripts/relevo-de-foto.py"}, "sce
      "meshes": [{"primitives": [{"attributes": {"POSITION": 0, "NORMAL": 1, "TEXCOORD_0": 2}, "indices": 3, "material": 0},
                                {"attributes": {"POSITION": 4, "NORMAL": 5, "TEXCOORD_0": 6}, "indices": 7, "material": 1}]}],
      # a pedra leva metade da luz da própria foto: a sombra calculada não escurece os rostos
-     "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "baseColorFactor": [0.55, 0.55, 0.55, 1], "metallicFactor": 0, "roughnessFactor": 0.9},
-                    "emissiveTexture": {"index": 0}, "emissiveFactor": [0.3, 0.3, 0.3]},
+     "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "baseColorFactor": [0.28, 0.28, 0.28, 1], "metallicFactor": 0, "roughnessFactor": 0.9},
+                    "emissiveTexture": {"index": 0}, "emissiveFactor": [0.66, 0.66, 0.66]},
                    {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.55, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.75, 0.66, 0.38]}],
      "textures": [{"source": 0}, {"source": 1}], "images": [{"bufferView": 4, "mimeType": "image/jpeg"}, {"bufferView": 9, "mimeType": "image/jpeg"}],
      "accessors": [
