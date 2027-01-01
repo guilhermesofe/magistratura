@@ -131,26 +131,35 @@ tex.thumbnail((3072, 3072), Image.LANCZOS)
 jpg = io.BytesIO()
 tex.save(jpg, "JPEG", quality=90)
 # as moedas, uma a uma, onde estão esculpidas (marcadas sobre a foto reduzida a 1770 px: x, y, raio)
-MONTE = [(665,621,13),(692,619,13),(720,617,13),(747,619,13),(775,619,13),(802,617,14),(710,604,12),(744,602,12),(777,604,12),
-         (662,645,14),(690,640,14),(720,640,14),(749,640,14),(777,641,14),(821,650,15),(799,657,17),
-         (550,650,18),(587,647,16),(619,637,14),(645,657,14),(510,657,14),(737,662,15),(776,667,17),
-         (530,670,16),(572,667,18),(609,669,16),(667,670,17),(702,670,16),(752,677,17),(820,677,15),
-         (477,679,19),(467,695,17),(495,692,18),(552,686,16),(585,692,18),(624,690,17),(699,690,17),(796,689,16),(842,686,16),(857,690,16),(877,692,16),(905,686,15),
-         (526,700,18),(662,697,18),(772,699,17),(819,705,17),
-         (481,712,17),(526,712,18),(560,709,17),(599,709,17),(635,712,17),(696,714,17),(732,709,18),(756,720,14),(784,717,16)]
-CESTO = [(331,581,12),(347,580,12),(364,576,12),(380,572,12),(396,570,12),(412,571,12),(429,575,12),(442,581,11),
-         (340,592,12),(359,592,12),(377,590,12),(397,587,12),(417,589,12),(434,592,11)]
+# o contorno do monte e da boca do cesto, como estão na pedra: as moedas enchem tudo, sem buraco (usuário, 1/1)
+# (traçado na foto nítida e levado para a foto-base: a mão pousada no monte fica livre, sem moeda em cima)
+MONTE = [(445,705),(450,680),(474,662),(501,647),(528,638),(571,630),(610,622),(645,616),(676,628),(714,637),(746,637),(770,643),(802,643),(817,633),(839,643),(842,659),(864,672),(900,680),(932,692),(962,699),(959,709),(920,717),(878,725),(838,726),(777,728),(698,730),(620,728),(544,726),(488,726),(453,717)]
+CESTO = [(322,586),(332,574),(352,567),(386,564),(420,567),(442,575),(450,586),(438,597),(412,603),(384,605),(354,602),(334,596)]
 rng = np.random.default_rng(1993)
 k_ = W / 1770
 M = LARG / 1770                                    # metros por ponto da foto reduzida
 altura_em = lambda x, y: GROSSO + float(z[min(NY - 1, int(y * k_ / H * NY)), min(NX - 1, int(x * k_ / W * NX))])
-moedas = MONTE + CESTO + [(749, 483, 19)]          # a última é a da mão
-LADOS = 28
+
+
+def enche(pol, raio, passo):
+    """duas camadas de moedas sobrepostas: a de baixo tapa os vãos da de cima"""
+    pol = np.array(pol, np.float32)
+    (x0, y0), (x1, y1) = pol.min(0), pol.max(0)
+    for camada, folga in ((0, raio * 0.75), (1, raio * 0.95)):
+        for lin, y in enumerate(np.arange(y0 + camada * passo * 0.4, y1, passo * 0.8)):
+            for x in np.arange(x0 + (lin % 2 + camada) * passo / 2, x1, passo):
+                x_, y_ = x + rng.uniform(-1.5, 1.5), y + rng.uniform(-1.5, 1.5)
+                if cv2.pointPolygonTest(pol, (float(x_), float(y_)), True) >= folga:
+                    yield (x_, y_, raio * rng.uniform(0.94, 1.06), camada)
+
+
+moedas = list(enche(MONTE, 13.5, 16)) + list(enche(CESTO, 10.5, 12.5)) + [(749, 483, 19, 1)]          # a última é a da mão
+LADOS = 20
 perfil = [(1.0, 0.0), (1.0, 0.55), (0.93, 0.8), (0.82, 0.8), (0.74, 0.55), (0.42, 0.86), (0.0, 1.0)]   # borda, aro, sulco e miolo
 cp, cn_uv, ct = [], [], []
-for n_, (x, y, r) in enumerate(moedas):
-    raio, alto = r * 1.12 * M, r * M * 0.34   # encostadas, como na pedra
-    centro = np.array([(x / 1770 - 0.5) * LARG, (0.5 - y / 828) * ALT, altura_em(x, y) - alto * 0.25 + y * 0.000004])   # a de baixo fica na frente
+for n_, (x, y, r, camada) in enumerate(moedas):
+    raio, alto = r * M, r * M * 0.22   # chatas, como moeda
+    centro = np.array([(x / 1770 - 0.5) * LARG, (0.5 - y / 828) * ALT, altura_em(x, y) - alto * 0.6 + camada * alto * 0.9 + y * 0.000004])   # a de baixo fica na frente
     n = np.array([rng.uniform(-0.12, 0.12), rng.uniform(0.0, 0.2), 1.0]); n /= np.linalg.norm(n)   # cada uma deitada de um jeito
     t1 = np.cross([0, 1, 0], n); t1 /= np.linalg.norm(t1); t2 = np.cross(n, t1)
     giro = rng.uniform(-0.6, 0.6) if n_ < len(moedas) - 1 else 0.0   # quase de pé: o rosto se reconhece
@@ -189,7 +198,7 @@ g = {"asset": {"version": "2.0", "generator": "scripts/relevo-de-foto.py"}, "sce
      # a pedra leva metade da luz da própria foto: a sombra calculada não escurece os rostos
      "materials": [{"pbrMetallicRoughness": {"baseColorTexture": {"index": 0}, "baseColorFactor": [0.55, 0.55, 0.55, 1], "metallicFactor": 0, "roughnessFactor": 0.9},
                     "emissiveTexture": {"index": 0}, "emissiveFactor": [0.3, 0.3, 0.3]},
-                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.85, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.2, 0.18, 0.12]}],
+                   {"name": "ouro", "doubleSided": True, "pbrMetallicRoughness": {"baseColorTexture": {"index": 1}, "metallicFactor": 0.55, "roughnessFactor": 0.26}, "emissiveTexture": {"index": 1}, "emissiveFactor": [0.75, 0.66, 0.38]}],
      "textures": [{"source": 0}, {"source": 1}], "images": [{"bufferView": 4, "mimeType": "image/jpeg"}, {"bufferView": 9, "mimeType": "image/jpeg"}],
      "accessors": [
          {"bufferView": 0, "componentType": 5126, "count": len(pos), "type": "VEC3", "min": pos.min(0).tolist(), "max": pos.max(0).tolist()},
