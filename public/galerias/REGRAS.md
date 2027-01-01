@@ -647,7 +647,7 @@ Definidas durante a montagem da galeria de Direito Constitucional (1º andar).
 - Na parede de **travertino da direita**, atrás do bloco de latão (NÃO na de concreto), lado a lado, com a mesma altura e a mesma luz quente.
 - **Fiel ao original** (usuário, 1/1): nunca acrescentar o que a peça não tem (moldura, pontas, prateleira), nem mudar o contorno ou a cor da pedra, nem com a desculpa de combinar.
 - **Moedas do pagamento** (usuário, 1/1): enchem todo o monte e o cesto, sem buracos, e **nunca por cima das mãos**.
-- **Rostos** do pagamento: têm de ficar nítidos. O desenho deles vem da foto da cópia clara; a cor é a do original. O pagamento fica no **tamanho real, 1,39 m** (usuário, 1/1). A pedra mostra quase só a própria foto (pouca sombra calculada). O homem da esquerda tem o rosto gasto de verdade.
+- **Rostos** do pagamento: têm de ficar nítidos. O desenho deles vem da foto da cópia clara; a cor é a do original. O pagamento fica no **tamanho real, 1,39 m** (usuário, 1/1). Na mão do último, **um pano envolvendo moedas** (leitura do usuário): pintado de tecido, sem mudar o formato. A pedra mostra quase só a própria foto (pouca sombra calculada). O homem da esquerda tem o rosto gasto de verdade.
 - **Pagamento** = obrigação principal ("DINHEIRO"). Só as **moedas** são de ouro, cada uma redonda.
 - **Escola** = obrigação acessória ("FAZER OU NÃO FAZER"). Só os **pergaminhos e a mala** são pintados, na cor deles (não dourado). Madeira não precisa.
 - Um arco dourado volta da acessória para a principal: "se descumprida".

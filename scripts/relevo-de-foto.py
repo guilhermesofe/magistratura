@@ -83,6 +83,16 @@ def rostos(img, copia):
 if len(sys.argv) > 5:
     img = rostos(img, sys.argv[5])
 
+# o pano envolvendo moedas na mão do último (usuário, 1/1: "um pano envolvendo moedas"): só a cor muda, como na mala da escola
+PANO = [[(1463,662),(1466,642),(1478,624),(1494,613),(1514,614),(1529,627),(1538,645),(1556,658),(1552,668),(1540,672),(1532,690),(1505,696),(1482,692),(1468,678)],
+        [(1478,737),(1508,740),(1504,758),(1497,778),(1481,776),(1476,756)]]
+m_ = np.zeros((H, W), np.uint8)
+for pol_ in PANO:
+    cv2.fillPoly(m_, [np.round(np.array(pol_) * (W / 1770)).astype(np.int32)], 255)
+m_ = (cv2.GaussianBlur(m_, (0, 0), 2.5) / 255)[..., None]
+luz_ = cv2.cvtColor(img, cv2.COLOR_RGB2GRAY)[..., None].astype(np.float32) / 150
+img = np.clip(img * (1 - m_) + np.array([146, 62, 48]) * luz_ * m_, 0, 255).astype(np.uint8)
+
 sess = ort.InferenceSession(modelo, providers=["CPUExecutionProvider"])
 nome = sess.get_inputs()[0].name
 
