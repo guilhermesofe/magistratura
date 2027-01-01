@@ -27,10 +27,10 @@ function pintarAfresco(g: THREE.Object3D, mats: object) {
 }
 /** Os dois relevos de Neumagen, lado a lado na parede de travertino da direita, atrás do bloco de latão, entre a fenda e o fundo (usuário, 31/12, retângulo vermelho na foto; NÃO é a parede de concreto): o pagamento simboliza a obrigação principal; a escola, a acessória (art. 113 do CTN). São obras: aceitam número e abrem em tela cheia. dz: distância do meio do par (negativo = à esquerda de quem olha); larg x alt: tamanho na parede (m). */
 export const RELEVOS = [
-  { chave: "relevo#pagamento", obra: "pagamento", dz: -1.3, larg: 1.72, alt: 0.77, titulo: "Obrigação principal - pagar dinheiro (tributo ou multa)" },
-  { chave: "relevo#escola", obra: "escola", dz: 1.05, larg: 2.34, alt: 0.82, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
+  { chave: "relevo#pagamento", obra: "pagamento", dz: -1.3, larg: 1.39 /* tamanho real (NM 739) */, alt: 0.62, escala: 0.727, titulo: "Obrigação principal - pagar dinheiro (tributo ou multa)" },
+  { chave: "relevo#escola", obra: "escola", dz: 1.05, larg: 2.34, alt: 0.82, escala: 0.9 /* o .glb tem 2,6 m */, titulo: "Obrigação acessória - FAZER OU NÃO FAZER\nescriturar, declarar, tolerar fiscalização" },
 ] as const;
-export const RELEVO = { x: X - 0.004, y: 2.25, z: -19.6, escala: 0.9 /* o .glb tem 2,6 m */, luz: 7.6 };
+export const RELEVO = { x: X - 0.004, y: 2.25, z: -19.6, luz: 7.6 };
 /** A volta do ciclo (usuário, 31/12: "uma setinha, meio que o ciclo voltando se descumprido... bem bonita"): um arco dourado que sai da acessória e desce na principal. Art. 113, § 3º: descumprida, a acessória vira principal quanto à multa. */
 export function arcoDaVolta(): THREE.Mesh {
   const L = 1600, A = 520, c = document.createElement("canvas"); c.width = L; c.height = A; const x = c.getContext("2d")!;
